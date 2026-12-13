@@ -24,16 +24,23 @@ has a connection labeled `trackball`.
 
 | Property | Current reference |
 |---|---|
-| Likely Linux interface | CHESEN PS/2-to-USB keyboard/mouse device on USB hub port 6 |
-| Pointer device in the inventory | `/dev/input/event4`, `/dev/input/mouse0` |
-| Mouse path | `platform-3f980000.usb-usb-0:1.3.6:1.1-mouse` |
+| USB adapter identity | CHESEN `PS2 to USB Converter`, VID:PID **`0a81:0205`**, on hub port 6 |
+| Adapter device revision | `bcdDevice 0.10` (sysfs `0010`) |
+| Adapter serial number | None (`iSerial 0`) |
+| USB interfaces | HID keyboard (interface 0), HID mouse (interface 1); USB 1.10 |
+| Pointer device in the current inventory | `/dev/input/event7`, `/dev/input/mouse0`; event numbers are not stable |
+| Stable event path | `/dev/input/by-path/platform-3f980000.usb-usb-0:1.3.6:1.1-event-mouse` |
+| Stable mouse path | `/dev/input/by-path/platform-3f980000.usb-usb-0:1.3.6:1.1-mouse` |
 | Game integration | ZanySing uses mouse position for navigation and mapped controls to synthesize clicks |
 | Visible illumination | Green; lighting channel and color-change capability unverified |
-| Manufacturer/model and ball diameter | Unverified |
+| Physical trackball manufacturer/model and ball diameter | Not exposed by the USB adapter; unverified |
 | Resolution, axis orientation, acceleration and mouse-button mapping | Unverified |
 
-The CHESEN identification is a software/topology inference; cable tracing or a
-controlled movement test is required to confirm it is the physical trackball.
+The USB descriptors identify the CHESEN adapter exactly, but contain no downstream
+trackball manufacturer or model string. The adapter-to-trackball association
+requires cable tracing or a controlled movement test. The mouse interface advertises
+relative X/Y movement, wheel capabilities and five mouse buttons; these are adapter
+capabilities and do not establish the trackball’s physical buttons or resolution.
 Event and mouse numbers can change after reconnection or reboot. Calibration
 should correlate horizontal/vertical movement with relative input events and
 check pointer response in ZanySing.

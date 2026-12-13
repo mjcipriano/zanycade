@@ -4,9 +4,9 @@ Physical player order is **P3, P1, P2, P4**, from left to right facing the cabin
 
 | Documented player | Position | Godot device / LÖVE list index | Live Linux device | USB hub port | Physical link confidence |
 |---|---|---|---|---|---|
-| P3 | left outer | 2 / 3 | js2, event9 | 5 | inferred from documented enumeration |
-| P1 | left center | 0 / 1 | js0, event7 | 1 | inferred from documented enumeration |
-| P2 | right center | 1 / 2 | js1, event8 | 2 | inferred from documented enumeration |
+| P3 | left outer | 2 / 3 | js2, event5 | 5 | inferred from documented enumeration |
+| P1 | left center | 0 / 1 | js0, event0 | 1 | inferred from documented enumeration |
+| P2 | right center | 1 / 2 | js1, event1 | 2 | inferred from documented enumeration |
 | P4 | right outer | 3 / 4 | js3, event10 | 7 | inferred from documented enumeration |
 
 All four report USB 0079:0006 and SDL GUID `03000000790000000600000010010000`. They have identical names and no unique serial in the inspected input records. `/dev/input/by-id` resolves the shared joystick name to only one controller (js3 in the documented baseline). Use **by-path**/USB topology for identification and verify SDL ordering at launch; do not assume it survives cable changes or virtual-device creation.
@@ -29,7 +29,7 @@ ES confirms A/B/X/Y, Select, Start and pageup/pagedown=6/7. RetroArch adds Hotke
 
 Documented panel rows for P1/P2: top Y/X/L; bottom B/A/R; RT below-left. P3/P4: top Y/X, bottom B/A. Start is above each joystick; Select is on the front face. This totals 22 gameplay + 8 system buttons, plus four central utility buttons. The central utility labels, left to right facing the cabinet, are: **Exit (red), Reset (yellow), Hotkey (green), Pause (blue)**. The panel therefore has 34 buttons in total. Their labels do not establish electrical input indices; the green Hotkey must still be correlated with raw button 4.
 
-The CHESEN mouse interface at event4/mouse0 is a likely trackball. ZanySing uses mouse position and synthesizes clicks from mapped controls. Confirm orientation, buttons and acceleration physically before writing pointer automation tests.
+The CHESEN `0a81:0205` PS/2-to-USB converter mouse interface at event7/mouse0 is the likely trackball connection. Use its stable by-path identifier from the [trackball reference](HARDWARE.md#trackball), since event numbers change with enumeration. ZanySing uses mouse position and synthesizes clicks from mapped controls. Confirm orientation, buttons and acceleration physically before writing pointer automation tests.
 
 ## Physical controls
 
