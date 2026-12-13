@@ -140,3 +140,19 @@ The [machine-readable inventory](../recovery/customization-inventory.json), [pac
 The historical `/home/pi/configs-complete.tar.gz` is dated April 2021. It is not established as the original image, and its contents have not been used as a complete baseline. Image-supplied scripts, third-party installations and later owner edits must not all be attributed to the same author.
 
 Use the [recovery procedure](RESTORE.md) for restoration. Upstream references: [RetroPie themes](https://github.com/RetroPie/RetroPie-Docs/blob/master/docs/Themes.md), [EmulationStation collections](https://github.com/RetroPie/RetroPie-Docs/blob/master/docs/EmulationStation.md), and [custom-system configuration](https://github.com/RetroPie/RetroPie-Docs/blob/master/docs/Add-a-New-System-in-EmulationStation.md).
+
+## Security package baseline
+
+Targeted package update verified 13 December 2026:
+
+| Packages | Installed version |
+|---|---|
+| openssh-server, openssh-client, openssh-sftp-server | `1:7.9p1-10+deb10u4` |
+| openssl, libssl1.1, libssl-dev | `1.1.1n-0+deb10u6` |
+| sudo | `1.8.27-1+deb10u6` |
+
+These seven packages supersede their entries in the earlier package-version snapshot. Package lists were refreshed from the configured Buster repositories before installation. No kernel, firmware, emulator or graphics packages were updated. Kernel remains `5.10.17-v7+`.
+
+Fresh SSH authentication, passwordless sudo, SSH/sudo configuration validation, an OpenSSL SHA-256 operation and the package database audit passed. The checked SSH, sudo and OpenSSL configuration files retained their hashes. SSH and Samba were active, and the original EmulationStation process remained running.
+
+**Reboot pending:** several existing processes, including EmulationStation, systemd and Wi-Fi services, retain the replaced crypto library in memory. Installed package versions do not imply that these processes have loaded the fixes. No reboot or gameplay test was performed. These are historical Buster updates, not comprehensive current security coverage; [Debian Buster standard LTS ended June 2024](https://www.debian.org/News/2024/20240615).
