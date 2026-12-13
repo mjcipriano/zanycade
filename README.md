@@ -19,7 +19,7 @@ The long-term goal is an agent-assisted development cycle that can build a game,
 | Inspect the real lighting implementation | [Lighting analysis](docs/LED_CONTROLLER.md) and [Lighting archive](lighting/README.md) |
 | Plan a build, deployment or rollback | [Deployment](docs/DEPLOYMENT.md) |
 | Add screen capture or a panel camera | [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md) |
-| View the cabinet and wiring | [Cabinet photographs](media/README.md) |
+| View the cabinet and wiring | [Cabinet photographs](media/README.md) · [Wiring and control diagrams](media/diagrams/README.md) |
 
 ## The cabinet
 

@@ -59,3 +59,7 @@ colors, but do not establish per-button color changes, channel grouping or PWM
 response.
 
 See [Cabinet photographs](../media/README.md).
+
+## Illustrated references
+
+See the [wiring and control diagrams](../media/diagrams/README.md) for readable pinouts, connector labels and button layouts alongside the [cabinet photographs](../media/README.md).

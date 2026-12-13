@@ -44,3 +44,7 @@ The underside shows USB encoder boards and joystick harnesses. Printed board
 pictures must not be counted as additional hardware.
 
 See [Cabinet photographs](../media/README.md).
+
+## Illustrated references
+
+See the [wiring and control diagrams](../media/diagrams/README.md) for readable pinouts, connector labels and button layouts alongside the [cabinet photographs](../media/README.md).

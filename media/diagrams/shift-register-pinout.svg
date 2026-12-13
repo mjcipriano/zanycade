@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img"><title>74HC595-style shift-register pinout</title><desc>Photo 420 • standard 16-pin top view • historical reference; installed part unconfirmed</desc><rect width="960" height="720" fill="#f5f7fb"/>
+<rect x="0" y="0" width="960" height="106" rx="8" fill="#14283f" stroke="none"/>
+<text x="32" y="45" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#ffffff" text-anchor="start">74HC595-style shift-register pinout</text>
+<text x="32" y="79" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#d8e4f0" text-anchor="start">Photo 420 • standard 16-pin top view • historical reference; installed part unconfirmed</text>
+<rect x="365" y="151" width="230" height="442" rx="8" fill="#e2eaf4" stroke="#397e91"/>
+<text x="480" y="184" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#14283f" text-anchor="middle">NOTCH</text>
+<line x1="330" y1="218" x2="365" y2="218" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="218" x2="630" y2="218" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="225" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">QB</text>
+<text x="385" y="225" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">1</text>
+<text x="575" y="225" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">16</text>
+<text x="647" y="225" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">VCC</text>
+<line x1="330" y1="265" x2="365" y2="265" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="265" x2="630" y2="265" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="272" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">QC</text>
+<text x="385" y="272" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">2</text>
+<text x="575" y="272" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">15</text>
+<text x="647" y="272" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">QA</text>
+<line x1="330" y1="312" x2="365" y2="312" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="312" x2="630" y2="312" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="319" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">QD</text>
+<text x="385" y="319" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">3</text>
+<text x="575" y="319" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">14</text>
+<text x="647" y="319" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">SER</text>
+<line x1="330" y1="359" x2="365" y2="359" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="359" x2="630" y2="359" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="366" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">QE</text>
+<text x="385" y="366" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">4</text>
+<text x="575" y="366" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">13</text>
+<text x="647" y="366" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">OE (active low)</text>
+<line x1="330" y1="406" x2="365" y2="406" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="406" x2="630" y2="406" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="413" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">QF</text>
+<text x="385" y="413" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">5</text>
+<text x="575" y="413" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">12</text>
+<text x="647" y="413" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">RCLK</text>
+<line x1="330" y1="453" x2="365" y2="453" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="453" x2="630" y2="453" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="460" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">QG</text>
+<text x="385" y="460" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">6</text>
+<text x="575" y="460" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">11</text>
+<text x="647" y="460" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">SRCLK</text>
+<line x1="330" y1="500" x2="365" y2="500" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="500" x2="630" y2="500" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="507" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">QH</text>
+<text x="385" y="507" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">7</text>
+<text x="575" y="507" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">10</text>
+<text x="647" y="507" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">SRCLR (active low)</text>
+<line x1="330" y1="547" x2="365" y2="547" stroke="#397e91" stroke-width="3"/>
+<line x1="595" y1="547" x2="630" y2="547" stroke="#397e91" stroke-width="3"/>
+<text x="313" y="554" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">GND</text>
+<text x="385" y="554" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">8</text>
+<text x="575" y="554" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="end">9</text>
+<text x="647" y="554" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">QH′</text>
+<text x="30" y="639" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">QA–QH: parallel outputs 0–7. QH′: serial output for chaining.</text>
+<text x="30" y="676" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">SER = data • SRCLK = shift clock • RCLK = output-latch clock</text>
+</svg>

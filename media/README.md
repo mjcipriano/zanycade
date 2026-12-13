@@ -68,9 +68,27 @@ The center wiring includes separate harnesses for controls and lighting. An oran
 
 ### Trackball housing and mounting
 
-![Trackball housing and mounting](photos/2026-12-13/406.png)
+| Cabinet photograph | Reference diagram |
+|---|---|
+| <img src="photos/2026-12-13/406.png" alt="Trackball housing and mounting" width="460"> | <img src="diagrams/button-terminals.svg" alt="Button switch and lamp terminals" width="460"> |
 
 The **SYWAN LED trackball, model 8541660729**, sits in a rectangular housing secured by four bolts. It uses a PS/2 connection, and its cable bundle exits the underside. The product listing specifies three buttons and Red & Green illumination; the installed button mapping and color control remain unverified.
+
+#### Switch and LED connections
+
+| Printed label | Meaning |
+|---|---|
+| 5 V | Encoder connector supply label |
+| Trigger | Button signal label |
+| Common/ground | Encoder common reference |
+| Switch/button | Button switch contacts |
+| LED ground | Lamp negative/ground terminal |
+| LED 5 V | Lamp positive supply terminal |
+
+The photograph shows references for both blue and yellow button bodies. Both
+separate the switch contacts from the lamp terminals. The drawing is functional:
+it does not establish connector keying, contact order or actual installed wiring.
+
 
 ### Trackball connections
 
@@ -82,21 +100,58 @@ This second angle shows the wiring around the housing and the green and purple P
 
 ### Labeled USB hub
 
-![Labeled USB hub](photos/2026-12-13/404.png)
+| Cabinet photograph | Reference diagram |
+|---|---|
+| <img src="photos/2026-12-13/404.png" alt="Labeled USB hub" width="460"> | <img src="diagrams/usb-hub-reference.svg" alt="USB hub logical topology" width="460"> |
 
 The Plugable hub has player and trackball labels on its connections. Visible labels include P3, P2, trackball and P4. These labels help relate the physical cabling to the Linux USB topology.
+
+#### Hub labels and USB topology
+
+| Logical hub port | Documented association | USB identity |
+|---|---|---|
+| 1 | P1 | DragonRise 0079:0006 |
+| 2 | P2 | DragonRise 0079:0006 |
+| 3 | Keyboard | Holtek 04d9:1203 |
+| 4 | Unassigned | No device in inventory |
+| 5 | P3 | DragonRise 0079:0006 |
+| 6 | Trackball adapter | CHESEN 0a81:0205 |
+| 7 | P4 | DragonRise 0079:0006 |
+
+P3, P2, trackball and P4 are visible on the hub labels. The remaining associations
+come from the installed input configuration and USB topology. This diagram is not
+a socket-position map; confirm the cable before moving it.
+
 
 ### Hub and control reference
 
 ![Hub and control reference](photos/2026-12-13/403.png)
 
-The hub sits below a joystick station. The attached control diagram includes gameplay labels and hotkey combinations. Exact input indices are listed in the [controller mapping](../docs/CONTROLLER_MAPPING.md).
+The hub sits below a joystick station. The attached control diagram includes gameplay labels and hotkey combinations. The [recreated button layouts and shortcut table](#button-position-references) distinguish these annotations from the installed software mappings.
 
 ### USB encoder board
 
-![USB encoder board](photos/2026-12-13/402.png)
+| Cabinet photograph | Reference diagram |
+|---|---|
+| <img src="photos/2026-12-13/402.png" alt="USB encoder board" width="460"> | <img src="diagrams/usb-encoder-reference.svg" alt="USB encoder connectors" width="460"> |
 
 The encoder has rows of plug-in terminals and a USB connection. The printed board diagram above it is a connector reference, not another installed board.
+
+#### USB encoder connectors
+
+| Label / group | Text interpretation | Confidence |
+|---|---|---|
+| USB Cable | Host USB connection | Readable |
+| K1–K12 / 12 buttons | Twelve button input positions | Group readable; individual small labels soft |
+| 5 V, 5 V | Two supply-labelled connections | Readable |
+| Mode, Clear, Turbo, Auto | Function connector group | Tentative small-text transcription |
+| Up, Down, Right, Left | Individual direction connections | Readable group; verify physical pin order |
+| 5-pin joystick | Multi-pin joystick connector | Readable |
+
+The recreation normalizes the board with USB at the top. K numbers are connector
+labels, not verified Linux button numbers. Internal pin order and board variant
+must be checked before using the drawing as a wiring guide.
+
 
 ### Outer-station joystick and buttons
 
@@ -112,9 +167,41 @@ This angle shows two neighboring stations and their different wiring bundles. In
 
 ### Button-position references
 
-![Button-position references](photos/2026-12-13/408.png)
+| Cabinet photograph | Reference diagram |
+|---|---|
+| <img src="photos/2026-12-13/408.png" alt="Button-position references" width="460"> | <img src="diagrams/button-layouts.svg" alt="Underside and top-facing button layouts" width="460"> |
 
 Printed layouts beneath the panel label the button positions. The center-station diagram includes the additional L, R and RT controls.
+
+#### Button layout and printed shortcuts
+
+| View | Upper row | Lower row | Extra |
+|---|---|---|---|
+| Outer-player underside sheet | B A | Y X | — |
+| Center-player underside sheet | B A R | Y X L | RT above-left |
+| Outer-player top / player view | Y X | B A | — |
+| Center-player top / player view | Y X L | B A R | RT below-left |
+
+The underside sheets and top-facing controls use opposite viewing directions.
+The printed shortcut annotations include **Back**, **Choose**, **HK+Reset**,
+**PgDn**, **HK+Save**, **PgUp** and **HK+Load**; cables obscure some associations.
+The installed RetroArch configuration provides the unambiguous software mapping:
+
+| Combination | Configured action | Raw button |
+|---|---|---|
+| Hotkey + B | Reset | 1 |
+| Hotkey + X | Menu toggle | 2 |
+| Hotkey + L | Load state | 6 |
+| Hotkey + R | Save state | 7 |
+| Hotkey + Start | Exit emulator | 9 |
+| Hotkey + left/right | Decrease/increase state slot | Axis 0 −/+ |
+| Hotkey modifier | Enable hotkeys | 4 |
+
+These combinations describe RetroArch, not every custom game. The printed HK+Reset
+annotation sits near the A/B area; use the installed B mapping rather than inferring
+an action from the annotation's position. The central utility buttons are labeled
+Exit, Reset, Hotkey and Pause; their electrical mapping remains unverified.
+
 
 ### Encoder USB connection
 
@@ -152,21 +239,98 @@ The PWM board has connected output harnesses and a red indicator. The installed 
 
 ### PCA9685 wiring reference
 
-![PCA9685 wiring reference](photos/2026-12-13/419.png)
+| Cabinet photograph | Reference diagram |
+|---|---|
+| <img src="photos/2026-12-13/419.png" alt="PCA9685 wiring reference" width="460"> | <img src="diagrams/pca9685-wiring.svg" alt="Pi to PCA9685 connections" width="460"> |
 
 This is a printed board illustration with handwritten wiring notes. The notes associate Pi physical pins 9/GND, 11/OE, 5/SCL, 3/SDA and 1/VCC with black, white, green, yellow and red wires. OE is annotated GPIO17, active low. These are intended connections, not continuity measurements.
 
+#### PCA9685 connections
+
+The handwritten sheet specifies the following intended connections. Actual wire
+continuity and V+ supply routing are unverified.
+
+| Pi physical pin | BCM / function | Wire color | Board terminal |
+|---|---|---|---|
+| 9 | Ground | Black | GND |
+| 11 | GPIO17 | White | OE |
+| 5 | GPIO3 / SCL1 | Green | SCL |
+| 3 | GPIO2 / SDA1 | Yellow | SDA |
+| 1 | 3.3 V | Red | VCC |
+| Unclear | Supply not established | Unspecified | V+ |
+
+OE is annotated **active low**: low enables the outputs; high invokes the configured
+disabled-output behavior. VCC is the logic supply label; V+ is a separate board
+terminal. Do not infer V+ voltage from the VCC connection. See the
+[NXP PCA9685 data sheet](https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf) for OE behavior.
+
+
 ### GPIO and shift-register pinouts
 
-![GPIO and shift-register pinouts](photos/2026-12-13/420.png)
+| Cabinet photograph | Reference diagram |
+|---|---|
+| <img src="photos/2026-12-13/420.png" alt="GPIO and shift-register pinouts" width="460"> | <img src="diagrams/pi-gpio-header.svg" alt="40-pin GPIO header" width="460"><br><img src="diagrams/shift-register-pinout.svg" alt="Shift register pinout" width="460"> |
 
 The cabinet contains printed Raspberry Pi GPIO and shift-register pinout references. The shift-register diagram relates to historical lighting experiments; it does not establish that a shift register is part of the active lighting circuit.
+
+#### Raspberry Pi header
+
+Physical pins are connector positions; GPIO numbers are BCM signal identifiers.
+The complete standard header supplements labels hidden by cables in the photograph.
+See the [Raspberry Pi GPIO reference](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio).
+
+| Odd pin | Signal | Even pin | Signal |
+|---|---|---|---|
+| 1 | 3.3 V | 2 | 5 V |
+| 3 | GPIO2 / SDA1 | 4 | 5 V |
+| 5 | GPIO3 / SCL1 | 6 | GND |
+| 7 | GPIO4 | 8 | GPIO14 / TXD |
+| 9 | GND | 10 | GPIO15 / RXD |
+| 11 | GPIO17 | 12 | GPIO18 / PCM_CLK |
+| 13 | GPIO27 | 14 | GND |
+| 15 | GPIO22 | 16 | GPIO23 |
+| 17 | 3.3 V | 18 | GPIO24 |
+| 19 | GPIO10 / MOSI | 20 | GND |
+| 21 | GPIO9 / MISO | 22 | GPIO25 |
+| 23 | GPIO11 / SCLK | 24 | GPIO8 / CE0 |
+| 25 | GND | 26 | GPIO7 / CE1 |
+| 27 | GPIO0 / ID_SD | 28 | GPIO1 / ID_SC |
+| 29 | GPIO5 | 30 | GND |
+| 31 | GPIO6 | 32 | GPIO12 / PWM0 |
+| 33 | GPIO13 / PWM1 | 34 | GND |
+| 35 | GPIO19 / PCM_FS | 36 | GPIO16 |
+| 37 | GPIO26 | 38 | GPIO20 / PCM_DIN |
+| 39 | GND | 40 | GPIO21 / PCM_DOUT |
+
+#### Shift-register reference
+
+The printed pin names match the standard 16-pin 74HC595-style layout. This identifies
+the reference diagram, not an installed chip. The historical shift-register scripts
+are separate from the current PCA9685 controller.
+
+| Pin | Signal | Pin | Signal |
+|---|---|---|---|
+| 1 | QB | 16 | VCC |
+| 2 | QC | 15 | QA |
+| 3 | QD | 14 | SER |
+| 4 | QE | 13 | OE (active low) |
+| 5 | QF | 12 | RCLK |
+| 6 | QG | 11 | SRCLK |
+| 7 | QH | 10 | SRCLR (active low) |
+| 8 | GND | 9 | QH′ |
+
+QA–QH are outputs 0–7. SER accepts serial data; SRCLK clocks the shift register;
+RCLK transfers its contents to the output register. OE is active low. SRCLR is
+an active-low shift-register clear, not a generic “retain information” function.
+QH′ carries serial data to another register. These functions follow the
+[TI SN74HC595 data sheet](https://www.ti.com/lit/ds/symlink/sn74hc595.pdf).
+
 
 ### Reference sheets and harness routing
 
 ![Reference sheets and harness routing](photos/2026-12-13/413.png)
 
-This wider view shows how the reference sheets sit beneath the wiring. The active lighting scripts, historical experiments and game-channel assignments are documented in the [LED controller reference](../docs/LED_CONTROLLER.md).
+This wider view shows how the reference sheets sit beneath the wiring. The [GPIO and shift-register diagrams above](#gpio-and-shift-register-pinouts) reproduce the reference sheets. The active lighting scripts, historical experiments and game-channel assignments are documented in the [LED controller reference](../docs/LED_CONTROLLER.md).
 
 ## Display, audio and rear connections
 

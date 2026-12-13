@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img"><title>USB hub and device reference</title><desc>Photo 404 labels + live USB topology • logical ports, not a physical socket drawing</desc><rect width="960" height="630" fill="#f5f7fb"/>
+<rect x="0" y="0" width="960" height="106" rx="8" fill="#14283f" stroke="none"/>
+<text x="32" y="45" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#ffffff" text-anchor="start">USB hub and device reference</text>
+<text x="32" y="79" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#d8e4f0" text-anchor="start">Photo 404 labels + live USB topology • logical ports, not a physical socket drawing</text>
+<rect x="30" y="143" width="900" height="421" rx="8" fill="#ffffff" stroke="none"/>
+<circle cx="80" cy="178" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="80" y="186" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">1</text>
+<text x="130" y="185" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">P1</text>
+<text x="480" y="185" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">DragonRise 0079:0006</text>
+<circle cx="80" cy="232" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="80" y="240" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">2</text>
+<text x="130" y="239" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">P2</text>
+<text x="480" y="239" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">DragonRise 0079:0006</text>
+<circle cx="80" cy="286" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="80" y="294" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">3</text>
+<text x="130" y="293" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Keyboard</text>
+<text x="480" y="293" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Holtek 04d9:1203</text>
+<circle cx="80" cy="340" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="80" y="348" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">4</text>
+<text x="130" y="347" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Unassigned</text>
+<text x="480" y="347" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">No device in inventory</text>
+<circle cx="80" cy="394" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="80" y="402" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">5</text>
+<text x="130" y="401" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">P3</text>
+<text x="480" y="401" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">DragonRise 0079:0006</text>
+<circle cx="80" cy="448" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="80" y="456" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">6</text>
+<text x="130" y="455" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Trackball adapter</text>
+<text x="480" y="455" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">CHESEN 0a81:0205</text>
+<circle cx="80" cy="502" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="80" y="510" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">7</text>
+<text x="130" y="509" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">P4</text>
+<text x="480" y="509" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">DragonRise 0079:0006</text>
+<text x="30" y="604" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#14283f" text-anchor="start">Photo labels P3, P2, trackball and P4 are visible; some sockets are obscured.</text>
+</svg>

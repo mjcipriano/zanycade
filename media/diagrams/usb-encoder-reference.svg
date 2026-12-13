@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="890" viewBox="0 0 960 890" role="img"><title>USB encoder connector reference</title><desc>Photo 402 • schematic orientation: USB at top • connector labels, not input indices</desc><rect width="960" height="890" fill="#f5f7fb"/>
+<rect x="0" y="0" width="960" height="106" rx="8" fill="#14283f" stroke="none"/>
+<text x="32" y="45" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#ffffff" text-anchor="start">USB encoder connector reference</text>
+<text x="32" y="79" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#d8e4f0" text-anchor="start">Photo 402 • schematic orientation: USB at top • connector labels, not input indices</text>
+<rect x="368" y="181" width="222" height="565" rx="8" fill="#233a52" stroke="none"/>
+<rect x="425" y="126" width="104" height="74" rx="8" fill="#8494a5" stroke="none"/>
+<text x="477" y="157" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ffffff" text-anchor="middle">USB</text>
+<rect x="350" y="209" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="230" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K1</text>
+<rect x="350" y="251" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="272" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K2</text>
+<rect x="350" y="293" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="314" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K3</text>
+<rect x="350" y="335" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="356" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K4</text>
+<rect x="350" y="377" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="398" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K5</text>
+<rect x="350" y="419" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="440" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K6</text>
+<rect x="350" y="461" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="482" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K7</text>
+<rect x="350" y="503" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="524" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K8</text>
+<rect x="350" y="545" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="566" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K9</text>
+<rect x="350" y="587" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="608" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K10</text>
+<rect x="350" y="629" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="650" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K11</text>
+<rect x="350" y="671" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="320" y="692" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">K12</text>
+<text x="30" y="183" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">12 button inputs</text>
+<rect x="573" y="209" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="230" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">5 V</text>
+<rect x="573" y="257" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="278" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">5 V</text>
+<rect x="573" y="305" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="326" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Mode*</text>
+<rect x="573" y="353" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="374" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Clear*</text>
+<rect x="573" y="401" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="422" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Turbo*</text>
+<rect x="573" y="449" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="470" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Auto*</text>
+<rect x="573" y="497" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="518" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Up</text>
+<rect x="573" y="545" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="566" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Down</text>
+<rect x="573" y="593" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="614" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Right</text>
+<rect x="573" y="641" width="37" height="27" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="642" y="662" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Left</text>
+<rect x="417" y="729" width="124" height="32" rx="8" fill="#e0e9ef" stroke="none"/>
+<text x="477" y="795" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="middle">5-pin joystick connector</text>
+<text x="30" y="841" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">* Small function labels are tentative; verify against the actual board.</text>
+</svg>

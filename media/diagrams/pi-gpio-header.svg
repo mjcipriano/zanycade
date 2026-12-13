@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1110" viewBox="0 0 960 1110" role="img"><title>Raspberry Pi 3B • 40-pin GPIO header</title><desc>Physical header positions • GPIO labels use BCM numbering • pin 1 at upper left</desc><rect width="960" height="1110" fill="#f5f7fb"/>
+<rect x="0" y="0" width="960" height="106" rx="8" fill="#14283f" stroke="none"/>
+<text x="32" y="45" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#ffffff" text-anchor="start">Raspberry Pi 3B • 40-pin GPIO header</text>
+<text x="32" y="79" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#d8e4f0" text-anchor="start">Physical header positions • GPIO labels use BCM numbering • pin 1 at upper left</text>
+<rect x="24" y="124" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="150" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">3.3 V</text>
+<circle cx="415" cy="142" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="150" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">1</text>
+<circle cx="530" cy="142" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="150" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">2</text>
+<text x="590" y="150" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">5 V</text>
+<rect x="24" y="169" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="195" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO2 / SDA1</text>
+<circle cx="415" cy="187" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="195" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">3</text>
+<circle cx="530" cy="187" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="195" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">4</text>
+<text x="590" y="195" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">5 V</text>
+<rect x="24" y="214" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="240" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO3 / SCL1</text>
+<circle cx="415" cy="232" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="240" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">5</text>
+<circle cx="530" cy="232" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="240" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">6</text>
+<text x="590" y="240" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GND</text>
+<rect x="24" y="259" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="285" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO4</text>
+<circle cx="415" cy="277" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="285" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">7</text>
+<circle cx="530" cy="277" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="285" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">8</text>
+<text x="590" y="285" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO14 / TXD</text>
+<rect x="24" y="304" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="330" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GND</text>
+<circle cx="415" cy="322" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="330" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">9</text>
+<circle cx="530" cy="322" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="330" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">10</text>
+<text x="590" y="330" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO15 / RXD</text>
+<rect x="24" y="349" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="375" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO17</text>
+<circle cx="415" cy="367" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="375" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">11</text>
+<circle cx="530" cy="367" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="375" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">12</text>
+<text x="590" y="375" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO18 / PCM_CLK</text>
+<rect x="24" y="394" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="420" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO27</text>
+<circle cx="415" cy="412" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="420" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">13</text>
+<circle cx="530" cy="412" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="420" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">14</text>
+<text x="590" y="420" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GND</text>
+<rect x="24" y="439" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="465" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO22</text>
+<circle cx="415" cy="457" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="465" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">15</text>
+<circle cx="530" cy="457" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="465" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">16</text>
+<text x="590" y="465" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO23</text>
+<rect x="24" y="484" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="510" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">3.3 V</text>
+<circle cx="415" cy="502" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="510" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">17</text>
+<circle cx="530" cy="502" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="510" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">18</text>
+<text x="590" y="510" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO24</text>
+<rect x="24" y="529" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="555" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO10 / MOSI</text>
+<circle cx="415" cy="547" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="555" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">19</text>
+<circle cx="530" cy="547" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="555" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">20</text>
+<text x="590" y="555" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GND</text>
+<rect x="24" y="574" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="600" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO9 / MISO</text>
+<circle cx="415" cy="592" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="600" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">21</text>
+<circle cx="530" cy="592" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="600" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">22</text>
+<text x="590" y="600" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO25</text>
+<rect x="24" y="619" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="645" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO11 / SCLK</text>
+<circle cx="415" cy="637" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="645" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">23</text>
+<circle cx="530" cy="637" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="645" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">24</text>
+<text x="590" y="645" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO8 / CE0</text>
+<rect x="24" y="664" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="690" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GND</text>
+<circle cx="415" cy="682" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="690" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">25</text>
+<circle cx="530" cy="682" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="690" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">26</text>
+<text x="590" y="690" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO7 / CE1</text>
+<rect x="24" y="709" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="735" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO0 / ID_SD</text>
+<circle cx="415" cy="727" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="735" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">27</text>
+<circle cx="530" cy="727" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="735" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">28</text>
+<text x="590" y="735" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO1 / ID_SC</text>
+<rect x="24" y="754" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="780" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO5</text>
+<circle cx="415" cy="772" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="780" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">29</text>
+<circle cx="530" cy="772" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="780" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">30</text>
+<text x="590" y="780" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GND</text>
+<rect x="24" y="799" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="825" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO6</text>
+<circle cx="415" cy="817" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="825" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">31</text>
+<circle cx="530" cy="817" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="825" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">32</text>
+<text x="590" y="825" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO12 / PWM0</text>
+<rect x="24" y="844" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="870" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO13 / PWM1</text>
+<circle cx="415" cy="862" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="870" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">33</text>
+<circle cx="530" cy="862" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="870" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">34</text>
+<text x="590" y="870" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GND</text>
+<rect x="24" y="889" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="915" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO19 / PCM_FS</text>
+<circle cx="415" cy="907" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="915" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">35</text>
+<circle cx="530" cy="907" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="915" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">36</text>
+<text x="590" y="915" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO16</text>
+<rect x="24" y="934" width="912" height="40" rx="8" fill="#ffffff" stroke="none"/>
+<text x="355" y="960" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GPIO26</text>
+<circle cx="415" cy="952" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="960" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">37</text>
+<circle cx="530" cy="952" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="960" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">38</text>
+<text x="590" y="960" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO20 / PCM_DIN</text>
+<rect x="24" y="979" width="912" height="40" rx="8" fill="#e8eef5" stroke="none"/>
+<text x="355" y="1005" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="end">GND</text>
+<circle cx="415" cy="997" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="415" y="1005" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">39</text>
+<circle cx="530" cy="997" r="18" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
+<text x="530" y="1005" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">40</text>
+<text x="590" y="1005" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">GPIO21 / PCM_DOUT</text>
+<text x="30" y="1075" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#14283f" text-anchor="start">Reference pinout, not a record of installed wire connections.</text>
+</svg>
