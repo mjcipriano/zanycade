@@ -175,9 +175,9 @@ Ten upgrades, no added or removed packages. The package audit, HTTPS request usi
 
 ### Kernel compatibility review — 13 December 2026
 
-The running kernel is `5.10.17-v7+`. The configured Buster repository offers kernel and bootloader package `1:1.20230509~buster-1`; extracting the kernel package identifies the Pi 3 kernel as **`5.10.103-v7+`**, not a 6.x kernel. Neither package has been installed.
+The pre-update kernel was `5.10.17-v7+`. The reviewed Buster kernel and bootloader package is `1:1.20230509~buster-1`; its Pi 3 kernel is **`5.10.103-v7+`**, not a 6.x kernel. Installation and reboot verification are recorded below.
 
-**Recommendation:** the available Buster kernel/bootloader pair is a reasonable incremental upgrade to test with the [targeted rollback bundle and SD-card recovery procedure](KERNEL_RECOVERY.md). Package inspection found no removed driver required by the running cabinet. This is a compatibility assessment, not a successful boot or gameplay test.
+The package compatibility review found no removed driver required by the running cabinet. The [targeted rollback bundle and SD-card recovery procedure](KERNEL_RECOVERY.md) preserve the pre-update state. Package inspection alone does not establish gameplay compatibility; the post-installation checks below distinguish remote verification from physical testing.
 
 | Cabinet requirement | Candidate-package evidence |
 |---|---|
@@ -200,3 +200,14 @@ The available package remains historical. Upstream lists the 5.10 series as end-
 Samba requires SMB 2.0.2 or newer (`server min protocol = SMB2_02` in `/etc/samba/smb.conf`). Configuration validation and reload passed; network negotiation rejected the SMB1 NT LM 0.12 dialect and accepted SMB 2.0.2. Samba remains at the newest version offered by the configured repository, `2:4.9.5+dfsg-5+deb10u1+rpi1`; this configuration mitigation does not patch the daemon itself.
 
 Guest access remains enabled for the existing shares. A restriction to selected trusted client addresses is pending identification of those clients; no host allowlist is active yet. Guest writes therefore remain available to reachable clients. An eventual IP allowlist limits exposure but does not authenticate a person and depends on stable client addresses.
+
+
+### Kernel and firmware update — 13 December 2026
+
+**Running kernel: `5.10.103-v7+`.** The six packages `raspberrypi-kernel`, `raspberrypi-bootloader`, `libraspberrypi0`, `libraspberrypi-bin`, `libraspberrypi-dev` and `libraspberrypi-doc` are installed at `1:1.20230509~buster-1`. Installation completed successfully with six upgrades and no additions/removals. `/boot/config.txt` and `/boot/cmdline.txt` retained their pre-update SHA-256 hashes.
+
+After reboot, a new boot ID and the running kernel confirmed activation. Package audit and SSH configuration validation passed; SSH, Samba and NetBIOS services were active, with no failed systemd units. The SMB2 minimum remained in effect. All four DragonRise controllers and the CHESEN trackball adapter were detected; four joystick devices, `/dev/i2c-1`, HDMI audio and analog headphones were present. The display reported 1920×1080 at 60 Hz, and throttling flags were zero. A legacy DispmanX screenshot confirmed the Hurstyblue Arcade carousel with 2,282 entries after startup completed.
+
+Wi-Fi was connected. The kernel log included a Broadcom missing `clm_blob` warning about potentially limited channels; no claim is made that this warning was introduced by the update. Remote detection does not verify physical controller response, trackball movement, audible sound, video playback or game-driven lighting. Those tests remain pending after this kernel update.
+
+The pre-update rollback bundle remains available. This historical Buster update does not restore current security support.

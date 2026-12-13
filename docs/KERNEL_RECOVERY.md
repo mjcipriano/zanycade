@@ -1,10 +1,10 @@
 # Kernel recovery reference
 
-Baseline: 13 December 2026, Raspberry Pi 3 Model B, Raspbian Buster, running kernel `5.10.17-v7+`.
+Rollback baseline: 13 December 2026, Raspberry Pi 3 Model B, Raspbian Buster, kernel `5.10.17-v7+`. The current kernel after the verified update is `5.10.103-v7+`; this bundle preserves the earlier state.
 
 ## Known-working package set
 
-All six packages are installed at `1.20210303-1`:
+All six packages in the rollback baseline were installed at `1.20210303-1`:
 
 - `raspberrypi-kernel`
 - `raspberrypi-bootloader`
