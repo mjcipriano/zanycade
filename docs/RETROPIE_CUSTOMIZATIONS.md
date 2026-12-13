@@ -155,7 +155,7 @@ These seven packages supersede their entries in the earlier package-version snap
 
 Fresh SSH authentication, passwordless sudo, SSH/sudo configuration validation, an OpenSSL SHA-256 operation and the package database audit passed. The checked SSH, sudo and OpenSSL configuration files retained their hashes. SSH and Samba were active, and the original EmulationStation process remained running.
 
-**Reboot verified:** after the restart on 13 December 2026, the boot ID changed, SSH and Samba were active, SSH/sudo configuration checks and the package audit passed, and no processes retained deleted OpenSSL/crypto library mappings. A screen capture confirmed the Hurstyblue Arcade carousel with 2,282 available entries. Kernel remains `5.10.17-v7+`. Physical controls, audio and gameplay have not been tested after this restart. These are historical Buster updates, not comprehensive current security coverage; [Debian Buster standard LTS ended June 2024](https://www.debian.org/News/2024/20240615).
+**Reboot verified:** after the restart on 13 December 2026, the boot ID changed, SSH and Samba were active, SSH/sudo configuration checks and the package audit passed, and no processes retained deleted OpenSSL/crypto library mappings. A screen capture confirmed the Hurstyblue Arcade carousel with 2,282 available entries. Kernel remains `5.10.17-v7+`. The owner confirmed the cabinet worked after this restart. These are historical Buster updates, not comprehensive current security coverage; [Debian Buster standard LTS ended June 2024](https://www.debian.org/News/2024/20240615).
 
 ### Second security package batch
 
@@ -170,4 +170,33 @@ Installed 13 December 2026, after owner confirmation that controls, trackball, s
 
 Ten upgrades, no added or removed packages. The package audit, HTTPS request using curl, Git remote-ref query, Expat XML parsing and zlib compression roundtrip passed. SSH and Samba remained active, and a screen capture showed the Hurstyblue Arcade game list. Kernel remained `5.10.17-v7+`.
 
-**Second-batch reboot verified, 13 December 2026:** the boot ID changed, fresh SSH and sudo access worked, SSH/Samba were active, configuration checks and the package audit passed, and no processes retained deleted mappings for the updated SSL, crypto, curl, Expat or zlib libraries. Post-reboot HTTPS, Git, XML parsing and compression checks passed. A screen capture confirmed the Hurstyblue Arcade carousel with 2,282 entries. The owner's physical checks apply to the first batch; controls, sound and gameplay still need confirmation after this second restart.
+**Second-batch reboot verified, 13 December 2026:** the boot ID changed, fresh SSH and sudo access worked, SSH/Samba were active, configuration checks and the package audit passed, and no processes retained deleted mappings for the updated SSL, crypto, curl, Expat or zlib libraries. Post-reboot HTTPS, Git, XML parsing and compression checks passed. A screen capture confirmed the Hurstyblue Arcade carousel with 2,282 entries. The owner also confirmed the cabinet worked after this second restart.
+
+
+### Kernel compatibility review — 13 December 2026
+
+The running kernel is `5.10.17-v7+`. The configured Buster repository offers kernel and bootloader package `1:1.20230509~buster-1`; extracting the kernel package identifies the Pi 3 kernel as **`5.10.103-v7+`**, not a 6.x kernel. Neither package has been installed.
+
+**Recommendation:** the available Buster kernel/bootloader pair is a reasonable incremental upgrade to test with a recoverable SD-card backup. Package inspection found no removed driver required by the running cabinet. This is a compatibility assessment, not a successful boot or gameplay test.
+
+| Cabinet requirement | Candidate-package evidence |
+|---|---|
+| Raspberry Pi 3 Model B | `kernel7.img` and `bcm2710-rpi-3-b.dtb` present |
+| Currently loaded drivers | Every loaded module name exists in the candidate's modules or built-in module list |
+| DragonRise controllers and USB trackball | DragonRise HID, generic HID and USB HID support retained |
+| Analog audio | `snd_bcm2835` retained |
+| I²C lighting interface | `i2c_bcm2835` and `i2c_dev` retained |
+| Wi-Fi | `brcmfmac` retained |
+| Legacy multimedia/graphics | VideoCore shared memory and MMAL/VCHIQ components retained; bootloader includes `start.elf`, `start_x.elf` and their fixup files |
+| Boot partition | 208 MiB available at review time |
+
+The kernel, bootloader and runtime-library packages matched the SHA-256 values in the Pi's APT metadata. APT simulation selects six upgrades with no additions/removals: the kernel, bootloader, `libraspberrypi0`, `libraspberrypi-bin`, `libraspberrypi-dev` and `libraspberrypi-doc`. The extracted runtime library package retains Broadcom EGL/GLES2, `libbcm_host`, OpenMAX IL and MMAL libraries. The existing Pi 3 configuration uses legacy graphics; its FKMS setting is scoped to `[pi4]`. Retained components support compatibility with the current stack, but do not prove that EmulationStation, OMX video or FRT/Godot will behave identically after a reboot. A test must cover the theme/menu, video previews, analog sound, all four controllers, trackball and game-driven lighting.
+
+The available package remains historical. Upstream lists the 5.10 series as end-of-life, and the available 5.10.103 build predates its final release. This update cannot make Buster a currently maintained system. A supported OS migration should be tested on a separate SD card, including the cabinet's legacy graphics and game runtimes. See [kernel release status](https://www.kernel.org/) and [Raspberry Pi's software support policy](https://www.raspberrypi.com/for-industry/software-support/).
+
+
+### Samba protocol policy — 13 December 2026
+
+Samba requires SMB 2.0.2 or newer (`server min protocol = SMB2_02` in `/etc/samba/smb.conf`). Configuration validation and reload passed; network negotiation rejected the SMB1 NT LM 0.12 dialect and accepted SMB 2.0.2. Samba remains at the newest version offered by the configured repository, `2:4.9.5+dfsg-5+deb10u1+rpi1`; this configuration mitigation does not patch the daemon itself.
+
+Guest access remains enabled for the existing shares. A restriction to selected trusted client addresses is pending identification of those clients; no host allowlist is active yet. Guest writes therefore remain available to reachable clients. An eventual IP allowlist limits exposure but does not authenticate a person and depends on stable client addresses.
