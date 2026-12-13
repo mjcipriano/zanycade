@@ -63,3 +63,7 @@ See [Cabinet photographs](../media/README.md).
 ## Illustrated references
 
 See the [wiring and control diagrams](../media/diagrams/README.md) for readable pinouts, connector labels and button layouts alongside the [cabinet photographs](../media/README.md).
+
+## Additional historical prototypes
+
+The [Arduino and Python prototype archive](../lighting/prototypes/README.md) contains two owner-supplied sketches and an incomplete shift-register snippet. Arduino board/core and the v2 Throttle library are unspecified. These are historical experiments, not the installed PCA9685 program. The [source electronics references](../references/electronics/README.md) include a 32-output RPi expansion-board product image; that image does not establish its presence in the cabinet.

@@ -78,3 +78,7 @@ button mapping and motion resolution remain unverified.
 Event and mouse numbers can change after reconnection or reboot. Calibration
 should correlate horizontal/vertical movement with relative input events and
 check pointer response in ZanySing.
+
+## Construction sources
+
+The [cabinet construction guide](CABINET_BUILD.md) documents panel source files, physical page sizes, historical cutting notes and missing fabrication dimensions. [Electronics references](../references/electronics/README.md) distinguish encoder variants and the separate physical hub-label drawing. Design drawings and product illustrations are not evidence that a particular circuit is installed.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690"><title>USB hub — physical label reference</title><rect width="100%" height="100%" fill="#f5f7fb"/><rect width="100%" height="100" fill="#14283f"/>
+<text x="30" y="43" font-family="DejaVu Sans,sans-serif" font-size="28" fill="white">USB hub — physical label reference</text>
+<text x="30" y="78" font-family="DejaVu Sans,sans-serif" font-size="17" fill="white">Owner-supplied HUB.png • orientation as drawn • no logical port numbers</text>
+<rect x="340" y="130" width="320" height="470" rx="12" fill="#dce7ef" stroke="#14283f" stroke-width="4"/>
+<rect x="360" y="150" width="100" height="60" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="378" y="187.0" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">kb</text>
+<rect x="500" y="150" width="125" height="60" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="518" y="187.0" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">mouse</text>
+<rect x="60" y="240" width="280" height="80" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="78" y="287.0" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">P3</text>
+<rect x="60" y="360" width="280" height="80" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="78" y="407.0" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">P1</text>
+<rect x="100" y="480" width="240" height="45" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="118" y="509.5" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">power</text>
+<rect x="100" y="540" width="240" height="45" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="118" y="569.5" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">to Pi</text>
+<rect x="660" y="240" width="280" height="80" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="678" y="287.0" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">P2</text>
+<rect x="660" y="360" width="280" height="80" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="678" y="407.0" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">trackball</text>
+<rect x="660" y="500" width="280" height="80" fill="white" stroke="#14283f" stroke-width="3"/>
+<text x="678" y="547.0" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#14283f">P4</text>
+<text x="420" y="385" font-family="DejaVu Sans,sans-serif" font-size="30" fill="#14283f">USB HUB</text>
+<text x="30" y="650" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Cable-label reference; compare separately with live USB topology before moving cables.</text>
+</svg>

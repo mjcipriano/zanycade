@@ -84,12 +84,12 @@ QH′ carries serial data to another register. These functions follow the
 
 ![buttons](button-layouts.svg)
 
-| View | Upper row | Lower row | Extra |
-|---|---|---|---|
-| Outer-player underside sheet | B A | Y X | — |
-| Center-player underside sheet | B A R | Y X L | RT above-left |
-| Outer-player top / player view | Y X | B A | — |
-| Center-player top / player view | Y X L | B A R | RT below-left |
+| Source view | Arrangement |
+|---|---|
+| P1/P2 underside | RT above-left; staggered B/A/R and Y/X/L rows |
+| P3 underside | Staggered B/A upper pair; Y/X lower pair |
+| P4 underside | Diamond: B top, Y left, A right, X bottom |
+| P1/P2 player-facing | Y/X/L above B/A/R; RT below-left |
 
 The underside sheets and top-facing controls use opposite viewing directions.
 The printed shortcut annotations include **Back**, **Choose**, **HK+Reset**,
@@ -106,9 +106,7 @@ The installed RetroArch configuration provides the unambiguous software mapping:
 | Hotkey + left/right | Decrease/increase state slot | Axis 0 −/+ |
 | Hotkey modifier | Enable hotkeys | 4 |
 
-These combinations describe RetroArch, not every custom game. The printed HK+Reset
-annotation sits near the A/B area; use the installed B mapping rather than inferring
-an action from the annotation's position. The central utility buttons are labeled
+These combinations describe RetroArch, not every custom game. The clearer P1 source places HK+Reset by A, which conflicts with the installed B mapping. The central utility buttons are labeled
 Exit, Reset, Hotkey and Pause; their electrical mapping remains unverified.
 
 ### USB encoder connectors
@@ -118,13 +116,13 @@ Exit, Reset, Hotkey and Pause; their electrical mapping remains unverified.
 | Label / group | Text interpretation | Confidence |
 |---|---|---|
 | USB Cable | Host USB connection | Readable |
-| K1–K12 / 12 buttons | Twelve button input positions | Group readable; individual small labels soft |
-| 5 V, 5 V | Two supply-labelled connections | Readable |
-| Mode, Clear, Turbo, Auto | Function connector group | Tentative small-text transcription |
+| Mixed K/L/R/SE/ST labels | Twelve button input positions; final two both labeled K12 in black-board source | Clear source image; duplicated label unresolved |
+| 5 V × 3 | Two upper and one lower supply-labelled connections | Clear source image |
+| Mode, Clear, Turbo, Auto | Black-board function connector group | Clear source image; CY-822B order differs |
 | Up, Down, Right, Left | Individual direction connections | Readable group; verify physical pin order |
 | 5-pin joystick | Multi-pin joystick connector | Readable |
 
-The recreation normalizes the board with USB at the top. K numbers are connector
+The recreation normalizes the board with USB at the top. The mixed labels are connector
 labels, not verified Linux button numbers. Internal pin order and board variant
 must be checked before using the drawing as a wiring guide.
 
@@ -163,3 +161,5 @@ P3, P2, trackball and P4 are visible on the hub labels. The remaining associatio
 come from the installed input configuration and USB topology. This diagram is not
 a socket-position map; confirm the cable before moving it.
 
+
+See the [original electronics reference comparison](../../references/electronics/README.md) for board variants, source-label conflicts and the physical hub diagram.

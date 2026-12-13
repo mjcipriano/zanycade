@@ -27,3 +27,7 @@ Use media/photos, media/diagrams and media/screenshots for reviewed publication-
 ## Documentation style
 
 Write static reference documentation about the cabinet: components, configuration, controls, procedures and limitations. Do not include session narration, permission history, photo-processing details or reports of agent activity in user-facing pages. Keep operational work records in the private workspace.
+
+## Design sources
+
+Use docs/CABINET_BUILD.md for physical construction, design/control-panel for editable revisions and references/README.md for provenance and hashes. SVG page dimensions differ from the artwork PDF; neither establishes measured panel dimensions. Preserve source bytes, distinguish hidden/off-page layers from previews, and keep historical prototypes separate from the installed lighting snapshot. P4 has distinct diamond geometry; source shortcut labels can conflict with installed mappings.

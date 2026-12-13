@@ -22,3 +22,7 @@ These are archival copies, not an installer. Importing or running the controller
 The original repository's home/custom files remain as historical material. This dated snapshot distinguishes the installed game controller from the older demonstration program and preserves both without overwriting history. Physical button-to-channel wiring remains unknown; add photos and verified calibration here later.
 
 The Adafruit driver/example retain their SPDX copyright notices. [MIT license](LICENSE-Adafruit.txt) was retrieved from the upstream PCA9685 3.3.6 tag. Historical third-party attribution is retained in the shift-register example. No blanket relicensing is applied to the archive.
+
+## Owner-supplied prototype sources
+
+[Historical Arduino sketches and shift-register snippet](prototypes/README.md) are archived separately from the installed snapshot, with missing build dependencies and source defects documented. The [saved WiringPi references](../references/software/README.md) explain the older approach.

@@ -1,0 +1,134 @@
+[
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-layoutPrint.pdf",
+    "bytes": 52984,
+    "sha256": "a344f3225b33e9bddeffd6237e1cebebfae8fcdd804f8f6cf5f6253237dcd918",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v2.svg",
+    "bytes": 1143198,
+    "sha256": "745bc31d4308f3062e9e08f6da6a422db9785fbf583fc7d9236ba5d7de8207f7",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v3.svg",
+    "bytes": 1147313,
+    "sha256": "21d97ae8aff5a0448739a9d0c121dc59b1835c6d61962d4a94372516ee97e48e",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v4.pdf",
+    "bytes": 24599,
+    "sha256": "3fee3f23ebac6dbe4f5ca148fd712fd13994634f558f91903e5bd359490167dd",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v4.svg",
+    "bytes": 1315911,
+    "sha256": "2c6a4bb67dc0437cd927017af495e861db34bef16e152fb65d8b2bb37f18c103",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v5-original.svg",
+    "bytes": 1315921,
+    "sha256": "6d45b76e91574f3d65fd0ac71d64bffe7ac5a987b9ff3ae21627dfa204cd6deb",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v5.svg",
+    "bytes": 1340104,
+    "sha256": "e3047677bd70248ec3dcebb750b74da31948160fb33a425a5bbfa7abd2bddaad",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v6.svg",
+    "bytes": 1508889,
+    "sha256": "134903367632b1c6592a6b2ea6bd7837320d4657412481fccc21f595e33a6b06",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v7-dimentions-and-cuts-only-genericsvg.svg",
+    "bytes": 1152496,
+    "sha256": "90197ecf962fc7f02473f9f8b0e9e1cd115e9cc2cfcf7cd2062daad4cc3e343e",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v7-dimentions-and-cuts-only.svg",
+    "bytes": 1156525,
+    "sha256": "58de3bb494c2140284023fda9fa8ca1db26b496bb0678613b707c2eb0a414928",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v7.svg",
+    "bytes": 4886208,
+    "sha256": "19e73986c7e645d52ae84dd0d49f8f49deb5056e1c31b77c466fc489fa542a6f",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control panel-zanybots-v7b_steppingBack.svg",
+    "bytes": 4420843,
+    "sha256": "0bf6ebdaf81558f2380a82eb394b55f7f05fc565ab7a718c4b60feba37687da5",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/control-panel/sources/control-panel-description.txt",
+    "bytes": 2519,
+    "sha256": "e6c80bbc27e00cca47bc6a6b0a4abf61c6509af121a66fcfa0fdb1c8462d043c",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "design/artwork/sources/4 PLAYER CP.pdf",
+    "bytes": 11607199,
+    "sha256": "f55b012f2cbca8ca2461f67f64c24b0b1a90ccd1c802c62dbe29f21cc62b41af",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "references/software/Runcommand - RetroPie Docs.pdf",
+    "bytes": 228349,
+    "sha256": "d6a7068292da7536b4a3f8513a34c617995d56e77b54013223d5f0540772232d",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "references/software/Shift Register_ 74x595 _ Wiring Pi.pdf",
+    "bytes": 806096,
+    "sha256": "bceb41aec8058a1f1015a797c24ec7174d2d27cdf8c65e884c3280b4ef3d75de",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "references/software/The sr595 extension _ Wiring Pi.pdf",
+    "bytes": 290283,
+    "sha256": "4caf69c7fd18a9e3a44c20ef456ddcaa1b362cfe4583292da244ae7de64cc931",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "lighting/prototypes/shift-register-example.py",
+    "bytes": 975,
+    "sha256": "9d73b17360c67b439d4eae99ab6dd78978186ac0d85c2d4837ac16e2d8455b4f",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "lighting/prototypes/ArcadeLEDv2.ino",
+    "bytes": 2655,
+    "sha256": "2185f0520478bc18258eb3b8c6ad4160092fcf1b192a3a37fddfb350e2cb1776",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "lighting/prototypes/ArcadeLED.ino",
+    "bytes": 1320,
+    "sha256": "fe2f97bb906a760b3ab8295fa8c59542e75c933458d1764b088f90af7f7f2e3f",
+    "provenance": "Owner-supplied file, 2026-12-13"
+  },
+  {
+    "file": "references/electronics/cy822b-connector-schematic.jpg",
+    "bytes": 81888,
+    "sha256": "950c6e7117f5519035fae6686babe5460f68679464a50e0e63da1f9679d9b430",
+    "provenance": "Embedded raster 9 (zero-based document order) from control panel-zanybots-v7.svg; duplicate schematic at index 10"
+  },
+  {
+    "file": "references/electronics/cy822b-annotated-board.jpg",
+    "bytes": 181349,
+    "sha256": "5a2778696e509111e1c5193f545fd067bf0d568c5d06032cb3e32a9cac03c752",
+    "provenance": "Embedded raster 11 (zero-based document order) from control panel-zanybots-v7.svg; duplicate schematic at index 10"
+  }
+]

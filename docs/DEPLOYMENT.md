@@ -28,3 +28,7 @@ Future stop should first request the game's supported quit action, then use a tr
 Godot: use the existing 3.4.5 headless development runtime to check compatibility with FRT 3.4; verify export presets and build fresh ZIP/PCK. LÖVE: ZIP root must contain main.lua/conf.lua with assets/src/config as required. A current desktop LÖVE 11.5 pass does not replace a cabinet 11.1 check. Fix Wardens' missing config directory in packaging instructions before following them. Prefer a single manifest-driven packager and content validation over hand-maintained zip commands.
 
 Do not use `emulationstation --version` as a version probe: it starts another EmulationStation instance on this cabinet.
+
+## Historical launch documentation
+
+The [saved Runcommand reference](../references/software/README.md) explains hook arguments, launch menu behavior and logging. Current cabinet behavior above takes precedence over historical examples. For physical construction, cutting and artwork rather than game packaging, see [CABINET_BUILD.md](CABINET_BUILD.md).

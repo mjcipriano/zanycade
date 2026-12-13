@@ -27,7 +27,7 @@ All four report USB 0079:0006 and SDL GUID `03000000790000000600000010010000`. T
 
 ES confirms A/B/X/Y, Select, Start and pageup/pagedown=6/7. RetroArch adds Hotkey=4, R2=5, L=6, R=7 and exit=Start with Hotkey. LÖVE input code agrees. Godot indices are engine-specific: consult each project's InputMap or raw event handling instead of mechanically applying the LÖVE offset. Historical games do not necessarily use the same action labels.
 
-Documented panel rows for P1/P2: top Y/X/L; bottom B/A/R; RT below-left. P3/P4: top Y/X, bottom B/A. Start is above each joystick; Select is on the front face. This totals 22 gameplay + 8 system buttons, plus four central utility buttons. The central utility labels, left to right facing the cabinet, are: **Exit (red), Reset (yellow), Hotkey (green), Pause (blue)**. The panel therefore has 34 buttons in total. Their labels do not establish electrical input indices; the green Hotkey must still be correlated with raw button 4.
+Documented panel rows for P1/P2: top Y/X/L; bottom B/A/R; RT below-left. P3 uses a staggered four-button cluster; P4 uses a diamond cluster. The supplied underside P4 sheet labels B at top, Y at left, A at right and X at bottom; do not apply that viewing orientation directly to the top-facing panel. Start is above each joystick; Select is on the front face. This totals 22 gameplay + 8 system buttons, plus four central utility buttons. The central utility labels, left to right facing the cabinet, are: **Exit (red), Reset (yellow), Hotkey (green), Pause (blue)**. The panel therefore has 34 buttons in total. Their labels do not establish electrical input indices; the green Hotkey must still be correlated with raw button 4.
 
 The CHESEN `0a81:0205` PS/2-to-USB converter mouse interface at event7/mouse0 is the likely connection for the SYWAN 8541660729 PS/2 trackball. The product listing specifies three buttons; installed button mapping remains unverified. Use its stable by-path identifier from the [trackball reference](HARDWARE.md#trackball), since event numbers change with enumeration. ZanySing uses mouse position and synthesizes clicks from mapped controls. Confirm orientation, buttons and acceleration physically before writing pointer automation tests.
 
@@ -48,3 +48,7 @@ See [Cabinet photographs](../media/README.md).
 ## Illustrated references
 
 See the [wiring and control diagrams](../media/diagrams/README.md) for readable pinouts, connector labels and button layouts alongside the [cabinet photographs](../media/README.md).
+
+## Source-layout comparison
+
+The [electronics source reference](../references/electronics/README.md) includes separate P1–P4 diagrams, physical hub labels and encoder variants. P1 source/artwork labels put HK+Reset beside A, while the installed RetroArch profile maps reset to B (raw button 1). Printed artwork records intended controls; the installed configuration records current software behavior.

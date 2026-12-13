@@ -1,50 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="780" viewBox="0 0 960 780" role="img"><title>Button-position reference</title><desc>Physical labels • underside sheets and player-facing layout are different views</desc><rect width="960" height="780" fill="#f5f7fb"/>
-<rect x="0" y="0" width="960" height="106" rx="8" fill="#14283f" stroke="none"/>
-<text x="32" y="45" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#ffffff" text-anchor="start">Button-position reference</text>
-<text x="32" y="79" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#d8e4f0" text-anchor="start">Physical labels • underside sheets and player-facing layout are different views</text>
-<text x="35" y="149" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#14283f" text-anchor="start">Outer players • underside sheet</text>
-<circle cx="110" cy="218" r="35" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="110" y="226" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">B</text>
-<circle cx="245" cy="218" r="35" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="245" y="226" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">A</text>
-<circle cx="145" cy="320" r="35" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="145" y="328" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">Y</text>
-<circle cx="280" cy="320" r="35" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="280" y="328" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">X</text>
-<text x="420" y="149" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#14283f" text-anchor="start">Center players • underside sheet</text>
-<circle cx="450" cy="201" r="30" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="450" y="209" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">RT</text>
-<circle cx="520" cy="270" r="30" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="520" y="278" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">B</text>
-<circle cx="650" cy="270" r="30" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="650" y="278" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">A</text>
-<circle cx="780" cy="270" r="30" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="780" y="278" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">R</text>
-<circle cx="520" cy="370" r="30" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="520" y="378" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">Y</text>
-<circle cx="650" cy="370" r="30" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="650" y="378" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">X</text>
-<circle cx="780" cy="370" r="30" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="780" y="378" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">L</text>
-<line x1="30" y1="433" x2="930" y2="433" stroke="#bbc9d8" stroke-width="3"/>
-<text x="35" y="477" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#14283f" text-anchor="start">Player-facing reference</text>
-<circle cx="130" cy="542" r="29" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="130" y="550" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">Y</text>
-<circle cx="260" cy="542" r="29" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="260" y="550" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">X</text>
-<circle cx="390" cy="542" r="29" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="390" y="550" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">L</text>
-<circle cx="130" cy="633" r="29" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="130" y="641" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">B</text>
-<circle cx="260" cy="633" r="29" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="260" y="641" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">A</text>
-<circle cx="390" cy="633" r="29" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="390" y="641" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">R</text>
-<circle cx="55" cy="715" r="29" fill="#ffffff" stroke="#397e91" stroke-width="3"/>
-<text x="55" y="723" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="middle">RT</text>
-<text x="490" y="532" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">P1 / P2: Y X L above B A R</text>
-<text x="490" y="577" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">P3 / P4: Y X above B A</text>
-<text x="490" y="627" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">Central utility row:</text>
-<text x="490" y="668" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#14283f" text-anchor="start">Exit · Reset · Hotkey · Pause</text>
-<text x="490" y="722" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#14283f" text-anchor="start">LED channel assignments: unknown</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="920" viewBox="0 0 1000 920"><title>Player button layouts — underside references</title><rect width="100%" height="100%" fill="#f5f7fb"/><rect width="100%" height="100" fill="#14283f"/>
+<text x="30" y="43" font-family="DejaVu Sans,sans-serif" font-size="28" fill="white">Player button layouts — underside references</text>
+<text x="30" y="78" font-family="DejaVu Sans,sans-serif" font-size="17" fill="white">P1–P4 source sheets • schematic positions, not hole dimensions</text>
+<text x="40" y="145" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#14283f">P1 • seven buttons and shortcuts</text>
+<circle cx="80" cy="210" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="67" y="217" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">RT</text>
+<circle cx="140" cy="265" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="127" y="272" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">B</text>
+<circle cx="215" cy="305" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="202" y="312" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">A</text>
+<circle cx="290" cy="335" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="277" y="342" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">R</text>
+<circle cx="140" cy="355" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="127" y="362" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Y</text>
+<circle cx="215" cy="395" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="202" y="402" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">X</text>
+<circle cx="290" cy="425" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="277" y="432" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">L</text>
+<text x="540" y="145" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#14283f">P2 • seven buttons</text>
+<circle cx="580" cy="210" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="567" y="217" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">RT</text>
+<circle cx="640" cy="265" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="627" y="272" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">B</text>
+<circle cx="715" cy="305" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="702" y="312" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">A</text>
+<circle cx="790" cy="335" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="777" y="342" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">R</text>
+<circle cx="640" cy="355" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="627" y="362" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Y</text>
+<circle cx="715" cy="395" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="702" y="402" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">X</text>
+<circle cx="790" cy="425" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="777" y="432" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">L</text>
+<text x="40" y="495" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#14283f">P3 • staggered four buttons</text>
+<circle cx="120" cy="595" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="107" y="602" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">B</text>
+<circle cx="230" cy="595" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="217" y="602" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">A</text>
+<circle cx="165" cy="695" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="152" y="702" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Y</text>
+<circle cx="275" cy="695" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="262" y="702" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">X</text>
+<text x="540" y="495" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#14283f">P4 • diamond four buttons</text>
+<circle cx="710" cy="560" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="697" y="567" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">B</text>
+<circle cx="640" cy="650" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="627" y="657" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Y</text>
+<circle cx="780" cy="650" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="767" y="657" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">A</text>
+<circle cx="710" cy="740" r="30" fill="white" stroke="#287897" stroke-width="2"/><text x="697" y="747" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">X</text>
+<text x="30" y="850" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">P1/P2 player-facing rows: Y X L above B A R; RT below-left.</text>
+<text x="30" y="883" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">P3 and P4 have distinct geometry. Source labels do not establish electrical mappings.</text>
 </svg>

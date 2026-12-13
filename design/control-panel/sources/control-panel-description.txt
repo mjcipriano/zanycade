@@ -1,0 +1,36 @@
+I'm looking for graphics for a 4 player pedestal arcade cabinet. 
+
+Attached is the design file (using Inkscape) and a layer that includes a generic example of the style that I'm looking for. 
+The holes have already been cut using this file, but the design should allow for a little bleed at the edges.
+The outer border is the control panel. The inner border should be ignored for your purposes (it's for underneath mounting).
+The holes have already been cut using this file, but the design should allow for a little bleed at the edges.
+The inspiration layer included in the file has design features I am looking for. We discussed this and I will take your direction for making this better, but the design elements I like are for example:
+- Border around Buttons and joysticks
+- Directon guide around joysticks oriented to top is up on all joysticks.
+- Characters should be organically in the scene and interacting with the joysticks/buttons.
+- I like the scale of the characters to be more full-bodied as in the example.
+- I don't like large zoomed in pictures of the characters or pictures which do not account for locations of the buttons/joystick (buttons end up cutting out parts of pictures that do not fit well, it is ok if it is part of a web or lighting, etc, but not someones body part)
+- Dark background
+
+I would like the button labels to be by the buttons, though I would like this in a separate layer so I can decide if I really want to print this. Ingore coin and lower labels (save/load/HK-Menu/Next/Prev).
+
+Main color is Blue
+
+I'm looking to have each player represent a different aspect.
+I've included a general color scheme for each player if the design allows. This is for border elements, etc.
+I've included another characters in parenthesis to put by the player start buttons.
+Elements from one player can slightly overlap the next player, it does not need to be very defined line.
+I've included another element to include as well (webs for spiderman, fire for avatar, etc)
+
+From left to right:
+1) Spiderman and Venom (Carnage) [Green] [webs]
+2) Aang (avatar state) and Zuko (MoMo) [Blue] [fire bending]
+3) Korra (avatar state) and Kuvira (Pabu) [Red] [water bending]
+4) Ms. Pac-man and Ghosts (Baby Pac-Man) [Yellow] 
+
+
+Backdrop: I seriously need some help here, can you suggest something that would look good. I want to keep a darkish theme but could be convinced otherwise.
+
+
+I would like source files included.
+This is for non-commercial use (personal only).
