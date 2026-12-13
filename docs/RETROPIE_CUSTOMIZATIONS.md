@@ -199,7 +199,11 @@ The available package remains historical. Upstream lists the 5.10 series as end-
 
 Samba requires SMB 2.0.2 or newer (`server min protocol = SMB2_02` in `/etc/samba/smb.conf`). Configuration validation and reload passed; network negotiation rejected the SMB1 NT LM 0.12 dialect and accepted SMB 2.0.2. Samba remains at the newest version offered by the configured repository, `2:4.9.5+dfsg-5+deb10u1+rpi1`; this configuration mitigation does not patch the daemon itself.
 
-Guest access remains enabled for the existing shares. A restriction to selected trusted client addresses is pending identification of those clients; no host allowlist is active yet. Guest writes therefore remain available to reachable clients. An eventual IP allowlist limits exposure but does not authenticate a person and depends on stable client addresses.
+Guest access remains enabled for the existing shares, restricted by a global client-IP allowlist with `hosts deny = ALL`. The verified OpenOakley and AlienSpeed LAN addresses are allowed, along with loopback for local administration. Alien Nugget is requested but not yet added: its address could not be resolved. Exact client addresses and configuration backups are kept in the private operational records.
+
+Verification: OpenOakley negotiated SMB2 and read the existing guest ROM share; an unlisted LAN source received a network-level access denial. `testparm` confirmed AlienSpeed is allowed and the unlisted address is denied across all shares. A connection originating from AlienSpeed itself has not been tested. No active Samba sessions were present before configuration reload.
+
+The allowlist depends on stable client addresses: reserve them in DHCP or revise the list when they change. An IP allowlist limits exposure but does not authenticate a person. See the [Samba host-access reference](https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html#HOSTSALLOW).
 
 
 ### Kernel and firmware update — 13 December 2026
