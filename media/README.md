@@ -70,13 +70,13 @@ The center wiring includes separate harnesses for controls and lighting. An oran
 
 ![Trackball housing and mounting](photos/2026-12-13/406.png)
 
-The central trackball sits in a rectangular housing secured by four bolts. Its cable bundle exits the underside. The nearby printed diagrams describe switch and LED terminals; they do not identify the trackball model.
+The **SYWAN LED trackball, model 8541660729**, sits in a rectangular housing secured by four bolts. It uses a PS/2 connection, and its cable bundle exits the underside. The product listing specifies three buttons and Red & Green illumination; the installed button mapping and color control remain unverified.
 
 ### Trackball connections
 
 ![Trackball connections](photos/2026-12-13/414.png)
 
-This second angle shows the wiring around the housing and the green and purple PS/2-style connectors below it. The cabinet detects a CHESEN PS/2-to-USB adapter on the hub connection associated with the trackball. See the [trackball reference](../docs/HARDWARE.md#trackball) for its USB identity and input path.
+This second angle shows the wiring around the housing and the green and purple PS/2 connectors below it. The cabinet detects a CHESEN PS/2-to-USB adapter on the hub connection associated with the trackball. See the [trackball reference](../docs/HARDWARE.md#trackball) for its USB identity and input path.
 
 ## USB controllers and hub
 

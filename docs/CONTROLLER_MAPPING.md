@@ -29,7 +29,7 @@ ES confirms A/B/X/Y, Select, Start and pageup/pagedown=6/7. RetroArch adds Hotke
 
 Documented panel rows for P1/P2: top Y/X/L; bottom B/A/R; RT below-left. P3/P4: top Y/X, bottom B/A. Start is above each joystick; Select is on the front face. This totals 22 gameplay + 8 system buttons, plus four central utility buttons. The central utility labels, left to right facing the cabinet, are: **Exit (red), Reset (yellow), Hotkey (green), Pause (blue)**. The panel therefore has 34 buttons in total. Their labels do not establish electrical input indices; the green Hotkey must still be correlated with raw button 4.
 
-The CHESEN `0a81:0205` PS/2-to-USB converter mouse interface at event7/mouse0 is the likely trackball connection. Use its stable by-path identifier from the [trackball reference](HARDWARE.md#trackball), since event numbers change with enumeration. ZanySing uses mouse position and synthesizes clicks from mapped controls. Confirm orientation, buttons and acceleration physically before writing pointer automation tests.
+The CHESEN `0a81:0205` PS/2-to-USB converter mouse interface at event7/mouse0 is the likely connection for the SYWAN 8541660729 PS/2 trackball. The product listing specifies three buttons; installed button mapping remains unverified. Use its stable by-path identifier from the [trackball reference](HARDWARE.md#trackball), since event numbers change with enumeration. ZanySing uses mouse position and synthesizes clicks from mapped controls. Confirm orientation, buttons and acceleration physically before writing pointer automation tests.
 
 ## Physical controls
 

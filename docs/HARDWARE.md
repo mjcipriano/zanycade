@@ -16,11 +16,44 @@ See [Cabinet photographs](../media/README.md).
 
 ## Trackball
 
-The trackball is mounted in the center of the control panel between P1 and P2.
+The cabinet uses a **SYWAN LED trackball, model 8541660729**, mounted in the
+center of the control panel between P1 and P2.
 It appears green-lit in the [panel photograph](../media/photos/2026-12-13/395.png).
 The [underside assembly](../media/photos/2026-12-13/406.png) has a rectangular
 housing secured with four bolts. The [USB hub](../media/photos/2026-12-13/404.png)
 has a connection labeled `trackball`.
+
+### Product specifications
+
+Product identity is owner-confirmed; the specifications below are from the supplied
+product listing. They are distinct from the USB adapter descriptors and physical
+measurements of the installed cabinet.
+
+| Specification | Value |
+|---|---|
+| Brand / manufacturer | SYWAN / Sywan |
+| Model name and number | `8541660729` |
+| Manufacturer part number | `Sywan021457` |
+| ASIN | `B07HJ3BC33` |
+| UPC | `713325028405` |
+| Connection | PS/2, corded |
+| Movement detection | Trackball |
+| Listed button quantity | 3; installed button wiring/mapping unverified |
+| Illumination / listed color | LED lights; Red & Green |
+| Hand orientation | Ambidextrous |
+| Listed dimensions, L × W | 3.94 × 3.94 inches (approximately 100 × 100 mm) |
+| Listed weight | 12.8 ounces (approximately 363 g) |
+| Enclosure | Plastic |
+| Included components | LED trackball mouse and four screws |
+| Listed platform compatibility | PC / Windows |
+
+The listed length and width are product dimensions, not the ball diameter.
+The Red & Green listing does not establish software-selectable colors. The cabinet
+photographs show green illumination; lighting control and power routing remain
+unverified. Windows is the listed platform; the cabinet's Linux input device is
+provided by the separate CHESEN adapter.
+
+### Cabinet connection and input
 
 | Property | Current reference |
 |---|---|
@@ -33,14 +66,15 @@ has a connection labeled `trackball`.
 | Stable mouse path | `/dev/input/by-path/platform-3f980000.usb-usb-0:1.3.6:1.1-mouse` |
 | Game integration | ZanySing uses mouse position for navigation and mapped controls to synthesize clicks |
 | Visible illumination | Green; lighting channel and color-change capability unverified |
-| Physical trackball manufacturer/model and ball diameter | Not exposed by the USB adapter; unverified |
+| Ball diameter | Unverified; not specified in the supplied listing |
 | Resolution, axis orientation, acceleration and mouse-button mapping | Unverified |
 
 The USB descriptors identify the CHESEN adapter exactly, but contain no downstream
 trackball manufacturer or model string. The adapter-to-trackball association
 requires cable tracing or a controlled movement test. The mouse interface advertises
 relative X/Y movement, wheel capabilities and five mouse buttons; these are adapter
-capabilities and do not establish the trackball’s physical buttons or resolution.
+capabilities, not the SYWAN listing’s three-button specification. The installed
+button mapping and motion resolution remain unverified.
 Event and mouse numbers can change after reconnection or reboot. Calibration
 should correlate horizontal/vertical movement with relative input events and
 check pointer response in ZanySing.

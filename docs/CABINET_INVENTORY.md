@@ -18,7 +18,7 @@ Verified 2026-12-13 through existing SSH access; physical observations are expli
 | Storage | Root 117 GiB, 89 GiB used, 24 GiB available | df; time-specific |
 | Thermal | 40.8°C, throttled=0x0 at observation | vcgencmd; not a load test |
 | Controllers | Four DragonRise USB 0079:0006 | USB and input inventory |
-| Pointer | CHESEN PS/2-to-USB mouse interface | likely trackball; physical identity unverified |
+| Pointer | SYWAN LED trackball, model 8541660729 (PS/2) | owner-confirmed product; CHESEN `0a81:0205` adapter detected; cable/input correlation unverified |
 | Cameras | No UVC camera found on cabinet or development host | USB/sysfs inventory |
 | Lighting | One software-configured PCA9685, I²C default address 0x40, 16 channels, 60 Hz | installed program and dependency source; board count not physically verified |
 
