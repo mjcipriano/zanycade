@@ -1,3 +1,24 @@
+# Zanycade cabinet documentation
+
+Current verified baseline: **2026-12-13**. This repository holds the cabinet documentation and future photos/diagrams. Private access details, backups and raw evidence stay outside the public repository.
+
+- [Agent guide](AGENTS.md)
+- [Cabinet inventory](docs/CABINET_INVENTORY.md)
+- [Repository inventory](docs/REPOSITORY_INVENTORY.md)
+- [Hardware](docs/HARDWARE.md)
+- [Lighting](docs/LED_CONTROLLER.md)
+- [Controller mapping](docs/CONTROLLER_MAPPING.md)
+- [Installed games and hashes](docs/INSTALLED_GAMES.md)
+- [Deployment](docs/DEPLOYMENT.md)
+- [Automated testing](docs/AUTOMATED_TESTING_PLAN.md)
+- [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md)
+- [Roadmap](docs/PROJECT_ROADMAP.md)
+- [Photos and diagrams](media/README.md)
+
+The older setup notes below are retained as history. The current live inventory takes precedence.
+
+---
+
 # zanycade
 
 

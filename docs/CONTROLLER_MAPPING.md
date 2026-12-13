@@ -1,0 +1,32 @@
+# Controller mapping
+
+Source agreement is strong for input labels; physical position and lamp wiring are not newly verified by button presses. Physical order **P3, P1, P2, P4** comes from arcade-game-pack cabinet documentation and the owner. Treat it as documented, pending a live press-by-press calibration.
+
+| Documented player | Position | Godot device / LÖVE list index | Live Linux device | USB hub port | Physical link confidence |
+|---|---|---|---|---|---|
+| P3 | left outer | 2 / 3 | js2, event9 | 5 | inferred from documented enumeration |
+| P1 | left center | 0 / 1 | js0, event7 | 1 | inferred from documented enumeration |
+| P2 | right center | 1 / 2 | js1, event8 | 2 | inferred from documented enumeration |
+| P4 | right outer | 3 / 4 | js3, event10 | 7 | inferred from documented enumeration |
+
+All four report USB 0079:0006 and SDL GUID `03000000790000000600000010010000`. They have identical names and no unique serial in the inspected input records. `/dev/input/by-id` resolves the shared joystick name to only one controller (js3 in this session). Use **by-path**/USB topology for identification and verify SDL ordering at launch; do not assume it survives cable changes or virtual-device creation.
+
+| Physical label | Players documented | Linux/ES/RetroArch zero-based button | LÖVE raw one-based button | Cobalt Sweep action | Pocket Heist action | Wardens action | LED output |
+|---|---|---|---|---|---|---|---|
+| A | all | 0 | 1 | reveal/rescue | interact/revive | build/upgrade | unknown |
+| B | all | 1 | 2 | mark | attack | primary fire | unknown |
+| X | all | 2 | 3 | scan | special | special | unknown |
+| Y | all | 3 | 4 | chord | ability | cycle tower | unknown |
+| Hotkey / L2 | physical location unverified | 4 | 5 | with P1 Start quits | verify implementation | with P1 Start quits | unknown |
+| RT / R2 | P1/P2 | 5 | 6 | optional/not core | optional/not core | optional/not core | unknown |
+| L | P1/P2 | 6 | 7 | optional/not core | optional/not core | optional/not core | unknown |
+| R | P1/P2 | 7 | 8 | optional/not core | optional/not core | optional/not core | unknown |
+| Coin / Select | all | 8 | 9 | with P1 Start quits | weapon swap in play; debug elsewhere | fallback quit with P1 Start | unknown |
+| Start | all | 9 | 10 | join/pause | join/pause/confirm | ready/launch/restart | unknown |
+| Stick X/Y | all | axes 0/1 | axes 1/2 | movement/menu | movement/aim | movement/menu | n/a |
+
+ES confirms A/B/X/Y, Select, Start and pageup/pagedown=6/7. RetroArch adds Hotkey=4, R2=5, L=6, R=7 and exit=Start with Hotkey. LÖVE input code agrees. Godot indices are engine-specific: consult each project's InputMap or raw event handling instead of mechanically applying the LÖVE offset. Historical games do not necessarily use the same action labels.
+
+Documented panel rows for P1/P2: top Y/X/L; bottom B/A/R; RT below-left. P3/P4: top Y/X, bottom B/A. Start is above each joystick; Select is on the front face. This totals 22 gameplay + 8 system buttons, excluding any separately mounted Hotkey whose physical identity is unresolved.
+
+The CHESEN mouse interface at event4/mouse0 is a likely trackball. ZanySing uses mouse position and synthesizes clicks from mapped controls. Confirm orientation, buttons and acceleration physically before writing pointer automation tests.
