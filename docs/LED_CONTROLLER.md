@@ -1,6 +1,6 @@
 # Installed lighting controller
 
-Verified from `/home/pi/custom/setLedByGame.py` (4,784 bytes, May 3 2021), launch/end hooks, startup script and installed `adafruit_pca9685.py` version 3.3.6. The live game controller is absent from the original public repository. The separate `custom/test/adafruit/ledSetGame.py` is actually invoked at startup; it is not the launch hook controller. Private backups preserve both.
+Verified from `/home/pi/custom/setLedByGame.py` (4,784 bytes, May 3 2021), launch/end hooks, startup script and installed `adafruit_pca9685.py` version 3.3.6. The live game controller was absent from the original public repository and is now preserved in the [published lighting archive](../lighting/README.md). The separate `custom/test/adafruit/ledSetGame.py` is actually invoked at startup; it is not the launch hook controller. The published snapshot and independent local backups preserve both.
 
 ## Hardware evidence and limits
 
@@ -37,3 +37,7 @@ There is no persistent lighting service, network API, state file or game-time ev
 **Never instantiate PCA9685 merely to read state:** its constructor calls `reset()`, which writes MODE1. A future non-initializing register reader can read PWM register state, but that still cannot prove a lamp is physically illuminated. Coordinate it with a single writer and camera evidence. Do not run an I²C scan as a supposedly passive inventory operation.
 
 Next calibration needs approval to operate lights: photograph boards/wiring, illuminate one channel at a time at controlled duty, record all affected buttons, then characterize brightness and timing. Until then the channel-to-player/button table must stay unknown. Implement exact zero/full endpoints, locking and explicit game identifiers only in a later authorized change.
+
+## Published source and history
+
+See the [lighting archive](../lighting/README.md) for exact installed scripts, all game/channel assignments, hooks, startup animation, historical shift-register experiments, installed driver, boot configuration, lighting log and per-file hashes. Mike explicitly approved publishing this lighting material on 2026-12-13. No unknown physical mapping has been filled in by assumption.

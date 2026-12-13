@@ -1,0 +1,132 @@
+{
+  "source": "snapshot-2026-12-13/rootfs/home/pi/custom/setLedByGame.py",
+  "lookup_priority": [
+    "exact_rom_path",
+    "system",
+    "emulator"
+  ],
+  "assignments": {
+    "/home/pi/RetroPie/roms/arcade/1943.zip": [
+      1,
+      3,
+      9,
+      11
+    ],
+    "/home/pi/RetroPie/roms/arcade/simpsons.zip": [
+      1,
+      3,
+      9,
+      11
+    ],
+    "/home/pi/RetroPie/roms/arcade/1941.zip": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "/home/pi/RetroPie/roms/godot-engine/DotsAdventure.zip": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "smw": [
+      0,
+      1,
+      3,
+      8,
+      9,
+      11
+    ],
+    "atari2600": [
+      1,
+      9
+    ],
+    "atari7800": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "nes": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "mastersystem": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "megadrive": [
+      0,
+      1,
+      3,
+      8,
+      9,
+      11
+    ],
+    "neogeo": [
+      0,
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      11
+    ],
+    "pcengine": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "sega32x": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "lr-superflappybirds": [
+      0,
+      8
+    ],
+    "superflappybirds": [
+      0,
+      8
+    ],
+    "jumpnbump": [
+      0,
+      8
+    ],
+    "emulationstation": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  }
+}

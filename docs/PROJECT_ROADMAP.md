@@ -1,6 +1,6 @@
 # Project roadmap
 
-Discovery baseline: 2026-12-13. No production game/configuration changes, lighting operations, input injection, OS changes, reboots or GitHub pushes were authorized or performed. An unintended separate EmulationStation version probe was stopped; its diagnostic trap is documented.
+Discovery baseline: 2026-12-13. No production game/configuration changes, lighting operations, input injection, OS changes, reboots were authorized or performed during discovery. Mike subsequently authorized publishing the lighting material and cabinet documentation on 2026-12-13; the cabinet itself remains unchanged. An unintended separate EmulationStation version probe was stopped; its diagnostic trap is documented.
 
 ## Completed
 

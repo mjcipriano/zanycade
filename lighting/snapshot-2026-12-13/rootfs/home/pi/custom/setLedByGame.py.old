@@ -1,0 +1,60 @@
+#!/usr/bin/python
+
+
+import sys
+import os
+import wiringpi
+import time
+import logging
+
+
+total = len(sys.argv)
+cmdargs = str(sys.argv)
+
+logging.basicConfig(filename='/home/pi/custom/setLED.log', format='%(levelname)s:%(message)s', encoding='utf-8', level=logging.DEBUG)
+
+logging.info ("The total numbers of args passed to the script: %d " % total)
+logging.info("Args list: %s " % cmdargs)
+
+
+timeQuick = 0.1
+timeSlow = 0.5
+
+wiringpi.wiringPiSetup()      # For sequential pin numbering
+
+# PIN number setup
+dataPin = 12
+clockPin = 14
+latchPin = 10
+pinBase = 100
+numPins = 8
+
+# set pins to input/outputt
+wiringpi.pinMode(dataPin, 1)
+wiringpi.pinMode(clockPin, 1)
+wiringpi.pinMode(latchPin, 1)
+wiringpi.sr595Setup(pinBase, numPins, dataPin, clockPin, latchPin)
+
+def shiftLED(byteval):
+	wiringpi.shiftOut(dataPin,clockPin, latchPin, byteval)
+
+def clearLED():
+	for x in range(4):
+		shiftLED(0)
+
+def allLED():
+	for x in range(4):
+		shiftLED(255)
+
+clearLED()
+time.sleep(1)
+
+for tPin in range(pinBase,pinBase+numPins) :
+	wiringpi.digitalWrite(tPin,0)
+	time.sleep(0.1)
+
+time.sleep(2)
+for tPin in range(pinBase,pinBase+numPins) :
+	wiringpi.digitalWrite(tPin,1)
+	time.sleep(0.1)
+wiringpi.digitalWrite(101,1)

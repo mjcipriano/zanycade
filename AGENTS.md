@@ -4,9 +4,9 @@ This repository is the documentation home for the physical four-player Raspberry
 
 ## Scope and safety
 
-The initial session authorized discovery, local documentation, backups and read-only diagnostics. It did NOT authorize cabinet configuration changes, deployments, input injection, lighting operation, reboots, persistent services or publishing/pushing. Ask for a new change scope before those actions. Preserve all existing files and uncommitted changes.
+The initial session authorized discovery, local documentation, backups and read-only diagnostics. It did NOT authorize cabinet configuration changes, deployments, input injection, lighting operation, reboots, persistent services or publishing/pushing. Mike subsequently authorized publishing the lighting information to this repository on 2026-12-13; that authorization includes the cabinet documentation and reviewed lighting snapshot. Ask for a new change scope before those actions. Preserve all existing files and uncommitted changes.
 
-The public repository must not contain private access configuration, raw logs, credentials, private-game source or unreviewed photos. Keep backups and machine-specific access notes in a separate private workspace. Never import/run setLedByGame.py for inspection: top-level code operates lights. PCA9685 construction also resets hardware. Game launch hooks operate lights.
+The public repository must not contain private access configuration, unreviewed non-lighting logs, credentials, private-game source or unreviewed photos. Keep private backups and machine-specific access notes in a separate private workspace. Lighting scripts, configurations, mappings and reviewed lighting logs are explicitly approved for this public repository; do not classify them as private merely because they contain cabinet paths. Never import/run setLedByGame.py for inspection: top-level code operates lights. PCA9685 construction also resets hardware. Game launch hooks operate lights.
 
 ## Access and tools
 

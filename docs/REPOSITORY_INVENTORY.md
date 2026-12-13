@@ -11,7 +11,7 @@ All six requested repositories were accessed and cloned into isolated local chec
 | [zanycade](https://github.com/mjcipriano/zanycade) | `8708c767f07f` | Cabinet documentation/config history; now documentation home |
 | [ZanyBird](https://github.com/mjcipriano/ZanyBird) | `20ac1086577b` | Multiplayer flap game |
 
-The public zanycade repository originally ended at 2021-11-28. A clean checkout at the same commit also exists on the Pi. It lacks the actual live setLedByGame.py, end hook, modern LÖVE configuration and packages. Raw backups remain private; selectively add reviewed portable code later.
+The public zanycade repository originally ended at 2021-11-28. A clean checkout at the same commit also exists on the Pi. That historical checkout lacks the actual live setLedByGame.py, end hook, modern LÖVE configuration and packages. The inspected lighting files and hooks are now preserved in this repository's lighting/ archive at Mike's request; unrelated raw backups remain private.
 
 ZanyBird main is the initial baseline; dev is seven commits ahead with music, sound, powerups (shield, coin, heal), invincibility timing, ceiling, six-player join restriction and fireballs. Do not deploy main over an existing dev-derived export. No GitHub releases were listed.
 

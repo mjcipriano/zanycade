@@ -6,7 +6,7 @@ Current verified baseline: **2026-12-13**. This repository holds the cabinet doc
 - [Cabinet inventory](docs/CABINET_INVENTORY.md)
 - [Repository inventory](docs/REPOSITORY_INVENTORY.md)
 - [Hardware](docs/HARDWARE.md)
-- [Lighting](docs/LED_CONTROLLER.md)
+- [Lighting](docs/LED_CONTROLLER.md) and [installed scripts/game mappings](lighting/README.md)
 - [Controller mapping](docs/CONTROLLER_MAPPING.md)
 - [Installed games and hashes](docs/INSTALLED_GAMES.md)
 - [Deployment](docs/DEPLOYMENT.md)
