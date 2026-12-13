@@ -12,6 +12,7 @@ The long-term goal is an agent-assisted development cycle that can build a game,
 
 | If you want to… | Read… |
 |---|---|
+| Recover the customized RetroPie setup | [Customizations](docs/RETROPIE_CUSTOMIZATIONS.md) · [Restore procedure](docs/RESTORE.md) · [Recovery artifacts](recovery/README.md) |
 | Understand the cabinet and its current state | [Cabinet inventory](docs/CABINET_INVENTORY.md) |
 | Continue work as a coding agent | [Agent guide](AGENTS.md), then [Project roadmap](docs/PROJECT_ROADMAP.md) |
 | Find a game's source or installed version | [Repository inventory](docs/REPOSITORY_INVENTORY.md) and [Installed games](docs/INSTALLED_GAMES.md) |

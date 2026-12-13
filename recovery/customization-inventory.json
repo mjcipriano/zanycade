@@ -1,0 +1,1028 @@
+{
+  "captured": "2026-12-13",
+  "basis": "Installed files and Git working-tree comparisons; original SD image unavailable",
+  "themes": {
+    "ComicMARVEL": {
+      "git": {
+        "head": "7e925d67e0e5c2f809a9168ecb51be3cd8a10409",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 31724005
+    },
+    "CrazyTaxiSweet": {
+      "git": {
+        "head": "f6bf1f69af953c73cad1a609c24b5669328c80d5",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 62519976
+    },
+    "DrMarioSweet": {
+      "git": {
+        "head": "90d29310015d4b313ed124a69939f01c8247f8e0",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 61731233
+    },
+    "HarryPotterSweet": {
+      "git": {
+        "head": "61d84ce0ccfd9d7a3417c9036a07db34dba1814c",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 63611448
+    },
+    "IncrediblesSweet": {
+      "git": {
+        "head": "9e7d50af915ca204afe2886c4e5733da0a99ffd2",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 62189351
+    },
+    "PacmanSweet": {
+      "git": {
+        "head": "015216d611553d785da9f2e4d382df5b3bbafee6",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 61186459
+    },
+    "SimpsonsSweet": {
+      "git": {
+        "head": "a3b25c8393cb2d6b395b4fab87061a7f2c3b690e",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 61496490
+    },
+    "SpidermanSweet": {
+      "git": {
+        "head": "899d3a7cc54026b36b5279d55d3b5db676887a4f",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 62920413
+    },
+    "XMenSweet": {
+      "git": {
+        "head": "1baf3d371c2ffce3a3c01ce8b4c42f88cbe26191",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 63046543
+    },
+    "carbon": {
+      "git": {
+        "head": "b09973e0b0c589cb11fe772c169a6ff5d588b390",
+        "status": "?? godot-engine/art/controller.svg\n?? godot-engine/art/system.svg\n?? godot-engine/theme.xml\n?? makecode/art/controller.svg\n?? makecode/art/system.svg\n?? makecode/theme.xml\n?? moonlight/art/controller.svg\n?? moonlight/art/moonlight.svg\n?? moonlight/theme.xml\n",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 8432641
+    },
+    "carbon-centered": {
+      "git": null,
+      "size_bytes_including_git": 189734
+    },
+    "carbon-nometa": {
+      "git": null,
+      "size_bytes_including_git": 192803
+    },
+    "clean-look": {
+      "git": null,
+      "size_bytes_including_git": 3724911
+    },
+    "eudora-updated": {
+      "git": null,
+      "size_bytes_including_git": 55285
+    },
+    "flat": {
+      "git": null,
+      "size_bytes_including_git": 25435
+    },
+    "flat-dark": {
+      "git": null,
+      "size_bytes_including_git": 25441
+    },
+    "hurstyblue": {
+      "git": {
+        "head": "bab723deba240b68683ae232ec1d15f3750f026f",
+        "status": "?? coralyn/_inc/crt.pdn\n?? coralyn/_inc/crt.png\n?? coralyn/_inc/system.png\n?? coralyn/theme.xml\n?? godot-engine/_inc/crt.pdn\n?? godot-engine/_inc/crt.png\n?? godot-engine/_inc/system.png\n?? godot-engine/_inc/system.svg\n?? godot-engine/theme.xml\n?? makecode/_inc/crt.pdn\n?? makecode/_inc/crt.png\n?? makecode/_inc/system.png\n?? makecode/theme.xml\n?? michael/_inc/crt.pdn\n?? michael/_inc/crt.png\n?? michael/_inc/system.png\n?? michael/theme.xml\n?? moonlight/_inc/controller.svg\n?? moonlight/_inc/crt.pdn\n?? moonlight/_inc/crt.png\n?? moonlight/_inc/moonlight.svg\n?? moonlight/_inc/system.png\n?? moonlight/theme.xml\n?? rose/_inc/crt - Copy.pdn\n?? rose/_inc/crt.pdn\n?? rose/_inc/crt.png\n?? rose/_inc/rosesScreen.pdn\n?? rose/_inc/system.png\n?? rose/theme.xml\n?? violet/_inc/crt.pdn\n?? violet/_inc/crt.png\n?? violet/_inc/system.pdn\n?? violet/_inc/system.png\n?? violet/theme.xml\n?? zanybots/_inc/crt.png\n?? zanybots/_inc/system.png\n?? zanybots/theme.xml\n",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 288977826
+    },
+    "hurstybluetake2": {
+      "git": {
+        "head": "a6f68a2d84063fedaa5849c26213e2c6e10482f5",
+        "status": "",
+        "diffstat": ""
+      },
+      "size_bytes_including_git": 977354246
+    },
+    "minimal": {
+      "git": null,
+      "size_bytes_including_git": 6117104
+    },
+    "simple": {
+      "git": null,
+      "size_bytes_including_git": 3725592
+    },
+    "simple-dark": {
+      "git": null,
+      "size_bytes_including_git": 3725515
+    }
+  },
+  "projects": {
+    "/home/pi/RetroPie-Godot-Game-Engine-Emulator": {
+      "head": "45c3cae5856c48922f0ce4d6aa6d63472050f709",
+      "status": "",
+      "diffstat": ""
+    },
+    "/home/pi/RetroPie-Itchio-Godot-Scraper": {
+      "head": "93cf0d3f6131b87e57917f5d74035a189ed61038",
+      "status": "",
+      "diffstat": ""
+    },
+    "/home/pi/RetroPie-Convert-Videos": {
+      "head": "687e07a6326710e206c75764f7cea1f4338ba12f",
+      "status": " M retropie-convert-videos-settings.cfg\n",
+      "diffstat": " retropie-convert-videos-settings.cfg | 6 +++---\n 1 file changed, 3 insertions(+), 3 deletions(-)\n"
+    },
+    "/home/pi/moonlight-embedded": {
+      "head": "7c8795febc9fad98084aa10fc5918985cbd8081e",
+      "status": "",
+      "diffstat": ""
+    },
+    "/home/pi/McAirpos": {
+      "head": "e47f0ba63c466bc92f7bb016eeb09f0db19e7eb0",
+      "status": " M McAirpos/uinput-mapper/configs/arcade1.py\n M McAirpos/uinput-mapper/configs/arcade2.py\n M McAirpos/uinput-mapper/input-create\n M McAirpos/uinput-mapper/input-read\n M McAirpos/uinput-mapper/input-replay\n?? McAirpos/uinput-mapper/configs/arcade2.pyc\n?? McAirpos/uinput-mapper/configs/original/arcade1.py\n?? McAirpos/uinput-mapper/configs/original/arcade2.py\n?? McAirpos/uinput-mapper/uinputmapper/__init__.pyc\n?? McAirpos/uinput-mapper/uinputmapper/__pycache__/__init__.cpython-37.pyc\n?? McAirpos/uinput-mapper/uinputmapper/__pycache__/linux_uinput.cpython-37.pyc\n?? McAirpos/uinput-mapper/uinputmapper/cinput.pyc\n?? McAirpos/uinput-mapper/uinputmapper/ioctlhelp.pyc\n?? McAirpos/uinput-mapper/uinputmapper/linux_input.pyc\n?? McAirpos/uinput-mapper/uinputmapper/linux_uinput.pyc\n?? McAirpos/uinput-mapper/uinputmapper/mapper.pyc\n?? McAirpos/uinput-mapper/uinputmapper/uinput_gen.py.orig\n?? McAirpos/uinput-mapper/uinputmapper/uinput_gen.pyc\n",
+      "diffstat": " McAirpos/uinput-mapper/configs/arcade1.py |  4 ++--\n McAirpos/uinput-mapper/configs/arcade2.py | 12 ++++++------\n McAirpos/uinput-mapper/input-create       |  2 +-\n McAirpos/uinput-mapper/input-read         |  2 +-\n McAirpos/uinput-mapper/input-replay       |  2 +-\n 5 files changed, 11 insertions(+), 11 deletions(-)\n"
+    },
+    "/home/pi/retromoonlight": {
+      "head": "073b98af16d5359ac6171b00265df889927e58fd",
+      "status": "?? itimmer.gpg\n",
+      "diffstat": ""
+    },
+    "/home/pi/RetroPie-Setup": {
+      "head": "dc32717703612780539c31db90b4f1a33a33fa84",
+      "status": "?? scriptmodules/emulators/godot-engine.sh\n?? scriptmodules/supplementary/joystick-selection.sh\n",
+      "diffstat": ""
+    }
+  },
+  "settings": {
+    "CollectionShowSystemInfo": "true",
+    "MoveCarousel": "true",
+    "ScreenSaverControls": "true",
+    "ScreenSaverOmxPlayer": "true",
+    "ScreenSaverVideoMute": "false",
+    "SlideshowScreenSaverCustomImageSource": "false",
+    "SlideshowScreenSaverRecurse": "false",
+    "SlideshowScreenSaverStretch": "false",
+    "StretchVideoOnScreenSaver": "false",
+    "UseCustomCollectionsSystem": "true",
+    "VideoAudio": "true",
+    "ScreenSaverSwapImageTimeout": "10000",
+    "ScreenSaverSwapVideoTimeout": "30000",
+    "ScreenSaverTime": "240000",
+    "AudioCard": "default",
+    "AudioDevice": "Headphone",
+    "CollectionSystemsAuto": "",
+    "CollectionSystemsCustom": "4player,coralyn,driving,fighting,michael,pacman,rose,shmups,sports,trackball,violet,zanybots",
+    "GamelistViewStyle": "automatic",
+    "OMXAudioDev": "both",
+    "ScreenSaverBehavior": "random video",
+    "ScreenSaverGameInfo": "always",
+    "SlideshowScreenSaverBackgroundAudioFile": "/home/pi/.emulationstation/slideshow/audio/slideshow_bg.wav",
+    "SlideshowScreenSaverImageDir": "/home/pi/.emulationstation/slideshow/image",
+    "SlideshowScreenSaverImageFilter": ".png,.jpg",
+    "StartupSystem": "",
+    "ThemeSet": "hurstyblue",
+    "TransitionStyle": "fade",
+    "UIMode": "Full"
+  },
+  "systems": [
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "amstradcpc",
+      "fullname": "Amstrad CPC",
+      "path": "/home/pi/RetroPie/roms/amstradcpc",
+      "extension": ".cdt .cpc .dsk .zip .CDT .CPC .DSK .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ amstradcpc %ROM%",
+      "platform": "amstradcpc",
+      "theme": "amstradcpc"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "arcade",
+      "fullname": "Arcade",
+      "path": "/home/pi/RetroPie/roms/arcade",
+      "extension": ".7z .cue .fba .iso .zip .7Z .CUE .FBA .ISO .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ arcade %ROM%",
+      "platform": "arcade",
+      "theme": "arcade"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "atari2600",
+      "fullname": "Atari 2600",
+      "path": "/home/pi/RetroPie/roms/atari2600",
+      "extension": ".7z .a26 .bin .rom .zip .gz .7Z .A26 .BIN .ROM .ZIP .GZ",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari2600 %ROM%",
+      "platform": "atari2600",
+      "theme": "atari2600"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "atari5200",
+      "fullname": "Atari 5200",
+      "path": "/home/pi/RetroPie/roms/atari5200",
+      "extension": ".7z .a52 .bin .car .zip .7Z .A52 .BIN .CAR .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari5200 %ROM%",
+      "platform": "atari5200",
+      "theme": "atari5200"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "atari7800",
+      "fullname": "Atari 7800 ProSystem",
+      "path": "/home/pi/RetroPie/roms/atari7800",
+      "extension": ".7z .a78 .bin .zip .7Z .A78 .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari7800 %ROM%",
+      "platform": "atari7800",
+      "theme": "atari7800"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "atari800",
+      "fullname": "Atari 800",
+      "path": "/home/pi/RetroPie/roms/atari800",
+      "extension": ".7z .atr .atr.gz .atx .bas .bin .car .cas .com .dcm .rom .xex .xfd .xfd.gz .zip .7Z .ATR .ATR.GZ .ATX .BAS .BIN .CAR .CAS .COM .DCM .ROM .XEX .XFD .XFD.GZ .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari800 %ROM%",
+      "platform": "atari800",
+      "theme": "atari800"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "atarilynx",
+      "fullname": "Atari Lynx",
+      "path": "/home/pi/RetroPie/roms/atarilynx",
+      "extension": ".7z .lnx .zip .7Z .LNX .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atarilynx %ROM%",
+      "platform": "atarilynx",
+      "theme": "atarilynx"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "coleco",
+      "fullname": "ColecoVision",
+      "path": "/home/pi/RetroPie/roms/coleco",
+      "extension": ".bin .col .rom .zip .BIN .COL .ROM .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ coleco %ROM%",
+      "platform": "colecovision",
+      "theme": "colecovision"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "dreamcast",
+      "fullname": "Dreamcast",
+      "path": "/home/pi/RetroPie/roms/dreamcast",
+      "extension": ".cdi .chd .cue .gdi .sh .zip .CDI .CHD .CUE .GDI .SH .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ dreamcast %ROM%",
+      "platform": "dreamcast",
+      "theme": "dreamcast"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "fba",
+      "fullname": "Final Burn Alpha",
+      "path": "/home/pi/RetroPie/roms/fba",
+      "extension": ".7z .cue .fba .iso .zip .7Z .CUE .FBA .ISO .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ fba %ROM%",
+      "platform": "arcade",
+      "theme": "fba"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "fds",
+      "fullname": "Famicom Disk System",
+      "path": "/home/pi/RetroPie/roms/fds",
+      "extension": ".7z .nes .fds .zip .7Z .NES .FDS .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ fds %ROM%",
+      "platform": "fds",
+      "theme": "fds"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "gamegear",
+      "fullname": "Sega Gamegear",
+      "path": "/home/pi/RetroPie/roms/gamegear",
+      "extension": ".7z .gg .bin .sms .zip .7Z .GG .BIN .SMS .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gamegear %ROM%",
+      "platform": "gamegear",
+      "theme": "gamegear"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "gb",
+      "fullname": "Game Boy",
+      "path": "/home/pi/RetroPie/roms/gb",
+      "extension": ".7z .gb .zip .7Z .GB .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gb %ROM%",
+      "platform": "gb",
+      "theme": "gb"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "gba",
+      "fullname": "Game Boy Advance",
+      "path": "/home/pi/RetroPie/roms/gba",
+      "extension": ".7z .gba .zip .7Z .GBA .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gba %ROM%",
+      "platform": "gba",
+      "theme": "gba"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "gbc",
+      "fullname": "Game Boy Color",
+      "path": "/home/pi/RetroPie/roms/gbc",
+      "extension": ".7z .gbc .zip .7Z .GBC .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gbc %ROM%",
+      "platform": "gbc",
+      "theme": "gbc"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "godot-engine",
+      "fullname": "Godot Engine",
+      "path": "/home/pi/RetroPie/roms/godot-engine",
+      "extension": ".pck .zip  .PCK .ZIP ",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ godot-engine %ROM%",
+      "platform": "godot-engine",
+      "theme": "godot-engine"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "MakeCode",
+      "fullname": "MakeCode Arcade",
+      "path": "/home/pi/RetroPie/roms/makecode",
+      "extension": ".elf .ELF",
+      "command": "/home/pi/McAirpos/McAirpos/launCharc/launCharc %ROM%",
+      "platform": "makecode",
+      "theme": "makecode"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "mame-advmame",
+      "fullname": "Multiple Arcade Machine Emulator",
+      "path": "/home/pi/RetroPie/roms/mame-advmame",
+      "extension": ".zip .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mame-advmame %ROM%",
+      "platform": "arcade",
+      "theme": "mame"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "mame-libretro",
+      "fullname": "Multiple Arcade Machine Emulator",
+      "path": "/home/pi/RetroPie/roms/mame-libretro",
+      "extension": ".zip .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mame-libretro %ROM%",
+      "platform": "arcade",
+      "theme": "mame"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "mame-mame4all",
+      "fullname": "Multiple Arcade Machine Emulator",
+      "path": "/home/pi/RetroPie/roms/mame-mame4all",
+      "extension": ".zip .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mame-mame4all %ROM%",
+      "platform": "arcade",
+      "theme": "mame"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "mastersystem",
+      "fullname": "Sega Master System",
+      "path": "/home/pi/RetroPie/roms/mastersystem",
+      "extension": ".7z .sms .bin .zip .7Z .SMS .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mastersystem %ROM%",
+      "platform": "mastersystem",
+      "theme": "mastersystem"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "megadrive",
+      "fullname": "Sega Mega Drive",
+      "path": "/home/pi/RetroPie/roms/megadrive",
+      "extension": ".7z .smd .bin .gen .md .sg .zip .7Z .SMD .BIN .GEN .MD .SG .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ megadrive %ROM%",
+      "platform": "megadrive",
+      "theme": "megadrive"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "msx",
+      "fullname": "MSX",
+      "path": "/home/pi/RetroPie/roms/msx",
+      "extension": ".cas .rom .mx1 .mx2 .col .dsk .zip .m3u .CAS .ROM .MX1 .MX2 .COL .DSK .ZIP .M3U",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ msx %ROM%",
+      "platform": "msx",
+      "theme": "msx"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "n64",
+      "fullname": "Nintendo 64",
+      "path": "/home/pi/RetroPie/roms/n64",
+      "extension": ".z64 .n64 .v64 .zip .Z64 .N64 .V64 .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ n64 %ROM%",
+      "platform": "n64",
+      "theme": "n64"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "neogeo",
+      "fullname": "Neo Geo",
+      "path": "/home/pi/RetroPie/roms/neogeo",
+      "extension": ".7z .chd .cue .fba .iso .zip .7Z .CHD .CUE .FBA .ISO .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ neogeo %ROM%",
+      "platform": "neogeo",
+      "theme": "neogeo"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "nes",
+      "fullname": "Nintendo Entertainment System",
+      "path": "/home/pi/RetroPie/roms/nes",
+      "extension": ".7z .nes .zip .7Z .NES .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ nes %ROM%",
+      "platform": "nes",
+      "theme": "nes"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "ngp",
+      "fullname": "Neo Geo Pocket",
+      "path": "/home/pi/RetroPie/roms/ngp",
+      "extension": ".7z .ngp .zip .7Z .NGP .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ ngp %ROM%",
+      "platform": "ngp",
+      "theme": "ngp"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "ngpc",
+      "fullname": "Neo Geo Pocket Color",
+      "path": "/home/pi/RetroPie/roms/ngpc",
+      "extension": ".7z .ngc .zip .7Z .NGC .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ ngpc %ROM%",
+      "platform": "ngpc",
+      "theme": "ngpc"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "pcengine",
+      "fullname": "PC Engine",
+      "path": "/home/pi/RetroPie/roms/pcengine",
+      "extension": ".7z .pce .ccd .chd .cue .zip .7Z .PCE .CCD .CHD .CUE .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ pcengine %ROM%",
+      "platform": "pcengine",
+      "theme": "pcengine"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "ports",
+      "fullname": "Ports",
+      "path": "/home/pi/RetroPie/roms/ports",
+      "extension": ".sh .SH",
+      "command": "bash %ROM%",
+      "platform": "pc",
+      "theme": "ports"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "psp",
+      "fullname": "PlayStation Portable",
+      "path": "/home/pi/RetroPie/roms/psp",
+      "extension": ".iso .pbp .cso .ISO .PBP .CSO",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ psp %ROM%",
+      "platform": "psp",
+      "theme": "psp"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "pspminis",
+      "fullname": "PlayStation Portable",
+      "path": "/home/pi/RetroPie/roms/pspminis",
+      "extension": ".iso .pbp .cso .ISO .PBP .CSO",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ pspminis %ROM%",
+      "platform": "pspminis",
+      "theme": "pspminis"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "psx",
+      "fullname": "PlayStation",
+      "path": "/home/pi/RetroPie/roms/psx",
+      "extension": ".cue .cbn .chd .img .iso .m3u .mdf .pbp .toc .z .znx .CUE .CBN .CHD .IMG .ISO .M3U .MDF .PBP .TOC .Z .ZNX",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ psx %ROM%",
+      "platform": "psx",
+      "theme": "psx"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "retropie",
+      "fullname": "RetroPie",
+      "path": "/home/pi/RetroPie/retropiemenu",
+      "extension": ".rp .sh",
+      "command": "sudo /home/pi/RetroPie-Setup/retropie_packages.sh retropiemenu launch %ROM% </dev/tty >/dev/tty",
+      "platform": null,
+      "theme": "retropie"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "sega32x",
+      "fullname": "Sega 32X",
+      "path": "/home/pi/RetroPie/roms/sega32x",
+      "extension": ".7z .32x .smd .bin .md .zip .7Z .32X .SMD .BIN .MD .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ sega32x %ROM%",
+      "platform": "sega32x",
+      "theme": "sega32x"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "segacd",
+      "fullname": "Mega CD",
+      "path": "/home/pi/RetroPie/roms/segacd",
+      "extension": ".iso .cue .chd .ISO .CUE .CHD",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ segacd %ROM%",
+      "platform": "segacd",
+      "theme": "segacd"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "sg-1000",
+      "fullname": "Sega SG-1000",
+      "path": "/home/pi/RetroPie/roms/sg-1000",
+      "extension": ".7z .sg .bin .zip .7Z .SG .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ sg-1000 %ROM%",
+      "platform": "sg-1000",
+      "theme": "sg-1000"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "snes",
+      "fullname": "Super Nintendo",
+      "path": "/home/pi/RetroPie/roms/snes",
+      "extension": ".7z .bin .bs .smc .sfc .fig .swc .mgd .zip .7Z .BIN .BS .SMC .SFC .FIG .SWC .MGD .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ snes %ROM%",
+      "platform": "snes",
+      "theme": "snes"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "vectrex",
+      "fullname": "Vectrex",
+      "path": "/home/pi/RetroPie/roms/vectrex",
+      "extension": ".7z .vec .gam .bin .zip .7Z .VEC .GAM .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ vectrex %ROM%",
+      "platform": "vectrex",
+      "theme": "vectrex"
+    },
+    {
+      "source": "/etc/emulationstation/es_systems.cfg",
+      "name": "zxspectrum",
+      "fullname": "ZX Spectrum",
+      "path": "/home/pi/RetroPie/roms/zxspectrum",
+      "extension": ".7z .sh .sna .szx .z80 .tap .tzx .gz .udi .mgt .img .trd .scl .dsk .zip .rzx .7Z .SH .SNA .SZX .Z80 .TAP .TZX .GZ .UDI .MGT .IMG .TRD .SCL .DSK .ZIP .RZX",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ zxspectrum %ROM%",
+      "platform": "zxspectrum",
+      "theme": "zxspectrum"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "amstradcpc",
+      "fullname": "Amstrad CPC",
+      "path": "/home/pi/RetroPie/roms/amstradcpc",
+      "extension": ".cdt .cpc .dsk .zip .CDT .CPC .DSK .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ amstradcpc %ROM%",
+      "platform": "amstradcpc",
+      "theme": "amstradcpc"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "arcade",
+      "fullname": "Arcade",
+      "path": "/home/pi/RetroPie/roms/arcade",
+      "extension": ".7z .cue .fba .iso .zip .7Z .CUE .FBA .ISO .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ arcade %ROM%",
+      "platform": "arcade",
+      "theme": "arcade"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "atari2600",
+      "fullname": "Atari 2600",
+      "path": "/home/pi/RetroPie/roms/atari2600",
+      "extension": ".7z .a26 .bin .rom .zip .gz .7Z .A26 .BIN .ROM .ZIP .GZ",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari2600 %ROM%",
+      "platform": "atari2600",
+      "theme": "atari2600"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "atari5200",
+      "fullname": "Atari 5200",
+      "path": "/home/pi/RetroPie/roms/atari5200",
+      "extension": ".7z .a52 .bin .car .zip .7Z .A52 .BIN .CAR .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari5200 %ROM%",
+      "platform": "atari5200",
+      "theme": "atari5200"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "atari7800",
+      "fullname": "Atari 7800 ProSystem",
+      "path": "/home/pi/RetroPie/roms/atari7800",
+      "extension": ".7z .a78 .bin .zip .7Z .A78 .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari7800 %ROM%",
+      "platform": "atari7800",
+      "theme": "atari7800"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "atari800",
+      "fullname": "Atari 800",
+      "path": "/home/pi/RetroPie/roms/atari800",
+      "extension": ".7z .atr .atr.gz .atx .bas .bin .car .cas .com .dcm .rom .xex .xfd .xfd.gz .zip .7Z .ATR .ATR.GZ .ATX .BAS .BIN .CAR .CAS .COM .DCM .ROM .XEX .XFD .XFD.GZ .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atari800 %ROM%",
+      "platform": "atari800",
+      "theme": "atari800"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "atarilynx",
+      "fullname": "Atari Lynx",
+      "path": "/home/pi/RetroPie/roms/atarilynx",
+      "extension": ".7z .lnx .zip .7Z .LNX .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ atarilynx %ROM%",
+      "platform": "atarilynx",
+      "theme": "atarilynx"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "coleco",
+      "fullname": "ColecoVision",
+      "path": "/home/pi/RetroPie/roms/coleco",
+      "extension": ".bin .col .rom .zip .BIN .COL .ROM .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ coleco %ROM%",
+      "platform": "colecovision",
+      "theme": "colecovision"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "dreamcast",
+      "fullname": "Dreamcast",
+      "path": "/home/pi/RetroPie/roms/dreamcast",
+      "extension": ".cdi .chd .cue .gdi .sh .zip .CDI .CHD .CUE .GDI .SH .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ dreamcast %ROM%",
+      "platform": "dreamcast",
+      "theme": "dreamcast"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "fba",
+      "fullname": "Final Burn Alpha",
+      "path": "/home/pi/RetroPie/roms/fba",
+      "extension": ".7z .cue .fba .iso .zip .7Z .CUE .FBA .ISO .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ fba %ROM%",
+      "platform": "arcade",
+      "theme": "fba"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "fds",
+      "fullname": "Famicom Disk System",
+      "path": "/home/pi/RetroPie/roms/fds",
+      "extension": ".7z .nes .fds .zip .7Z .NES .FDS .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ fds %ROM%",
+      "platform": "fds",
+      "theme": "fds"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "gamegear",
+      "fullname": "Sega Gamegear",
+      "path": "/home/pi/RetroPie/roms/gamegear",
+      "extension": ".7z .gg .bin .sms .zip .7Z .GG .BIN .SMS .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gamegear %ROM%",
+      "platform": "gamegear",
+      "theme": "gamegear"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "gb",
+      "fullname": "Game Boy",
+      "path": "/home/pi/RetroPie/roms/gb",
+      "extension": ".7z .gb .zip .7Z .GB .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gb %ROM%",
+      "platform": "gb",
+      "theme": "gb"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "gba",
+      "fullname": "Game Boy Advance",
+      "path": "/home/pi/RetroPie/roms/gba",
+      "extension": ".7z .gba .zip .7Z .GBA .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gba %ROM%",
+      "platform": "gba",
+      "theme": "gba"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "gbc",
+      "fullname": "Game Boy Color",
+      "path": "/home/pi/RetroPie/roms/gbc",
+      "extension": ".7z .gbc .zip .7Z .GBC .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ gbc %ROM%",
+      "platform": "gbc",
+      "theme": "gbc"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "godot-engine",
+      "fullname": "Godot Engine",
+      "path": "/home/pi/RetroPie/roms/godot-engine",
+      "extension": ".pck .zip  .PCK .ZIP ",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ godot-engine %ROM%",
+      "platform": "godot-engine",
+      "theme": "godot-engine"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "mame-advmame",
+      "fullname": "Multiple Arcade Machine Emulator",
+      "path": "/home/pi/RetroPie/roms/mame-advmame",
+      "extension": ".zip .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mame-advmame %ROM%",
+      "platform": "arcade",
+      "theme": "mame"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "mame-libretro",
+      "fullname": "Multiple Arcade Machine Emulator",
+      "path": "/home/pi/RetroPie/roms/mame-libretro",
+      "extension": ".zip .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mame-libretro %ROM%",
+      "platform": "arcade",
+      "theme": "mame"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "mame-mame4all",
+      "fullname": "Multiple Arcade Machine Emulator",
+      "path": "/home/pi/RetroPie/roms/mame-mame4all",
+      "extension": ".zip .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mame-mame4all %ROM%",
+      "platform": "arcade",
+      "theme": "mame"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "mastersystem",
+      "fullname": "Sega Master System",
+      "path": "/home/pi/RetroPie/roms/mastersystem",
+      "extension": ".7z .sms .bin .zip .7Z .SMS .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ mastersystem %ROM%",
+      "platform": "mastersystem",
+      "theme": "mastersystem"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "megadrive",
+      "fullname": "Sega Mega Drive",
+      "path": "/home/pi/RetroPie/roms/megadrive",
+      "extension": ".7z .smd .bin .gen .md .sg .zip .7Z .SMD .BIN .GEN .MD .SG .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ megadrive %ROM%",
+      "platform": "megadrive",
+      "theme": "megadrive"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "msx",
+      "fullname": "MSX",
+      "path": "/home/pi/RetroPie/roms/msx",
+      "extension": ".cas .rom .mx1 .mx2 .col .dsk .zip .m3u .CAS .ROM .MX1 .MX2 .COL .DSK .ZIP .M3U",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ msx %ROM%",
+      "platform": "msx",
+      "theme": "msx"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "n64",
+      "fullname": "Nintendo 64",
+      "path": "/home/pi/RetroPie/roms/n64",
+      "extension": ".z64 .n64 .v64 .zip .Z64 .N64 .V64 .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ n64 %ROM%",
+      "platform": "n64",
+      "theme": "n64"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "neogeo",
+      "fullname": "Neo Geo",
+      "path": "/home/pi/RetroPie/roms/neogeo",
+      "extension": ".7z .chd .cue .fba .iso .zip .7Z .CHD .CUE .FBA .ISO .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ neogeo %ROM%",
+      "platform": "neogeo",
+      "theme": "neogeo"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "nes",
+      "fullname": "Nintendo Entertainment System",
+      "path": "/home/pi/RetroPie/roms/nes",
+      "extension": ".7z .nes .zip .7Z .NES .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ nes %ROM%",
+      "platform": "nes",
+      "theme": "nes"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "ngp",
+      "fullname": "Neo Geo Pocket",
+      "path": "/home/pi/RetroPie/roms/ngp",
+      "extension": ".7z .ngp .zip .7Z .NGP .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ ngp %ROM%",
+      "platform": "ngp",
+      "theme": "ngp"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "ngpc",
+      "fullname": "Neo Geo Pocket Color",
+      "path": "/home/pi/RetroPie/roms/ngpc",
+      "extension": ".7z .ngc .zip .7Z .NGC .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ ngpc %ROM%",
+      "platform": "ngpc",
+      "theme": "ngpc"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "pcengine",
+      "fullname": "PC Engine",
+      "path": "/home/pi/RetroPie/roms/pcengine",
+      "extension": ".7z .pce .ccd .chd .cue .zip .7Z .PCE .CCD .CHD .CUE .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ pcengine %ROM%",
+      "platform": "pcengine",
+      "theme": "pcengine"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "ports",
+      "fullname": "Ports",
+      "path": "/home/pi/RetroPie/roms/ports",
+      "extension": ".sh .SH",
+      "command": "bash %ROM%",
+      "platform": "pc",
+      "theme": "ports"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "psp",
+      "fullname": "PlayStation Portable",
+      "path": "/home/pi/RetroPie/roms/psp",
+      "extension": ".iso .pbp .cso .ISO .PBP .CSO",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ psp %ROM%",
+      "platform": "psp",
+      "theme": "psp"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "pspminis",
+      "fullname": "PlayStation Portable",
+      "path": "/home/pi/RetroPie/roms/pspminis",
+      "extension": ".iso .pbp .cso .ISO .PBP .CSO",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ pspminis %ROM%",
+      "platform": "pspminis",
+      "theme": "pspminis"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "psx",
+      "fullname": "PlayStation",
+      "path": "/home/pi/RetroPie/roms/psx",
+      "extension": ".cue .cbn .chd .img .iso .m3u .mdf .pbp .toc .z .znx .CUE .CBN .CHD .IMG .ISO .M3U .MDF .PBP .TOC .Z .ZNX",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ psx %ROM%",
+      "platform": "psx",
+      "theme": "psx"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "retropie",
+      "fullname": "RetroPie",
+      "path": "/home/pi/RetroPie/retropiemenu",
+      "extension": ".rp .sh",
+      "command": "sudo /home/pi/RetroPie-Setup/retropie_packages.sh retropiemenu launch %ROM% </dev/tty >/dev/tty",
+      "platform": null,
+      "theme": "retropie"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "sega32x",
+      "fullname": "Sega 32X",
+      "path": "/home/pi/RetroPie/roms/sega32x",
+      "extension": ".7z .32x .smd .bin .md .zip .7Z .32X .SMD .BIN .MD .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ sega32x %ROM%",
+      "platform": "sega32x",
+      "theme": "sega32x"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "segacd",
+      "fullname": "Mega CD",
+      "path": "/home/pi/RetroPie/roms/segacd",
+      "extension": ".iso .cue .chd .ISO .CUE .CHD",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ segacd %ROM%",
+      "platform": "segacd",
+      "theme": "segacd"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "sg-1000",
+      "fullname": "Sega SG-1000",
+      "path": "/home/pi/RetroPie/roms/sg-1000",
+      "extension": ".7z .sg .bin .zip .7Z .SG .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ sg-1000 %ROM%",
+      "platform": "sg-1000",
+      "theme": "sg-1000"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "snes",
+      "fullname": "Super Nintendo",
+      "path": "/home/pi/RetroPie/roms/snes",
+      "extension": ".7z .bin .bs .smc .sfc .fig .swc .mgd .zip .7Z .BIN .BS .SMC .SFC .FIG .SWC .MGD .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ snes %ROM%",
+      "platform": "snes",
+      "theme": "snes"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "vectrex",
+      "fullname": "Vectrex",
+      "path": "/home/pi/RetroPie/roms/vectrex",
+      "extension": ".7z .vec .gam .bin .zip .7Z .VEC .GAM .BIN .ZIP",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ vectrex %ROM%",
+      "platform": "vectrex",
+      "theme": "vectrex"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "zxspectrum",
+      "fullname": "ZX Spectrum",
+      "path": "/home/pi/RetroPie/roms/zxspectrum",
+      "extension": ".7z .sh .sna .szx .z80 .tap .tzx .gz .udi .mgt .img .trd .scl .dsk .zip .rzx .7Z .SH .SNA .SZX .Z80 .TAP .TZX .GZ .UDI .MGT .IMG .TRD .SCL .DSK .ZIP .RZX",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ zxspectrum %ROM%",
+      "platform": "zxspectrum",
+      "theme": "zxspectrum"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "moonlight",
+      "fullname": "Moonlight",
+      "path": "~/RetroPie/roms/moonlight",
+      "extension": ".sh .SH",
+      "command": "bash %ROM%",
+      "platform": "pc",
+      "theme": "moonlight"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "MakeCode",
+      "fullname": "MakeCode Arcade",
+      "path": "/home/pi/RetroPie/roms/makecode",
+      "extension": ".elf .ELF",
+      "command": "/home/pi/McAirpos/McAirpos/launCharc/launCharc %ROM%",
+      "platform": "makecode",
+      "theme": "makecode"
+    },
+    {
+      "source": "/home/pi/.emulationstation/es_systems.cfg",
+      "name": "love",
+      "fullname": "LOVE2D",
+      "path": "/home/pi/RetroPie/roms/love",
+      "extension": ".love .LOVE",
+      "command": "/opt/retropie/supplementary/runcommand/runcommand.sh 0 _SYS_ love %ROM%",
+      "platform": "love",
+      "theme": "love"
+    }
+  ]
+}

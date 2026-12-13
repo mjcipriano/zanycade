@@ -372,3 +372,7 @@ The [panel revision gallery](../design/control-panel/README.md) shows editable l
 ## Wiring correlations
 
 The [wiring trace](../docs/WIRING_TRACE.md) pairs top and underside views, identifies station harnesses and distinguishes visible connections from candidate LED assignments.
+
+## Installed menu and theme artwork
+
+See [RetroPie customizations](../docs/RETROPIE_CUSTOMIZATIONS.md) for the inline live EmulationStation screenshot captured on 2026-12-13 and the installed Zanybots background asset, with their settings and source paths.

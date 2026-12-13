@@ -1,0 +1,136 @@
+# RetroPie customizations
+
+Installed-state reference, 13 December 2026. The cabinet runs RetroPie 4.7.12 on Raspbian 10 (Buster), ARMv7, with the legacy graphics stack. The original image is unavailable for a complete before/after comparison. Git comparisons identify local additions and edits; an installed third-party component alone does not establish who installed it or whether it came with the image.
+
+![Current EmulationStation carousel](../media/screenshots/emulationstation-2026-12-13.png)
+
+The live menu uses **hurstyblue**, fade transitions and automatic game-list view selection. This screenshot shows Arcade selected and 2,282 games available in that system. It is a capture of the running menu, not a reconstruction.
+
+## Themes and custom artwork
+
+Global themes live in `/etc/emulationstation/themes`. The active setting is `ThemeSet=hurstyblue` in `/home/pi/.emulationstation/es_settings.cfg`. That home directory is a symlink to `/opt/retropie/configs/all/emulationstation`.
+
+The installed `hurstyblue` checkout is at `bab723deba240b68683ae232ec1d15f3750f026f`. Its tracked files are unchanged, but eight **untracked additions** supply cabinet-specific systems and collections:
+
+| Added folder | Purpose / retained editable material |
+|---|---|
+| `coralyn` | Collection logo and CRT/background; `crt.pdn` |
+| `michael` | Collection logo and CRT/background; `crt.pdn` |
+| `rose` | Collection artwork; `crt.pdn`, `crt - Copy.pdn`, `rosesScreen.pdn` |
+| `violet` | Collection artwork; `crt.pdn`, `system.pdn` |
+| `zanybots` | Collection logo and CRT/background PNGs |
+| `godot-engine` | Custom engine menu artwork, PNG/SVG logo and `crt.pdn` |
+| `makecode` | MakeCode menu artwork and `crt.pdn` |
+| `moonlight` | Streaming menu artwork, SVGs and `crt.pdn` |
+
+Each added folder has `theme.xml`. For example, `zanybots/theme.xml` includes `../theme.xml`, supplies `_inc/system.png` as the logo for system/basic/detailed/video views, and places `_inc/crt.png` across the detailed/video view. Rebuilding requires both the parent theme and these additions. Paint.NET `.pdn` files are editable design sources, not files EmulationStation renders directly.
+
+![Installed Zanybots background artwork](../media/screenshots/zanybots-theme-background.png)
+
+The installed `hurstyblue/zanybots/_inc/crt.png` retains the title **zanyworld** in its artwork. This is the background asset, not a live screenshot. A second Zanybots theme source exists at `/home/pi/custom/themes/zanybots`; both copies belong in recovery storage. Third-party artwork retains its original authorship and rights.
+
+The `carbon` checkout also has untracked `godot-engine`, `makecode` and `moonlight` theme folders. Its recorded base is `b09973e0b0c589cb11fe772c169a6ff5d588b390`.
+
+All 21 installed themes: ComicMARVEL, CrazyTaxiSweet, DrMarioSweet, HarryPotterSweet, IncrediblesSweet, PacmanSweet, SimpsonsSweet, SpidermanSweet, XMenSweet, carbon, carbon-centered, carbon-nometa, clean-look, eudora-updated, flat, flat-dark, hurstyblue, hurstybluetake2, minimal, simple, simple-dark. Exact available Git revisions and changes are in the [inventory](../recovery/customization-inventory.json). Themes without Git metadata have no established upstream revision.
+
+`/home/pi/scripts/themerandom.sh` chooses a theme from installed folders and replaces `ThemeSet`. No invocation was found in the inspected login/startup hooks, systemd units or user crontab. Preserve it as an available utility; automatic theme rotation is not confirmed.
+
+### Reconstructing the theme customization
+
+1. Recover the pinned base theme, preferably from the complete private themes archive. An upstream checkout alone omits the local additions listed above.
+2. Restore each added folder beside the existing systems in `hurstyblue`. Keep its relative `../theme.xml` include and `_inc` paths intact. Retain the `.pdn` sources separately from their exported PNGs when editing artwork.
+3. Restore collection membership files and the custom system entries with their original names and case. A themed folder, a collection list and a system launcher serve different roles; artwork alone does not create a working game collection.
+4. Restore `ThemeSet=hurstyblue` and the enabled collection list. Verify menu logos and detailed/video layouts on a recovered card. Preserve the `carbon` additions as an alternative theme's custom-system coverage.
+
+This reconstructs the installed arrangement. It does not establish the original sequence of editing or installation commands.
+
+## Collections and presentation
+
+`CollectionSystemsCustom` enables the following collections. Counts are lines in the saved collection files, not a guarantee that every referenced ROM exists.
+
+| Collection | Entries | Collection | Entries |
+|---|---:|---|---:|
+| 4player | 228 | coralyn | 7 |
+| driving | 175 | fighting | 527 |
+| michael | 31 | pacman | 12 |
+| rose | 19 | shmups | 266 |
+| sports | 468 | trackball | 76 |
+| violet | 3 | zanybots | 93 |
+
+Collection files are `/home/pi/.emulationstation/collections/custom-*.cfg`. More collection files exist than are enabled, including `custom-Zanyworld.cfg`. Preserve the whole directory and the enabled-list setting. Collections refer to game paths; recreating names alone does not recreate membership.
+
+The screensaver starts after 240 seconds, chooses random videos, changes videos every 30 seconds, shows game information, and is configured with video audio unmuted. Screen-saver controls and OMX playback are enabled. Restore scraped videos as well as XML metadata; empty media folders cannot reproduce this behavior.
+
+![Running random-video screensaver](../media/screenshots/screensaver-2026-12-13.png)
+
+The live screensaver capture shows Cosmic Guerilla with its game/system caption. The display is playing a scraped video; this is not evidence of a launched emulator or an input test.
+
+`/home/pi/RetroPie-Convert-Videos/retropie-convert-videos-settings.cfg` was changed from its Git defaults to convert `yuv444p` to `yuv420p`, using `skyscraper` as the scraper. The exact changes are preserved in [local-changes.patch](../recovery/local-changes.patch). Skyscraper settings/cache are under `/opt/retropie/configs/all/skyscraper`; raw settings remain private because scraper credentials can be present.
+
+The cabinet contains about 5.3 GiB of RetroArch overlays and 369 MiB of per-core/game configuration under `/opt/retropie/configs/all/retroarch`. Bezel Project tooling is present in `/home/pi/custom` and the RetroPie menu. Installed overlay assets and their configuration references must be recovered together; their presence does not prove every game enables a bezel.
+
+## Configuration dependencies
+
+```mermaid
+flowchart TD
+    startup[autostart.sh] --> bgm[RetroPie-BGM-Player]
+    startup --> lights[Pi LED startup script]
+    startup --> es[EmulationStation]
+    settings[es_settings.cfg] --> es
+    theme[hurstyblue base + custom folders] --> es
+    collections[custom-*.cfg collections] --> es
+    media[gamelist XML + images + videos] --> es
+    systems[User es_systems.cfg] --> es
+    es --> runcommand[Runcommand for configured systems]
+    runcommand --> hooks[Start/end hooks]
+    hooks --> bgm
+    hooks --> pca[setLedByGame.py → PCA9685]
+    hooks --> joystick[Joystick-selection start hook]
+    runcommand --> runtime[Emulator or custom engine]
+    games[ROMs / PCK / LOVE + user data] --> runtime
+    es --> makecode[MakeCode ELF → McAirpos mapper]
+```
+
+Direct `.sh` launchers and MakeCode's direct launcher have their own paths; do not assume every system passes through the same runcommand hooks.
+
+## Music, startup and game hooks
+
+`/opt/retropie/configs/all/autostart.sh` starts RetroPie-BGM-Player, starts `/home/pi/custom/test/adafruit/ledSetGame.py` in the background, then launches EmulationStation. The BGM installation identifies itself as version 2.0 dated 2019-02-27; its configured branch is `dev`, player `mp3`, volume 60, enabled toggle 1, fade 0, nonstop 0 and delay 0. Music occupies about 235 MiB under `/home/pi/RetroPie/roms/music`.
+
+| Event | Installed behavior |
+|---|---|
+| Login/autostart | BGM `-i --autostart`, LED startup script, EmulationStation |
+| Runcommand start | BGM `-s`, `pkill -STOP mpg123`, game log entry, `setLedByGame.py` with system/emulator/ROM arguments, joystick-selection `js-onstart.sh` |
+| Runcommand end | BGM `-p`, `pkill -STOP mpg123`, log entry, `setLedByGame.py emulationstation emulationstation emulationstation` |
+
+Both hooks contain `pkill -STOP mpg123`; this is the installed behavior, not a verified music-resume prescription. Preserve the BGM directory and hooks together. Audio behavior needs a listening/game-launch test after restoration.
+
+The captured Python 3 environment includes Adafruit-Blinka 6.6.0, adafruit-circuitpython-pca9685 3.3.6, busdevice 5.0.6, RPi.GPIO 0.7.0 and evdev 1.4.0. The [full Python package inventory](../recovery/python3-package-versions.txt) records the remaining versions.
+
+LED control is **Pi Python → PCA9685**, not an Arduino dependency. See [LED controller](LED_CONTROLLER.md) and the [installed lighting snapshot](../lighting/README.md). Merely running the scripts or initializing the driver operates hardware.
+
+## Additional systems and input integration
+
+The user-level `/home/pi/.emulationstation/es_systems.cfg` is present, as well as the global `/etc/emulationstation/es_systems.cfg`. Preserve both: the user file takes precedence. The inventory records each source separately.
+
+| Integration | Files needed beyond a stock image |
+|---|---|
+| Godot | Custom `godot-engine.sh` RetroPie-Setup module, emulator/configuration, ROM directory and custom theme; [runtime/deployment reference](DEPLOYMENT.md) |
+| LÖVE | User system entry for `.love` files, `configs/love/emulators.cfg`, runtime and game packages |
+| MakeCode Arcade | User `MakeCode` system entry for `.elf` files; `/home/pi/McAirpos/McAirpos/launCharc/launCharc`; custom theme and input mapper |
+| Moonlight | User system entry runs `.sh` launchers; `retromoonlight`, `moonlight-embedded`, theme and launcher directory; pairing information stays private |
+| Joystick selection | Extra RetroPie-Setup supplementary module and `/opt/retropie/supplementary/joystick-selection`, called by runcommand |
+
+The MakeCode game directory contains five deployed ELF builds: `Violet-MiniQuests1.elf`, `arcade-TestTwoPlayer.elf`, `Coralyn-Flappy-bird.elf`, `arcade-TestFourPlayer.elf`, and `Viole-Flappy-Bird.elf` (spelling retained). These binaries are preserved privately; their filenames do not identify matching source revisions.
+
+McAirpos has confirmed local edits to `arcade1.py` and `arcade2.py` button mappings. `input-create`, `input-read` and `input-replay` explicitly use **Python 2** rather than generic Python. Replacing the OS with a modern image without preserving this dependency is not an equivalent restoration. See the exact [patch](../recovery/local-changes.patch).
+
+Godot user data occupies about 1.8 GiB under `/home/pi/.local/share/godot/app_userdata`. It is separate from deployed `.pck` files and is included in the configuration recovery group. SteamLink files also exist under `.local/share`; installation alone does not establish current use.
+
+## Provenance and rebuilding
+
+The [machine-readable inventory](../recovery/customization-inventory.json), [package versions](../recovery/package-versions.txt), and [manual package list](../recovery/manual-packages.txt) complement the private archives. Package lists describe the installed environment; they do not contain installable packages or guarantee old repositories remain available.
+
+The historical `/home/pi/configs-complete.tar.gz` is dated April 2021. It is not established as the original image, and its contents have not been used as a complete baseline. Image-supplied scripts, third-party installations and later owner edits must not all be attributed to the same author.
+
+Use the [recovery procedure](RESTORE.md) for restoration. Upstream references: [RetroPie themes](https://github.com/RetroPie/RetroPie-Docs/blob/master/docs/Themes.md), [EmulationStation collections](https://github.com/RetroPie/RetroPie-Docs/blob/master/docs/EmulationStation.md), and [custom-system configuration](https://github.com/RetroPie/RetroPie-Docs/blob/master/docs/Add-a-New-System-in-EmulationStation.md).

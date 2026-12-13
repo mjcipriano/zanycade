@@ -1,0 +1,116 @@
+diff --git a/McAirpos/uinput-mapper/configs/arcade1.py b/McAirpos/uinput-mapper/configs/arcade1.py
+index 872b552..b14fc81 100644
+--- a/McAirpos/uinput-mapper/configs/arcade1.py
++++ b/McAirpos/uinput-mapper/configs/arcade1.py
+@@ -144,12 +144,12 @@ config = {
+ 		'code' : 32,
+ 		'value' : None
+ 	    },
+-	    BTN_SOUTH: {
++	    BTN_B: {
+ 		'type' : (0, EV_KEY),
+ 		'code' : 29,
+ 		'value' : None
+ 	    },
+-	    BTN_B: {
++	    BTN_SOUTH: {
+ 		'type' : (0, EV_KEY),
+ 		'code' : 42,
+ 		'value' : None
+diff --git a/McAirpos/uinput-mapper/configs/arcade2.py b/McAirpos/uinput-mapper/configs/arcade2.py
+index aa433ef..ed90706 100644
+--- a/McAirpos/uinput-mapper/configs/arcade2.py
++++ b/McAirpos/uinput-mapper/configs/arcade2.py
+@@ -232,12 +232,12 @@ config = {
+ 		'code' : 32,
+ 		'value' : None
+ 	    },
+-	    BTN_SOUTH: {
++	    BTN_B: {
+ 		'type' : (0, EV_KEY),
+ 		'code' : 29,
+ 		'value' : None
+ 	    },
+-	    BTN_B: {
++	    BTN_SOUTH: {
+ 		'type' : (0, EV_KEY),
+ 		'code' : 42,
+ 		'value' : None
+@@ -361,14 +361,14 @@ config = {
+ 		'code' : 106,
+ 		'value' : None
+ 	    },
+-	    BTN_SOUTH: {
++	    BTN_B: {
+ 		'type' : (0, EV_KEY),
+-		'code' : 100,
++		'code' : 57,
+ 		'value' : None
+ 	    },
+-	    BTN_B: {
++	    BTN_SOUTH: {
+ 		'type' : (0, EV_KEY),
+-		'code' : 57,
++		'code' : 100,
+ 		'value' : None
+ 	    },
+ 	    BTN_START: {
+diff --git a/McAirpos/uinput-mapper/input-create b/McAirpos/uinput-mapper/input-create
+index 9ebcfab..62bda7c 100755
+--- a/McAirpos/uinput-mapper/input-create
++++ b/McAirpos/uinput-mapper/input-create
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python
++#!/usr/bin/python2
+ import ctypes, sys
+ 
+ import uinputmapper
+diff --git a/McAirpos/uinput-mapper/input-read b/McAirpos/uinput-mapper/input-read
+index 29c5cd8..4ea430c 100755
+--- a/McAirpos/uinput-mapper/input-read
++++ b/McAirpos/uinput-mapper/input-read
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python
++#!/usr/bin/python2
+ import ctypes, fcntl, os, sys
+ import select
+ 
+diff --git a/McAirpos/uinput-mapper/input-replay b/McAirpos/uinput-mapper/input-replay
+index fb1470f..f967965 100755
+--- a/McAirpos/uinput-mapper/input-replay
++++ b/McAirpos/uinput-mapper/input-replay
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python
++#!/usr/bin/env python2
+ import ctypes, sys
+ 
+ import uinputmapper
+diff --git a/retropie-convert-videos-settings.cfg b/retropie-convert-videos-settings.cfg
+index a64f6c0..0692a7b 100644
+--- a/retropie-convert-videos-settings.cfg
++++ b/retropie-convert-videos-settings.cfg
+@@ -7,13 +7,13 @@
+ # If left blank, it will target all videos, regardless of the C.E.S.
+ # (e.g. "yuv444p")
+ 
+-from_ces = ""
++from_ces = "yuv444p"
+ 
+ # To color (mandatory)
+ # Convert videos to this particular C.E.S.
+ # (e.g. "yuv420p")
+ 
+-to_ces = ""
++to_ces = "yuv420p"
+ 
+ # Scraper (mandatory)
+ # The scraper used to get the videos.
+@@ -21,7 +21,7 @@ to_ces = ""
+ # - "sselph" (Steven Selph's Scraper).
+ # - "skyscraper" (Lars Muldjord's Skyscraper).
+ 
+-scraper = ""
++scraper = "skyscraper"
+ 
+ # ROMs folder path (optional)
+ # Set the path to the ROMs folder. By default it's "/home/pi/RetroPie/roms".

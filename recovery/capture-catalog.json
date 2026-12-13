@@ -1,0 +1,38 @@
+{
+  "captured": "2026-12-13",
+  "completed_groups": [
+    {
+      "group": "makecode-games",
+      "archive": "makecode-games.tar.gz",
+      "sha256": "40599655905138e7c77aba823772896b1aa14a6bd22a01752045f65795cf35fc",
+      "bytes": 742134,
+      "members": 23,
+      "regular_file_bytes": 1473828,
+      "validation": "All archive members streamed; every regular-file payload hashed. Live multi-file consistency and boot restore untested."
+    },
+    {
+      "group": "owner-theme-additions",
+      "archive": "owner-theme-additions.tar.gz",
+      "sha256": "8bb0718ca0e49fed858d8962ea5c3fc0ebad164785efd3dfcd0f2c6759d117c4",
+      "bytes": 17015423,
+      "members": 74,
+      "regular_file_bytes": 18310251,
+      "validation": "All archive members streamed; every regular-file payload hashed. Live multi-file consistency and boot restore untested."
+    }
+  ],
+  "pending_groups": [
+    "configuration",
+    "themes",
+    "runtimes",
+    "custom-games",
+    "presentation",
+    "overlays",
+    "bios",
+    "rom-support"
+  ],
+  "restore_rehearsal": {
+    "owner-theme-additions_regular_files": 49,
+    "makecode-games_regular_files": 17,
+    "result": "Restored to private staging and rehashed; symlinks not extracted; no boot test"
+  }
+}
