@@ -19,37 +19,37 @@
   },
   {
     "file": "393.png",
-    "sha256": "fec9621f9087d43b22f1671e867bc3f270b9e4c3bcbac116f5af32bc9a1e4240",
+    "sha256": "23e7ee9387fe795dd95ffe8623e300ea878a28f7815de8db281ff65b51728521",
     "dimensions": [
-      1280,
-      960
+      960,
+      1280
     ],
     "caption": "P3 controls: black joystick ball and four gameplay buttons."
   },
   {
     "file": "394.png",
-    "sha256": "f0e7bcebce75e3164af48eb3c4a60ec836a707216cb8721c7fa4b9fd37b5ba46",
+    "sha256": "efa643500cbfeeacf31a5bbbd708e7176c900b974b3aa854cd205164697da299",
     "dimensions": [
-      1280,
-      960
+      960,
+      1280
     ],
     "caption": "P1 controls and central utility buttons."
   },
   {
     "file": "395.png",
-    "sha256": "343891fdd6a412e3be5463ffd601e3ca3e2b6ba182efd7e7fdba2fac0d9b990f",
+    "sha256": "83d8a10b983a81073fe848a2f7f9e61f1b10ec420f6951cc57b1c08ac700c30b",
     "dimensions": [
-      1280,
-      960
+      960,
+      1280
     ],
     "caption": "P2 controls and green-lit trackball."
   },
   {
     "file": "396.png",
-    "sha256": "854e9b4cddf5a1f4b5a96fdc80dcf6866e4772628df61233026d4c63e6ea2f1b",
+    "sha256": "5fba1aeebba1eaa14904771ff7c49d9fe2583a7c29b09dc7e75c191015ef8283",
     "dimensions": [
-      1280,
-      960
+      960,
+      1280
     ],
     "caption": "P4 controls: white joystick ball and four gameplay buttons."
   },
@@ -244,7 +244,7 @@
   },
   {
     "file": "419.png",
-    "sha256": "8852f9fe68dfd6e6407db0425a93620ad8275cba347f14b7cdf2b3ca7e947b32",
+    "sha256": "894ba1987e7c8cce79d994f90a0050a1f067d88bea1c6f283884895f7754f1c2",
     "dimensions": [
       1280,
       960
@@ -253,7 +253,7 @@
   },
   {
     "file": "420.png",
-    "sha256": "a5a7f8c4ecb4e455506fca819c7285e5728323ae39291235fd2f0779c4addc97",
+    "sha256": "ec2579f2fcc10191924c0ca9c476388d8b6dfdb2b727e282e7237db4d28d4a1f",
     "dimensions": [
       1280,
       960
