@@ -52,3 +52,7 @@ See the [wiring and control diagrams](../media/diagrams/README.md) for readable 
 ## Source-layout comparison
 
 The [electronics source reference](../references/electronics/README.md) includes separate P1–P4 diagrams, physical hub labels and encoder variants. P1 source/artwork labels put HK+Reset beside A, while the installed RetroArch profile maps reset to B (raw button 1). Printed artwork records intended controls; the installed configuration records current software behavior.
+
+## Wiring trace
+
+The [photo/source wiring trace](WIRING_TRACE.md) matches player stations, photographed button colors and visible harness segments. It includes a 34-control inventory and a provisional PCA9685 map derived from animation geometry. Candidate channels are kept separate from electrically verified assignments; no output has been operated for this trace.

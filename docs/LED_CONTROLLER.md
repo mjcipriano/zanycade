@@ -67,3 +67,7 @@ See the [wiring and control diagrams](../media/diagrams/README.md) for readable 
 ## Additional historical prototypes
 
 The [Arduino and Python prototype archive](../lighting/prototypes/README.md) contains two owner-supplied sketches and an incomplete shift-register snippet. Arduino board/core and the v2 Throttle library are unspecified. These are historical experiments, not the installed PCA9685 program. The [source electronics references](../references/electronics/README.md) include a 32-output RPi expansion-board product image; that image does not establish its presence in the cabinet.
+
+## Wiring trace
+
+The [photo/source wiring trace](WIRING_TRACE.md) matches player stations, photographed button colors and visible harness segments. It includes a 34-control inventory and a provisional PCA9685 map derived from animation geometry. Candidate channels are kept separate from electrically verified assignments; no output has been operated for this trace.

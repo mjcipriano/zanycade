@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620"><title>Zanycade control identification — player-facing view</title><rect width="1400" height="620" fill="#f5f7fb"/>
+<text x="25" y="40" font-family="DejaVu Sans,sans-serif" font-size="30" fill="#14283f">Player-facing control map</text>
+<text x="25" y="73" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Photographed colors and labels • LED numbers below are candidates, not verified wiring</text>
+<text x="32" y="120" font-family="DejaVu Sans,sans-serif" font-size="26" fill="#14283f">P3</text>
+<circle cx="130" cy="230" r="30" fill="#e8fcff" stroke="#14283f"/>
+<text x="121" y="237" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Y</text>
+<circle cx="210" cy="230" r="30" fill="#e8fcff" stroke="#14283f"/>
+<text x="201" y="237" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">X</text>
+<circle cx="105" cy="310" r="30" fill="#77a7f5" stroke="#14283f"/>
+<text x="96" y="317" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">B</text>
+<circle cx="185" cy="310" r="30" fill="#ef8a92" stroke="#14283f"/>
+<text x="176" y="317" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">A</text>
+<text x="32" y="435" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Start: white/cyan</text>
+<text x="32" y="467" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Front Select?: white/cyan</text>
+<text x="377" y="120" font-family="DejaVu Sans,sans-serif" font-size="26" fill="#14283f">P1</text>
+<circle cx="460" cy="245" r="30" fill="#ef8a92" stroke="#14283f"/>
+<text x="451" y="252" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Y</text>
+<circle cx="535" cy="220" r="30" fill="#ef8a92" stroke="#14283f"/>
+<text x="526" y="227" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">X</text>
+<circle cx="610" cy="200" r="30" fill="#ef8a92" stroke="#14283f"/>
+<text x="601" y="207" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">L</text>
+<circle cx="460" cy="320" r="30" fill="#77a7f5" stroke="#14283f"/>
+<text x="451" y="327" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">B</text>
+<circle cx="535" cy="295" r="30" fill="#ef8a92" stroke="#14283f"/>
+<text x="526" y="302" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">A</text>
+<circle cx="610" cy="275" r="30" fill="#83dcae" stroke="#14283f"/>
+<text x="601" y="282" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">R</text>
+<circle cx="400" cy="380" r="30" fill="#f6d45e" stroke="#14283f"/>
+<text x="391" y="387" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">RT</text>
+<text x="377" y="435" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Start: red</text>
+<text x="377" y="467" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Front Select: red</text>
+<text x="722" y="120" font-family="DejaVu Sans,sans-serif" font-size="26" fill="#14283f">P2</text>
+<circle cx="805" cy="245" r="30" fill="#77a7f5" stroke="#14283f"/>
+<text x="796" y="252" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Y</text>
+<circle cx="880" cy="220" r="30" fill="#77a7f5" stroke="#14283f"/>
+<text x="871" y="227" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">X</text>
+<circle cx="955" cy="200" r="30" fill="#77a7f5" stroke="#14283f"/>
+<text x="946" y="207" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">L</text>
+<circle cx="805" cy="320" r="30" fill="#77a7f5" stroke="#14283f"/>
+<text x="796" y="327" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">B</text>
+<circle cx="880" cy="295" r="30" fill="#ef8a92" stroke="#14283f"/>
+<text x="871" y="302" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">A</text>
+<circle cx="955" cy="275" r="30" fill="#83dcae" stroke="#14283f"/>
+<text x="946" y="282" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">R</text>
+<circle cx="745" cy="380" r="30" fill="#f6d45e" stroke="#14283f"/>
+<text x="736" y="387" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">RT</text>
+<text x="722" y="435" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Start: blue</text>
+<text x="722" y="467" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Front Select: yellow</text>
+<text x="1067" y="120" font-family="DejaVu Sans,sans-serif" font-size="26" fill="#14283f">P4</text>
+<circle cx="1220" cy="200" r="30" fill="#83dcae" stroke="#14283f"/>
+<text x="1211" y="207" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">X</text>
+<circle cx="1155" cy="275" r="30" fill="#83dcae" stroke="#14283f"/>
+<text x="1146" y="282" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Y</text>
+<circle cx="1285" cy="275" r="30" fill="#ef8a92" stroke="#14283f"/>
+<text x="1276" y="282" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">A</text>
+<circle cx="1220" cy="350" r="30" fill="#77a7f5" stroke="#14283f"/>
+<text x="1211" y="357" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">B</text>
+<text x="1067" y="435" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Start: green</text>
+<text x="1067" y="467" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#14283f">Front Select: green</text>
+<text x="25" y="530" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Candidate P1 channels: A 0, B 1, X 2, Y 3, L/R {4,5}, RT 6; P2 uses the corresponding +8 bank.</text>
+<text x="25" y="562" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Channels 7/15 and all outer-player / utility lamp connections remain unresolved.</text>
+<text x="25" y="594" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#14283f">Central utility row (left to right): Exit red • Reset yellow • Hotkey green • Pause blue</text>
+</svg>

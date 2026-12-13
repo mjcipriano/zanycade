@@ -368,3 +368,7 @@ See the [original electronics reference comparison](../references/electronics/RE
 ## Design and construction sources
 
 The [panel revision gallery](../design/control-panel/README.md) shows editable layouts and full-size PDF exports. The [artwork page](../design/artwork/README.md) includes the original PDF proof. Use the [construction guide](../docs/CABINET_BUILD.md) for scale, cutting notes and layer selection, and the [source inventory](../references/README.md) for original files and checksums.
+
+## Wiring correlations
+
+The [wiring trace](../docs/WIRING_TRACE.md) pairs top and underside views, identifies station harnesses and distinguishes visible connections from candidate LED assignments.

@@ -31,3 +31,7 @@ Write static reference documentation about the cabinet: components, configuratio
 ## Design sources
 
 Use docs/CABINET_BUILD.md for physical construction, design/control-panel for editable revisions and references/README.md for provenance and hashes. SVG page dimensions differ from the artwork PDF; neither establishes measured panel dimensions. Preserve source bytes, distinguish hidden/off-page layers from previews, and keep historical prototypes separate from the installed lighting snapshot. P4 has distinct diamond geometry; source shortcut labels can conflict with installed mappings.
+
+## Wiring evidence
+
+See docs/WIRING_TRACE.md and hardware/control-trace.json for passive photo/source correlations. confirmed_led_channel remains null for every control. Candidate arrays are hypotheses, never an executable wiring configuration. L/R candidates are ambiguous pairs; do not collapse them to a single channel. Hardware tests remain separate from passive tracing.

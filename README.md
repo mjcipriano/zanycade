@@ -21,6 +21,7 @@ The long-term goal is an agent-assisted development cycle that can build a game,
 | Add screen capture or a panel camera | [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md) |
 | Build or repair the control panel | [Construction guide](docs/CABINET_BUILD.md) · [Editable drawings](design/control-panel/README.md) |
 | Browse original source material | [Source index](references/README.md) · [Artwork](design/artwork/README.md) |
+| Trace controls and wiring | [Photo correlations and candidate LED map](docs/WIRING_TRACE.md) |
 | View the cabinet and wiring | [Cabinet photographs](media/README.md) · [Wiring and control diagrams](media/diagrams/README.md) |
 
 ## The cabinet

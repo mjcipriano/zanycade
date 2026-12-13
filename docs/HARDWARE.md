@@ -82,3 +82,7 @@ check pointer response in ZanySing.
 ## Construction sources
 
 The [cabinet construction guide](CABINET_BUILD.md) documents panel source files, physical page sizes, historical cutting notes and missing fabrication dimensions. [Electronics references](../references/electronics/README.md) distinguish encoder variants and the separate physical hub-label drawing. Design drawings and product illustrations are not evidence that a particular circuit is installed.
+
+## Wiring trace
+
+The [photo/source wiring trace](WIRING_TRACE.md) matches player stations, photographed button colors and visible harness segments. It includes a 34-control inventory and a provisional PCA9685 map derived from animation geometry. Candidate channels are kept separate from electrically verified assignments; no output has been operated for this trace.
