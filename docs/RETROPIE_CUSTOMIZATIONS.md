@@ -177,7 +177,7 @@ Ten upgrades, no added or removed packages. The package audit, HTTPS request usi
 
 The running kernel is `5.10.17-v7+`. The configured Buster repository offers kernel and bootloader package `1:1.20230509~buster-1`; extracting the kernel package identifies the Pi 3 kernel as **`5.10.103-v7+`**, not a 6.x kernel. Neither package has been installed.
 
-**Recommendation:** the available Buster kernel/bootloader pair is a reasonable incremental upgrade to test with a recoverable SD-card backup. Package inspection found no removed driver required by the running cabinet. This is a compatibility assessment, not a successful boot or gameplay test.
+**Recommendation:** the available Buster kernel/bootloader pair is a reasonable incremental upgrade to test with the [targeted rollback bundle and SD-card recovery procedure](KERNEL_RECOVERY.md). Package inspection found no removed driver required by the running cabinet. This is a compatibility assessment, not a successful boot or gameplay test.
 
 | Cabinet requirement | Candidate-package evidence |
 |---|---|
