@@ -1,140 +1,100 @@
-# Zanycade cabinet documentation
+# Zanycade
 
-Current verified baseline: **2026-12-13**. This repository holds the cabinet documentation and future photos/diagrams. Private access details, backups and raw evidence stay outside the public repository.
+Zanycade is a custom four-player Raspberry Pi arcade cabinet built around RetroPie and EmulationStation. It combines traditional arcade controls, illuminated buttons, a trackball, and custom games made with Godot, LÖVE and MakeCode.
 
-- [Agent guide](AGENTS.md)
-- [Cabinet inventory](docs/CABINET_INVENTORY.md)
-- [Repository inventory](docs/REPOSITORY_INVENTORY.md)
-- [Hardware](docs/HARDWARE.md)
-- [Lighting](docs/LED_CONTROLLER.md) and [installed scripts/game mappings](lighting/README.md)
-- [Controller mapping](docs/CONTROLLER_MAPPING.md)
-- [Installed games and hashes](docs/INSTALLED_GAMES.md)
-- [Deployment](docs/DEPLOYMENT.md)
-- [Automated testing](docs/AUTOMATED_TESTING_PLAN.md)
-- [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md)
-- [Roadmap](docs/PROJECT_ROADMAP.md)
-- [Photos and diagrams](media/README.md)
+This repository is the cabinet's reference: what is installed, how the controls and lighting work, how games are built and deployed, and how the hardware can be tested. It also provides a home for cabinet photos, wiring diagrams, configuration snapshots and diagnostic tools.
 
-The older setup notes below are retained as history. The current live inventory takes precedence.
+The long-term goal is an agent-assisted development cycle that can build a game, deploy it safely, launch it on the real cabinet, exercise controls, observe the screen and illuminated buttons, collect evidence, and restore the previous build when a test fails.
 
----
+**Latest verified cabinet baseline: December 13, 2026.** Discovery and read-only diagnostics are working. Automated deployment, input injection and physical lighting verification are planned capabilities; they have not yet been demonstrated end to end.
 
-# zanycade
+## Start here
 
+| If you want to… | Read… |
+|---|---|
+| Understand the cabinet and its current state | [Cabinet inventory](docs/CABINET_INVENTORY.md) |
+| Continue work as a coding agent | [Agent guide](AGENTS.md), then [Project roadmap](docs/PROJECT_ROADMAP.md) |
+| Find a game's source or installed version | [Repository inventory](docs/REPOSITORY_INVENTORY.md) and [Installed games](docs/INSTALLED_GAMES.md) |
+| Understand button labels and player order | [Controller mapping](docs/CONTROLLER_MAPPING.md) |
+| Inspect the real lighting implementation | [Lighting analysis](docs/LED_CONTROLLER.md) and [Lighting archive](lighting/README.md) |
+| Plan a build, deployment or rollback | [Deployment](docs/DEPLOYMENT.md) |
+| Add screen capture or a panel camera | [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md) |
+| Add photos or wiring diagrams | [Media guide](media/README.md) |
 
-# Setup
+## The cabinet
 
+| Component | Current baseline |
+|---|---|
+| Computer | Raspberry Pi 3 Model B Rev 1.2, ARMv7 |
+| Software | Raspbian 10, RetroPie and EmulationStation |
+| Display | 1920×1080 at 60 Hz; modern games commonly use a 1280×720 internal canvas |
+| Game runtimes | FRT/Godot 3.4 with GLES2; LÖVE 11.1; MakeCode through McAirpos |
+| Player controls | Four DragonRise USB controllers, plus a trackball interface |
+| Lighting software | PCA9685 over I²C, configured for 16 PWM channels at 60 Hz |
+| Audio | Configured analog output, with an existing OpenAL/ALSA setup for LÖVE |
 
-## GoDot
+The documented physical player order, from left to right, is **P3 · P1 · P2 · P4**. Every station has a joystick, B/A/X/Y, Start and Coin/Select. The two center stations also have L/R/RT. Games intended for all four players should support the shared four-button layout.
 
-```bash
-cd ~
-git clone https://github.com/hiulit/RetroPie-Godot-Game-Engine-Emulator.git
-cd RetroPie-Godot-Game-Engine-Emulator/
-sudo chmod +x setup-godot-engine-scriptmodule.sh
-./setup-godot-engine-scriptmodule.sh --install
-```
-To update
-```bash
-cd ~/RetroPie-Godot-Game-Engine-Emulator/
-git pull
-./setup-godot-engine-scriptmodule.sh --update
+Runtime details were read from the live cabinet. The physical button layout comes from the existing cabinet specification and still needs a press-by-press calibration. Likewise, 16 configured lighting outputs do not establish how the 30 documented physical buttons are wired. See [Hardware](docs/HARDWARE.md) and [Controller mapping](docs/CONTROLLER_MAPPING.md) for those distinctions.
 
-To update the 'godot-engine' emulator, run:
+## Games and source repositories
 
-'sudo /home/pi/RetroPie-Setup/retropie_setup.sh'
+Game implementation lives in the linked repositories; this repository records its relationship to the cabinet.
 
-Go to:
+| Game or collection | Engine | Source |
+|---|---|---|
+| Cobalt Sweep | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
+| Pocket Heist | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
+| Wardens of the Core | Separate Godot and LÖVE versions | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
+| LOVE Audio Test | LÖVE diagnostic | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
+| Dots Adventure | Godot | [Platformer](https://github.com/mjcipriano/Platformer) |
+| ZanyBattle / PlatformerExtreme | Godot | [ZanyBattle](https://github.com/mjcipriano/ZanyBattle) |
+| ZanyBird | Godot | [ZanyBird](https://github.com/mjcipriano/ZanyBird), including its `dev` branch |
+| ZanySing | Godot karaoke with trackball navigation | [ZanySing](https://github.com/mjcipriano/ZanySing), including its `dev` branch |
+| TestFourPlayer | MakeCode | [makecode-testfourplayer](https://github.com/mjcipriano/makecode-testfourplayer); exact installed build match remains unverified |
 
-|- Manage packages
-  |- Manage optional packages
-    |- godot-engine
-      |- Update (from source)
+Some repositories require access. The separate browser-based pocket-arcade project is outside this cabinet's current development scope. Package hashes, older installed versions, missing provenance and source-versus-release differences are recorded in [Installed games](docs/INSTALLED_GAMES.md).
 
+## Illuminated buttons
 
-```
+The cabinet's actual game lighting controller is `setLedByGame.py`. It chooses channels by ROM path, system or emulator, runs animations on launch, and is called again when a game exits. A separate program provides the startup animation.
 
-NOTE: After running, I had to edit the /opt/retropie/configs/godot-engine/emulators.cfg file to remove the "--resolution x" line.
+The [lighting archive](lighting/README.md) contains the installed scripts, all 17 game/system assignments, startup/launch/exit hooks, historical experiments, driver source, boot configuration, lighting log and SHA-256 manifest. The [game/channel JSON](lighting/game-channel-assignments.json) makes the captured assignments easy to inspect without running the controller.
 
+Known issues include versioned game filenames missing older exact-path mappings and fades that stop above zero duty. Physical channel-to-button assignments and actual lamp color capabilities remain unverified. The archived programs operate hardware when run or imported; consult the [lighting analysis](docs/LED_CONTROLLER.md) before using them.
 
+## Development and testing
 
-```bash
-pi@zanycade:~/RetroPie/roms/godot-engine $ more override.cfg
+The initial investigation established:
 
-[audio]
-mix_rate=44100
-output_latency=15
-pi@zanycade:~/Retro
+- Working SSH access and the existing ROM network share.
+- An inventory of 15 top-level custom game packages with SHA-256 hashes.
+- Exact matches between five modern deployed packages and their repository release files.
+- Thirteen passing local release, logic, smoke, UI and balance checks.
+- A working read-only screenshot of the cabinet's current EmulationStation display.
+- A [read-only diagnostic CLI](tools/cabinet_readonly.py) for status, installed-game listing and legacy DispmanX screenshots.
 
-##############################
+These results establish a starting point. They do not establish physical button behavior, visible LED output, or gameplay performance on the Pi. Godot Wardens also has source changes beyond its packaged release, and the existing Wardens LÖVE packaging instructions omit a required configuration directory. Those findings are documented before further deployment work.
 
-pi@zanycade:~/RetroPie/roms/godot-engine $ more settings/godot-engine-settings.cfg
-# Settings for the godot-engine system (v1.8.1)
+The next milestone is a controlled Cobalt Sweep hardware test, followed by button/lighting calibration and a verified deployment/rollback cycle. A screen-capture device and a panel camera will provide independent views of gameplay and physical lighting. See the [Automated testing plan](docs/AUTOMATED_TESTING_PLAN.md), [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md) and [Project roadmap](docs/PROJECT_ROADMAP.md).
 
-gpio_virtual_keyboard = ""
-kms_drm_driver = ""
-audio_driver = "ALSA"
-video_driver = "GLES2"
-#################################
+## Repository layout
 
-pi@zanycade:~/RetroPie/roms/godot-engine $ more /opt/retropie/configs/godot-engine/emulators.cfg
-godot-engine-2.1.6 = "FRT_X11_UNDECORATED=true   /opt/retropie/emulators/godot-engine/frt_2.1.6_pi2.bin -main_pack %ROM% -ad ALSA -vd GLES2 --frt exit_on_shiftenter=true"
-godot-engine-3.0.6 = "FRT_X11_UNDECORATED=true   /opt/retropie/emulators/godot-engine/frt_3.0.6_pi2.bin --main-pack %ROM% --audio-driver ALSA --video-driver GLES2 --frt exit_on_shiftenter=true"
-godot-engine-3.1.2 = "FRT_X11_UNDECORATED=true   /opt/retropie/emulators/godot-engine/frt_3.1.2_pi2.bin --main-pack %ROM% --audio-driver ALSA --video-driver GLES2 --frt exit_on_shiftenter=true"
-godot-engine-3.3.4 = "FRT_X11_UNDECORATED=true   /opt/retropie/emulators/godot-engine/frt_3.3.4_pi2.bin --main-pack %ROM% --audio-driver ALSA --video-driver GLES2 --frt exit_on_shiftenter=true"
-godot-engine-3.4 = "FRT_X11_UNDECORATED=true   /opt/retropie/emulators/godot-engine/frt_3.4_pi2.bin --main-pack %ROM% --audio-driver ALSA --video-driver GLES2 --frt exit_on_shiftenter=true"
-default = "godot-engine-3.4"
-
-
-```
-https://github.com/hiulit/RetroPie-Godot-Engine-Emulator
-
-
-### Building/Exporting from GoDot
-
-Download export template from: 
-
-https://github.com/hiulit/Unofficial-Godot-Engine-Raspberry-Pi/blob/main/README.md
-
-* In the editor, go to Project -> Export.
-* Select the Linux/X11 template.
-* In Binary Format, uncheck 64 bits.
-* In Custom template -> Release, select the version of the export template that matches the version of your project.
-* Click Export Project.
-* Uncheck Export With Debug.
-* Optionally, after the game is packed, you can rename the extension of the game's executable binary from .x86 to .rpi4 to avoid confusion.
-
-Optionaly, you can export a pck
-* In the editor, go to Project -> Export.
-* Select the Linux/X11 template.
-* In Binary Format, uncheck 64 bits.
-* Click Export PCK/ZIP.
-* Uncheck Export With Debug.
-* Enter the name of your game with the .pck extension.
-* Click Save.
-
-## 🎮 How to run a game
-
-### Case 1
-
-- The is no `.pck` file (meaning that it's embedded/compiled in the executable binary).
-- The `.pck` file has the same name as the executable binary and they are both in the same directory.
-
-You can just run the executable binary, like this:
-
-```
-./name_of_your_godot_game.ext
+```text
+AGENTS.md       Guidance for agents continuing cabinet work
+docs/           Verified inventories, mappings and development plans
+  history/      Original setup instructions retained for reference
+lighting/       Installed lighting snapshot, assignments and hashes
+media/          Photos, diagrams and reviewed screenshots
+tools/          Read-only cabinet diagnostics
+home/           Original repository's historical home-directory files
+opt/            Original repository's historical RetroPie configuration
 ```
 
-### Case 2
+Photos and wiring diagrams can be added through the [media guide](media/README.md). Include the date, orientation, labels and what the image actually verifies. Physical cabinet photos and a complete wiring map are still to be collected.
 
-- The `.pck` file has a different name than the executable binary.
-- The `.pck` file is in a different directory than the executable binary.
-- You are using an independent `.pck` file (without an executable binary).
+## Documentation and history
 
-You'll have to pass the `.pck` file's path using the `--main-pack` option, like this:
+Record observed behavior separately from assumptions, and keep findings tied to the inspected date, source revision or package hash. Lighting configuration and reviewed lighting history belong here. Credentials, private connection configuration and unrelated private game source do not.
 
-```
-./godot_x.x.x_rpi4_export-template.bin --main-pack "/path/to/the/pck/file.pck"
-```
-
+The original README's installation commands, Godot configuration examples, export instructions and standalone launch examples have moved intact to [Historical Godot and RetroPie setup notes](docs/history/GODOT_SETUP_2021.md). Use the current inventory and deployment documentation for ongoing work; the historical page explains how the earlier setup was assembled.
