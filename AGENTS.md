@@ -4,7 +4,7 @@ This repository is the documentation home for the physical four-player Raspberry
 
 ## Scope and safety
 
-The initial session authorized discovery, local documentation, backups and read-only diagnostics. It did NOT authorize cabinet configuration changes, deployments, input injection, lighting operation, reboots, persistent services or publishing/pushing. Mike subsequently authorized publishing the lighting information to this repository on 2026-12-13; that authorization includes the cabinet documentation and reviewed lighting snapshot. Ask for a new change scope before those actions. Preserve all existing files and uncommitted changes.
+Current scope permits read-only diagnostics, local backups and publication of cabinet documentation, lighting references and approved photos. Cabinet configuration changes, game deployments, input injection, lighting operation, reboots and persistent services require explicit authorization. Preserve existing files and uncommitted changes.
 
 The public repository must not contain private access configuration, unreviewed non-lighting logs, credentials, private-game source or unreviewed photos. Keep private backups and machine-specific access notes in a separate private workspace. Lighting scripts, configurations, mappings and reviewed lighting logs are explicitly approved for this public repository; do not classify them as private merely because they contain cabinet paths. Never import/run setLedByGame.py for inspection: top-level code operates lights. PCA9685 construction also resets hardware. Game launch hooks operate lights.
 
@@ -24,4 +24,6 @@ Before changes, record source/artifact hashes and runtime status. After changes,
 
 Use media/photos, media/diagrams and media/screenshots for reviewed publication-safe assets. Record date, orientation, labels and provenance in media/README.md. Keep originals private; remove location metadata and sensitive labels before inclusion. Do not invent wiring from photos or guessed channel order.
 
-Photo publication update (2026-12-13): Mike authorized room masking and deterministic Python pixel masks for the supplied cabinet photos. Reviewed copies are published under `media/photos/2026-12-13/`; originals stay private. Retain exact hardware pixels and remove metadata. Do not use generative reconstructions as wiring evidence. This does not authorize live cabinet changes.
+## Documentation style
+
+Write static reference documentation about the cabinet: components, configuration, controls, procedures and limitations. Do not include session narration, permission history, photo-processing details or reports of agent activity in user-facing pages. Keep operational work records in the private workspace.

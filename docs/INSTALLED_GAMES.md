@@ -28,10 +28,10 @@ All five modern game/diagnostic releases (Godot Wardens, Cobalt Sweep, LÖVE War
 
 **LÖVE Wardens packaging documentation is incomplete.** GAME.md's zip command omits `config/`, while the source requires config/levels.lua. The existing deployed release does include that file. A fresh build using only the documented arguments could fail; updating an existing ZIP could mask the omission by retaining old entries. Future builds must start with a fresh archive and validate required files.
 
-**Dots Adventure source progression defect confirmed.** end_goal.gd has two consecutive Level2 checks: the first loads Level1, making the later Level3 transition unreachable. Players.gd repeats the condition in two paths. The exported scripts are .gdc; this session did not decompile them or prove that the same defect occurs in the installed binary.
+**Dots Adventure source progression defect confirmed.** end_goal.gd has two consecutive Level2 checks: the first loads Level1, making the later Level3 transition unreachable. Players.gd repeats the condition in two paths. The deployed export contains compiled .gdc scripts; the source defect's presence in the installed binary is unverified.
 
 Cobalt Sweep diagnostics/audio test and Pocket Heist `POCKET_HEIST_CAPTURE` are present in deployed source. Pocket Heist's capture mode selects a deterministic scenario, saves a game screenshot and exits; it is a test-mode render, not passive capture of normal gameplay or a photograph of the monitor.
 
 Highest filename versions present: Dots v0.3, Battle v0.19, Bird v0.0.11, Sing v0.8. Lower versions remain installed and may be selectable; retain them. Do not label the highest filename as the latest release without source/build evidence. love2d-test.love lacks repository provenance, but its Lua source is recoverable and privately backed up.
 
-The Pi also contains a standalone DotsAdventure.pck in its home directory and many archived game versions. No deletions or replacements were performed. A large bulk asset transfer timed out and is explicitly marked partial privately; do not use it as a restore backup. Modern small packages, ZanySing v0.8 and custom scripts/configuration have complete local copies.
+The Pi also contains a standalone DotsAdventure.pck in its home directory and many archived game versions. Complete local backup copies exist for the modern small packages, ZanySing v0.8 and custom scripts/configuration. The bulk asset archive is incomplete and is not a valid restore source.

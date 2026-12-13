@@ -1,6 +1,6 @@
 # Repository inventory
 
-All six requested repositories were accessed and cloned into isolated local checkouts on 2026-12-13. Existing checkouts were not changed. GitHub authentication initially failed; owner reauthentication and added ZanySing access resolved it. Access identity belongs in the private access notes, not here.
+Repository baseline: 2026-12-13. The six cabinet repositories below cover configuration, custom games and diagnostic applications.
 
 | Repository | Inspected main HEAD | Role |
 |---|---|---|
@@ -11,7 +11,7 @@ All six requested repositories were accessed and cloned into isolated local chec
 | [zanycade](https://github.com/mjcipriano/zanycade) | `8708c767f07f` | Cabinet documentation/config history; now documentation home |
 | [ZanyBird](https://github.com/mjcipriano/ZanyBird) | `20ac1086577b` | Multiplayer flap game |
 
-The public zanycade repository originally ended at 2021-11-28. A clean checkout at the same commit also exists on the Pi. That historical checkout lacks the actual live setLedByGame.py, end hook, modern LÖVE configuration and packages. The inspected lighting files and hooks are now preserved in this repository's lighting/ archive at Mike's request; unrelated raw backups remain private.
+The public zanycade repository originally ended at 2021-11-28. A clean checkout at the same commit also exists on the Pi. That historical checkout lacks the actual live setLedByGame.py, end hook, modern LÖVE configuration and packages. The installed lighting files and hooks are preserved in this repository's lighting/ archive.
 
 ZanyBird main is the initial baseline; dev is seven commits ahead with music, sound, powerups (shield, coin, heal), invincibility timing, ceiling, six-player join restriction and fireballs. Do not deploy main over an existing dev-derived export. No GitHub releases were listed.
 
@@ -19,6 +19,6 @@ ZanySing main is the initial baseline; dev is nine commits ahead with search/sor
 
 Platformer has a draft release containing DotsAdventure.zip; no published tagged release was established. ZanyBattle has no listed releases. Current source is newer than some installed filename versions, but exact build provenance is unresolved. See installed-game classifications rather than calling a package current from its filename alone.
 
-28 owner repositories were visible to the authenticated account, fewer than the previously reported 43; this is an access-scoped inventory, not proof that other repositories disappeared. Additional relevant repository: **makecode-testfourplayer** (public). Its pxt.json names TestFourPlayer and targets MakeCode Arcade 1.4.41; the Pi has arcade-TestFourPlayer.elf and a MakeCode/McAirpos launcher. This establishes a strong filename/project connection, not a reproducible build match. Other installed MakeCode files: arcade-TestTwoPlayer.elf, Violet-MiniQuests1.elf, Coralyn-Flappy-bird.elf and Viole-Flappy-Bird.elf; their source provenance remains unresolved. **hide-fall** is a separate Godot 4 Quest/phone mixed-reality game per its README; **zany-ar** is empty at inspection. Keep both separate from the Pi cabinet work. pocket-arcade remains a separate browser project.
+Repository coverage is limited to projects accessible to the development account. Additional relevant repository: **makecode-testfourplayer** (public). Its pxt.json names TestFourPlayer and targets MakeCode Arcade 1.4.41; the Pi has arcade-TestFourPlayer.elf and a MakeCode/McAirpos launcher. This establishes a strong filename/project connection, not a reproducible build match. Other installed MakeCode files: arcade-TestTwoPlayer.elf, Violet-MiniQuests1.elf, Coralyn-Flappy-bird.elf and Viole-Flappy-Bird.elf; their source provenance remains unresolved. **hide-fall** is a separate Godot 4 Quest/phone mixed-reality game per its README; **zany-ar** is empty at inspection. Keep both separate from the Pi cabinet work. pocket-arcade remains a separate browser project.
 
 The old local game-agent workspace and src/zanygamedevbot directory are effectively empty of game source. Existing local Godot 3.4.5 and LÖVE tools remain usable. Do not confuse those locations with the newly created checkouts.

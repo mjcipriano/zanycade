@@ -1,6 +1,6 @@
 # Cabinet lighting archive
 
-Published at Mike's explicit request on 2026-12-13. Lighting configuration, game/channel assignments and lighting history are cabinet documentation, not private access information.
+Installed lighting scripts, configuration, game/channel assignments and historical experiments. Snapshot date: 2026-12-13.
 
 - [Analysis and known issues](../docs/LED_CONTROLLER.md)
 - [Exact installed controller](snapshot-2026-12-13/rootfs/home/pi/custom/setLedByGame.py), including the original buttonAssignments table
@@ -17,7 +17,7 @@ Published at Mike's explicit request on 2026-12-13. Lighting configuration, game
 
 Snapshot files are byte-for-byte copies of inspected cabinet files, preserving directory structure. The lighting log contains historical NUL padding; it is retained unchanged and may display as binary on GitHub. It records invocation arguments, not measured lamp brightness or hardware readback. The JSON mapping is a derived convenience file; the Python script is the authoritative captured implementation.
 
-These are archival copies, not an installer. Nothing here was executed on the cabinet during publication. Importing or running the controller operates lights; constructing PCA9685 resets the chip. Do not run old shift-register experiments to infer current wiring. The older program uses wiringPi numbering (data 12, clock 14, latch 10); manualShift uses pigpio BCM numbering (10, 11, 8). They describe historical experiments, not verified current hardware.
+These are archival copies, not an installer. Importing or running the controller operates lights; constructing PCA9685 resets the chip. Do not run old shift-register experiments to infer current wiring. The older program uses wiringPi numbering (data 12, clock 14, latch 10); manualShift uses pigpio BCM numbering (10, 11, 8). They describe historical experiments, not verified current hardware.
 
 The original repository's home/custom files remain as historical material. This dated snapshot distinguishes the installed game controller from the older demonstration program and preserves both without overwriting history. Physical button-to-channel wiring remains unknown; add photos and verified calibration here later.
 

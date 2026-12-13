@@ -1,6 +1,6 @@
 # Project roadmap
 
-Discovery baseline: 2026-12-13. No production game/configuration changes, lighting operations, input injection, OS changes, reboots were authorized or performed during discovery. Mike subsequently authorized publishing the lighting material and cabinet documentation on 2026-12-13; the cabinet itself remains unchanged. An unintended separate EmulationStation version probe was stopped; its diagnostic trap is documented.
+Baseline: 2026-12-13. Read-only inventory and screen capture are available. Deployment automation, physical input calibration and lighting validation remain planned capabilities.
 
 ## Completed
 
@@ -16,7 +16,7 @@ Discovery baseline: 2026-12-13. No production game/configuration changes, lighti
 
 ## Next: controlled first hardware test
 
-1. Add approved panel/wiring/controller photos and measure camera mounting geometry. Resolve 16 PWM outputs versus 30 documented buttons.
+1. Measure camera mounting geometry using the cabinet photo reference. Map the 16 PWM outputs to the 34 physical buttons.
 2. Authorize an interactive calibration window: map one physical input and one lamp channel at a time. Confirm current player ordering and color/brightness behavior.
 3. Implement the shared Python/JSON CLI with exclusive cabinet lease, bounded launch/stop and rollback. Keep MCP as a thin adapter.
 4. Pilot Cobalt Sweep with software screenshots, raw input diagnostics and existing audio test. Verify all four players and reliable return to EmulationStation before automated deployment.

@@ -6,7 +6,7 @@ This repository is the cabinet's reference: what is installed, how the controls 
 
 The long-term goal is an agent-assisted development cycle that can build a game, deploy it safely, launch it on the real cabinet, exercise controls, observe the screen and illuminated buttons, collect evidence, and restore the previous build when a test fails.
 
-**Latest verified cabinet baseline: December 13, 2026.** Discovery and read-only diagnostics are working. Automated deployment, input injection and physical lighting verification are planned capabilities; they have not yet been demonstrated end to end.
+**Latest verified cabinet baseline: December 13, 2026.** Read-only status, game listing and screen capture are available. Automated deployment, input injection and physical lighting verification are planned capabilities; they have not yet been demonstrated end to end.
 
 ## Start here
 
@@ -19,7 +19,7 @@ The long-term goal is an agent-assisted development cycle that can build a game,
 | Inspect the real lighting implementation | [Lighting analysis](docs/LED_CONTROLLER.md) and [Lighting archive](lighting/README.md) |
 | Plan a build, deployment or rollback | [Deployment](docs/DEPLOYMENT.md) |
 | Add screen capture or a panel camera | [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md) |
-| Add photos or wiring diagrams | [Media guide](media/README.md) |
+| View the cabinet and wiring | [Cabinet photographs](media/README.md) |
 
 ## The cabinet
 
@@ -33,9 +33,9 @@ The long-term goal is an agent-assisted development cycle that can build a game,
 | Lighting software | PCA9685 over I²C, configured for 16 PWM channels at 60 Hz |
 | Audio | Configured analog output, with an existing OpenAL/ALSA setup for LÖVE |
 
-The documented physical player order, from left to right, is **P3 · P1 · P2 · P4**. Every station has a joystick, B/A/X/Y, Start and Coin/Select. The two center stations also have L/R/RT. Games intended for all four players should support the shared four-button layout.
+The physical player order, from left to right, is **P3 · P1 · P2 · P4**. Every station has a joystick, B/A/X/Y, Start and Coin/Select. The two center stations also have L/R/RT. Games intended for all four players should support the shared four-button layout.
 
-Runtime details were read from the live cabinet. The physical button layout comes from the existing cabinet specification and still needs a press-by-press calibration. Likewise, 16 configured lighting outputs do not establish how the 30 documented physical buttons are wired. See [Hardware](docs/HARDWARE.md) and [Controller mapping](docs/CONTROLLER_MAPPING.md) for those distinctions.
+The panel has 22 gameplay buttons, eight Start/Select controls and four central utility buttons: Exit, Reset, Hotkey and Pause. Electrical input associations and connections between the 16 PWM outputs and physical lamps still require calibration. See [Hardware](docs/HARDWARE.md) and [Controller mapping](docs/CONTROLLER_MAPPING.md).
 
 ## Games and source repositories
 
@@ -65,20 +65,23 @@ Known issues include versioned game filenames missing older exact-path mappings 
 
 ## Development and testing
 
-The initial investigation established:
+The [read-only diagnostic CLI](tools/cabinet_readonly.py) supports cabinet status,
+installed-game listing and legacy DispmanX screenshots over SSH. The ROM network
+share provides access to installed packages.
 
-- Working SSH access and the existing ROM network share.
-- An inventory of 15 top-level custom game packages with SHA-256 hashes.
-- Exact matches between five modern deployed packages and their repository release files.
-- Thirteen passing local release, logic, smoke, UI and balance checks.
-- A working read-only screenshot of the cabinet's current EmulationStation display.
-- A [read-only diagnostic CLI](tools/cabinet_readonly.py) for status, installed-game listing and legacy DispmanX screenshots.
+The package inventory contains 15 top-level custom game packages with SHA-256
+hashes. Five modern deployed packages match their repository release files.
+The local validation baseline includes thirteen passing release, logic, smoke,
+UI and balance checks; physical input behavior, lighting response and gameplay
+performance require separate cabinet tests.
 
-These results establish a starting point. They do not establish physical button behavior, visible LED output, or gameplay performance on the Pi. Godot Wardens also has source changes beyond its packaged release, and the existing Wardens LÖVE packaging instructions omit a required configuration directory. Those findings are documented before further deployment work.
+The Godot Wardens package is behind its source, and the Wardens LÖVE packaging
+instructions omit a required configuration directory. See
+[Installed games](docs/INSTALLED_GAMES.md) for build provenance and discrepancies.
 
 The next milestone is a controlled Cobalt Sweep hardware test, followed by button/lighting calibration and a verified deployment/rollback cycle. A screen-capture device and a panel camera will provide independent views of gameplay and physical lighting. See the [Automated testing plan](docs/AUTOMATED_TESTING_PLAN.md), [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md) and [Project roadmap](docs/PROJECT_ROADMAP.md).
 
-![Zanycade control panel](media/photos/2026-12-13/392-masked.png)
+![Zanycade control panel](media/photos/2026-12-13/392.png)
 
 ## Repository layout
 
@@ -93,10 +96,10 @@ home/           Original repository's historical home-directory files
 opt/            Original repository's historical RetroPie configuration
 ```
 
-The [photo gallery](media/README.md) contains 29 reviewed cabinet photographs, with surrounding room areas masked and original hardware pixels preserved. The photos cover the panel, underside wiring, controller board, USB hub and Pi. A complete electrical wiring/channel map still requires calibration.
+The [cabinet photographs](media/README.md) cover the control panel, underside wiring, controller board, USB hub and Raspberry Pi.
 
 ## Documentation and history
 
-Record observed behavior separately from assumptions, and keep findings tied to the inspected date, source revision or package hash. Lighting configuration and reviewed lighting history belong here. Credentials, private connection configuration and unrelated private game source do not.
+Runtime inventories, package hashes and configuration snapshots identify the documented cabinet baseline. Game implementation resides in the separate game repositories.
 
-The original README's installation commands, Godot configuration examples, export instructions and standalone launch examples have moved intact to [Historical Godot and RetroPie setup notes](docs/history/GODOT_SETUP_2021.md). Use the current inventory and deployment documentation for ongoing work; the historical page explains how the earlier setup was assembled.
+[Historical Godot and RetroPie setup notes](docs/history/GODOT_SETUP_2021.md) contain the original installation commands, configuration examples, export instructions and standalone launch examples. Current runtime and deployment requirements are documented in the inventory and deployment pages.

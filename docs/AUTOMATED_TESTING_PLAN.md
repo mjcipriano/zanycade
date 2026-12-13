@@ -15,7 +15,7 @@ Implement a Python library with a JSON CLI first; add a thin **stdio MCP server*
 
 Every operation returns schema_version, operation/run ID, source commit/artifact hash, timestamps, success/error, evidence paths and explicit unknowns. Use an exclusive cabinet lease across agents and reject state-changing operations without the lease. Separate software-predicted lighting, register readback and camera-observed lighting.
 
-| Operation | First-session status | Next implementation |
+| Operation | Current capability | Next implementation |
 |---|---|---|
 | list games / status | read-only CLI included | structured snapshot + hashes on demand |
 | deploy / restore | design only | staged transaction and verified rollback |
@@ -29,7 +29,7 @@ Every operation returns schema_version, operation/run ID, source commit/artifact
 
 ## Input automation
 
-The Pi already exposes /dev/uinput, owned root:input, and pi belongs to input. No input events were injected. Linux uinput can create a virtual device from userspace ([kernel documentation](https://kernel.org/doc/html/latest/input/uinput.html)). Creating one does not insert events into an existing DragonRise device: it normally adds another controller. Current games often select the first four SDL list entries, so a fifth virtual pad may be ignored. Do not detach physical controllers or assume identical names solve this.
+The Pi already exposes /dev/uinput, owned root:input, and pi belongs to input. Input injection is not yet validated. Linux uinput can create a virtual device from userspace ([kernel documentation](https://kernel.org/doc/html/latest/input/uinput.html)). Creating one does not insert events into an existing DragonRise device: it normally adds another controller. Current games often select the first four SDL list entries, so a fifth virtual pad may be ignored. Do not detach physical controllers or assume identical names solve this.
 
 First add an explicit test-only input adapter/diagnostic mode with deterministic seeds, tick-indexed events and an allowlisted local control channel. Then separately verify the Linux/SDL path with virtual devices and explicit test-device selection. Test press/release, holds, diagonals, dead zones, join order, disconnect/reconnect and simultaneous four-player input. A hardware USB-HID emulator is a later option for stronger end-to-end input coverage. A physical button actuator would be required to validate the actual switch and wiring automatically.
 

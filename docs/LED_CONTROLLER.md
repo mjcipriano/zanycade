@@ -4,7 +4,7 @@ Verified from `/home/pi/custom/setLedByGame.py` (4,784 bytes, May 3 2021), launc
 
 ## Hardware evidence and limits
 
-The game controller creates `busio.I2C(SCL, SDA)` and one `PCA9685(i2c_bus)` with no address override. The installed library's default is **0x40**. The software exposes **16 independently addressable PWM outputs**, all at **60 Hz**, with a 0–65535 API mapped onto 12-bit hardware PWM. This proves configured behavior, not the physical number of connected boards, active address response, or wiring. No I²C scan or lighting write was performed.
+The game controller creates `busio.I2C(SCL, SDA)` and one `PCA9685(i2c_bus)` with no address override. The installed library's default is **0x40**. The software exposes **16 independently addressable PWM outputs**, all at **60 Hz**, with a 0–65535 API mapped onto 12-bit hardware PWM. This proves configured behavior, not the physical number of connected boards, active address response, or wiring. The physical I²C address and lamp response remain unverified.
 
 The script has no RGB color model. Fixed-color lamps or shared/grouped outputs are possible. Do not equate 16 channels with 16 physical buttons: the documented panel has 22 gameplay buttons plus 8 Start/Select buttons. Number of lamps per channel, power driver circuitry, LED color capability, and all physical channel assignments remain unknown.
 
@@ -40,9 +40,9 @@ Next calibration needs approval to operate lights: photograph boards/wiring, ill
 
 ## Published source and history
 
-See the [lighting archive](../lighting/README.md) for exact installed scripts, all game/channel assignments, hooks, startup animation, historical shift-register experiments, installed driver, boot configuration, lighting log and per-file hashes. Mike explicitly approved publishing this lighting material on 2026-12-13. No unknown physical mapping has been filled in by assumption.
+See the [lighting archive](../lighting/README.md) for exact installed scripts, all game/channel assignments, hooks, startup animation, historical shift-register experiments, installed driver, boot configuration, lighting log and per-file hashes.
 
-## Owner photo evidence (received 2026-12-13)
+## Physical board and wiring reference
 
 Photo 418 shows an installed PWM board consistent with the PCA9685 setup, with
 connected harnesses and a red indicator. Photo 419 is a **printed** PCA9685 reference,
@@ -56,6 +56,6 @@ An orange prototyping board appears in photos 405/407; its role is unverified.
 Do not identify it as an active shift-register controller solely from the historical
 code or nearby printed reference. Photos show illuminated buttons of several
 colors, but do not establish per-button color changes, channel grouping or PWM
-response. No lighting operation was performed for this photo review.
+response.
 
-Photo evidence: [reviewed gallery and provenance](../media/README.md).
+See [Cabinet photographs](../media/README.md).

@@ -38,7 +38,7 @@ No purchase was made. Obtain current quotes before ordering; these are compatibi
 
 ## Optical calibration
 
-Measure panel width W and camera distance D: horizontal field of view must exceed `2*atan(W/(2*D))` plus margin. Mount rigidly and include Start buttons and front-facing Select controls; one overhead view may not see the vertical front face. An angled view or a second panel camera may be necessary. Do not promise complete 30-button coverage until a photo confirms visibility.
+Measure panel width W and camera distance D: horizontal field of view must exceed `2*atan(W/(2*D))` plus margin. Mount rigidly and include Start buttons and front-facing Select controls; one overhead view may not see the vertical front face. An angled view or a second panel camera may be necessary. Verify coverage of all 34 buttons, including the four central utility controls.
 
 Disable auto exposure, gain, white balance and autofocus where available. Use diffuse stable ambient light, avoid highlights, fix button ROIs, and record per-button off/full/dim references under approved lighting tests. Require enough pixels per button for an unclipped interior region. RGB versus fixed lamp colors must be established before specifying color tests.
 
@@ -52,14 +52,13 @@ Timestamp frames and input commands with one host monotonic clock, retain device
 
 The cabinet currently plays through analog card 1. Capture that signal separately if sound matters; HDMI capture audio can be silent even when cabinet speakers work. Benchmark capture latency and return-to-menu visibility before automating pass/fail decisions.
 
-## Placement evidence from owner photos (2026-12-13)
+## Cabinet placement
 
 The cabinet sits beside a bright window, with a reflective clear control-panel
 surface. Speakers and decorative objects can obstruct an oblique camera view.
 Prefer a measured overhead view covering all four stations, and a separate view
 or wider framing for front-face Select controls. Lock exposure and white balance;
 qualify daylight changes, glare and saturated lamp centers before choosing
-brightness thresholds. Photographs establish these constraints but supply no
-physical dimensions or camera calibration.
+brightness thresholds. Panel dimensions and camera calibration remain to be measured.
 
-Photo evidence: [reviewed gallery and provenance](../media/README.md).
+See [Cabinet photographs](../media/README.md).

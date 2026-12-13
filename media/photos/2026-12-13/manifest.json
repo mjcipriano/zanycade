@@ -1,1830 +1,263 @@
 [
   {
-    "source": "391.jpg",
-    "file": "391-masked.png",
-    "original_sha256": "638fb5ccc5878e9c357f4c1785b6860d3c889fed90298716f3aa9260348f699c",
-    "published_sha256": "b9c40b4440dc251c3fa238ee7aaa2eb95c97004f5e09d52452b2d878dd709559",
+    "file": "391.png",
+    "sha256": "b9c40b4440dc251c3fa238ee7aaa2eb95c97004f5e09d52452b2d878dd709559",
     "dimensions": [
       960,
       1280
     ],
-    "retained_pixels": 467427,
-    "masked_pixels": 761373,
-    "keep_polygons": [
-      [
-        [
-          303,
-          114
-        ],
-        [
-          715,
-          110
-        ],
-        [
-          716,
-          361
-        ],
-        [
-          306,
-          368
-        ]
-      ],
-      [
-        [
-          727,
-          279
-        ],
-        [
-          786,
-          282
-        ],
-        [
-          787,
-          371
-        ],
-        [
-          727,
-          371
-        ]
-      ],
-      [
-        [
-          0,
-          427
-        ],
-        [
-          145,
-          391
-        ],
-        [
-          790,
-          387
-        ],
-        [
-          950,
-          426
-        ],
-        [
-          941,
-          493
-        ],
-        [
-          839,
-          563
-        ],
-        [
-          247,
-          581
-        ],
-        [
-          72,
-          560
-        ],
-        [
-          64,
-          499
-        ],
-        [
-          0,
-          466
-        ]
-      ],
-      [
-        [
-          273,
-          595
-        ],
-        [
-          708,
-          594
-        ],
-        [
-          708,
-          1042
-        ],
-        [
-          681,
-          1092
-        ],
-        [
-          324,
-          1091
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          798,
-          292
-        ],
-        [
-          876,
-          294
-        ],
-        [
-          877,
-          412
-        ],
-        [
-          792,
-          414
-        ]
-      ],
-      [
-        [
-          0,
-          0
-        ],
-        [
-          69,
-          0
-        ],
-        [
-          69,
-          420
-        ],
-        [
-          0,
-          420
-        ]
-      ],
-      [
-        [
-          145,
-          0
-        ],
-        [
-          296,
-          0
-        ],
-        [
-          296,
-          386
-        ],
-        [
-          145,
-          386
-        ]
-      ],
-      [
-        [
-          792,
-          0
-        ],
-        [
-          959,
-          0
-        ],
-        [
-          959,
-          416
-        ],
-        [
-          792,
-          416
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Full cabinet front and wooden base.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Full cabinet front and wooden base."
   },
   {
-    "source": "392.jpg",
-    "file": "392-masked.png",
-    "original_sha256": "ccfc60aeb7e79589b1cd9d06655f0d92c692c05acf4ae3db2e281b41fa34a533",
-    "published_sha256": "8fd44ad3f745014c7962a0406c1e82afd997dd4c44cd36acc97544d790d66965",
+    "file": "392.png",
+    "sha256": "8fd44ad3f745014c7962a0406c1e82afd997dd4c44cd36acc97544d790d66965",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 581071,
-    "masked_pixels": 647729,
-    "keep_polygons": [
-      [
-        [
-          395,
-          155
-        ],
-        [
-          928,
-          151
-        ],
-        [
-          898,
-          461
-        ],
-        [
-          425,
-          455
-        ]
-      ],
-      [
-        [
-          78,
-          404
-        ],
-        [
-          174,
-          427
-        ],
-        [
-          199,
-          539
-        ],
-        [
-          101,
-          538
-        ]
-      ],
-      [
-        [
-          903,
-          379
-        ],
-        [
-          990,
-          386
-        ],
-        [
-          983,
-          491
-        ],
-        [
-          899,
-          484
-        ]
-      ],
-      [
-        [
-          25,
-          551
-        ],
-        [
-          180,
-          467
-        ],
-        [
-          1070,
-          466
-        ],
-        [
-          1207,
-          577
-        ],
-        [
-          1064,
-          832
-        ],
-        [
-          179,
-          837
-        ]
-      ],
-      [
-        [
-          408,
-          843
-        ],
-        [
-          817,
-          841
-        ],
-        [
-          796,
-          959
-        ],
-        [
-          445,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          1039,
-          414
-        ],
-        [
-          1151,
-          414
-        ],
-        [
-          1156,
-          520
-        ],
-        [
-          1035,
-          518
-        ]
-      ],
-      [
-        [
-          336,
-          390
-        ],
-        [
-          431,
-          390
-        ],
-        [
-          436,
-          526
-        ],
-        [
-          333,
-          525
-        ]
-      ],
-      [
-        [
-          0,
-          515
-        ],
-        [
-          92,
-          515
-        ],
-        [
-          50,
-          600
-        ],
-        [
-          0,
-          600
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Full control panel: P3, P1, P2, P4 from left to right.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Full control panel: P3, P1, P2, P4 from left to right."
   },
   {
-    "source": "393.jpg",
-    "file": "393-masked.png",
-    "original_sha256": "81ee10ee8c38ec9cee5d27adc6b3ccf2a9f5d51c84a62bb6c543d37e4b0bda60",
-    "published_sha256": "6deb77ae9d0ff69add03172f195af4c021a29ee9abf4fd294284ae0d4841c4f2",
+    "file": "393.png",
+    "sha256": "6deb77ae9d0ff69add03172f195af4c021a29ee9abf4fd294284ae0d4841c4f2",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 671368,
-    "masked_pixels": 557432,
-    "keep_polygons": [
-      [
-        [
-          40,
-          0
-        ],
-        [
-          1128,
-          0
-        ],
-        [
-          1246,
-          286
-        ],
-        [
-          762,
-          748
-        ],
-        [
-          100,
-          800
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          48,
-          0
-        ],
-        [
-          203,
-          0
-        ],
-        [
-          208,
-          196
-        ],
-        [
-          52,
-          195
-        ]
-      ],
-      [
-        [
-          0,
-          654
-        ],
-        [
-          113,
-          655
-        ],
-        [
-          135,
-          822
-        ],
-        [
-          0,
-          822
-        ]
-      ],
-      [
-        [
-          0,
-          0
-        ],
-        [
-          208,
-          0
-        ],
-        [
-          208,
-          631
-        ],
-        [
-          0,
-          631
-        ]
-      ],
-      [
-        [
-          0,
-          619
-        ],
-        [
-          207,
-          619
-        ],
-        [
-          207,
-          664
-        ],
-        [
-          0,
-          664
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "P3 controls: black joystick ball and four gameplay buttons.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "P3 controls: black joystick ball and four gameplay buttons."
   },
   {
-    "source": "394.jpg",
-    "file": "394-masked.png",
-    "original_sha256": "36cb8c5623706ea6213f94d8e8a6f0f36ad76d273c8f48ede6dc9ad788119ba1",
-    "published_sha256": "30ea159cba6165377c4713a3ffb7a014f281d0be6b721adc30f9cd6b664ddca4",
+    "file": "394.png",
+    "sha256": "30ea159cba6165377c4713a3ffb7a014f281d0be6b721adc30f9cd6b664ddca4",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 994950,
-    "masked_pixels": 233850,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          1174,
-          0
-        ],
-        [
-          1100,
-          959
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          0,
-          548
-        ],
-        [
-          230,
-          547
-        ],
-        [
-          253,
-          794
-        ],
-        [
-          0,
-          794
-        ]
-      ],
-      [
-        [
-          0,
-          795
-        ],
-        [
-          227,
-          795
-        ],
-        [
-          227,
-          959
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "P1 controls and central utility buttons.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "P1 controls and central utility buttons."
   },
   {
-    "source": "395.jpg",
-    "file": "395-masked.png",
-    "original_sha256": "a3521bce5284172b6dac67af737101a62c3dc6056d3dd6dceb05f2207e76630e",
-    "published_sha256": "343891fdd6a412e3be5463ffd601e3ca3e2b6ba182efd7e7fdba2fac0d9b990f",
+    "file": "395.png",
+    "sha256": "343891fdd6a412e3be5463ffd601e3ca3e2b6ba182efd7e7fdba2fac0d9b990f",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1068000,
-    "masked_pixels": 160800,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          1125,
-          0
-        ],
-        [
-          1098,
-          959
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "P2 controls and green-lit trackball.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "P2 controls and green-lit trackball."
   },
   {
-    "source": "396.jpg",
-    "file": "396-masked.png",
-    "original_sha256": "9e9ceac7c7b8350ad817c152d16aa2b17a4575f9473a75376a2f09543af93e78",
-    "published_sha256": "6e8e2b3709bad0cee4bc680b9ec078c67db5fce4a7def91ee823ef316816a9a0",
+    "file": "396.png",
+    "sha256": "6e8e2b3709bad0cee4bc680b9ec078c67db5fce4a7def91ee823ef316816a9a0",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 617645,
-    "masked_pixels": 611155,
-    "keep_polygons": [
-      [
-        [
-          295,
-          177
-        ],
-        [
-          687,
-          197
-        ],
-        [
-          1223,
-          788
-        ],
-        [
-          1170,
-          959
-        ],
-        [
-          0,
-          959
-        ],
-        [
-          0,
-          585
-        ],
-        [
-          249,
-          522
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          146,
-          140
-        ],
-        [
-          444,
-          141
-        ],
-        [
-          456,
-          350
-        ],
-        [
-          139,
-          356
-        ]
-      ],
-      [
-        [
-          0,
-          534
-        ],
-        [
-          247,
-          534
-        ],
-        [
-          247,
-          683
-        ],
-        [
-          0,
-          683
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "P4 controls: white joystick ball and four gameplay buttons.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "P4 controls: white joystick ball and four gameplay buttons."
   },
   {
-    "source": "397.jpg",
-    "file": "397-masked.png",
-    "original_sha256": "349288ccb847079acb5fdba37689ad238caf11a122e5aeda31b0e0792c8f3623",
-    "published_sha256": "aedafecca49d7de9ecb179ca7aa82b0c76dfc1e99c7db54533237ab279f0988a",
+    "file": "397.png",
+    "sha256": "aedafecca49d7de9ecb179ca7aa82b0c76dfc1e99c7db54533237ab279f0988a",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 530983,
-    "masked_pixels": 697817,
-    "keep_polygons": [
-      [
-        [
-          352,
-          177
-        ],
-        [
-          1157,
-          0
-        ],
-        [
-          1193,
-          0
-        ],
-        [
-          1110,
-          583
-        ],
-        [
-          545,
-          579
-        ],
-        [
-          350,
-          508
-        ]
-      ],
-      [
-        [
-          0,
-          183
-        ],
-        [
-          327,
-          133
-        ],
-        [
-          350,
-          506
-        ],
-        [
-          0,
-          550
-        ]
-      ],
-      [
-        [
-          626,
-          566
-        ],
-        [
-          1006,
-          496
-        ],
-        [
-          1004,
-          665
-        ],
-        [
-          626,
-          783
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          0,
-          168
-        ],
-        [
-          58,
-          168
-        ],
-        [
-          63,
-          361
-        ],
-        [
-          0,
-          362
-        ]
-      ],
-      [
-        [
-          0,
-          0
-        ],
-        [
-          800,
-          0
-        ],
-        [
-          800,
-          172
-        ],
-        [
-          0,
-          172
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Monitor, speaker and rear shelf; peripheral context masked.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Monitor, speaker and rear shelf."
   },
   {
-    "source": "398.jpg",
-    "file": "398-masked.png",
-    "original_sha256": "1a7367712677d8d692d33e7571d1051df4226c7311795c4b97cd6392b68e4ac8",
-    "published_sha256": "94b39251f14a6336b2565db91002e8463bd3dbbe5579f079b9de609693c64095",
+    "file": "398.png",
+    "sha256": "94b39251f14a6336b2565db91002e8463bd3dbbe5579f079b9de609693c64095",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 777959,
-    "masked_pixels": 450841,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          1279,
-          0
-        ],
-        [
-          1279,
-          260
-        ],
-        [
-          702,
-          436
-        ],
-        [
-          699,
-          819
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          728,
-          0
-        ],
-        [
-          1003,
-          0
-        ],
-        [
-          1001,
-          173
-        ],
-        [
-          731,
-          175
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Rear keyboard and monitor connections.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Rear keyboard and monitor connections."
   },
   {
-    "source": "399.jpg",
-    "file": "399-masked.png",
-    "original_sha256": "9eee0c2f74ef4a5db2b7bbafa3e87b2e48559ed70d9391f18722e4bcecd2c0f8",
-    "published_sha256": "cabf9ff8162810f54e67779fe33e3f4c54485ef5e817c7f8f3101af3148c69b5",
+    "file": "399.png",
+    "sha256": "cabf9ff8162810f54e67779fe33e3f4c54485ef5e817c7f8f3101af3148c69b5",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 424376,
-    "masked_pixels": 804424,
-    "keep_polygons": [
-      [
-        [
-          553,
-          111
-        ],
-        [
-          1220,
-          83
-        ],
-        [
-          1099,
-          393
-        ],
-        [
-          566,
-          516
-        ]
-      ],
-      [
-        [
-          397,
-          389
-        ],
-        [
-          491,
-          386
-        ],
-        [
-          495,
-          540
-        ],
-        [
-          428,
-          546
-        ]
-      ],
-      [
-        [
-          1110,
-          276
-        ],
-        [
-          1173,
-          282
-        ],
-        [
-          1179,
-          365
-        ],
-        [
-          1107,
-          388
-        ]
-      ],
-      [
-        [
-          151,
-          491
-        ],
-        [
-          388,
-          415
-        ],
-        [
-          397,
-          555
-        ],
-        [
-          542,
-          545
-        ],
-        [
-          1084,
-          422
-        ],
-        [
-          1167,
-          403
-        ],
-        [
-          1113,
-          455
-        ],
-        [
-          1111,
-          526
-        ],
-        [
-          283,
-          708
-        ]
-      ],
-      [
-        [
-          600,
-          575
-        ],
-        [
-          1044,
-          479
-        ],
-        [
-          1086,
-          549
-        ],
-        [
-          960,
-          708
-        ],
-        [
-          907,
-          949
-        ],
-        [
-          669,
-          949
-        ],
-        [
-          651,
-          733
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          125,
-          432
-        ],
-        [
-          315,
-          431
-        ],
-        [
-          316,
-          576
-        ],
-        [
-          125,
-          577
-        ]
-      ],
-      [
-        [
-          1070,
-          385
-        ],
-        [
-          1279,
-          385
-        ],
-        [
-          1279,
-          0
-        ],
-        [
-          1230,
-          0
-        ]
-      ],
-      [
-        [
-          874,
-          787
-        ],
-        [
-          1279,
-          787
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          874,
-          959
-        ]
-      ],
-      [
-        [
-          1085,
-          222
-        ],
-        [
-          1279,
-          222
-        ],
-        [
-          1279,
-          393
-        ],
-        [
-          1046,
-          393
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Dell monitor rear, speakers, keyboard and auxiliary gamepad.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Dell monitor rear, speakers, keyboard and auxiliary gamepad."
   },
   {
-    "source": "400.jpg",
-    "file": "400-masked.png",
-    "original_sha256": "32000f145208900787c79ca575bab6c3c27131534f106d07f53e2185033bed63",
-    "published_sha256": "299acd06a97cdc9fb9f9cd891474bb23f385e56c55c5fff45fa162d4c1d5e9da",
+    "file": "400.png",
+    "sha256": "299acd06a97cdc9fb9f9cd891474bb23f385e56c55c5fff45fa162d4c1d5e9da",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 338875,
-    "masked_pixels": 889925,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          570,
-          0
-        ],
-        [
-          571,
-          207
-        ],
-        [
-          419,
-          752
-        ],
-        [
-          0,
-          402
-        ]
-      ],
-      [
-        [
-          682,
-          391
-        ],
-        [
-          735,
-          385
-        ],
-        [
-          758,
-          450
-        ],
-        [
-          828,
-          442
-        ],
-        [
-          850,
-          493
-        ],
-        [
-          839,
-          560
-        ],
-        [
-          793,
-          581
-        ],
-        [
-          707,
-          565
-        ],
-        [
-          683,
-          518
-        ]
-      ]
-    ],
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "External power adapters and cabinet rear; connecting cable routes masked.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "External power adapters and cabinet rear."
   },
   {
-    "source": "401.jpg",
-    "file": "401-masked.png",
-    "original_sha256": "cee004903e1658c8909191d8d8c8a5f4b13be6b5643cc3f0637b776d8f0d3996",
-    "published_sha256": "684b964ebe321b3cfe6db4e10b98e4ba90c66478ca068d4c150a69d32e2a9268",
+    "file": "401.png",
+    "sha256": "684b964ebe321b3cfe6db4e10b98e4ba90c66478ca068d4c150a69d32e2a9268",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 771406,
-    "masked_pixels": 457394,
-    "keep_polygons": [
-      [
-        [
-          441,
-          126
-        ],
-        [
-          1279,
-          166
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          540,
-          959
-        ],
-        [
-          175,
-          517
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          582,
-          0
-        ],
-        [
-          727,
-          0
-        ],
-        [
-          728,
-          104
-        ],
-        [
-          580,
-          104
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Wider underside view of joystick stations and wiring.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Wider underside view of joystick stations and wiring."
   },
   {
-    "source": "402.jpg",
-    "file": "402-masked.png",
-    "original_sha256": "0ca7b68eed4a859e6e339faa4544aae8d284041faeb5f362d0e0cb93a0509643",
-    "published_sha256": "6b2bec3548625e3dca5d15e87727c2ff5529ad59ed82bca930dd101bd72618ed",
+    "file": "402.png",
+    "sha256": "6b2bec3548625e3dca5d15e87727c2ff5529ad59ed82bca930dd101bd72618ed",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1013336,
-    "masked_pixels": 215464,
-    "keep_polygons": [
-      [
-        [
-          622,
-          0
-        ],
-        [
-          1279,
-          0
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          0,
-          959
-        ],
-        [
-          0,
-          656
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          670,
-          0
-        ],
-        [
-          901,
-          0
-        ],
-        [
-          901,
-          47
-        ],
-        [
-          670,
-          47
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "USB encoder and printed connector reference.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "USB encoder and printed connector reference."
   },
   {
-    "source": "403.jpg",
-    "file": "403-masked.png",
-    "original_sha256": "a2d18abc74eb0732050a1c72af0652a61274e3bea183b1ac28ad935542499d49",
-    "published_sha256": "9b83702ae43c51ca4b9f7e2ce394170fdf5aecf8be2a49c60f89f088bbf29e18",
+    "file": "403.png",
+    "sha256": "9b83702ae43c51ca4b9f7e2ce394170fdf5aecf8be2a49c60f89f088bbf29e18",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "USB hub and printed gameplay/hotkey reference.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "USB hub and printed gameplay/hotkey reference."
   },
   {
-    "source": "404.jpg",
-    "file": "404-masked.png",
-    "original_sha256": "7d99b11e608a078c8f123e5464a5ce6f590517d8e58f5235e86d2b4c808cd6a8",
-    "published_sha256": "4d78242244bf1475721311200f80ac625957370e34a3c176e9f0e723086c05dc",
+    "file": "404.png",
+    "sha256": "4d78242244bf1475721311200f80ac625957370e34a3c176e9f0e723086c05dc",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Plugable hub with visible player and trackball labels.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Plugable hub with visible player and trackball labels."
   },
   {
-    "source": "405.jpg",
-    "file": "405-masked.png",
-    "original_sha256": "e69dcff4e845e9ae46a7677c246c97404a10de0fc8401a9421bf5b9541a932ac",
-    "published_sha256": "86088d690ce334ab4f874ccd18602b616bed52801fba8ecd2bdbbbff02b5d134",
+    "file": "405.png",
+    "sha256": "86088d690ce334ab4f874ccd18602b616bed52801fba8ecd2bdbbbff02b5d134",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1177600,
-    "masked_pixels": 51200,
-    "keep_polygons": [
-      [
-        [
-          0,
-          40
-        ],
-        [
-          1279,
-          40
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Central underside wiring and unidentified orange prototyping board.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Central underside wiring and unidentified orange prototyping board."
   },
   {
-    "source": "406.jpg",
-    "file": "406-masked.png",
-    "original_sha256": "3d55e62fdaa3b8a267cc768a6e8ff6a46ad94d6c4f045d68ec3b0cec95823786",
-    "published_sha256": "533e8722e6646b10b413bea2935bd1cdceaa783cd7b7bbd1f6b724d9cd16eaa0",
+    "file": "406.png",
+    "sha256": "533e8722e6646b10b413bea2935bd1cdceaa783cd7b7bbd1f6b724d9cd16eaa0",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Trackball underside and printed switch/LED reference.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Trackball underside and printed switch/LED reference."
   },
   {
-    "source": "407.jpg",
-    "file": "407-masked.png",
-    "original_sha256": "f7752e651da37859aabe3a5365188d4d654c2d3126e8b840dfae87db80f4675b",
-    "published_sha256": "1272c9fa062272e011018fbf9d0d20c7c94368ca60b4319d77ee476afa5f0db0",
+    "file": "407.png",
+    "sha256": "1272c9fa062272e011018fbf9d0d20c7c94368ca60b4319d77ee476afa5f0db0",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1149169,
-    "masked_pixels": 79631,
-    "keep_polygons": [
-      [
-        [
-          0,
-          40
-        ],
-        [
-          1046,
-          15
-        ],
-        [
-          1279,
-          416
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Wider underside view of trackball, joysticks and encoder boards.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Wider underside view of trackball, joysticks and encoder boards."
   },
   {
-    "source": "408.jpg",
-    "file": "408-masked.png",
-    "original_sha256": "b1f7c7e00004d3a21bd3d3ad824296c6d80c94f8c53b861201cbde76613ab83b",
-    "published_sha256": "e5c66b4120d2fcaae44dd1bd7bead53b1e46b982f5a449d876312c92c8feae73",
+    "file": "408.png",
+    "sha256": "e5c66b4120d2fcaae44dd1bd7bead53b1e46b982f5a449d876312c92c8feae73",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Button-layout references and inter-station wiring.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Button-layout references and inter-station wiring."
   },
   {
-    "source": "409.jpg",
-    "file": "409-masked.png",
-    "original_sha256": "be71c5b98e33fd61084fcdc0703a353c191053355356463059c0a6c0c953eee9",
-    "published_sha256": "8fb48e92397989a7ec5ef51c396c5482b94078c2e2a5f7343562171ba89f9758",
+    "file": "409.png",
+    "sha256": "8fb48e92397989a7ec5ef51c396c5482b94078c2e2a5f7343562171ba89f9758",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "USB encoder connection and partly obscured printed reference.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "USB encoder connection and partly obscured printed reference."
   },
   {
-    "source": "410.jpg",
-    "file": "410-masked.png",
-    "original_sha256": "eed18c8e3fc91df502bc4d3beb7a221c7cf9f67a49d27ef20b4322dca074112f",
-    "published_sha256": "6101f4e12eabfecd1da1d7a0af946300aeabe3b64fdc9cbd7007597ac071b003",
+    "file": "410.png",
+    "sha256": "6101f4e12eabfecd1da1d7a0af946300aeabe3b64fdc9cbd7007597ac071b003",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 970359,
-    "masked_pixels": 258441,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          1156,
-          0
-        ],
-        [
-          1038,
-          413
-        ],
-        [
-          966,
-          576
-        ],
-        [
-          1029,
-          692
-        ],
-        [
-          856,
-          958
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          954,
-          670
-        ],
-        [
-          1279,
-          670
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          855,
-          959
-        ]
-      ],
-      [
-        [
-          992,
-          565
-        ],
-        [
-          1279,
-          565
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          917,
-          959
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Outer four-button station with USB encoder and joystick.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Outer four-button station with USB encoder and joystick."
   },
   {
-    "source": "411.jpg",
-    "file": "411-masked.png",
-    "original_sha256": "e3068026913f283dc680119120061fa5922025724e8f014cdba238a0286046e3",
-    "published_sha256": "2989f2f28834ffb40a735159a492fd9057b7da249ada14620e1ec8d793886d21",
+    "file": "411.png",
+    "sha256": "2989f2f28834ffb40a735159a492fd9057b7da249ada14620e1ec8d793886d21",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1090302,
-    "masked_pixels": 138498,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          1131,
-          0
-        ],
-        [
-          1241,
-          292
-        ],
-        [
-          1087,
-          626
-        ],
-        [
-          1107,
-          773
-        ],
-        [
-          957,
-          959
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Adjacent joystick stations and button harnesses.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Adjacent joystick stations and button harnesses."
   },
   {
-    "source": "413.jpg",
-    "file": "413-masked.png",
-    "original_sha256": "5ea5697b060e42dded1ee336416b2d916d8928b5a44791dbf858d7bd3c39f12d",
-    "published_sha256": "4636a719b52501fc3768611d84fd2bc5e1bead3bbc549a44a031b1388030903c",
+    "file": "413.png",
+    "sha256": "4636a719b52501fc3768611d84fd2bc5e1bead3bbc549a44a031b1388030903c",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "GPIO and historical shift-register reference sheets.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "GPIO and historical shift-register reference sheets."
   },
   {
-    "source": "414.jpg",
-    "file": "414-masked.png",
-    "original_sha256": "934e32551001814af56413a3032cd79254a98079d0a20dd31ebfcef6e6380be6",
-    "published_sha256": "1c0976464ce8e9e0d5272dc8f31e76ab7dbf843b7b4141f586b55447f3653600",
+    "file": "414.png",
+    "sha256": "1c0976464ce8e9e0d5272dc8f31e76ab7dbf843b7b4141f586b55447f3653600",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Trackball underside and button wiring.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Trackball underside and button wiring."
   },
   {
-    "source": "415.jpg",
-    "file": "415-masked.png",
-    "original_sha256": "88be511ee08905910684a4a5c82eed4521281583ffda203f6649f85ed9e3a122",
-    "published_sha256": "f072a7237eb835d394575067c0ec0e42f30e787cbafa2cde8eb7fbfbcc4fa201",
+    "file": "415.png",
+    "sha256": "f072a7237eb835d394575067c0ec0e42f30e787cbafa2cde8eb7fbfbcc4fa201",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Pi fan case and GPIO harness.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Pi fan case and GPIO harness."
   },
   {
-    "source": "416.jpg",
-    "file": "416-masked.png",
-    "original_sha256": "1b753825acea50c535ec5b79076b22bcab3ffa643713d1a6d757c308cfa59890",
-    "published_sha256": "96171dcf1fffd9e9d0499451bc17fc51295b9b968a769487a70168d1cca1baa3",
+    "file": "416.png",
+    "sha256": "96171dcf1fffd9e9d0499451bc17fc51295b9b968a769487a70168d1cca1baa3",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1154680,
-    "masked_pixels": 74120,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          1279,
-          0
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          543,
-          959
-        ],
-        [
-          0,
-          687
-        ]
-      ]
-    ],
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Pi case, GPIO harness and connections.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Pi case, GPIO harness and connections."
   },
   {
-    "source": "417.jpg",
-    "file": "417-masked.png",
-    "original_sha256": "47f6e6cb3224f969b575e7220888a66cdae45e537f1bdc26c4f0697412118afe",
-    "published_sha256": "a61da11b669d1f5e8cf62029805ab6c3f0cc46e08454bd3e948d1f2034b5b593",
+    "file": "417.png",
+    "sha256": "a61da11b669d1f5e8cf62029805ab6c3f0cc46e08454bd3e948d1f2034b5b593",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1169370,
-    "masked_pixels": 59430,
-    "keep_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          1279,
-          0
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          566,
-          959
-        ],
-        [
-          0,
-          750
-        ]
-      ]
-    ],
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Wider Pi case view.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Wider Pi case view."
   },
   {
-    "source": "418.jpg",
-    "file": "418-masked.png",
-    "original_sha256": "bb3107a14bf1686fb22817d3f0ae4408a131261d318d61bd9d5fd19d72aefa80",
-    "published_sha256": "7ca2cfee3329414efb1f572f182409d5f20215cb118b026bd587edeb3f6c07c4",
+    "file": "418.png",
+    "sha256": "7ca2cfee3329414efb1f572f182409d5f20215cb118b026bd587edeb3f6c07c4",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1228800,
-    "masked_pixels": 0,
-    "keep_polygons": null,
-    "exclude_polygons": [],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Installed PWM board with connected harnesses.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Installed PWM board with connected harnesses."
   },
   {
-    "source": "419.jpg",
-    "file": "419-masked.png",
-    "original_sha256": "7f5adcbbb2587246c5f1bfc479a7e81f9469c29c21d5d678ffb63ea6dada1f23",
-    "published_sha256": "8852f9fe68dfd6e6407db0425a93620ad8275cba347f14b7cdf2b3ca7e947b32",
+    "file": "419.png",
+    "sha256": "8852f9fe68dfd6e6407db0425a93620ad8275cba347f14b7cdf2b3ca7e947b32",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 763170,
-    "masked_pixels": 465630,
-    "keep_polygons": [
-      [
-        [
-          493,
-          0
-        ],
-        [
-          1279,
-          0
-        ],
-        [
-          1279,
-          959
-        ],
-        [
-          0,
-          959
-        ],
-        [
-          0,
-          788
-        ],
-        [
-          461,
-          779
-        ]
-      ]
-    ],
-    "exclude_polygons": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          483,
-          0
-        ],
-        [
-          483,
-          959
-        ],
-        [
-          0,
-          959
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "Printed PCA9685 reference and handwritten wiring notes; not a second board.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "Printed PCA9685 reference and handwritten wiring notes; not a second board."
   },
   {
-    "source": "420.jpg",
-    "file": "420-masked.png",
-    "original_sha256": "62925b9711053dc538b5f5bb7de3f253cf5aea45db1174722d1948db33c76870",
-    "published_sha256": "a5a7f8c4ecb4e455506fca819c7285e5728323ae39291235fd2f0779c4addc97",
+    "file": "420.png",
+    "sha256": "a5a7f8c4ecb4e455506fca819c7285e5728323ae39291235fd2f0779c4addc97",
     "dimensions": [
       1280,
       960
     ],
-    "retained_pixels": 1178503,
-    "masked_pixels": 50297,
-    "keep_polygons": null,
-    "exclude_polygons": [
-      [
-        [
-          1132,
-          0
-        ],
-        [
-          1279,
-          0
-        ],
-        [
-          1279,
-          340
-        ],
-        [
-          1133,
-          340
-        ]
-      ]
-    ],
-    "received": "2026-12-13",
-    "capture_date": "unknown",
-    "caption": "GPIO and shift-register reference sheets inside the cabinet.",
-    "processing": "Opaque gray polygon masks; lossless PNG; no EXIF or text metadata; retained RGB pixels identical to decoded original."
+    "caption": "GPIO and shift-register reference sheets inside the cabinet."
   }
 ]
