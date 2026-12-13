@@ -74,7 +74,7 @@ def main():
     (folder/'game-controls.json').write_text(json.dumps({'schema_version': 1, 'date': '2026-12-13', 'summary': stats, 'games': rows}, indent=2)+'\n')
     fields = ['id','title','system','configured_emulator','selection_source','reference_players','reference_button_count','reference_control_type','reference_actions','verification','led_channels']
     with (folder/'game-controls.csv').open('w', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore'); writer.writeheader()
+        writer = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore', lineterminator='\n'); writer.writeheader()
         for row in rows:
             writer.writerow({**row, 'reference_actions': '; '.join(k+': '+v for k,v in row['reference_actions'].items()), 'led_channels': 'unknown' if row['led_channels'] is None else json.dumps(row['led_channels'])})
     body = []
