@@ -20,7 +20,12 @@
       "validation": "All archive members streamed; every regular-file payload hashed. Live multi-file consistency and boot restore untested."
     }
   ],
-  "pending_groups": [
+  "restore_rehearsal": {
+    "owner-theme-additions_regular_files": 49,
+    "makecode-games_regular_files": 17,
+    "result": "Restored to private staging and rehashed; symlinks not extracted; no boot test"
+  },
+  "not_captured_groups": [
     "configuration",
     "themes",
     "runtimes",
@@ -30,9 +35,5 @@
     "bios",
     "rom-support"
   ],
-  "restore_rehearsal": {
-    "owner-theme-additions_regular_files": 49,
-    "makecode-games_regular_files": 17,
-    "result": "Restored to private staging and rehashed; symlinks not extracted; no boot test"
-  }
+  "capture_status": "Large transfers stopped; incomplete archives are not recovery artifacts. Current deliverable is the public setup and game inventory."
 }

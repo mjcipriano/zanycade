@@ -44,6 +44,12 @@ All 21 installed themes: ComicMARVEL, CrazyTaxiSweet, DrMarioSweet, HarryPotterS
 
 This reconstructs the installed arrangement. It does not establish the original sequence of editing or installation commands.
 
+## Library selection
+
+Mike describes a deliberately approachable best-of game set, supplemented with three- and four-player games. He recalls that the starting image may have been a no-ROM image and that he added the selection himself. That starting point remains unverified. Repeated 25-game console folders fit a curated selection, but do not identify the base image or establish which pack supplied the games.
+
+The [public game inventory](../inventory/README.md) lists installed files by system, with searchable titles, recorded player counts and saved collection membership. It distinguishes file presence from metadata; neither establishes that a game has been tested. The saved `4player` collection is not proof that every three- or four-player title is present.
+
 ## Collections and presentation
 
 `CollectionSystemsCustom` enables the following collections. Counts are lines in the saved collection files, not a guarantee that every referenced ROM exists.

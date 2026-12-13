@@ -1,5 +1,7 @@
 # Installed games
 
+For the complete library across arcade and console systems, see the [public game inventory](../inventory/README.md). This page details custom-game packages and source/version relationships.
+
 Verified live 2026-12-13. All 15 top-level custom packages were hashed on the Pi; full SHA-256 values follow. The older-version directory was listed but not fully copied or hashed. File dates are evidence of timestamps, not reliable build dates or source commits.
 
 | Package | Bytes | SHA-256 | Classification |

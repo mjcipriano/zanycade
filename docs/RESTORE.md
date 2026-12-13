@@ -1,5 +1,7 @@
 # RetroPie recovery
 
+The current deliverable is an [inventory of the existing setup and games](../inventory/README.md). Only groups listed as completed in the [capture catalog](../recovery/capture-catalog.json) have verified archives; the larger groups were not completed. The procedure below describes a future restoration, not a demonstrated full backup.
+
 The cabinet needs its custom artwork, collections, scripts, per-game settings and deployed games in addition to a RetroPie installation. [Customizations](RETROPIE_CUSTOMIZATIONS.md) explains those dependencies; [recovery artifacts](../recovery/README.md) indexes the available evidence.
 
 ## Recovery levels

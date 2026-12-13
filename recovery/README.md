@@ -4,7 +4,7 @@ Start with [RetroPie customizations](../docs/RETROPIE_CUSTOMIZATIONS.md) and the
 
 | Artifact | Purpose |
 |---|---|
-| [Capture catalog](capture-catalog.json) | Verified private archive hashes and explicit pending groups; staging-restore results |
+| [Capture catalog](capture-catalog.json) | Verified private archive hashes and explicit uncaptured groups; staging-restore results |
 | [Customization inventory](customization-inventory.json) | Reviewed theme revisions/local additions, add-on revisions, menu settings and both system-definition sources, captured 2026-12-13 |
 | [Package versions](package-versions.txt) | Installed Debian package names, versions and architecture |
 | [Python 3 package versions](python3-package-versions.txt) | Installed pip package names/versions; dependency inventory, not a wheel archive |
