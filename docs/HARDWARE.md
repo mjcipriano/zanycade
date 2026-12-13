@@ -13,3 +13,27 @@ Running services include EmulationStation's login session, Samba, SSH, Avahi, tr
 The cabinet includes a Dell monitor, two speakers, a keyboard, an auxiliary gamepad, a Plugable USB hub, a fan-equipped Pi case, a hinged control panel and wooden cabinet base. Exact peripheral model numbers are unverified. The observed button colors include red, green, blue, white/cyan and amber/yellow; variable color capability remains unverified. Physical measurements still needed: panel width/depth, mounting height, button center coordinates and wiring topology. Capture USB port labels before moving any cable.
 
 See [Cabinet photographs](../media/README.md).
+
+## Trackball
+
+The trackball is mounted in the center of the control panel between P1 and P2.
+It appears green-lit in the [panel photograph](../media/photos/2026-12-13/395.png).
+The [underside assembly](../media/photos/2026-12-13/406.png) has a rectangular
+housing secured with four bolts. The [USB hub](../media/photos/2026-12-13/404.png)
+has a connection labeled `trackball`.
+
+| Property | Current reference |
+|---|---|
+| Likely Linux interface | CHESEN PS/2-to-USB keyboard/mouse device on USB hub port 6 |
+| Pointer device in the inventory | `/dev/input/event4`, `/dev/input/mouse0` |
+| Mouse path | `platform-3f980000.usb-usb-0:1.3.6:1.1-mouse` |
+| Game integration | ZanySing uses mouse position for navigation and mapped controls to synthesize clicks |
+| Visible illumination | Green; lighting channel and color-change capability unverified |
+| Manufacturer/model and ball diameter | Unverified |
+| Resolution, axis orientation, acceleration and mouse-button mapping | Unverified |
+
+The CHESEN identification is a software/topology inference; cable tracing or a
+controlled movement test is required to confirm it is the physical trackball.
+Event and mouse numbers can change after reconnection or reboot. Calibration
+should correlate horizontal/vertical movement with relative input events and
+check pointer response in ZanySing.
