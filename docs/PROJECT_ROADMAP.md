@@ -20,7 +20,7 @@ Baseline: 2026-12-13. Read-only inventory and screen capture are available. Depl
 2. Authorize an interactive calibration window: map one physical input and one lamp channel at a time. Confirm current player ordering and color/brightness behavior.
 3. Implement the shared Python/JSON CLI with exclusive cabinet lease, bounded launch/stop and rollback. Keep MCP as a thin adapter.
 4. Pilot Cobalt Sweep with software screenshots, raw input diagnostics and existing audio test. Verify all four players and reliable return to EmulationStation before automated deployment.
-5. Fix lighting selection/fade endpoints and packaging documentation only in a separately authorized change; test cleanup and failure handling.
+5. Lighting endpoint, fallback, hook quoting and writer-lock fixes are deployed; see `lighting/controller/README.md`. Complete camera calibration and end-to-end launch/return testing before expanding mappings.
 6. Rebuild stale Godot Wardens with pinned 3.4-compatible tools, compare source/build manifest, stage and hardware-test before replacing anything.
 7. Fix and regression-test Dots progression. Preserve the current package for rollback.
 8. Purchase and qualify dual video capture after measuring coverage; add analog sound capture if needed.

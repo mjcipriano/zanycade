@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-13",
+  "sha256": {
+    "/home/pi/custom/led-assignments.json": "fac9beeeeb4a558227d49f3683390db7845ea1c09ae69b060ec2f7cee299c478",
+    "/home/pi/custom/setLedByGame.py": "79b216af26890229c9f0a1cd28fc1115920f490f604f89b1580927d4d36fb000",
+    "/opt/retropie/configs/all/runcommand-onstart.sh": "3a57b82f757b5d59ce4ade5d4f8bb72c9da97128c15f522eb0e980f1853c5ec6",
+    "/opt/retropie/configs/all/runcommand-onend.sh": "26a155c4be2a60caf7706348ea22910a230d65ccf22cba546827d533031d7c0c",
+    "/opt/retropie/configs/all/autostart.sh": "6446bfa31a2ec7a290be09988cd48b45e1d2627d70e1ef2f9a34366212dfbbfd"
+  },
+  "verification": "Python 3.7 hardware-free tests and selected/menu PWM register readback passed; camera mapping pending"
+}

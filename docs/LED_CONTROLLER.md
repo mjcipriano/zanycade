@@ -1,42 +1,31 @@
 # Installed lighting controller
 
-Verified from `/home/pi/custom/setLedByGame.py` (4,784 bytes, May 3 2021), launch/end hooks, startup script and installed `adafruit_pca9685.py` version 3.3.6. The live game controller was absent from the original public repository and is now preserved in the [published lighting archive](../lighting/README.md). The separate `custom/test/adafruit/ledSetGame.py` is actually invoked at startup; it is not the launch hook controller. The published snapshot and independent local backups preserve both.
+The maintained [controller and operating reference](../lighting/controller/README.md) were installed on 13 December 2026. The earlier installed script and startup demonstration remain unchanged in the [historical snapshot](../lighting/README.md).
+
+## Current behavior
+
+- Exact ROM path → system → emulator lookup, with unchanged historical channel assignments stored in `led-assignments.json`.
+- Unmatched games leave all channels on. An explicitly empty assignment means all off.
+- Exact 0/65535 fade endpoints; unselected channels are cleared before the final selection.
+- Quoted hook arguments preserve ROM paths containing spaces.
+- Startup and game hooks share one locked writer and run synchronously. Routine selection skips full-panel animations.
+- Hardware-free import and `--dry-run`, validated channel lists, finite effects, bounded lock wait, rotated logs, and checked PWM register readback.
+
+The former fades stopped at 1023/64512 instead of 0/65535, and background writers could overlap. Those defects are fixed in the maintained controller, not retroactively edited in the archival files. Versioned Dots Adventure paths still need explicit reviewed assignments; filename guesses have not been substituted for physical calibration.
 
 ## Hardware evidence and limits
 
-The game controller creates `busio.I2C(SCL, SDA)` and one `PCA9685(i2c_bus)` with no address override. The installed library's default is **0x40**. The software exposes **16 independently addressable PWM outputs**, all at **60 Hz**, with a 0–65535 API mapped onto 12-bit hardware PWM. This proves configured behavior, not the physical number of connected boards, active address response, or wiring. The physical I²C address and lamp response remain unverified.
+One PCA9685 at configured address `0x40`, 60 Hz, exposes 16 independently addressable PWM channels. Successful live writes and register readback establish communication at that address. They do not identify which buttons are attached, prove visible brightness, or establish whether outputs control individual lamps or shared groups.
 
-The script has no RGB color model. Fixed-color lamps or shared/grouped outputs are possible. Do not equate 16 channels with 16 physical buttons: the documented panel has 22 gameplay buttons plus 8 Start/Select buttons. Number of lamps per channel, power driver circuitry, LED color capability, and all physical channel assignments remain unknown.
+The controller has no RGB color model. The panel has more controls than independent channels; physical channel-to-button mappings remain unverified. No Arduino is used by the installed controller.
 
-## Selection and execution
+The live checks verified a known configured selection (1943: 1/3/9/11) at exact full duty with all other channels zero, then restored menu lights to all full duty. Physical appearance and launch/end integration still need confirmation. Ten hardware-free tests passed locally and on Python 3.7 on the Pi.
 
-Runcommand on-start executes `setLedByGame.py $1 $2 $3 &`; on-end executes it with `emulationstation` in all three positions. Lookup priority is exact ROM path, system, then emulator. Unquoted on-start arguments can split ROM paths containing spaces. Every invocation initializes hardware, runs clear/breathe/wave/breathe sequences, then selects channels. Background execution has no lock; simultaneous invocations can reset/race one another.
+## Camera-assisted mapping
 
-| Key | Selected channels |
-|---|---|
-| arcade 1943.zip, simpsons.zip | 1,3,9,11 |
-| arcade 1941.zip; godot-engine/DotsAdventure.zip | 0,1,8,9 |
-| atari2600 | 1,9 |
-| atari7800, nes, mastersystem, pcengine | 0,1,8,9 |
-| smw, megadrive | 0,1,3,8,9,11 |
-| neogeo | 0,1,2,3,8,9,10,11 |
-| sega32x | 0,1,2,3,4,5,8,9,10,11,12,13 |
-| lr-superflappybirds, superflappybirds, jumpnbump | 0,8 |
-| emulationstation | all 0–15 |
+The [coverage report](../lighting/controller/coverage.csv) and [calibration workflow](../lighting/controller/README.md#camera-assisted-game-coverage) prepare the inventory for later mapping. There is no persistent lighting daemon or game-event network API. The single-writer CLI supports preview, selection, all-off and finite effects. It must not run concurrently with archived manual hardware scripts.
 
-ROM keys are absolute under the usual RetroPie ROM directories. All current versioned Dots Adventure packages miss the unversioned key. No generic `godot-engine` or `love` key exists; modern custom games therefore reach the unmatched fallback unless some other writer intervenes.
-
-## Fade endpoint defect
-
-`range(0,65535,1024)` ends at 64512, and `range(65535,0,-1024)` ends at 1023. A normal matched invocation ends with selected outputs at API duty 64512 and others at 1023. An unmatched invocation ends with all outputs at 1023. Driver quantization maps these to 4032/4096 (~98.4%) and 64/4096 (~1.6%). A readback through this driver would report 1024 for the latter. These are predicted final values, not measured brightness. The special `inputRom == "startup"` sequence ends with all channels high at the same fade endpoint. Physical visibility of residual duty is unverified.
-
-## Readback and future API
-
-There is no persistent lighting service, network API, state file or game-time event interface in the inspected code. Its helper functions support per-channel duty, breathing and wave effects, but importing the script executes top-level hardware work. Games could be integrated with a future single-writer controller; no existing custom-game integration was found.
-
-**Never instantiate PCA9685 merely to read state:** its constructor calls `reset()`, which writes MODE1. A future non-initializing register reader can read PWM register state, but that still cannot prove a lamp is physically illuminated. Coordinate it with a single writer and camera evidence. Do not run an I²C scan as a supposedly passive inventory operation.
-
-Next calibration needs approval to operate lights: photograph boards/wiring, illuminate one channel at a time at controlled duty, record all affected buttons, then characterize brightness and timing. Until then the channel-to-player/button table must stay unknown. Implement exact zero/full endpoints, locking and explicit game identifiers only in a later authorized change.
+Do not instantiate PCA9685 just to inspect it: construction writes a reset. Register verification is performed within the same lock and initialized writer as the authorized lighting operation. Camera calibration will associate each channel with physical lamps before game-specific mappings are expanded.
 
 ## Published source and history
 

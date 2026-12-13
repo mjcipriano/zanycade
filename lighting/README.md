@@ -1,9 +1,9 @@
-# Cabinet lighting archive
+# Cabinet lighting
 
-Installed lighting scripts, configuration, game/channel assignments and historical experiments. Snapshot date: 2026-12-13.
+The [maintained controller](controller/README.md) contains the deployed fixes, operating instructions and game-coverage report. The historical installed scripts, configuration, game/channel assignments and experiments below are preserved as a snapshot dated 2026-12-13.
 
 - [Analysis and known issues](../docs/LED_CONTROLLER.md)
-- [Exact installed controller](snapshot-2026-12-13/rootfs/home/pi/custom/setLedByGame.py), including the original buttonAssignments table
+- [Pre-fix installed controller](snapshot-2026-12-13/rootfs/home/pi/custom/setLedByGame.py), including the original buttonAssignments table
 - [Readable game/channel mapping](game-channel-assignments.json), extracted without executing the script
 - [Game-start hook](snapshot-2026-12-13/rootfs/opt/retropie/configs/all/runcommand-onstart.sh)
 - [Game-end hook](snapshot-2026-12-13/rootfs/opt/retropie/configs/all/runcommand-onend.sh)
