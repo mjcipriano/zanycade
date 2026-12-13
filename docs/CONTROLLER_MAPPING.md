@@ -1,6 +1,6 @@
 # Controller mapping
 
-Source agreement is strong for input labels; physical position and lamp wiring are not newly verified by button presses. Physical order **P3, P1, P2, P4** comes from arcade-game-pack cabinet documentation and the owner. Treat it as documented, pending a live press-by-press calibration.
+Source agreement is strong for input labels; physical position and lamp wiring are not newly verified by button presses. Physical order **P3, P1, P2, P4** is also visually confirmed by the labeled panel in owner-supplied photographs received 2026-12-13. Electrical device associations remain pending a live press-by-press calibration.
 
 | Documented player | Position | Godot device / LÖVE list index | Live Linux device | USB hub port | Physical link confidence |
 |---|---|---|---|---|---|
@@ -27,6 +27,21 @@ All four report USB 0079:0006 and SDL GUID `03000000790000000600000010010000`. T
 
 ES confirms A/B/X/Y, Select, Start and pageup/pagedown=6/7. RetroArch adds Hotkey=4, R2=5, L=6, R=7 and exit=Start with Hotkey. LÖVE input code agrees. Godot indices are engine-specific: consult each project's InputMap or raw event handling instead of mechanically applying the LÖVE offset. Historical games do not necessarily use the same action labels.
 
-Documented panel rows for P1/P2: top Y/X/L; bottom B/A/R; RT below-left. P3/P4: top Y/X, bottom B/A. Start is above each joystick; Select is on the front face. This totals 22 gameplay + 8 system buttons, excluding any separately mounted Hotkey whose physical identity is unresolved.
+Documented panel rows for P1/P2: top Y/X/L; bottom B/A/R; RT below-left. P3/P4: top Y/X, bottom B/A. Start is above each joystick; Select is on the front face. This totals 22 gameplay + 8 system buttons, plus four central utility buttons. Photos 394/395 show their labels, left to right facing the cabinet: **Exit (red), Reset (yellow), Hotkey (green), Pause (blue)**. The panel therefore has 34 documented/observed buttons in total. Their labels do not establish electrical input indices; the green Hotkey must still be correlated with raw button 4.
 
 The CHESEN mouse interface at event4/mouse0 is a likely trackball. ZanySing uses mouse position and synthesizes clicks from mapped controls. Confirm orientation, buttons and acceleration physically before writing pointer automation tests.
+
+## Photo evidence received 2026-12-13
+
+Photos 391–420 (29 supplied, no 412) show the assembled panel and underside.
+The four player stations have black (P3), red (P1), blue/cyan (P2) and white (P4)
+joystick balls. The upper player buttons appear white/cyan, red, blue and green
+respectively. Colors describe this photographed state, not programmable RGB capability.
+The center trackball is visibly green-lit.
+
+Photo 404 shows a Plugable hub with P3, P2, trackball and P4 labels; obscured labels
+and untraced cables prevent assigning every physical socket from this photograph.
+The underside shows USB encoder boards and joystick harnesses. Printed board
+pictures must not be counted as additional hardware.
+
+Photo evidence: [reviewed gallery and provenance](../media/README.md).

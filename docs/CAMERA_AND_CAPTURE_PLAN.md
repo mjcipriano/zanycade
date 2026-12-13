@@ -51,3 +51,15 @@ Use one FFmpeg/V4L2 recorder per source with explicit formats/frame rates, bound
 Timestamp frames and input commands with one host monotonic clock, retain device PTS and dropped-frame counters, and preserve both raw recordings. Two ordinary UVC cameras are not hardware synchronized. Measure relative latency/jitter with a visual event observable in both views (panel camera briefly including the screen, or a future shared test indicator). Use an uncertainty window in comparisons instead of asserting simultaneous frames. [FFmpeg device documentation](https://ffmpeg.org/ffmpeg-devices.html) describes device formats and timestamp options.
 
 The cabinet currently plays through analog card 1. Capture that signal separately if sound matters; HDMI capture audio can be silent even when cabinet speakers work. Benchmark capture latency and return-to-menu visibility before automating pass/fail decisions.
+
+## Placement evidence from owner photos (2026-12-13)
+
+The cabinet sits beside a bright window, with a reflective clear control-panel
+surface. Speakers and decorative objects can obstruct an oblique camera view.
+Prefer a measured overhead view covering all four stations, and a separate view
+or wider framing for front-face Select controls. Lock exposure and white balance;
+qualify daylight changes, glare and saturated lamp centers before choosing
+brightness thresholds. Photographs establish these constraints but supply no
+physical dimensions or camera calibration.
+
+Photo evidence: [reviewed gallery and provenance](../media/README.md).

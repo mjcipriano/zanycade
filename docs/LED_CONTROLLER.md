@@ -41,3 +41,21 @@ Next calibration needs approval to operate lights: photograph boards/wiring, ill
 ## Published source and history
 
 See the [lighting archive](../lighting/README.md) for exact installed scripts, all game/channel assignments, hooks, startup animation, historical shift-register experiments, installed driver, boot configuration, lighting log and per-file hashes. Mike explicitly approved publishing this lighting material on 2026-12-13. No unknown physical mapping has been filled in by assumption.
+
+## Owner photo evidence (received 2026-12-13)
+
+Photo 418 shows an installed PWM board consistent with the PCA9685 setup, with
+connected harnesses and a red indicator. Photo 419 is a **printed** PCA9685 reference,
+not a second board. Its handwritten notes associate Pi physical pins 9/GND,
+11/OE, 5/SCL, 3/SDA and 1/VCC with black, white, green, yellow and red wires,
+respectively; OE is annotated GPIO17, active low. These are wiring notes, not
+continuity measurements. The photos do not prove actual pin contacts, address
+straps or whether the current software drives OE.
+
+An orange prototyping board appears in photos 405/407; its role is unverified.
+Do not identify it as an active shift-register controller solely from the historical
+code or nearby printed reference. Photos show illuminated buttons of several
+colors, but do not establish per-button color changes, channel grouping or PWM
+response. No lighting operation was performed for this photo review.
+
+Photo evidence: [reviewed gallery and provenance](../media/README.md).

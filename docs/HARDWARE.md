@@ -10,4 +10,6 @@ Audio card 0 is HDMI; card 1 is analog headphones. ALSA's configured default pla
 
 Running services include EmulationStation's login session, Samba, SSH, Avahi, triggerhappy, ALSA state management and network services. Background audio has several historical mechanisms: RetroPie-BGM-Player hooks, audacious observed running, and `.livewire.py` referenced by rc.local. The latter contains Python 2 print syntax although `python` now resolves to Python 3; its successful startup is not established. Do not execute it as a diagnostic.
 
-Physical measurements still needed: panel width/depth, mounting height, button center coordinates, LED colors, wiring topology and controller board photos. Capture USB port labels before moving any cable. Store approved photos under [media](../media/README.md).
+Owner-supplied photographs received 2026-12-13 show a Dell monitor, two speakers, a keyboard, an auxiliary gamepad, a Plugable USB hub, a fan-equipped Pi case, a hinged control panel and wooden cabinet base. Exact peripheral models are not readable. The observed button colors include red, green, blue, white/cyan and amber/yellow; variable color capability remains unverified. Physical measurements still needed: panel width/depth, mounting height, button center coordinates and wiring topology. Capture USB port labels before moving any cable. Store approved photos under [media](../media/README.md).
+
+Photo evidence: [reviewed gallery and provenance](../media/README.md).

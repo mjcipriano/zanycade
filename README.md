@@ -78,6 +78,8 @@ These results establish a starting point. They do not establish physical button 
 
 The next milestone is a controlled Cobalt Sweep hardware test, followed by button/lighting calibration and a verified deployment/rollback cycle. A screen-capture device and a panel camera will provide independent views of gameplay and physical lighting. See the [Automated testing plan](docs/AUTOMATED_TESTING_PLAN.md), [Camera and capture plan](docs/CAMERA_AND_CAPTURE_PLAN.md) and [Project roadmap](docs/PROJECT_ROADMAP.md).
 
+![Zanycade control panel](media/photos/2026-12-13/392-masked.png)
+
 ## Repository layout
 
 ```text
@@ -91,7 +93,7 @@ home/           Original repository's historical home-directory files
 opt/            Original repository's historical RetroPie configuration
 ```
 
-Photos and wiring diagrams can be added through the [media guide](media/README.md). Include the date, orientation, labels and what the image actually verifies. Physical cabinet photos and a complete wiring map are still to be collected.
+The [photo gallery](media/README.md) contains 29 reviewed cabinet photographs, with surrounding room areas masked and original hardware pixels preserved. The photos cover the panel, underside wiring, controller board, USB hub and Pi. A complete electrical wiring/channel map still requires calibration.
 
 ## Documentation and history
 

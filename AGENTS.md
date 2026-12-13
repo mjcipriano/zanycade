@@ -23,3 +23,5 @@ Before changes, record source/artifact hashes and runtime status. After changes,
 ## Media
 
 Use media/photos, media/diagrams and media/screenshots for reviewed publication-safe assets. Record date, orientation, labels and provenance in media/README.md. Keep originals private; remove location metadata and sensitive labels before inclusion. Do not invent wiring from photos or guessed channel order.
+
+Photo publication update (2026-12-13): Mike authorized room masking and deterministic Python pixel masks for the supplied cabinet photos. Reviewed copies are published under `media/photos/2026-12-13/`; originals stay private. Retain exact hardware pixels and remove metadata. Do not use generative reconstructions as wiring evidence. This does not authorize live cabinet changes.
