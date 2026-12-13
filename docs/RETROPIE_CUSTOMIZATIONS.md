@@ -156,3 +156,18 @@ These seven packages supersede their entries in the earlier package-version snap
 Fresh SSH authentication, passwordless sudo, SSH/sudo configuration validation, an OpenSSL SHA-256 operation and the package database audit passed. The checked SSH, sudo and OpenSSL configuration files retained their hashes. SSH and Samba were active, and the original EmulationStation process remained running.
 
 **Reboot verified:** after the restart on 13 December 2026, the boot ID changed, SSH and Samba were active, SSH/sudo configuration checks and the package audit passed, and no processes retained deleted OpenSSL/crypto library mappings. A screen capture confirmed the Hurstyblue Arcade carousel with 2,282 available entries. Kernel remains `5.10.17-v7+`. Physical controls, audio and gameplay have not been tested after this restart. These are historical Buster updates, not comprehensive current security coverage; [Debian Buster standard LTS ended June 2024](https://www.debian.org/News/2024/20240615).
+
+### Second security package batch
+
+Installed 13 December 2026, after owner confirmation that controls, trackball, sound and a game worked following the first batch's reboot:
+
+| Packages | Installed version |
+|---|---|
+| curl, libcurl4, libcurl3-gnutls, libcurl4-openssl-dev | `7.64.0-4+deb10u9` |
+| git, git-man | `1:2.20.1-2+deb10u9` |
+| libexpat1, libexpat1-dev | `2.2.6-2+deb10u7` |
+| zlib1g, zlib1g-dev | `1:1.2.11.dfsg-1+deb10u2` |
+
+Ten upgrades, no added or removed packages. The package audit, HTTPS request using curl, Git remote-ref query, Expat XML parsing and zlib compression roundtrip passed. SSH and Samba remained active, and a screen capture showed the Hurstyblue Arcade game list. Kernel remained `5.10.17-v7+`.
+
+**Second-batch reboot pending:** EmulationStation and several services, including SSH, Samba, Avahi and D-Bus, still map replaced libraries. Functional checks above exercised newly launched tools; they do not establish that all running services have loaded the fixes. The owner's physical checks apply to the first batch, not this second batch.
