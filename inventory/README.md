@@ -38,3 +38,5 @@ Counts below are files matching the current EmulationStation system extensions, 
 | [snes](systems/snes.md) | 35 |
 
 See [setup and themes](../docs/RETROPIE_CUSTOMIZATIONS.md), [custom-game versions](../docs/INSTALLED_GAMES.md), and [cabinet photographs](../media/README.md).
+
+Per-game control research and editable mappings: [Control catalog](../controls/README.md) · [Searchable controls](../controls/index.html).

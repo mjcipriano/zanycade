@@ -35,3 +35,7 @@ Use docs/CABINET_BUILD.md for physical construction, design/control-panel for ed
 ## Wiring evidence
 
 See docs/WIRING_TRACE.md and hardware/control-trace.json for passive photo/source correlations. confirmed_led_channel remains null for every control. Candidate arrays are hypotheses, never an executable wiring configuration. L/R candidates are ambiguous pairs; do not collapse them to a single channel. Hardware tests remain separate from passive tracing.
+
+## Per-game control data
+
+`controls/` holds a generated reference catalog and `game-controls.overrides.json` for reviewed edits. `tools/build_game_controls.py` is offline and hardware-free. Never equate upstream BUTTONn with panel labels or LED channels, or inherit clone controls without evidence. All initial physical mappings remain unresolved. The catalog is not deployed lighting configuration.
