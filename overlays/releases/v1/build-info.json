@@ -1,0 +1,13 @@
+{
+  "render_source_commit": "caa1495",
+  "release": "v1",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "renderer": "Chromium canvas rasterization of generated SVG; Node 22",
+  "source_art": "Preserved original PNGs under originals/",
+  "validation": "Three-game pixel/alpha/preset validation passed; reviewed normal and full PNGs. Live physical test pending.",
+  "installed": "2026-12-14",
+  "installer_on_cabinet": "/home/pi/zanycade-overlay-stage-VzN9mI0g/install_overlay_release.py"
+}

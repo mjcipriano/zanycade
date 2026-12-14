@@ -1,0 +1,26 @@
+{
+  "release": "v1",
+  "games": [
+    {
+      "slug": "simpsons",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "59398dda09dc5f22d1652262e2ba57728ed30a646bbd7e006c95680c0300af17"
+    },
+    {
+      "slug": "sf2",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_sha256": "bc9d993f13f8f1a35be035c94b91c7ff0d58f7f5dfdb06f63fb1e0da693ba43a"
+    },
+    {
+      "slug": "centiped",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "8ceb8efa88c7bca9fc577848af1f7b7e281b2dc9ac63f4081c714ace93f71fd6"
+    }
+  ]
+}

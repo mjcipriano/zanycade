@@ -1,0 +1,32 @@
+# Overlay authoring rules
+
+Read `README.md`, `STYLE.md` and `../controls/README.md` before changing overlays.
+
+## Required outcome
+
+The small sidebar must answer **what each button does in this game**. Use actions such as Strong Punch, Jump or Fire, not only A/B/X/Y. Keep the actual P1 button geometry and photographed colors. The full guide shows the physical P3 / P1 / P2 / P4 cabinet layout and the actions for each used station. P3 is staggered; P4 is a diamond. Never substitute the underside drawing's orientation.
+
+## Evidence before labels
+
+1. Match the exact inventory ROM ID and configured core. Read core `retropie.pkg` for revision, and inspect core input code at that revision.
+2. Check global, system, actual core and game overrides, the active remap directory, selected controller device and core options. Metadata from a different core is only a lead.
+3. Resolve the controller's physical label → RetroPad input → core/game action. Record evidence in `controls/game-controls.overrides.json`; regenerate the catalog. Source review permits a draft with actions; physical checks are required for `cabinet_tested`.
+4. Never transfer clone or similarly named game mappings automatically. Never fill an unknown with a plausible guess. The initial Simpsons/Centipede layout-only presets are unfinished exceptions, not a template for completed guides.
+5. Query the actual core's `retro_get_system_info` library name without initializing or loading content. **FB Alpha 2012 is not FB Alpha.** Using the wrong folder silently misses the per-game override.
+
+## Build workflow
+
+1. Preserve the installed bezel bytes. Copy them into a source directory and record SHA-256.
+2. Add a placement based on `templates/placement.example.json`. Inspect the original image. Keep the sidebar outside the transparent game window and preserve existing instruction/score panels. Record protected rectangles. Review each distinct bezel separately.
+3. Use the shared renderer and `layout.json`; do not create a different style or rearrange controls per game. Keep game-specific art and full gameplay size.
+4. Run the control catalog builder, overlay builder with a new `--release-name`, Chromium renderer and validator. Inspect both images at 1920×1080 and at the physical screen's likely viewing size. Labels must fit inside the circles. Long actions need an intentional short label with an explanation, not clipped text.
+5. Use `package_overlay_release.py` with verified deployment targets. Store the completed output under `releases/<version>/`: originals, generated SVG/PNG/CFG, preview, manifests, target metadata and hashes. Do not overwrite an existing release.
+6. Test the new files and review the Git diff. Commit/push the authorized cabinet work. Do not publish ROM contents, private access configuration or unrelated raw captures.
+
+## Installation
+
+Use `tools/install_overlay_release.py` on the cabinet: plan-only first, `--apply` only for an authorized installation. It checks core/original/artifact hashes, makes rollback backups, preserves unrelated settings, writes the correct core/game overrides atomically and verifies readback. No global controller edit or viewport change is needed.
+
+Never announce physical success based only on file hashes. After the user launches the game, test sidebar rendering, Hotkey + P1 RT → full guide → sidebar, correct actions, pause/start/coin and existing hotkeys. The guide does not pause the game. Record physical confirmation separately from installation.
+
+Keep originals and prior releases. Preserve a deployment receipt and backup bytes. For rollback use `--restore BACKUP_DIRECTORY`; it refuses if overrides have changed since deployment. Review drift instead of forcing restoration. Removing a newly created override during rollback is intentional and must be within the authorized rollback request.

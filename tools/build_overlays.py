@@ -9,6 +9,7 @@ import base64
 import hashlib
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -70,11 +71,12 @@ def overlaps(a,b):
     x,y,w,h=a;X,Y,W,H=b
     return x<X+W and X<x+w and y<Y+H and Y<y+h
 
-def build(source,output):
+def build(source,output,release_name="v1",placements_file=None):
+    if not re.fullmatch(r"[A-Za-z0-9_-]+",release_name):raise ValueError("Invalid release name")
     if output.exists() and any(output.iterdir()):raise ValueError('Use a new empty output directory; prior builds are preserved.')
     output.mkdir(parents=True,exist_ok=True)
     layout,colors=load_sources()
-    placements=json.loads((ROOT/'overlays/placements.json').read_text())
+    placements=json.loads((placements_file or ROOT/'overlays/placements.json').read_text())
     catalog={g['id']:g for g in json.loads((ROOT/'controls/game-controls.json').read_text())['games']}
     records=[]
     (output/'cabinet-guide.svg').write_text(svg(cabinet(layout,colors),2048,930))
@@ -105,15 +107,15 @@ def build(source,output):
         (output/f'{slug}.cfg').write_text(cfg)
         (output/f'{slug}.override.cfg').write_text(
             '# Merge into the existing selected core/game override after backing it up.\n'
-            f'input_overlay = "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v1/{slug}.cfg"\n'
+            f'input_overlay = "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/{release_name}/{slug}.cfg"\n'
             'input_overlay_enable = "true"\ninput_overlay_opacity = "1.000000"\n'
             'input_overlay_auto_rotate = "false"\ninput_overlay_next_btn = "5"\n')
         records.append({**game,'original_sha256':hashlib.sha256(raw).hexdigest(),'preset':slug+'.cfg','states':[slug+'-play.png',slug+'-help.png'],'action_bindings':record['verification'],'game_actions':mappings})
-    manifest={'schema_version':1,'status':'built; not activated','retroarch':'1.8.8 / 9552f87','viewport_change':False,'toggle':{'input_overlay_next_btn':'5','existing_input_enable_hotkey_btn':'4'},'games':records}
+    manifest={'schema_version':1,'release':release_name,'status':'built; not activated','retroarch':'1.8.8 / 9552f87','viewport_change':False,'toggle':{'input_overlay_next_btn':'5','existing_input_enable_hotkey_btn':'4'},'games':records}
     (output/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     cards=''.join(f'<option value="{g["slug"]}">{html.escape(g["title"])}</option>' for g in records)
     (output/'index.html').write_text('''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zanycade overlay preview</title><style>body{background:#101b2a;color:#ecf4ff;font:17px system-ui;margin:24px auto;max-width:1300;padding:0 16px}button,select{font:inherit;padding:10px;margin:0 8px 14px 0}img{width:100%;background:repeating-conic-gradient(#24354a 0% 25%,#1c2b3e 0% 50%) 50%/32px 32px;border:1px solid #567}p{color:#b8cce0}</style><h1>Cabinet control overlays</h1><select aria-label="Game" id="game">'''+cards+'''</select><button id="toggle">Show full cabinet guide</button><button id="original">Show original</button><img id="preview" alt="Game bezel with cabinet controls"><p>Checkerboard marks transparent gameplay area. The viewport stays unchanged. SF2 shows game actions traced from the installed core; physical testing is pending. Other drafts still show physical labels. The full guide does not pause gameplay.</p><script>let help=false,original=false;const game=document.getElementById('game'),img=document.getElementById('preview');function draw(){img.src=original?'originals/'+game.value+'.png':game.value+(help?'-help.png':'-play.png');document.getElementById('toggle').textContent=help?'Return to sidebar guide':'Show full cabinet guide';document.getElementById('original').textContent=original?'Show guides':'Show original'}game.onchange=draw;document.getElementById('toggle').onclick=()=>{help=!help;original=false;draw()};document.getElementById('original').onclick=()=>{original=!original;draw()};draw();</script></html>''')
     return manifest
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source-dir',type=Path,required=True);p.add_argument('--output-dir',type=Path,required=True);a=p.parse_args()
-    print(json.dumps(build(a.source_dir,a.output_dir),indent=2))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source-dir',type=Path,required=True);p.add_argument('--output-dir',type=Path,required=True);p.add_argument('--release-name',default='v1');p.add_argument('--placements',type=Path);a=p.parse_args()
+    print(json.dumps(build(a.source_dir,a.output_dir,a.release_name,a.placements),indent=2))

@@ -1,0 +1,41 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v1",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v1-tzvhk0wb",
+  "assets": {
+    "simpsons.cfg": "bf3e4c19751325c51f3601eaae3fea6d7697eb22732ad318fa8f745bbf67bcbd",
+    "simpsons-play.png": "916bc34ec12a85250e246235d71f635e9d70947d389bca215edf7e9f1847fb81",
+    "simpsons-help.png": "c0a2a48ecedecb7cfc19446209009266f000379488e712e9e1d76a953ab06c8b",
+    "sf2.cfg": "aade18531c3ddfd56b90ffb47eba5d30c033187c93aeafa21ba7c212ef42d2c7",
+    "sf2-play.png": "25231bd28e49ca7a860173b650ea741e93b4642fd94533177fa680cba540baf3",
+    "sf2-help.png": "1cfb835c0bf7aba086941aa1c172fa8dd0798c86c0357346a5ad3273e491366c",
+    "centiped.cfg": "ebbfc426810348cb2f87aa41f327af55ce52cc4f092a676c80d3d72d7b7b1d67",
+    "centiped-play.png": "63d63aac79401e60ba640713b12ce5ac6d8c27898ca127e5e99006465b35dffb",
+    "centiped-help.png": "89afa44aac524745da6e5bedac00ce63ccd390cf1b3ecfc743a42314651f14d2"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/simpsons.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7ed38fbb0ea0e987b541cf431fb38d1d6d10ccc717d6c6af8803b7ea5176dc37",
+      "after_sha256": "94b873a66b89a033e3f55471f1f9394700bf80c6c454ad87038a545c2d1817ce"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FB Alpha 2012/sf2.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "af86b4dd64daa36082f4010dc0ba0e97211eb3ed2d0a7cb96584542e9cda9203"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/centiped.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "501411f817948cc5500ac6610610ca7b6c8e21085769085b1286d1eeed4bce2b",
+      "after_sha256": "a03e7c9012a24e079aaff6972c7ff4581c00944e3bc6ecfa982a176b921217da"
+    }
+  ],
+  "runtime_test": "pending",
+  "date": "2026-12-14",
+  "status": "installed; active on next game launch; physical test pending"
+}

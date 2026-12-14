@@ -1,0 +1,7 @@
+{
+  "actions": {"fire": "Fire"},
+  "bindings": [{"player":1,"action":"fire","panel_button":"REPLACE_WITH_VERIFIED_PANEL_LABEL","evidence":"Replace with exact core revision, input mapping and installed remap evidence."}],
+  "verification": "source_reviewed",
+  "evidence": ["Replace with source URLs and installed configuration evidence."],
+  "notes": "Template only. Place under the exact inventory ID in game-controls.overrides.json. Do not mark cabinet_tested until physically checked."
+}

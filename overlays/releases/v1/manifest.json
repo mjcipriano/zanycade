@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/simpsons.zip",
+      "slug": "simpsons",
+      "title": "The Simpsons",
+      "original": "simpsons.png",
+      "sidebar": [
+        1707,
+        141,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        100,
+        220,
+        350
+      ],
+      "protected_regions": [],
+      "placement_note": "Upper-right sky above Homer.",
+      "original_sha256": "59398dda09dc5f22d1652262e2ba57728ed30a646bbd7e006c95680c0300af17",
+      "preset": "simpsons.cfg",
+      "states": [
+        "simpsons-play.png",
+        "simpsons-help.png"
+      ],
+      "action_bindings": "unverified",
+      "game_actions": null
+    },
+    {
+      "id": "arcade/sf2.zip",
+      "slug": "sf2",
+      "title": "Street Fighter II",
+      "original": "sf2.png",
+      "sidebar": [
+        1705,
+        12,
+        200,
+        276
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        290
+      ],
+      "protected_regions": [
+        [
+          0,
+          800,
+          220,
+          210
+        ],
+        [
+          1700,
+          800,
+          220,
+          270
+        ]
+      ],
+      "placement_note": "Upper-right patterned area above character portraits; both lower instruction panels retained.",
+      "original_sha256": "bc9d993f13f8f1a35be035c94b91c7ff0d58f7f5dfdb06f63fb1e0da693ba43a",
+      "preset": "sf2.cfg",
+      "states": [
+        "sf2-play.png",
+        "sf2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/centiped.zip",
+      "slug": "centiped",
+      "title": "Centipede",
+      "original": "centiped.png",
+      "sidebar": [
+        1570,
+        335,
+        240,
+        331
+      ],
+      "safe_region": [
+        1550,
+        330,
+        280,
+        340
+      ],
+      "protected_regions": [
+        [
+          1450,
+          810,
+          470,
+          270
+        ]
+      ],
+      "placement_note": "Right-side river above Atari logo; scoring and instruction panel retained.",
+      "original_sha256": "8ceb8efa88c7bca9fc577848af1f7b7e281b2dc9ac63f4081c714ace93f71fd6",
+      "preset": "centiped.cfg",
+      "states": [
+        "centiped-play.png",
+        "centiped-help.png"
+      ],
+      "action_bindings": "unverified",
+      "game_actions": null
+    }
+  ]
+}

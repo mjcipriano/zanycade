@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [{
+    "id": "arcade/REPLACE_WITH_INVENTORY_ROM.zip",
+    "slug": "REPLACE_WITH_ROM_BASENAME",
+    "title": "REPLACE_WITH_GAME_TITLE",
+    "original": "REPLACE_WITH_ORIGINAL.png",
+    "sidebar": [1707,141,210,290],
+    "safe_region": [1700,100,220,350],
+    "protected_regions": [],
+    "placement_note": "Replace these example rectangles after inspecting this game's original bezel."
+  }]
+}

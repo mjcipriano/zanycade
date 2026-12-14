@@ -1,0 +1,9 @@
+{
+  "release": "v2",
+  "games": [{
+    "slug": "REPLACE_WITH_ROM_BASENAME",
+    "core_name": "REPLACE_WITH_ACTUAL_LIBRARY_NAME",
+    "core_library": "/opt/retropie/libretrocores/REPLACE_WITH_CORE/REPLACE_WITH_LIBRARY.so",
+    "core_sha256": "REPLACE_WITH_VERIFIED_INSTALLED_CORE_SHA256"
+  }]
+}
