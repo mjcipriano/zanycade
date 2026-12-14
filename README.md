@@ -18,6 +18,7 @@ The long-term goal is an agent-assisted development cycle that can build a game,
 | Continue work as a coding agent | [Agent guide](AGENTS.md), then [Project roadmap](docs/PROJECT_ROADMAP.md) |
 | Find a game's source or installed version | [Repository inventory](docs/REPOSITORY_INVENTORY.md) and [Installed games](docs/INSTALLED_GAMES.md) |
 | Look up or maintain controls for each game | [Control catalog](controls/README.md) · [Searchable controls](controls/index.html) |
+| Build sidebar and full-cabinet screen guides | [Two-state overlays](overlays/README.md) |
 | Understand button labels and player order | [Controller mapping](docs/CONTROLLER_MAPPING.md) |
 | Inspect the real lighting implementation | [Lighting analysis](docs/LED_CONTROLLER.md) and [Lighting archive](lighting/README.md) |
 | Plan a build, deployment or rollback | [Deployment](docs/DEPLOYMENT.md) |

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [
+    {"id":"arcade/simpsons.zip","slug":"simpsons","title":"The Simpsons","original":"simpsons.png","sidebar":[1707,141,210,290],"safe_region":[1700,100,220,350],"protected_regions":[],"placement_note":"Upper-right sky above Homer."},
+    {"id":"arcade/sf2.zip","slug":"sf2","title":"Street Fighter II","original":"sf2.png","sidebar":[1705,12,200,276],"safe_region":[1700,0,220,290],"protected_regions":[[0,800,220,210],[1700,800,220,270]],"placement_note":"Upper-right patterned area above character portraits; both lower instruction panels retained."},
+    {"id":"arcade/centiped.zip","slug":"centiped","title":"Centipede","original":"centiped.png","sidebar":[1570,335,240,331],"safe_region":[1550,330,280,340],"protected_regions":[[1450,810,470,270]],"placement_note":"Right-side river above Atari logo; scoring and instruction panel retained."}
+  ]
+}

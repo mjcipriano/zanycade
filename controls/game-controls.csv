@@ -1753,7 +1753,7 @@ arcade/stratab.zip,Strata Bowling (V3),arcade,lr-mame2003,rom_override,2,2,track
 arcade/stratgyx.zip,Strategy X,arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Tank Fire; BUTTON2: Turrent Rotate Left; BUTTON3: Turrent Rotate Right,unverified,unknown
 arcade/streakng.zip,Streaking (set 1),arcade,lr-fbneo,rom_override,2,,joy4way,,unverified,unknown
 arcade/sf1.zip,Street Fighter (World),arcade,lr-mame2003,rom_override,2,6,joy8way,,unverified,unknown
-arcade/sf2.zip,Street Fighter II : The World Warrior (World 910522),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Forward Kick; BUTTON6: Roundhouse Kick,unverified,unknown
+arcade/sf2.zip,Street Fighter II : The World Warrior (World 910522),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Forward Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
 arcade/sf2ce.zip,Street Fighter II' : Champion Edition (World 920513),arcade,lr-fbneo,rom_override,2,6,joy8way,,unverified,unknown
 arcade/sf2hf.zip,Street Fighter II' : Hyper Fighting (World 921209),arcade,lr-fbneo,rom_override,,,,,unverified,unknown
 arcade/sfiii2.zip,Street Fighter III 2nd Impact : Giant Attack (USA 970930),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown

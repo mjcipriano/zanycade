@@ -41940,12 +41940,99 @@
         "BUTTON6": "Roundhouse Kick"
       },
       "reference_label_function": "sf2_get_ctrl_name",
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "Exact installed FB Alpha 2012 source revision, classic RetroPad mapping, no arcade remaps; see record evidence."
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp#L1681",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/libretro.cpp",
+        "Installed retropie.pkg identifies revision 7b731d010339ecda87f147a104fdf19607690cbf; read-only review 2026-12-14.",
+        "Installed DragonRise autoconfig: Y=3 X=2 L=6 B=1 A=0 R=7; top-facing panel labels correlated with photos.",
+        "Arcade remap directory has no .rmp files; SF2 FB Alpha override sets overlay only; no controller-device override found in global/arcade settings."
+      ],
+      "notes": "Classic RetroPad mapping: punches Y/X/L, kicks B/A/R. Physical button presses remain untested. This mapping is for sf2.zip with lr-fbalpha2012; do not inherit to other ROMs or cores."
     },
     {
       "id": "arcade/sf2ce.zip",

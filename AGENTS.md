@@ -39,3 +39,7 @@ See docs/WIRING_TRACE.md and hardware/control-trace.json for passive photo/sourc
 ## Per-game control data
 
 `controls/` holds a generated reference catalog and `game-controls.overrides.json` for reviewed edits. `tools/build_game_controls.py` is offline and hardware-free. Never equate upstream BUTTONn with panel labels or LED channels, or inherit clone controls without evidence. All initial physical mappings remain unresolved. The catalog is not deployed lighting configuration.
+
+## Screen overlays
+
+`overlays/` contains the two-state guide layout and reviewed per-bezel placements. `tools/build_overlays.py` and `render_overlays.mjs` build local artifacts; `validate_overlays.py` checks pixel preservation and transparency. First three presets are not activated. SF2 action bindings are source-reviewed against the exact installed FB Alpha 2012 revision and live settings; no physical test yet. Other initial games remain physical-label drafts. Preserve game-specific art and original core/game overrides; never shrink the viewport as part of this design. Full guide follows top-facing P3/P1/P2/P4 order, not underside references.

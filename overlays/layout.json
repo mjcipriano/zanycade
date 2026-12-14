@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "orientation": "player-facing top view",
+  "reference": "Final control-panel artwork and photographs 392\u2013396; coordinates are diagram units, not drilling dimensions.",
+  "canvas": [
+    2048,
+    930
+  ],
+  "players": {
+    "P3": {
+      "start": [
+        252,
+        125
+      ],
+      "select": [
+        260,
+        875
+      ],
+      "joystick": [
+        180,
+        306
+      ],
+      "buttons": {
+        "Y": [
+          310,
+          375
+        ],
+        "X": [
+          369,
+          375
+        ],
+        "B": [
+          280,
+          422
+        ],
+        "A": [
+          337,
+          422
+        ]
+      },
+      "joystick_color": "#b7c3d0"
+    },
+    "P1": {
+      "start": [
+        684,
+        125
+      ],
+      "select": [
+        680,
+        875
+      ],
+      "joystick": [
+        578,
+        512
+      ],
+      "buttons": {
+        "Y": [
+          725,
+          496
+        ],
+        "X": [
+          775,
+          466
+        ],
+        "L": [
+          833,
+          453
+        ],
+        "B": [
+          724,
+          551
+        ],
+        "A": [
+          776,
+          524
+        ],
+        "R": [
+          833,
+          512
+        ],
+        "RT": [
+          682,
+          600
+        ]
+      },
+      "joystick_color": "#f04558"
+    },
+    "P2": {
+      "start": [
+        1377,
+        125
+      ],
+      "select": [
+        1370,
+        875
+      ],
+      "joystick": [
+        1272,
+        512
+      ],
+      "buttons": {
+        "Y": [
+          1417,
+          496
+        ],
+        "X": [
+          1468,
+          466
+        ],
+        "L": [
+          1525,
+          453
+        ],
+        "B": [
+          1417,
+          551
+        ],
+        "A": [
+          1468,
+          524
+        ],
+        "R": [
+          1525,
+          512
+        ],
+        "RT": [
+          1373,
+          600
+        ]
+      },
+      "joystick_color": "#65cfe8"
+    },
+    "P4": {
+      "start": [
+        1794,
+        125
+      ],
+      "select": [
+        1790,
+        875
+      ],
+      "joystick": [
+        1725,
+        396
+      ],
+      "buttons": {
+        "X": [
+          1867,
+          258
+        ],
+        "Y": [
+          1838,
+          309
+        ],
+        "A": [
+          1897,
+          306
+        ],
+        "B": [
+          1867,
+          358
+        ]
+      },
+      "joystick_color": "#fff1d5"
+    }
+  },
+  "trackball": [
+    1048,
+    385
+  ],
+  "utilities": {
+    "Exit": [
+      930,
+      125
+    ],
+    "Reset": [
+      995,
+      125
+    ],
+    "Hotkey": [
+      1058,
+      125
+    ],
+    "Pause": [
+      1123,
+      125
+    ]
+  }
+}
