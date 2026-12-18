@@ -34,7 +34,7 @@ def action_circle(x,y,label,color,r=23):
     else:out+=text(x,y+4,label,10)
     return out
 
-def cabinet(layout,colors,mappings=None):
+def cabinet(layout,colors,mappings=None,player_notes=None):
     out=['<path d="M10 30 H2030 V450 L1645 825 H385 L10 450 Z" fill="#071421" fill-opacity="0.62" stroke="#92acc6" stroke-width="3"/>']
     for p,info in layout['players'].items():
         unused=mappings is not None and p not in mappings
@@ -45,7 +45,7 @@ def cabinet(layout,colors,mappings=None):
             label=(mappings or {}).get(p,{}).get(key)
             out.append(action_circle(x,y,label,colors[p+'-'+key]) if label else circle(x,y,key if mappings is None else '—',colors[p+'-'+key],23))
         x,y=info['select'];out += [circle(x,y,'',colors[p+'-Select'],19),text(x,y+42,p+' COIN / SELECT',18)]
-        if unused:out.append(text(info['start'][0],220,'NOT USED IN THIS GAME',20))
+        if unused:out.append(text(info['start'][0],220,(player_notes or {}).get(p,'NOT USED IN THIS GAME'),20))
         out.append('</g>')
     for key,(x,y) in layout['utilities'].items():
         out += [circle(x,y,'',colors['Utility-'+key],20),text(x,y-36,key.upper(),15)]
@@ -53,13 +53,14 @@ def cabinet(layout,colors,mappings=None):
     out += [text(1024,760,'PLAYER-FACING VIEW',25),text(1024,809,'Front / outer-face coin buttons shown below',20)]
     return ''.join(out)
 
-def sidebar(alpha,colors,mappings=None):
+def sidebar(alpha,colors,mappings=None,note=None):
     out=[f'<rect x="1" y="1" width="208" height="288" rx="12" fill="#091725" fill-opacity="{alpha}" stroke="#d2e9ff" stroke-opacity="0.4"/>',text(105,30,'PLAYER 1',18)]
     coords={'Y':(65,105),'X':(109,81),'L':(157,69),'B':(65,155),'A':(109,131),'R':(157,119),'RT':(25,195)}
     for k,(x,y) in coords.items():
         label=(mappings or {}).get('P1',{}).get(k)
         if mappings is not None:out.append(action_circle(x,y,label or 'Unused',colors['P1-'+k],23 if label else 18))
         else:out.append(circle(x,y,k,colors['P1-'+k],18))
+    if note:out.append(text(125,211,note,12))
     out += [text(105,238,'HOTKEY + RT',16),text(105,263,'CABINET GUIDE',14)]
     return ''.join(out)
 
@@ -86,20 +87,21 @@ def build(source,output,release_name="v1",placements_file=None):
         if record['verification'] in ('source_reviewed','cabinet_tested') and record['bindings']:
             mappings={}
             for binding in record['bindings']:
+                mappings.setdefault('P'+str(binding['player']),{})
                 if binding['panel_button'] in ('Start','Select'):continue
-                mappings.setdefault('P'+str(binding['player']),{})[binding['panel_button']]=record['actions'][binding['action']]
+                mappings['P'+str(binding['player'])][binding['panel_button']]=record['actions'][binding['action']]
         rect=game['sidebar']
         if not within(rect,game['safe_region']) or any(overlaps(rect,p) for p in game['protected_regions']):raise ValueError('Unsafe guide placement: '+game['slug'])
         src=source/game['original'];raw=src.read_bytes()
         original=output/'originals'/game['original'];original.parent.mkdir(exist_ok=True);original.write_bytes(raw)
         image=f'<image width="1920" height="1080" xlink:href="data:image/png;base64,{base64.b64encode(raw).decode()}"/>'
         x,y,w,h=rect
-        mini=f'<g transform="translate({x} {y}) scale({w/210} {h/290})">{sidebar(placements["background_alpha"],colors,mappings)}</g>'
+        mini=f'<g transform="translate({x} {y}) scale({w/210} {h/290})">{sidebar(placements["background_alpha"],colors,mappings,game.get("sidebar_note"))}</g>'
         header=text(960,117,game['title'].upper()+' · CABINET CONTROLS',35)+text(960,160,'HOTKEY + RT: close guide  •  Pause separately',22)
         if game.get('guide_note'):header+=text(960,195,game['guide_note'],20)
-        full='<rect x="80" y="65" width="1760" height="950" rx="22" fill="#091725" fill-opacity="0.62"/>'+header+'<g transform="translate(140 205) scale(0.8)">'+cabinet(layout,colors,mappings)+'</g>'+text(960,1000,'Game actions from installed-core source and configuration • physical test pending' if mappings else 'Physical button labels • game-action assignments awaiting verification',20)
+        full='<rect x="80" y="65" width="1760" height="950" rx="22" fill="#091725" fill-opacity="0.62"/>'+header+'<g transform="translate(140 205) scale(0.8)">'+cabinet(layout,colors,mappings,game.get('player_notes'))+'</g>'+text(960,1000,'Game actions from installed-core source and configuration • physical test pending' if mappings else 'Physical button labels • game-action assignments awaiting verification',20)
         slug=game['slug']
-        (output/f'{slug}-sidebar.svg').write_text(svg(sidebar(placements['background_alpha'],colors,mappings),210,290))
+        (output/f'{slug}-sidebar.svg').write_text(svg(sidebar(placements['background_alpha'],colors,mappings,game.get('sidebar_note')),210,290))
         for state,layer in [('play',mini),('help',mini+full)]:
             (output/f'{slug}-{state}.svg').write_text(svg(image+layer))
         cfg='overlays = 2\n'

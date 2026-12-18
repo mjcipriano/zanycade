@@ -3527,6 +3527,474 @@
         "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
       ],
       "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "arcade/1941.zip": {
+      "actions": {
+        "shot": "Shot",
+        "special": "Special",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "shot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "special",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "shot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "special",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael, favorites. Exact named input table and generic RetroPad mapping reviewed. Physical tests pending. No LED assignments."
+    },
+    "arcade/mshvsfj.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick",
+        "3x_kick": "3x Kick",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael. Exact named input table and classic RetroPad mapping reviewed. Fighters retain the automatic RT three-kick macro. Physical tests pending. No LED assignments."
+    },
+    "arcade/sfiii.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick",
+        "3x_kick": "3x Kick",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael. Exact named input table and classic RetroPad mapping reviewed. Fighters retain the automatic RT three-kick macro. Physical tests pending. No LED assignments."
+    },
+    "arcade/rtype2.zip": {
+      "actions": {
+        "fire": "Fire",
+        "weapon": "Weapon",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weapon",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json.",
+        "https://www.mamechannel.it/files_free/arcade_manuals_unpacked/rtype2.pdf"
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael. Irem manual PDF page 10: JAMMA Fire 22 and Weapon 23; remaining action pins unconnected. Installed generic driver exposes four inputs but only first two are game actions. Upright alternating turns share P1 controls. Physical tests pending. No LED assignments."
+    },
+    "arcade/spang.zip": {
+      "actions": {
+        "shot": "Shot",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "shot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "shot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json.",
+        "https://www.arcadiabay.de/manuals/store/Super%20Pang.pdf"
+      ],
+      "notes": "Collections: rose, zanybots, Zanyworld. Mitchell manual PDF pages 4\u20135: single Shot on JAMMA pin 22, pin 23 unused despite generic driver exposing Fire 2. Physical tests pending. No LED assignments."
+    },
+    "arcade/frogger.zip": {
+      "actions": {
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, violet, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls. Physical tests pending. No LED assignments."
+    },
+    "arcade/mspacman.zip": {
+      "actions": {
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: rose, zanybots, violet, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls. Physical tests pending. No LED assignments."
+    },
+    "arcade/pacplus.zip": {
+      "actions": {
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: rose, zanybots, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls. Physical tests pending. No LED assignments."
+    },
+    "arcade/jrpacman.zip": {
+      "actions": {
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_jrpacman.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_jrpacman.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: rose, zanybots, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls. Physical tests pending. No LED assignments."
+    },
+    "arcade/galaxian.zip": {
+      "actions": {
+        "fire": "Fire",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls. Physical tests pending. No LED assignments."
     }
   }
 }

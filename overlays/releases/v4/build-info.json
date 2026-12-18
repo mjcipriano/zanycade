@@ -1,0 +1,19 @@
+{
+  "release": "v4",
+  "installed": "2026-12-18",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "renderer": "Chromium 1217 canvas rasterization; Node 22",
+  "source_art": "Original PNG bytes retained in originals/",
+  "validation": "10 pixel/alpha/preset checks and 9 unit tests passed; all play images and representative help/sidebar images reviewed. Physical tests pending.",
+  "installer_on_cabinet": "/home/pi/zanycade-overlay-stage-BZT4zELC/install_overlay_release.py",
+  "source_sha256": {
+    "tools/build_overlays.py": "5a0adf2088ccd61abc969aa2e568fa2942bc65fad3fa29b38e899f71f78db0e3",
+    "tools/render_overlays.mjs": "dfbf36c1b801d7eafdb468069f69b4acef065d0767964914faa1634e17ea5482",
+    "tools/install_overlay_release.py": "91f922a9f3be00bbe7235ea77c0ec4080b6421494781109d3a11f62f4bf32a52",
+    "overlays/placements-v4.json": "02f27c40c63aaa2fe1891bc4b9a91a4fc168af3c574c66da3a3f2b63c75fb785",
+    "controls/game-controls.overrides.json": "6d40bb5d542de79557c3c8de3072c8202584145b69b764cb554448cb2f49f6ec"
+  }
+}

@@ -118,3 +118,7 @@ Restoration checks for later edits before writing anything, restores existing ov
 ## Cooperative arcade expansion
 
 [v3](releases/v3/README.md) adds eight cooperative beat ’em ups with actions for the two or three supported players. Includes Alien vs. Predator, Armored Warriors, Cadillacs and Dinosaurs, Final Fight, Knights of the Round, The King of Dragons, The Punisher and Warriors of Fate. Use placements-v3.json for rebuilds. Physical tests remain pending.
+
+## Favorites and personal collections
+
+[v4 guides](releases/v4/README.md) cover ten selected collection games. [Collection coverage and remaining priorities](COLLECTIONS.md) records saved favorites and personal collection membership. Joystick-only titles have explicit movement notes; upright alternating-player games explain shared P1 controls.

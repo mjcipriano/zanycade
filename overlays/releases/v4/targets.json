@@ -1,0 +1,75 @@
+{
+  "release": "v4",
+  "games": [
+    {
+      "slug": "1941",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b478e2eb22370644419b3bae7d5dc6dc63c10afd178b3cebef0fd1de74be17d7"
+    },
+    {
+      "slug": "mshvsfj",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c3c3c18f4173fab61954bad714ff62a9696584fa955bd061db4f78c128fd80fa"
+    },
+    {
+      "slug": "sfiii",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "32d9ad4eb471a73615bb130cc84dd8c167857560c8a65a241cc92139c6519a61"
+    },
+    {
+      "slug": "rtype2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "2cffb3134803e4299200bb091bdb69f1e912639fb6a53db7d6546b4c7e88a860"
+    },
+    {
+      "slug": "spang",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ec8283b1c76c5f735271d4d5b21c6f81b0fcbb8ced6dd3bdacb11b1d2ace12a5"
+    },
+    {
+      "slug": "frogger",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8c8acce8fae39aad8686b736a83d3ba06e7c0811a096f19c5c962fdc0b067daa"
+    },
+    {
+      "slug": "mspacman",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d77a674e78a6b296f18b76906fd39fcc8ea7837bdd09ed5c0dc328fbb67fe08b"
+    },
+    {
+      "slug": "pacplus",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "59a06a1ab7a10b8e37be588219f2e568c956e2af0264980be0ece369b23223d1"
+    },
+    {
+      "slug": "jrpacman",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3b1fa027c1aa7d3ab9c8273b2c83386b884f37ae394f90845a65a9344b6ce8d7"
+    },
+    {
+      "slug": "galaxian",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e05bee28f797eb75dc868f24df75f2273ccc3169556482825ecfda55c2223886"
+    }
+  ]
+}

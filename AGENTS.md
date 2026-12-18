@@ -47,3 +47,5 @@ See docs/WIRING_TRACE.md and hardware/control-trace.json for passive photo/sourc
 Release v2 expands to 35 games (13 four-player, 22 fighters); exact assets, source evidence, targets and rollback records are in overlays/releases/v2 and overlays/evidence-v2.json. All mappings are source-reviewed, not cabinet-tested. Read overlays/AGENTS.md for native MAME input and Mortal Kombat numbering traps.
 
 Release v3 adds eight cooperative arcade guides (six three-player, two two-player). Exact driver input tables and generic B/A/Y RetroPad mapping are recorded in overlays/evidence-v3.json. Avsp and Armwar have different three-button ordering; Final Fight exposes a third Special input in the installed FBNeo driver. Physical verification remains pending.
+
+Release v4 adds ten games from saved favorites/personal collections. overlays/COLLECTIONS.md and collection-priorities.json track 118 references. Joystick-only and upright alternating-player guides use explicit movement/shared-control notes; generic driver button counts require corroboration from game manuals. Physical tests remain pending.

@@ -1,0 +1,226 @@
+{
+  "review_date": "2026-12-18",
+  "status": "source_reviewed; physical tests pending",
+  "cores": {
+    "lr-fbneo": {
+      "name": "FinalBurn Neo",
+      "version": "v1.0.0.01  8f90b8a",
+      "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "pkg": "pkg_origin=\"source\"\npkg_date=\"2021-04-26T19:07:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/FBNeo.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"8f90b8a38592a5e912058ecee9367077c426e1af\"\npkg_repo_date=\"2021-04-26T17:38:44+02:00\"\npkg_repo_extra=\"\"\n"
+    }
+  },
+  "games": {
+    "1941": {
+      "title": "1941: Counter Attack",
+      "active_stations": 2,
+      "collections": [
+        "zanybots",
+        "Zanyworld",
+        "michael",
+        "favorites"
+      ],
+      "input_table": "NTFOInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael, favorites. Exact named input table and generic RetroPad mapping reviewed."
+    },
+    "mshvsfj": {
+      "title": "Marvel Super Heroes vs. Street Fighter",
+      "active_stations": 2,
+      "collections": [
+        "zanybots",
+        "Zanyworld",
+        "michael"
+      ],
+      "input_table": "Cps2FightingInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael. Exact named input table and classic RetroPad mapping reviewed. Fighters retain the automatic RT three-kick macro."
+    },
+    "sfiii": {
+      "title": "Street Fighter III: New Generation",
+      "active_stations": 2,
+      "collections": [
+        "zanybots",
+        "Zanyworld",
+        "michael"
+      ],
+      "input_table": "cps3InputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael. Exact named input table and classic RetroPad mapping reviewed. Fighters retain the automatic RT three-kick macro."
+    },
+    "rtype2": {
+      "title": "R-Type II",
+      "active_stations": 1,
+      "collections": [
+        "zanybots",
+        "Zanyworld",
+        "michael"
+      ],
+      "input_table": "CommonInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json.",
+        "https://www.mamechannel.it/files_free/arcade_manuals_unpacked/rtype2.pdf"
+      ],
+      "notes": "Collections: zanybots, Zanyworld, michael. Irem manual PDF page 10: JAMMA Fire 22 and Weapon 23; remaining action pins unconnected. Installed generic driver exposes four inputs but only first two are game actions. Upright alternating turns share P1 controls."
+    },
+    "spang": {
+      "title": "Super Pang",
+      "active_stations": 2,
+      "collections": [
+        "rose",
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "PangInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json.",
+        "https://www.arcadiabay.de/manuals/store/Super%20Pang.pdf"
+      ],
+      "notes": "Collections: rose, zanybots, Zanyworld. Mitchell manual PDF pages 4\u20135: single Shot on JAMMA pin 22, pin 23 unused despite generic driver exposing Fire 2."
+    },
+    "frogger": {
+      "title": "Frogger",
+      "active_stations": 1,
+      "collections": [
+        "zanybots",
+        "violet",
+        "Zanyworld"
+      ],
+      "input_table": "FroggerInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, violet, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls."
+    },
+    "mspacman": {
+      "title": "Ms. Pac-Man",
+      "active_stations": 1,
+      "collections": [
+        "rose",
+        "zanybots",
+        "violet",
+        "Zanyworld"
+      ],
+      "input_table": "DrvInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: rose, zanybots, violet, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls."
+    },
+    "pacplus": {
+      "title": "Pac-Man Plus",
+      "active_stations": 1,
+      "collections": [
+        "rose",
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "DrvInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: rose, zanybots, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls."
+    },
+    "jrpacman": {
+      "title": "Jr. Pac-Man",
+      "active_stations": 1,
+      "collections": [
+        "rose",
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "JrpacmanInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_jrpacman.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: rose, zanybots, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls."
+    },
+    "galaxian": {
+      "title": "Galaxian",
+      "active_stations": 1,
+      "collections": [
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "GalaxianInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
+      ],
+      "notes": "Collections: zanybots, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls."
+    }
+  },
+  "source_files": [
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+      "sha256": "11d038b1d72dd18a0b220752298fd8d22415b1c754f76efa8733b15b4d41c230"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp",
+      "sha256": "a2fc045dffb840fcb4b18dfc0478f5d5af1d9869a486943992b9948e28a1c514"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp",
+      "sha256": "0fefe0fc1e335c99ec0579106e0e0a6e48e04ea593af84dd21cbced266c50faa"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp",
+      "sha256": "f1a36490012369881b0d47d02312ceae78198c45ebc118bd74d0344aa6d4cbcc"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp",
+      "sha256": "bccadcc99e647f6b8a16ac999fb783ccd01341dae6e37d8819021007ad7a1c6f"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp",
+      "sha256": "3a5e7fed234774b8d8087b637b427bf2f5a7a88b29f10c1c015a72f1c44dccc1"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp",
+      "sha256": "f661662f43b3857bf6838b3914cdf6db5171fec0319669e19abe50bb7ae2f45b"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_jrpacman.cpp",
+      "sha256": "91abb2fc2db80607c3a8ae9fea8a19843a4cf8b6ef53177a14df8fce947dc80b"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+      "sha256": "200a40a36ca5875c5ad73e87ee6b2ffa87ee09e523cdbc5ff5d348010cef8ac6"
+    },
+    {
+      "url": "https://www.mamechannel.it/files_free/arcade_manuals_unpacked/rtype2.pdf",
+      "sha256": "b4c64bd66661de97cbe9930f01ce8500db5ae4ca95bd0f5e82a72ae217d100d5"
+    },
+    {
+      "url": "https://www.arcadiabay.de/manuals/store/Super%20Pang.pdf",
+      "sha256": "7c01aa8bdd540cb7084012857495ca525c32d3d98241a92cc3a7c6a02d5405c0"
+    }
+  ],
+  "configuration": "Captured core hashes, global/system settings and core options unchanged from prior review; active arcade remaps empty. Actual core/game overrides contain only original overlay references. Upright cabinet options checked; cocktail inputs are not simultaneous stations.",
+  "favorites_menu_enabled": false
+}

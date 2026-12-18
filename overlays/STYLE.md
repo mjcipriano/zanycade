@@ -32,3 +32,5 @@ For every new bezel, record the safe sidebar rectangle and protected instruction
 ## Versioning
 
 Released images are immutable artifacts. Put changes in a new release directory and make new overrides point there. Preserve originals, previous releases and rollback records. Rebuilding with a different Chromium/font version can change antialiasing bytes; keep the validated release PNGs and their hashes even when SVG source is retained.
+
+Optional movement note: `sidebar_note` at local (125,211), 12px, above the shortcut. Use short text such as Joystick: Move. Optional `player_notes` identifies shared controls on a dimmed station; explain alternating play in `guide_note`. Keep the physical button geometry unchanged.

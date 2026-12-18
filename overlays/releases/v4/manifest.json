@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "release": "v4",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/1941.zip",
+      "slug": "1941",
+      "title": "1941: Counter Attack",
+      "original": "1941.png",
+      "sidebar": [
+        1704,
+        20,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1440,
+          360,
+          480,
+          255
+        ],
+        [
+          0,
+          380,
+          480,
+          420
+        ]
+      ],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "",
+      "guide_note": "",
+      "player_notes": {},
+      "original_sha256": "b478e2eb22370644419b3bae7d5dc6dc63c10afd178b3cebef0fd1de74be17d7",
+      "preset": "1941.cfg",
+      "states": [
+        "1941-play.png",
+        "1941-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shot",
+          "A": "Special"
+        },
+        "P2": {
+          "B": "Shot",
+          "A": "Special"
+        }
+      }
+    },
+    {
+      "id": "arcade/mshvsfj.zip",
+      "slug": "mshvsfj",
+      "title": "Marvel Super Heroes vs. Street Fighter",
+      "original": "mshvsfj.png",
+      "sidebar": [
+        1704,
+        140,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "",
+      "guide_note": "",
+      "player_notes": {},
+      "original_sha256": "c3c3c18f4173fab61954bad714ff62a9696584fa955bd061db4f78c128fd80fa",
+      "preset": "mshvsfj.cfg",
+      "states": [
+        "mshvsfj-play.png",
+        "mshvsfj-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/sfiii.zip",
+      "slug": "sfiii",
+      "title": "Street Fighter III: New Generation",
+      "original": "sfiii.png",
+      "sidebar": [
+        1704,
+        130,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "",
+      "guide_note": "",
+      "player_notes": {},
+      "original_sha256": "32d9ad4eb471a73615bb130cc84dd8c167857560c8a65a241cc92139c6519a61",
+      "preset": "sfiii.cfg",
+      "states": [
+        "sfiii-play.png",
+        "sfiii-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/rtype2.zip",
+      "slug": "rtype2",
+      "title": "R-Type II",
+      "original": "rtype2.png",
+      "sidebar": [
+        8,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          80,
+          220,
+          700
+        ]
+      ],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "original_sha256": "2cffb3134803e4299200bb091bdb69f1e912639fb6a53db7d6546b4c7e88a860",
+      "preset": "rtype2.cfg",
+      "states": [
+        "rtype2-play.png",
+        "rtype2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "A": "Weapon"
+        }
+      }
+    },
+    {
+      "id": "arcade/spang.zip",
+      "slug": "spang",
+      "title": "Super Pang",
+      "original": "spang.png",
+      "sidebar": [
+        1704,
+        180,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "",
+      "guide_note": "",
+      "player_notes": {},
+      "original_sha256": "ec8283b1c76c5f735271d4d5b21c6f81b0fcbb8ced6dd3bdacb11b1d2ace12a5",
+      "preset": "spang.cfg",
+      "states": [
+        "spang-play.png",
+        "spang-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shot"
+        },
+        "P2": {
+          "B": "Shot"
+        }
+      }
+    },
+    {
+      "id": "arcade/frogger.zip",
+      "slug": "frogger",
+      "title": "Frogger",
+      "original": "frogger.png",
+      "sidebar": [
+        1704,
+        140,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          450,
+          480,
+          400
+        ]
+      ],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "original_sha256": "8c8acce8fae39aad8686b736a83d3ba06e7c0811a096f19c5c962fdc0b067daa",
+      "preset": "frogger.cfg",
+      "states": [
+        "frogger-play.png",
+        "frogger-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {}
+      }
+    },
+    {
+      "id": "arcade/mspacman.zip",
+      "slug": "mspacman",
+      "title": "Ms. Pac-Man",
+      "original": "mspacman.png",
+      "sidebar": [
+        1704,
+        130,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          50,
+          450,
+          350,
+          450
+        ],
+        [
+          1500,
+          450,
+          340,
+          450
+        ]
+      ],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "original_sha256": "d77a674e78a6b296f18b76906fd39fcc8ea7837bdd09ed5c0dc328fbb67fe08b",
+      "preset": "mspacman.cfg",
+      "states": [
+        "mspacman-play.png",
+        "mspacman-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {}
+      }
+    },
+    {
+      "id": "arcade/pacplus.zip",
+      "slug": "pacplus",
+      "title": "Pac-Man Plus",
+      "original": "pacplus.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "original_sha256": "59a06a1ab7a10b8e37be588219f2e568c956e2af0264980be0ece369b23223d1",
+      "preset": "pacplus.cfg",
+      "states": [
+        "pacplus-play.png",
+        "pacplus-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {}
+      }
+    },
+    {
+      "id": "arcade/jrpacman.zip",
+      "slug": "jrpacman",
+      "title": "Jr. Pac-Man",
+      "original": "jrpacman.png",
+      "sidebar": [
+        1704,
+        250,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1500,
+          720,
+          400,
+          300
+        ],
+        [
+          50,
+          700,
+          400,
+          340
+        ]
+      ],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "original_sha256": "3b1fa027c1aa7d3ab9c8273b2c83386b884f37ae394f90845a65a9344b6ce8d7",
+      "preset": "jrpacman.cfg",
+      "states": [
+        "jrpacman-play.png",
+        "jrpacman-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {}
+      }
+    },
+    {
+      "id": "arcade/galaxian.zip",
+      "slug": "galaxian",
+      "title": "Galaxian",
+      "original": "galaxian.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          100,
+          600,
+          350,
+          380
+        ]
+      ],
+      "placement_note": "Individually reviewed; guide outside gameplay, original instructions and score panels protected.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "original_sha256": "e05bee28f797eb75dc868f24df75f2273ccc3169556482825ecfda55c2223886",
+      "preset": "galaxian.cfg",
+      "states": [
+        "galaxian-play.png",
+        "galaxian-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire"
+        }
+      }
+    }
+  ]
+}
