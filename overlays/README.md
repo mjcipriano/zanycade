@@ -114,3 +114,7 @@ Restoration checks for later edits before writing anything, restores existing ov
 ## Expanded release
 
 [v2 game list, previews and rebuild instructions](releases/v2/README.md) · [Evidence](evidence-v2.json). Supply `--placements overlays/placements-v2.json --release-name NEW_VERSION` for this batch. Use a new version for changes; v1 and v2 are immutable.
+
+## Cooperative arcade expansion
+
+[v3](releases/v3/README.md) adds eight cooperative beat ’em ups with actions for the two or three supported players. Includes Alien vs. Predator, Armored Warriors, Cadillacs and Dinosaurs, Final Fight, Knights of the Round, The King of Dragons, The Punisher and Warriors of Fate. Use placements-v3.json for rebuilds. Physical tests remain pending.

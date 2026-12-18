@@ -1,0 +1,61 @@
+{
+  "release": "v3",
+  "games": [
+    {
+      "slug": "avsp",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_sha256": "cb8c76f1ffe068528ab237609cefed1514babf1826eb9d5ea47e50ab1f3e3589"
+    },
+    {
+      "slug": "armwar",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_sha256": "a9727f53f32becc82e0b2f28ee82877b99c578d66dbc4f3f5409246bbcfe5fa9"
+    },
+    {
+      "slug": "dino",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1041496e9fcfa2b4078aa221261208ff9a18483081d7b6b97c7d30ac55171610"
+    },
+    {
+      "slug": "ffight",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ba29c63ac5d117658239e164403f1529db89ca90bc22c79d29a3af68e7d7b18b"
+    },
+    {
+      "slug": "knights",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d303bce1e2e08eac6785166c2b9f6c6f3b1b8cdf6733ceada1e82fb264e543ab"
+    },
+    {
+      "slug": "kod",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "28508e560dd7e1a20b679ec34b6fc50f51a16a319b5820ec5e42ade411b0fea2"
+    },
+    {
+      "slug": "punisher",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "17331f171af28335e63f8efeb7027144a5754b27ea44c081856f26c2af15ffc1"
+    },
+    {
+      "slug": "wof",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "49adc8d96a2052c79a04206baf63aa879d3a203123932e68bdb9459ffe4809ff"
+    }
+  ]
+}

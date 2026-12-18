@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "release": "v3",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/avsp.zip",
+      "slug": "avsp",
+      "title": "Alien vs. Predator",
+      "original": "avsp.png",
+      "sidebar": [
+        8,
+        350,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          750,
+          230,
+          210
+        ],
+        [
+          1700,
+          600,
+          220,
+          380
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "cb8c76f1ffe068528ab237609cefed1514babf1826eb9d5ea47e50ab1f3e3589",
+      "preset": "avsp.cfg",
+      "states": [
+        "avsp-play.png",
+        "avsp-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shot",
+          "A": "Attack",
+          "Y": "Jump"
+        },
+        "P2": {
+          "B": "Shot",
+          "A": "Attack",
+          "Y": "Jump"
+        },
+        "P3": {
+          "B": "Shot",
+          "A": "Attack",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/armwar.zip",
+      "slug": "armwar",
+      "title": "Armored Warriors",
+      "original": "armwar.png",
+      "sidebar": [
+        1704,
+        280,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          340,
+          230,
+          450
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "a9727f53f32becc82e0b2f28ee82877b99c578d66dbc4f3f5409246bbcfe5fa9",
+      "preset": "armwar.cfg",
+      "states": [
+        "armwar-play.png",
+        "armwar-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Shot"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Shot"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Shot"
+        }
+      }
+    },
+    {
+      "id": "arcade/dino.zip",
+      "slug": "dino",
+      "title": "Cadillacs and Dinosaurs",
+      "original": "dino.png",
+      "sidebar": [
+        8,
+        500,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          260,
+          230,
+          190
+        ],
+        [
+          1700,
+          350,
+          220,
+          400
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "1041496e9fcfa2b4078aa221261208ff9a18483081d7b6b97c7d30ac55171610",
+      "preset": "dino.cfg",
+      "states": [
+        "dino-play.png",
+        "dino-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/ffight.zip",
+      "slug": "ffight",
+      "title": "Final Fight",
+      "original": "ffight.png",
+      "sidebar": [
+        8,
+        50,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          450,
+          230,
+          500
+        ],
+        [
+          1700,
+          350,
+          220,
+          510
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "ba29c63ac5d117658239e164403f1529db89ca90bc22c79d29a3af68e7d7b18b",
+      "preset": "ffight.cfg",
+      "states": [
+        "ffight-play.png",
+        "ffight-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Special"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Special"
+        }
+      }
+    },
+    {
+      "id": "arcade/knights.zip",
+      "slug": "knights",
+      "title": "Knights of the Round",
+      "original": "knights.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "d303bce1e2e08eac6785166c2b9f6c6f3b1b8cdf6733ceada1e82fb264e543ab",
+      "preset": "knights.cfg",
+      "states": [
+        "knights-play.png",
+        "knights-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/kod.zip",
+      "slug": "kod",
+      "title": "The King of Dragons",
+      "original": "kod.png",
+      "sidebar": [
+        1704,
+        170,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "28508e560dd7e1a20b679ec34b6fc50f51a16a319b5820ec5e42ade411b0fea2",
+      "preset": "kod.cfg",
+      "states": [
+        "kod-play.png",
+        "kod-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/punisher.zip",
+      "slug": "punisher",
+      "title": "The Punisher",
+      "original": "punisher.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "17331f171af28335e63f8efeb7027144a5754b27ea44c081856f26c2af15ffc1",
+      "preset": "punisher.cfg",
+      "states": [
+        "punisher-play.png",
+        "punisher-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/wof.zip",
+      "slug": "wof",
+      "title": "Warriors of Fate",
+      "original": "wof.png",
+      "sidebar": [
+        1704,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          250
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": "",
+      "original_sha256": "49adc8d96a2052c79a04206baf63aa879d3a203123932e68bdb9459ffe4809ff",
+      "preset": "wof.cfg",
+      "states": [
+        "wof-play.png",
+        "wof-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    }
+  ]
+}

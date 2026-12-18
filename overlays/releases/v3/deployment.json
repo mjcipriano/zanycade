@@ -1,0 +1,89 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v3",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v3-173b9ry2",
+  "assets": {
+    "avsp.cfg": "a9270282153c831d5cdf4afce000e060d470fd59eaf69dec95e802fff2c67e6a",
+    "avsp-play.png": "2dba690ce6a572fa19127b877923a39c6a778d89bea10d61535f83bb21904fb9",
+    "avsp-help.png": "e06adb5f123aa09252aa4fc285ebdd2b1d89601260a01cc22700cc174e26ca99",
+    "armwar.cfg": "1be4fc4102911634110e1e6915adb7e1e99b94b5c02f6aa22a6220a20010e196",
+    "armwar-play.png": "3246aecd252f7448b07c5b62af99f29cb1d32e9c12b0da1e96b9f90d3fa6e2b8",
+    "armwar-help.png": "ff67d2528b7a0d42fa6b41e649ab272e0541adf725a5c9ec8f124cc42d5f9b72",
+    "dino.cfg": "035494036d56fcbd30539e87581f60d6f7b8228e5b185dd45625656a1b3257f7",
+    "dino-play.png": "be947f6579d2044b795d5cac16870892162e5a5816b02cdc9b0191ba9d0cc40e",
+    "dino-help.png": "390e3088c0abce92a5b3f7cf0e891489d80e5f973c58a9334d78099db4fe78fe",
+    "ffight.cfg": "8e730d4e18528237be72e6a5a70eb45baa20ceff5ea4f3b1d6fa8bc2eefd9748",
+    "ffight-play.png": "7ee168bcb253b512eb8106c46c95e9fab00a4a713d2528386c0cb4783b3b02f6",
+    "ffight-help.png": "bf92a1299ad8054998547ddc38e6ea462e431f28e28b32e5c2c7a41edb83de52",
+    "knights.cfg": "02132ce5978f7150d2e0c960ee6520c1248d5222d4cf5fcc53b67f557a1f116f",
+    "knights-play.png": "934dea833708b5f104c0dafacc821afa260a30c10acac211b0160f6c0378b453",
+    "knights-help.png": "1c4fcfb9585cf492d1196da100f4cb099dd19a8c0bfa9bcf6f9c4cb9a4f1f2a0",
+    "kod.cfg": "9618d21f29108d502597b88b317f28fad0f99b441d2473e893220ccb22af9c16",
+    "kod-play.png": "6fedeaa9ffce48e97ebef6f095d82de84624c657b257830fa57ed8f8226ded58",
+    "kod-help.png": "42111fdc94df6c4fb320f0ac9a2e6e33e93fad8f9747c6324ec4b39c9282a5a2",
+    "punisher.cfg": "fbcf73e8501f0aba9069ded8827448cc245ca359ed43c4d84e55f62a926a6a5e",
+    "punisher-play.png": "266d7a374942f93585ea93b07bb6846cf3d7a59c95f6de2d604d2f0946d13eb4",
+    "punisher-help.png": "38ccd23bd8e49c40d2658548cd489cbdff2cd9dbffaea4c500e8f1de282b32b2",
+    "wof.cfg": "117957431cbc8475ab386afdd5ecef1ad870d399c2672a7f5a3d8aacd5d1c3fa",
+    "wof-play.png": "7e66b2cf3366e79e653afe81d5a225fd915197119a3222d1660771601c5ff635",
+    "wof-help.png": "efef697b7f4018b8dc9c9ab8fc7f9a77828b242fbddb158e54c8c2cae41ea491"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FB Alpha 2012/avsp.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "386da5845b7cc1960873a406f7dbdf253a043feb1ebbfb324028f26215dd3f64"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FB Alpha 2012/armwar.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "7d2fa71c26cb9cd6a3984713dc12a3b2cc20a5d3bc41cc063663f471bfbae85c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/dino.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7c7f31164671a4301c0a72c01f0d6a1c4e4bc024729cc85c4a6fc2ea2f9fc80d",
+      "after_sha256": "0a4b7a58bfe0b21047b535cb78c49569881f10c0c436dadc154ff015cfed6f04"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/ffight.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e2d7906e8764878ae50e7a97cdac8cb6710194b9835f858bff00c780789879a1",
+      "after_sha256": "fadd908cdb501fe482831e73773c9fecd424d016e510d930b490aa478d3af14b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/knights.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "83d9367ac11f7aee82d1069eb8bf24c122b52f699b9c86c39363548f35742db9",
+      "after_sha256": "390be05504a38439bc3fb340577a05373770641ec69588a92458a29a986f3043"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kod.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "32d42c3993db11c5571c21336dc0d892f56071a8f7bdcdc1a30923f1c3ec0bd3",
+      "after_sha256": "68faeb959e39bac7a2fde67cfc6db5ad25911f60f4384c266148f614d966ff09"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/punisher.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7133b1f05ceb6467238980a82380d364d224ac40237c476c2c26151b77c2084d",
+      "after_sha256": "44a056f27066a65d6e6e91bc7b8cc4a5d04b2a330c4e79fc367d06437e3ff08a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/wof.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f6ada14b66e2be5b57418a4623cc29feb9178b2fbb1e8132d17fd491e22fc26f",
+      "after_sha256": "7caf2718831ea6dbfd690c2716c0722c181765d0e8a99820d5cb2010fe52a2da"
+    }
+  ],
+  "runtime_test": "pending"
+}

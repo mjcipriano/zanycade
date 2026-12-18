@@ -1,0 +1,129 @@
+{
+  "review_date": "2026-12-18",
+  "status": "source_reviewed; physical tests pending",
+  "games": {
+    "avsp": {
+      "title": "Alien vs. Predator",
+      "players": 3,
+      "core": "lr-fbalpha2012",
+      "input_table": "AvspInputInfo",
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "armwar": {
+      "title": "Armored Warriors",
+      "players": 3,
+      "core": "lr-fbalpha2012",
+      "input_table": "ArmwarInputInfo",
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "dino": {
+      "title": "Cadillacs and Dinosaurs",
+      "players": 3,
+      "core": "lr-fbneo",
+      "input_table": "DinoInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "ffight": {
+      "title": "Final Fight",
+      "players": 2,
+      "core": "lr-fbneo",
+      "input_table": "FfightInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending. The installed core exposes a separate third Special input mapped to Y; this is core-specific and still needs a physical test."
+    },
+    "knights": {
+      "title": "Knights of the Round",
+      "players": 3,
+      "core": "lr-fbneo",
+      "input_table": "KnightsInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "kod": {
+      "title": "The King of Dragons",
+      "players": 3,
+      "core": "lr-fbneo",
+      "input_table": "KodInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "punisher": {
+      "title": "The Punisher",
+      "players": 2,
+      "core": "lr-fbneo",
+      "input_table": "PunisherInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "wof": {
+      "title": "Warriors of Fate",
+      "players": 3,
+      "core": "lr-fbneo",
+      "input_table": "WofInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    }
+  },
+  "source_files": [
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+      "sha256": "f28f31c91ffd8c5b6fe8e4ddccfaa848860afd1cbe8b272ab0d5bcb654e1c07d"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+      "sha256": "3b11f5983949d201d051c2fe78a85e0de92d11a02952410140d710b87bffba69"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+      "sha256": "11d038b1d72dd18a0b220752298fd8d22415b1c754f76efa8733b15b4d41c230"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+      "sha256": "200a40a36ca5875c5ad73e87ee6b2ffa87ee09e523cdbc5ff5d348010cef8ac6"
+    }
+  ],
+  "cores": {
+    "lr-fbalpha2012": {
+      "name": "FB Alpha 2012",
+      "version": "v0.2.97.29 7b731d0",
+      "library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-21T01:10:56-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/fbalpha2012.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"7b731d010339ecda87f147a104fdf19607690cbf\"\npkg_repo_date=\"2021-04-17T19:18:19+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-fbneo": {
+      "name": "FinalBurn Neo",
+      "version": "v1.0.0.01  8f90b8a",
+      "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "pkg": "pkg_origin=\"source\"\npkg_date=\"2021-04-26T19:07:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/FBNeo.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"8f90b8a38592a5e912058ecee9367077c426e1af\"\npkg_repo_date=\"2021-04-26T17:38:44+02:00\"\npkg_repo_extra=\"\"\n"
+    }
+  },
+  "configuration": "Global/system settings and core options unchanged from v2 review. No active arcade remaps; actual core/game overrides contain only overlay references or are absent. No gameplay button/device overrides. No games launched."
+}

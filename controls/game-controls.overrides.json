@@ -3092,6 +3092,441 @@
         "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
       ],
       "notes": "SNK manual page 8: A punch, B kick, C power attack, D sway movement (change plane). Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/avsp.zip": {
+      "actions": {
+        "shot": "Shot",
+        "attack": "Attack",
+        "jump": "Jump"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "shot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "shot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "shot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "arcade/armwar.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "shot": "Shot"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "shot",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "shot",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "shot",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "arcade/dino.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "arcade/ffight.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "special": "Special"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "special",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "special",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending. The installed core exposes a separate third Special input mapped to Y; this is core-specific and still needs a physical test."
+    },
+    "arcade/knights.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "arcade/kod.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "arcade/punisher.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
+    },
+    "arcade/wof.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-18 live configuration and core hashes checked; overlays/evidence-v3.json."
+      ],
+      "notes": "Primary named inputs from the exact driver. No LED assignments; physical gameplay testing pending."
     }
   }
 }

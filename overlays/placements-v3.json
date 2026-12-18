@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [
+    {
+      "id": "arcade/avsp.zip",
+      "slug": "avsp",
+      "title": "Alien vs. Predator",
+      "original": "avsp.png",
+      "sidebar": [
+        8,
+        350,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          750,
+          230,
+          210
+        ],
+        [
+          1700,
+          600,
+          220,
+          380
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/armwar.zip",
+      "slug": "armwar",
+      "title": "Armored Warriors",
+      "original": "armwar.png",
+      "sidebar": [
+        1704,
+        280,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          340,
+          230,
+          450
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/dino.zip",
+      "slug": "dino",
+      "title": "Cadillacs and Dinosaurs",
+      "original": "dino.png",
+      "sidebar": [
+        8,
+        500,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          260,
+          230,
+          190
+        ],
+        [
+          1700,
+          350,
+          220,
+          400
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/ffight.zip",
+      "slug": "ffight",
+      "title": "Final Fight",
+      "original": "ffight.png",
+      "sidebar": [
+        8,
+        50,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          450,
+          230,
+          500
+        ],
+        [
+          1700,
+          350,
+          220,
+          510
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/knights.zip",
+      "slug": "knights",
+      "title": "Knights of the Round",
+      "original": "knights.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/kod.zip",
+      "slug": "kod",
+      "title": "The King of Dragons",
+      "original": "kod.png",
+      "sidebar": [
+        1704,
+        170,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/punisher.zip",
+      "slug": "punisher",
+      "title": "The Punisher",
+      "original": "punisher.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/wof.zip",
+      "slug": "wof",
+      "title": "Warriors of Fate",
+      "original": "wof.png",
+      "sidebar": [
+        1704,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          250
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; translucent guide outside gameplay, existing instruction panels protected.",
+      "guide_note": ""
+    }
+  ]
+}

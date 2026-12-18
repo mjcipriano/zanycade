@@ -59,7 +59,7 @@ arcade/aliensec.zip,Alien Sector,arcade,lr-fbneo,rom_override,,,,,unverified,unk
 arcade/baraduke.zip,Alien Sector,arcade,lr-mame2003,rom_override,2,1,joy8way,BUTTON1: Fire,unverified,unknown
 arcade/astorm.zip,"Alien Storm (World, 2 Players, FD1094 317-0154)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Attack; BUTTON2: Roll; BUTTON3: Special,unverified,unknown
 arcade/aliensyn.zip,"Alien Syndrome (set 4, System 16B, unprotected)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Fire,unverified,unknown
-arcade/avsp.zip,Alien VS Predator (Euro 940520),arcade,lr-fbalpha2012,rom_override,3,3,joy8way,BUTTON1: Shoot; BUTTON2: Attack; BUTTON3: Jump (Dash),unverified,unknown
+arcade/avsp.zip,Alien VS Predator (Euro 940520),arcade,lr-fbalpha2012,rom_override,3,3,joy8way,BUTTON1: Shoot; BUTTON2: Attack; BUTTON3: Jump (Dash),source_reviewed,unknown
 arcade/alien3.zip,Alien3: The Gun (World),arcade,lr-mame2003,rom_override,2,2,lightgun,BUTTON1: Fire; BUTTON2: Secondary Weapon,unverified,unknown
 arcade/aliens.zip,Aliens (World set 1),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Shoot 1; BUTTON2: Shoot 2,unverified,unknown
 arcade/aafb.zip,All American Football (Rev E),arcade,lr-mame2003,rom_override,4,1,joy8way,BUTTON1: Action,unverified,unknown
@@ -279,7 +279,7 @@ arcade/bygone.zip,Bygone (Prototype),arcade,lr-fbneo,rom_override,,,,,unverified
 arcade/cabal.zip,"Cabal (World, Joystick)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Fire; BUTTON2: Grenade,unverified,unknown
 arcade/cachat.zip,Cachat (Japan),arcade,lr-mame2003,rom_override,2,2,joy8way,,unverified,unknown
 arcade/cadash.zip,Cadash (World),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
-arcade/dino.zip,Cadillacs and Dinosaurs (World 930201),arcade,lr-fbneo,rom_override,3,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
+arcade/dino.zip,Cadillacs and Dinosaurs (World 930201),arcade,lr-fbneo,rom_override,3,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,source_reviewed,unknown
 arcade/calibr50.zip,Caliber 50,arcade,lr-fbneo,rom_override,2,2,dial,BUTTON1: Rapid Fire; BUTTON2: Grenade,unverified,unknown
 arcade/calipso.zip,Calipso,arcade,lr-fbneo,rom_override,2,1,joy8way,,unverified,unknown
 arcade/calorie.zip,Calorie Kun Vs Moguranian,arcade,lr-fbneo,rom_override,2,2,joy4way,,unverified,unknown
@@ -607,7 +607,7 @@ arcade/cfghtice.zip,"Fighting Ice Hockey (DECO Cassette, US)",arcade,lr-mame2003
 arcade/fightrol.zip,Fighting Roller,arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/fsoccerb.zip,Fighting Soccer (Joystick hack bootleg),arcade,lr-fbneo,rom_override,,,,,unverified,unknown
 arcade/finalb.zip,Final Blow (World),arcade,lr-fbneo,rom_override,2,5,joy8way,BUTTON1: Weak; BUTTON2: Medium Strength; BUTTON3: Duck,unverified,unknown
-arcade/ffight.zip,"Final Fight (World, set 1)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
+arcade/ffight.zip,"Final Fight (World, set 1)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Attack; BUTTON2: Jump,source_reviewed,unknown
 arcade/ffight2b.zip,Final Fight 2 (SNES bootleg),arcade,lr-mame2010,rom_override,,,,,unverified,unknown
 arcade/finallap.zip,Final Lap (Rev E),arcade,lr-mame2003,rom_override,1,1,dial,,unverified,unknown
 arcade/finalap2.zip,Final Lap 2,arcade,lr-mame2010,rom_override,1,1,dial,BUTTON1: High / Low,unverified,unknown
@@ -947,7 +947,7 @@ arcade/kittenk.zip,Kitten Kaboodle,arcade,lr-fbneo,rom_override,2,2,joy8way,,unv
 arcade/kizuna.zip,Kizuna Encounter - Super Tag Battle,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/phklad.zip,Klad / Labyrinth (Photon System),arcade,lr-mame2010,rom_override,,,,,unverified,unknown
 arcade/klax.zip,Klax (set 1),arcade,lr-mame2000,rom_override,2,1,joy8way,BUTTON1: Start / Flip,unverified,unknown
-arcade/knights.zip,Knights of the Round (World 911127),arcade,lr-fbneo,rom_override,3,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
+arcade/knights.zip,Knights of the Round (World 911127),arcade,lr-fbneo,rom_override,3,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,source_reviewed,unknown
 arcade/kov2.zip,"Knights of Valour 2 (ver. 107, 102, 100HK)",arcade,lr-fbneo,rom_override,4,4,joy8way,,unverified,unknown
 arcade/kov2p.zip,"Knights of Valour 2 Plus - Nine Dragons (ver. M205XX, 200, 100CN)",arcade,lr-fbneo,rom_override,4,4,joy8way,,unverified,unknown
 arcade/kovplus.zip,"Knights of Valour Plus (ver. 119, set 1)",arcade,lr-fbneo,rom_override,4,4,joy8way,,unverified,unknown
@@ -1342,7 +1342,7 @@ arcade/powrplay.zip,Power Play,arcade,lr-mame2003,rom_override,2,3,joy8way,,unve
 arcade/pspikes.zip,Power Spikes (World),arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
 arcade/pspikes2.zip,Power Spikes II,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/psurge.zip,Power Surge,arcade,lr-fbneo,rom_override,2,1,joy8way,,unverified,unknown
-arcade/armwar.zip,Powered Gear: Strategic Variant Armor Equipment (Euro 941024),arcade,lr-fbalpha2012,rom_override,3,3,joy8way,,unverified,unknown
+arcade/armwar.zip,Powered Gear: Strategic Variant Armor Equipment (Euro 941024),arcade,lr-fbalpha2012,rom_override,3,3,joy8way,,source_reviewed,unknown
 arcade/pbillian.zip,Prebillian,arcade,lr-mame2003,rom_override,2,3,dial,,unverified,unknown
 arcade/preisle2.zip,Prehistoric Isle 2,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/prehisle.zip,Prehistoric Isle in 1930 (World),arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
@@ -1951,7 +1951,7 @@ arcade/histryma.zip,The History of Martial Arts,arcade,lr-mame2003,rom_override,
 arcade/irrmaze.zip,The Irritating Maze,arcade,lr-fbneo,rom_override,2,2,trackball,,unverified,unknown
 arcade/karatour.zip,The Karate Tournament,arcade,lr-mame2003,rom_override,2,2,joy8way,,unverified,unknown
 arcade/killbldp.zip,"The Killing Blade Plus (China, ver. 300)",arcade,lr-fbneo,rom_override,4,4,joy8way,,unverified,unknown
-arcade/kod.zip,The King of Dragons (World 910805),arcade,lr-fbneo,rom_override,3,2,joy8way,,unverified,unknown
+arcade/kod.zip,The King of Dragons (World 910805),arcade,lr-fbneo,rom_override,3,2,joy8way,,source_reviewed,unknown
 arcade/kof94.zip,The King of Fighters '94,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/kof95.zip,The King of Fighters '95,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/kof96.zip,The King of Fighters '96,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
@@ -1978,7 +1978,7 @@ arcade/ninjaw.zip,"The Ninja Warriors (World, later version)",arcade,lr-fbneo,ro
 arcade/outfxies.zip,"The Outfoxies (World, OU2)",arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
 arcade/percuss.zip,The Percussor,arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/thepit.zip,The Pit,arcade,lr-mame2003,rom_override,2,1,joy8way,BUTTON1: Fire,unverified,unknown
-arcade/punisher.zip,The Punisher (World 930422),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
+arcade/punisher.zip,The Punisher (World 930422),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,source_reviewed,unknown
 arcade/ghostb.zip,"The Real Ghostbusters (US 2 Players, revision 2)",arcade,lr-fbneo,rom_override,3,2,joy8way,BUTTON1: Shoot / Start; BUTTON2: Beam,unverified,unknown
 arcade/roishtar.zip,The Return of Ishtar,arcade,lr-fbneo,rom_override,1,2,doublejoy8way,,unverified,unknown
 arcade/simpsons2pj.zip,The Simpsons (2 Players Japan),arcade,lr-mame2010,rom_override,,,,,unverified,unknown
@@ -2190,7 +2190,7 @@ arcade/warlords.zip,Warlords,arcade,lr-mame2003,rom_override,4,1,paddle,BUTTON1:
 arcade/warpwarp.zip,Warp & Warp,arcade,lr-fbneo,rom_override,2,1,joy4way,BUTTON1: Fire,unverified,unknown
 arcade/warrior.zip,Warrior,arcade,lr-mame2003,rom_override,2,1,joy8way,BUTTON1: Sword,unverified,unknown
 arcade/warriorb.zip,Warrior Blade: Rastan Saga Episode III (Japan),arcade,lr-mame2003,rom_override,2,4,joy8way,,unverified,unknown
-arcade/wof.zip,Warriors of Fate (World 921031),arcade,lr-fbneo,rom_override,3,2,joy8way,,unverified,unknown
+arcade/wof.zip,Warriors of Fate (World 921031),arcade,lr-fbneo,rom_override,3,2,joy8way,,source_reviewed,unknown
 arcade/redearth.zip,Warzard (Euro 961121),arcade,lr-fbneo,rom_override,2,6,joy8way,,unverified,unknown
 arcade/watrball.zip,Water Balls,arcade,lr-fbneo,rom_override,,,,,unverified,unknown
 arcade/wmatch.zip,Water Match (315-5064),arcade,lr-fbneo,rom_override,2,1,doublejoy8way,,unverified,unknown
