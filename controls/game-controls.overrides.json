@@ -94,6 +94,3004 @@
         "Arcade remap directory has no .rmp files; SF2 FB Alpha override sets overlay only; no controller-device override found in global/arcade settings."
       ],
       "notes": "Classic RetroPad mapping: punches Y/X/L, kicks B/A/R. Physical button presses remain untested. This mapping is for sf2.zip with lr-fbalpha2012; do not inherit to other ROMs or cores."
+    },
+    "arcade/simpsons.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/simpsons.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": " Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/tmnt.zip": {
+      "actions": {
+        "jump": "Jump",
+        "attack": "Attack",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/tmnt.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Press Attack + Jump together for a special attack. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/xmen.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "mutant_power": "Mutant Power",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mutant_power",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "mutant_power",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "mutant_power",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "mutant_power",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/xmen.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Mutant Power consumes energy; use it sparingly. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/ssriders.zip": {
+      "actions": {
+        "shoot": "Shoot",
+        "jump": "Jump",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/tmnt.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": " Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/captaven.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/deco32.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Attack also starts the selected character. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/nbajam.zip": {
+      "actions": {
+        "turbo": "Turbo",
+        "shoot_block": "Shoot Block",
+        "pass_steal": "Pass Steal",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Shoot / Block and Pass / Steal depend on offense or defense. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/nbajamte.zip": {
+      "actions": {
+        "turbo": "Turbo",
+        "shoot_block": "Shoot Block",
+        "pass_steal": "Pass Steal",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "turbo",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "shoot_block",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "pass_steal",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Uses nbajam_ctrl and the separately checked nbajamte input ports. Shoot / Block and Pass / Steal depend on offense or defense. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/gauntlet.zip": {
+      "actions": {
+        "fire": "Fire",
+        "magic_start": "Magic Start",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Use the Magic button to start after inserting a coin. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/gaunt2.zip": {
+      "actions": {
+        "fire": "Fire",
+        "magic_start": "Magic Start",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 2,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 3,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "fire",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        },
+        {
+          "player": 4,
+          "action": "magic_start",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Use the Magic button to start after inserting a coin. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/tmnt2.zip": {
+      "actions": {
+        "jump": "Jump",
+        "attack": "Attack"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        },
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "The selected MAME 2010 core maps buttons 1/2 to A/B, unlike TMNT in MAME 2003. Press Attack + Jump together for a special attack. Autofire disabled. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/ddsom.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "select": "Select",
+        "use": "Use"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "select",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "use",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "select",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "use",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "select",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "use",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "select",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "use",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Select cycles items/spells; Use activates the selected item/spell. The two D&D games swap Select and Use. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/ddtod.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "use": "Use",
+        "select": "Select"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "use",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "select",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "use",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "select",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "use",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "select",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "use",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "select",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Select cycles items/spells; Use activates the selected item/spell. The two D&D games swap Select and Use. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/batcir.zip": {
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 3,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 4,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": " Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/sfa.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/sfa2.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/sfa3.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/sfiii3.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/msh.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/mvsc.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/xmvsf.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/xmcota.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp; https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/sf2ce.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick",
+        "3x_kick": "3x Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Classic/default device mapping. RT alone is the automatic three-kick macro; Hotkey + RT switches the guide. No controller-device override or remap. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/sf2hf.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick",
+        "3x_kick": "3x Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 1,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        },
+        {
+          "player": 2,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Classic/default device mapping. RT alone is the automatic three-kick macro; Hotkey + RT switches the guide. No controller-device override or remap. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/ssf2.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick",
+        "3x_kick": "3x Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 1,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        },
+        {
+          "player": 2,
+          "action": "3x_kick",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Classic/default device mapping. RT alone is the automatic three-kick macro; Hotkey + RT switches the guide. No controller-device override or remap. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/ssf2t.zip": {
+      "actions": {
+        "weak_punch": "Weak Punch",
+        "medium_punch": "Medium Punch",
+        "strong_punch": "Strong Punch",
+        "weak_kick": "Weak Kick",
+        "medium_kick": "Medium Kick",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "weak_punch",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 1,
+          "action": "medium_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 1,
+          "action": "weak_kick",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 2,
+          "action": "weak_punch",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 2,
+          "action": "medium_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 2,
+          "action": "weak_kick",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c; https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "MAME 2010 buttons 1\u20136 map A/B/X/Y/L/R. CPS2 input bit positions match the named Capcom input table. Autofire disabled; saved game config has no input remaps. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/mk.zip": {
+      "actions": {
+        "low_punch": "Low Punch",
+        "high_punch": "High Punch",
+        "high_kick": "High Kick",
+        "low_kick": "Low Kick",
+        "block": "Block",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "block",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "block",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midtunit.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/mk2.zip": {
+      "actions": {
+        "low_punch": "Low Punch",
+        "high_punch": "High Punch",
+        "high_kick": "High Kick",
+        "low_kick": "Low Kick",
+        "block": "Block",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "block",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        },
+        {
+          "player": 2,
+          "action": "block",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midtunit.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/mk3.zip": {
+      "actions": {
+        "low_punch": "Low Punch",
+        "high_punch": "High Punch",
+        "high_kick": "High Kick",
+        "low_kick": "Low Kick",
+        "block": "Block",
+        "run": "Run",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "run",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "run",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midwunit.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/umk3.zip": {
+      "actions": {
+        "low_punch": "Low Punch",
+        "high_punch": "High Punch",
+        "high_kick": "High Kick",
+        "low_kick": "Low Kick",
+        "block": "Block",
+        "run": "Run",
+        "mame_menu": "MAME Menu"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "run",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "high_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "low_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "block",
+          "panel_button": "L",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        },
+        {
+          "player": 2,
+          "action": "run",
+          "panel_button": "R",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midwunit.cpp",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/kof98.zip": {
+      "actions": {
+        "light_punch": "Light Punch",
+        "light_kick": "Light Kick",
+        "strong_punch": "Strong Punch",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "light_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "light_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://www.gamingalexandria.com/highquality/neogeo/King%20of%20Fighters%20%2798%2C%20The/King%20of%20Fighters%20%2798%2C%20The%20-%20Manual.pdf",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "SNK manual controller settings; indexed manual table. Neo Geo A/B/C/D are cabinet B/A/Y/X. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/kof2002.zip": {
+      "actions": {
+        "light_punch": "Light Punch",
+        "light_kick": "Light Kick",
+        "strong_punch": "Strong Punch",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "light_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "light_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://www.snk-corp.co.jp/official/kof2002/english/e_kof2002_system.html",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "SNK original controls; Neo Geo A/B/C/D are cabinet B/A/Y/X. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/samsho2.zip": {
+      "actions": {
+        "light_slash": "Light Slash",
+        "medium_slash": "Medium Slash",
+        "light_kick": "Light Kick",
+        "medium_kick": "Medium Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "light_slash",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_slash",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "light_kick",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_slash",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_slash",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_kick",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://samuraianiv.snk-corp.co.jp/english/title/samurai-shodown2/index.php",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Cabinet B+A = strong slash; Y+X = strong kick. Slash becomes punch when unarmed. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/samsh5sp.zip": {
+      "actions": {
+        "light_slash": "Light Slash",
+        "medium_slash": "Medium Slash",
+        "kick": "Kick",
+        "meditate": "Meditate"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "light_slash",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "medium_slash",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "kick",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "meditate",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_slash",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "medium_slash",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "kick",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "meditate",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://samuraianiv.snk-corp.co.jp/english/title/samurai-shodown9/index.php",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "Cabinet B+A = strong slash. Meditate is the neutral D-button action; directional D actions are contextual. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/fatfursp.zip": {
+      "actions": {
+        "light_punch": "Light Punch",
+        "light_kick": "Light Kick",
+        "strong_punch": "Strong Punch",
+        "strong_kick": "Strong Kick"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "light_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "light_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "strong_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "light_kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_punch",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "strong_kick",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://rq87.flyingomelette.com/RQ/NG/MS/FFS/hh.jpg",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "SNK instruction manual, pages 10\u201311: A/B/C/D attacks. Cabinet B+A changes fighting line; Y+X powerful attack. Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
+    },
+    "arcade/rbff2.zip": {
+      "actions": {
+        "punch": "Punch",
+        "kick": "Kick",
+        "power_attack": "Power Attack",
+        "sway": "Sway"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "power_attack",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "sway",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "punch",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "kick",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "power_attack",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "sway",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://db.hfsplay.fr/files/2018/10/06/40cc8990-9fb3-4570-9fad-83d4b7e80d98.pdf",
+        "2026-12-17 installed configuration recheck: 199 captured files unchanged; no arcade .rmp files; selected core and exact library hash recorded in overlays/evidence-v2.json. No gameplay button/device overrides. Native MAME cfg comparison found no button-sequence changes; MAME2010 default only changes P1 joystick Up keyboard input."
+      ],
+      "notes": "SNK manual page 8: A punch, B kick, C power attack, D sway movement (change plane). Action labels are source-reviewed; cabinet presses and rendering are not physically tested. No LED assignments."
     }
   }
 }

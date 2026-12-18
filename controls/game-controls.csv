@@ -156,7 +156,7 @@ arcade/batsugun.zip,Batsugun,arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: S
 arcade/battlnts.zip,Battlantis (program code G),arcade,lr-fbneo,rom_override,2,1,joy8way,BUTTON1: Shoot,unverified,unknown
 arcade/bbakraid.zip,"Battle Bakraid: Unlimited Version (USA, Tue Jun 8 1999)",arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
 arcade/bchopper.zip,Battle Chopper,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
-arcade/batcir.zip,Battle Circuit (Euro 970319),arcade,lr-fbalpha2012,rom_override,4,2,joy8way,,unverified,unknown
+arcade/batcir.zip,Battle Circuit (Euro 970319),arcade,lr-fbalpha2012,rom_override,4,2,joy8way,,source_reviewed,unknown
 arcade/battlex.zip,Battle Cross,arcade,lr-mame2003,rom_override,2,1,joy8way,BUTTON1: Fire,unverified,unknown
 arcade/bcruzm12.zip,Battle Cruiser M-12,arcade,lr-fbneo,rom_override,2,1,joy8way,BUTTON1: Fire,unverified,unknown
 arcade/flipshot.zip,Battle Flip Shot,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
@@ -290,7 +290,7 @@ arcade/canyon.zip,Canyon Bomber,arcade,lr-mame2003,rom_override,2,7,,BUTTON1: Fi
 arcade/cbasebal.zip,Capcom Baseball: Suketto Gaijin Oo-Abare (Japan),arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
 arcade/capbowl.zip,Capcom Bowling (set 1),arcade,lr-fbneo,rom_override,2,2,trackball,BUTTON1: Hook Left; BUTTON2: Hook Right,unverified,unknown
 arcade/csclub.zip,Capcom Sports Club (Euro 971017),arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
-arcade/captaven.zip,Captain America And The Avengers (Asia Rev 1.4),arcade,lr-mame2003,rom_override,4,2,joy8way,BUTTON1: Start / Attack; BUTTON2: Jump,unverified,unknown
+arcade/captaven.zip,Captain America And The Avengers (Asia Rev 1.4),arcade,lr-mame2003,rom_override,4,2,joy8way,BUTTON1: Start / Attack; BUTTON2: Jump,source_reviewed,unknown
 arcade/captcomm.zip,Captain Commando (World 911202),arcade,lr-fbneo,rom_override,4,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
 arcade/csilver.zip,Captain Silver (World),arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/ctomaday.zip,Captain Tomaday,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
@@ -523,8 +523,8 @@ arcade/drivedge.zip,Driver's Edge,arcade,lr-mame2010,rom_override,3,10,joy8way,,
 arcade/drivfrcp.zip,Driving Force (Pac-Man conversion),arcade,lr-fbneo,rom_override,1,2,joy8way,,unverified,unknown
 arcade/dungeonm.zip,Dungeon Magic (Ver 2.1O 1994/02/18),arcade,lr-mame2003,rom_override,4,4,joy8way,,unverified,unknown
 arcade/lightbr.zip,Dungeon Magic (Ver 2.2O 1994/04/08),arcade,lr-mame2010,rom_override,4,4,joy8way,,unverified,unknown
-arcade/ddsom.zip,Dungeons & Dragons: Shadow over Mystara (Euro 960619),arcade,lr-fbalpha2012,rom_override,4,4,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Select; BUTTON4: Magic,unverified,unknown
-arcade/ddtod.zip,Dungeons & Dragons: Tower of Doom (Euro 940412),arcade,lr-fbalpha2012,rom_override,4,4,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Magic; BUTTON4: Select,unverified,unknown
+arcade/ddsom.zip,Dungeons & Dragons: Shadow over Mystara (Euro 960619),arcade,lr-fbalpha2012,rom_override,4,4,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Select; BUTTON4: Magic,source_reviewed,unknown
+arcade/ddtod.zip,Dungeons & Dragons: Tower of Doom (Euro 940412),arcade,lr-fbalpha2012,rom_override,4,4,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Magic; BUTTON4: Select,source_reviewed,unknown
 arcade/dunkmnia.zip,"Dunk Mania (World, DM2/VER.C)",arcade,lr-mame2010,rom_override,4,3,joy8way,,unverified,unknown
 arcade/dunkshot.zip,"Dunk Shot (Rev C, FD1089A 317-0022)",arcade,lr-fbneo,rom_override,4,2,trackball,,unverified,unknown
 arcade/dyger.zip,Dyger (Korea set 1),arcade,lr-fbneo,rom_override,1,3,joy8way,,unverified,unknown
@@ -593,7 +593,7 @@ arcade/sqbert.zip,"Faster, Harder, More Challenging Q*bert (Prototype)",arcade,l
 arcade/fatfury2.zip,Fatal Fury 2,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/fatfury3.zip,Fatal Fury 3: Road to the Final Victory,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/fatfury1.zip,Fatal Fury : King of Fighters,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
-arcade/fatfursp.zip,Fatal Fury Special,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
+arcade/fatfursp.zip,Fatal Fury Special,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/feversos.zip,"Fever SOS (International, Ver. 98/09/25)",arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
 arcade/fieldday.zip,Field Day,arcade,lr-mame2003,rom_override,4,3,,,unverified,unknown
 arcade/fightfev.zip,Fight Fever,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
@@ -688,8 +688,8 @@ arcade/gardia.zip,Gardia (317-0006),arcade,lr-fbneo,rom_override,2,2,joy8way,,un
 arcade/garou.zip,Garou: Mark of the Wolves,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/garyoret.zip,Garyo Retsuden (Japan),arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/gauntlet2p.zip,"Gauntlet (2 Players, rev 6)",arcade,lr-mame2010,rom_override,,,,,unverified,unknown
-arcade/gauntlet.zip,Gauntlet (rev 14),arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Fire; BUTTON2: Magic / Start,unverified,unknown
-arcade/gaunt2.zip,Gauntlet 2,arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Fire; BUTTON2: Magic / Start,unverified,unknown
+arcade/gauntlet.zip,Gauntlet (rev 14),arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Fire; BUTTON2: Magic / Start,source_reviewed,unknown
+arcade/gaunt2.zip,Gauntlet 2,arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Fire; BUTTON2: Magic / Start,source_reviewed,unknown
 arcade/gaunt22p.zip,"Gauntlet 2 (2 Players, rev 2)",arcade,lr-mame2003,rom_override,4,2,joy8way,,unverified,unknown
 arcade/geebee.zip,Gee Bee (Japan),arcade,lr-fbneo,rom_override,1,1,paddle,BUTTON1: Serve,unverified,unknown
 arcade/gekirido.zip,Gekirindan (Ver 2.3J 1995/09/21),arcade,lr-mame2003,rom_override,4,4,joy8way,,unverified,unknown
@@ -1072,9 +1072,9 @@ arcade/mmatrix.zip,Mars Matrix: Hyper Solid Shooting (USA 000412),arcade,lr-fbal
 arcade/mtlchamp.zip,Martial Champion (ver EAB),arcade,lr-fbneo,rom_override,4,3,joy8way,,unverified,unknown
 arcade/martmast.zip,"Martial Masters (ver. 104, 102, 102US)",arcade,lr-fbneo,rom_override,4,4,joy8way,,unverified,unknown
 arcade/marvland.zip,Marvel Land (US),arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
-arcade/msh.zip,Marvel Super Heroes (Euro 951024),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Forward Kick; BUTTON6: Roundhouse Kick,unverified,unknown
+arcade/msh.zip,Marvel Super Heroes (Euro 951024),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Forward Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
 arcade/mshvsfj.zip,Marvel Super Heroes vs. Street Fighter (Japan 970707),arcade,lr-fbneo,rom_override,2,6,joy8way,,unverified,unknown
-arcade/mvsc.zip,Marvel vs. Capcom : Clash of Super Heroes (Euro 980123),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Punch - Jab; BUTTON2: Punch - Strong; BUTTON3: Punch - Fierce; BUTTON4: Kick - Short; BUTTON5: Kick - Forward; BUTTON6: Kick - Round-House,unverified,unknown
+arcade/mvsc.zip,Marvel vs. Capcom : Clash of Super Heroes (Euro 980123),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Punch - Jab; BUTTON2: Punch - Strong; BUTTON3: Punch - Fierce; BUTTON4: Kick - Short; BUTTON5: Kick - Forward; BUTTON6: Kick - Round-House,source_reviewed,unknown
 arcade/marvins.zip,Marvin's Maze,arcade,lr-fbneo,rom_override,2,1,joy8way,,unverified,unknown
 arcade/kamenrid.zip,Masked Riders Club Battle Race,arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/masterw.zip,Master of Weapon (World),arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
@@ -1145,9 +1145,9 @@ arcade/mpatrol.zip,Moon Patrol,arcade,lr-mame2003,rom_override,2,2,joy8way,BUTTO
 arcade/moonqsr.zip,Moon Quasar,arcade,lr-fbneo,rom_override,2,1,joy8way,,unverified,unknown
 arcade/mshuttle.zip,Moon Shuttle (US? set 1),arcade,lr-fbneo,rom_override,2,1,joy8way,,unverified,unknown
 arcade/moonwar.zip,Moonwar,arcade,lr-fbneo,rom_override,2,3,dial,BUTTON1: Fire Missile; BUTTON2: Warp Drive; BUTTON3: Shields,unverified,unknown
-arcade/mk.zip,Mortal Kombat (rev 5.0 T-Unit 03/19/93),arcade,lr-mame2003,rom_override,2,6,joy8way,BUTTON1: Low Punch; BUTTON2: Low Kick; BUTTON3: High Punch; BUTTON4: High Kick; BUTTON5: Block; BUTTON6: Block 2,unverified,unknown
-arcade/mk2.zip,Mortal Kombat 2 (rev L3.1),arcade,lr-mame2003,rom_override,2,6,joy8way,BUTTON1: Low Punch; BUTTON2: Low Kick; BUTTON3: High Punch; BUTTON4: High Kick; BUTTON5: Block; BUTTON6: Block 2,unverified,unknown
-arcade/mk3.zip,Mortal Kombat 3 (rev 2.1),arcade,lr-mame2003,rom_override,2,6,joy8way,BUTTON1: Low Punch; BUTTON2: Low Kick; BUTTON3: High Punch; BUTTON4: High Kick; BUTTON5: Block; BUTTON6: Run,unverified,unknown
+arcade/mk.zip,Mortal Kombat (rev 5.0 T-Unit 03/19/93),arcade,lr-mame2003,rom_override,2,6,joy8way,BUTTON1: Low Punch; BUTTON2: Low Kick; BUTTON3: High Punch; BUTTON4: High Kick; BUTTON5: Block; BUTTON6: Block 2,source_reviewed,unknown
+arcade/mk2.zip,Mortal Kombat 2 (rev L3.1),arcade,lr-mame2003,rom_override,2,6,joy8way,BUTTON1: Low Punch; BUTTON2: Low Kick; BUTTON3: High Punch; BUTTON4: High Kick; BUTTON5: Block; BUTTON6: Block 2,source_reviewed,unknown
+arcade/mk3.zip,Mortal Kombat 3 (rev 2.1),arcade,lr-mame2003,rom_override,2,6,joy8way,BUTTON1: Low Punch; BUTTON2: Low Kick; BUTTON3: High Punch; BUTTON4: High Kick; BUTTON5: Block; BUTTON6: Run,source_reviewed,unknown
 arcade/motos.zip,Motos,arcade,lr-mame2003,rom_override,2,2,joy8way,,unverified,unknown
 arcade/mouja.zip,Mouja (Japan),arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
 arcade/msgogo.zip,Mouse Shooter Gogo,arcade,lr-mame2010,rom_override,2,2,joy8way,,unverified,unknown
@@ -1188,8 +1188,8 @@ arcade/naughtyb.zip,Naughty Boy,arcade,lr-fbneo,rom_override,1,1,joy4way,BUTTON1
 arcade/nmouse.zip,Naughty Mouse (set 1),arcade,lr-fbneo,rom_override,2,,joy4way,,unverified,unknown
 arcade/navarone.zip,Navarone,arcade,lr-fbneo,rom_override,,,,,unverified,unknown
 arcade/nbahangt.zip,Nba Hangtime (rev L1.1 04/16/96),arcade,lr-mame2003,rom_override,4,3,joy8way,BUTTON1: Turbo; BUTTON2: Shoot / Block; BUTTON3: Pass / Steal,unverified,unknown
-arcade/nbajam.zip,Nba Jam (rev 3.01 04/07/93),arcade,lr-mame2003,rom_override,4,3,joy8way,BUTTON1: Turbo; BUTTON2: Shoot / Block; BUTTON3: Pass / Steal,unverified,unknown
-arcade/nbajamte.zip,NBA Jam Tournament Edition (rev 4.0 03/23/94),arcade,lr-mame2003,rom_override,4,3,joy8way,,unverified,unknown
+arcade/nbajam.zip,Nba Jam (rev 3.01 04/07/93),arcade,lr-mame2003,rom_override,4,3,joy8way,BUTTON1: Turbo; BUTTON2: Shoot / Block; BUTTON3: Pass / Steal,source_reviewed,unknown
+arcade/nbajamte.zip,NBA Jam Tournament Edition (rev 4.0 03/23/94),arcade,lr-mame2003,rom_override,4,3,joy8way,,source_reviewed,unknown
 arcade/nebulray.zip,"Nebulas Ray (World, NR2)",arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
 arcade/nemesis.zip,Nemesis (ROM version),arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
 arcade/nemo.zip,Nemo (World 901130),arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
@@ -1437,7 +1437,7 @@ arcade/razmataz.zip,Razzmatazz,arcade,lr-mame2003,rom_override,2,1,dial,,unverif
 arcade/reactor.zip,Reactor,arcade,lr-mame2003,rom_override,1,2,trackball,BUTTON1: Energy; BUTTON2: Decoy,unverified,unknown
 arcade/reaktor.zip,Reaktor (Track &amp; Field conversion),arcade,lr-fbneo,rom_override,,,,,unverified,unknown
 arcade/rbff1.zip,Real Bout Fatal Fury,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
-arcade/rbff2.zip,Real Bout Fatal Fury 2 - The Newcomers,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
+arcade/rbff2.zip,Real Bout Fatal Fury 2 - The Newcomers,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/rbffspec.zip,Real Bout Fatal Fury Special,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/recalh.zip,"Recalhorn (Ver 1.42J 1994/5/11, prototype)",arcade,lr-mame2010,rom_override,4,4,joy8way,,unverified,unknown
 arcade/recordbr.zip,Recordbreaker (World),arcade,lr-fbneo,rom_override,2,4,,,unverified,unknown
@@ -1521,11 +1521,11 @@ arcade/salmndr2.zip,Salamander 2 (ver JAA),arcade,advmame,rom_override,4,3,joy8w
 arcade/samurai.zip,Samurai,arcade,lr-mame2003,rom_override,1,1,joy4way,,unverified,unknown
 arcade/tsamurai.zip,Samurai Nihon-ichi (set 1),arcade,lr-fbneo,rom_override,2,2,joy4way,,unverified,unknown
 arcade/samsho.zip,Samurai Shodown,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
-arcade/samsho2.zip,Samurai Shodown II,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
+arcade/samsho2.zip,Samurai Shodown II,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/samsho3.zip,Samurai Shodown III,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/samsho4.zip,Samurai Shodown IV - Amakusa's Revenge,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/samsho5.zip,Samurai Shodown V (NGM-2700),arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
-arcade/samsh5sp.zip,Samurai Shodown V Special,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
+arcade/samsh5sp.zip,Samurai Shodown V Special,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/sandscrp.zip,Sand Scorpion,arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/searchar.zip,SAR: Search And Rescue (World),arcade,lr-fbneo,rom_override,2,2,dial,BUTTON1: Fire; BUTTON2: Jump,unverified,unknown
 arcade/sarge.zip,Sarge,arcade,lr-mame2003,rom_override,2,2,joy8way,BUTTON1: Trigger Switch; BUTTON2: Thumb Button,unverified,unknown
@@ -1754,14 +1754,14 @@ arcade/stratgyx.zip,Strategy X,arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1:
 arcade/streakng.zip,Streaking (set 1),arcade,lr-fbneo,rom_override,2,,joy4way,,unverified,unknown
 arcade/sf1.zip,Street Fighter (World),arcade,lr-mame2003,rom_override,2,6,joy8way,,unverified,unknown
 arcade/sf2.zip,Street Fighter II : The World Warrior (World 910522),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Forward Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
-arcade/sf2ce.zip,Street Fighter II' : Champion Edition (World 920513),arcade,lr-fbneo,rom_override,2,6,joy8way,,unverified,unknown
-arcade/sf2hf.zip,Street Fighter II' : Hyper Fighting (World 921209),arcade,lr-fbneo,rom_override,,,,,unverified,unknown
+arcade/sf2ce.zip,Street Fighter II' : Champion Edition (World 920513),arcade,lr-fbneo,rom_override,2,6,joy8way,,source_reviewed,unknown
+arcade/sf2hf.zip,Street Fighter II' : Hyper Fighting (World 921209),arcade,lr-fbneo,rom_override,,,,,source_reviewed,unknown
 arcade/sfiii2.zip,Street Fighter III 2nd Impact : Giant Attack (USA 970930),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown
-arcade/sfiii3.zip,Street Fighter III 3rd Strike : Fight for the Future (Euro 990608),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown
+arcade/sfiii3.zip,Street Fighter III 3rd Strike : Fight for the Future (Euro 990608),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
 arcade/sfiii.zip,Street Fighter III : New Generation (Euro 970204),arcade,lr-fbneo,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown
-arcade/sfa.zip,Street Fighter Zero (Euro 950727),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown
-arcade/sfa2.zip,Street Fighter Zero 2 (Euro 960229),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown
-arcade/sfa3.zip,Street Fighter Zero 3 (Euro 980904),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown
+arcade/sfa.zip,Street Fighter Zero (Euro 950727),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
+arcade/sfa2.zip,Street Fighter Zero 2 (Euro 960229),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
+arcade/sfa3.zip,Street Fighter Zero 3 (Euro 980904),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
 arcade/sftm.zip,Street Fighter: The Movie (v1.12),arcade,lr-mame2003,rom_override,2,6,joy8way,BUTTON1: Light Punch; BUTTON2: Middle Punch; BUTTON3: Heavy Punch; BUTTON4: Light Kick; BUTTON5: Middle Kick; BUTTON6: Heavy Kick,unverified,unknown
 arcade/sfootbal.zip,Street Football (11/12/86),arcade,lr-mame2003,rom_override,2,1,stick,,unverified,unknown
 arcade/strtheat.zip,Street Heat,arcade,lr-mame2003,rom_override,2,4,joy4way,,unverified,unknown
@@ -1786,7 +1786,7 @@ arcade/subs.zip,Subs,arcade,lr-mame2003,rom_override,2,1,dial,BUTTON1: Fire Torp
 arcade/scessjoe.zip,Success Joe (World),arcade,lr-fbneo,rom_override,2,2,joy4way,,unverified,unknown
 arcade/sundance.zip,Sundance,arcade,lr-mame2003,rom_override,2,10,,,unverified,unknown
 arcade/ssridersubc.zip,Sunset Riders (2 Players ver UBC),arcade,lr-mame2003,system_default,,,,,unverified,unknown
-arcade/ssriders.zip,Sunset Riders (4 Players ver EAC),arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Shoot; BUTTON2: Jump,unverified,unknown
+arcade/ssriders.zip,Sunset Riders (4 Players ver EAC),arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Shoot; BUTTON2: Jump,source_reviewed,unknown
 arcade/csuperas.zip,"Super Astro Fighter (DECO Cassette, US)",arcade,lr-mame2003,rom_override,2,2,stick,,unverified,unknown
 arcade/sbagman.zip,Super Bagman,arcade,lr-mame2003,rom_override,2,2,joy4way,BUTTON1: Action,unverified,unknown
 arcade/dblplay.zip,Super Baseball Double Play Home Run Derby,arcade,lr-mame2003,rom_override,2,6,stick,,unverified,unknown
@@ -1838,9 +1838,9 @@ arcade/sspeedr.zip,Super Speed Race,arcade,lr-mame2003,rom_override,1,1,dial,BUT
 arcade/ssrj.zip,Super Speed Race Junior (Japan),arcade,lr-mame2003,rom_override,1,2,dial,,unverified,unknown
 arcade/ssprint.zip,Super Sprint (rev 4),arcade,lr-mame2003,rom_override,3,,dial,,unverified,unknown
 arcade/sstingry.zip,Super Stingray (Japan),arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
-arcade/ssf2t.zip,Super Street Fighter II Turbo (World 940223),arcade,lr-mame2010,rom_override,2,6,joy8way,,unverified,unknown
+arcade/ssf2t.zip,Super Street Fighter II Turbo (World 940223),arcade,lr-mame2010,rom_override,2,6,joy8way,,source_reviewed,unknown
 arcade/ssf2xj.zip,Super Street Fighter II X: Grand Master Challenge (Japan 940311),arcade,lr-mame2010,rom_override,2,6,joy8way,,unverified,unknown
-arcade/ssf2.zip,Super Street Fighter II: The New Challengers (World 931005),arcade,lr-fbneo,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,unverified,unknown
+arcade/ssf2.zip,Super Street Fighter II: The New Challengers (World 931005),arcade,lr-fbneo,rom_override,2,6,joy8way,BUTTON1: Jab Punch; BUTTON2: Strong Punch; BUTTON3: Fierce Punch; BUTTON4: Short Kick; BUTTON5: Strong Kick; BUTTON6: Roundhouse Kick,source_reviewed,unknown
 arcade/supertnk.zip,Super Tank,arcade,lr-mame2003,rom_override,2,1,joy8way,,unverified,unknown
 arcade/suprtrio.zip,Super Trio,arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
 arcade/svf.zip,Super Visual Football: European Sega Cup (rev A),arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
@@ -1903,9 +1903,9 @@ arcade/tws96.zip,Tecmo World Soccer '96,arcade,lr-fbneo,rom_override,2,4,joy8way
 arcade/teddybb.zip,"Teddyboy Blues (315-5115, New Ver.)",arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/teedoff.zip,Tee'd Off (Japan),arcade,lr-mame2003,rom_override,2,1,trackball,,unverified,unknown
 arcade/tmnt2po.zip,"Teenage Mutant Ninja Turtles (Oceania 2 Players, version ?)",arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
-arcade/tmnt.zip,"Teenage Mutant Ninja Turtles (World 4 Players, version X)",arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Jump; BUTTON2: Attack,unverified,unknown
+arcade/tmnt.zip,"Teenage Mutant Ninja Turtles (World 4 Players, version X)",arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Jump; BUTTON2: Attack,source_reviewed,unknown
 arcade/tmnt22pu.zip,Teenage Mutant Ninja Turtles: Turtles in Time (2 Players ver UDA),arcade,lr-mame2010,rom_override,,,,,unverified,unknown
-arcade/tmnt2.zip,Teenage Mutant Ninja Turtles: Turtles in Time (4 Players ver UAA),arcade,lr-mame2010,rom_override,4,2,joy8way,BUTTON1: Jump; BUTTON2: Attack,unverified,unknown
+arcade/tmnt2.zip,Teenage Mutant Ninja Turtles: Turtles in Time (4 Players ver UAA),arcade,lr-mame2010,rom_override,4,2,joy8way,BUTTON1: Jump; BUTTON2: Attack,source_reviewed,unknown
 arcade/teetert.zip,Teeter Torture (Prototype),arcade,lr-mame2010,rom_override,1,1,dial,,unverified,unknown
 arcade/tehkanwc.zip,Tehkan World Cup (set 1),arcade,lr-mame2003,rom_override,2,1,joy8way,BUTTON1: Kick,unverified,unknown
 arcade/tempest.zip,"Tempest (rev 3, Revised Hardware)",arcade,lr-mame2003,rom_override,2,2,dial,BUTTON1: Fire; BUTTON2: Super Zapper,unverified,unknown
@@ -1956,11 +1956,11 @@ arcade/kof94.zip,The King of Fighters '94,arcade,lr-fbneo,rom_override,2,4,joy8w
 arcade/kof95.zip,The King of Fighters '95,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/kof96.zip,The King of Fighters '96,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/kof97.zip,The King of Fighters '97,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
-arcade/kof98.zip,The King of Fighters '98 - The Slugfest (NGM-2420),arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
+arcade/kof98.zip,The King of Fighters '98 - The Slugfest (NGM-2420),arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/kof99.zip,The King of Fighters '99 : Millennium Battle,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/kof2000.zip,The King of Fighters 2000,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/kof2001.zip,The King of Fighters 2001,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
-arcade/kof2002.zip,The King of Fighters 2002,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
+arcade/kof2002.zip,The King of Fighters 2002,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/kf2k5uni.zip,The King of Fighters 2002 (The King of Fighters 2002 bootleg),arcade,lr-mame2003,system_default,2,4,joy8way,,unverified,unknown
 arcade/kof2003.zip,The King of Fighters 2003,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/kouyakyu.zip,The Koukou Yakyuu,arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
@@ -1982,7 +1982,7 @@ arcade/punisher.zip,The Punisher (World 930422),arcade,lr-fbneo,rom_override,2,2
 arcade/ghostb.zip,"The Real Ghostbusters (US 2 Players, revision 2)",arcade,lr-fbneo,rom_override,3,2,joy8way,BUTTON1: Shoot / Start; BUTTON2: Beam,unverified,unknown
 arcade/roishtar.zip,The Return of Ishtar,arcade,lr-fbneo,rom_override,1,2,doublejoy8way,,unverified,unknown
 arcade/simpsons2pj.zip,The Simpsons (2 Players Japan),arcade,lr-mame2010,rom_override,,,,,unverified,unknown
-arcade/simpsons.zip,"The Simpsons (4 Players World, set 1)",arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
+arcade/simpsons.zip,"The Simpsons (4 Players World, set 1)",arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,source_reviewed,unknown
 arcade/srumbler.zip,The Speed Rumbler (set 1),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Fire; BUTTON2: Escape,unverified,unknown
 arcade/superspy.zip,The Super Spy,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/3stooges.zip,The Three Stooges In Brides Is Brides (set 1),arcade,lr-mame2003,rom_override,3,1,joy8way,BUTTON1: Slap / Throw,unverified,unknown
@@ -2093,7 +2093,7 @@ arcade/vball.zip,U.s. Championship V'ball (US),arcade,lr-mame2003,rom_override,4
 arcade/usclssic.zip,U.s. Classic,arcade,lr-mame2003,rom_override,1,1,trackball,BUTTON1: Select Club,unverified,unknown
 arcade/dangar.zip,UFO Robo Dangar (4/07/1987),arcade,lr-mame2003,rom_override,2,3,joy8way,BUTTON1: Fire; BUTTON2: Transform; BUTTON3: ??,unverified,unknown
 arcade/ufosensi.zip,"UFO Senshi Yoko-chan (MC-8123, 317-0064)",arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
-arcade/umk3.zip,Ultimate Mortal Kombat 3 (rev 1.2),arcade,lr-mame2003,rom_override,2,6,joy8way,,unverified,unknown
+arcade/umk3.zip,Ultimate Mortal Kombat 3 (rev 1.2),arcade,lr-mame2003,rom_override,2,6,joy8way,,source_reviewed,unknown
 arcade/ultennis.zip,Ultimate Tennis,arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
 arcade/uballoon.zip,Ultra Balloon,arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/ultratnk.zip,Ultra Tank,arcade,lr-mame2003,rom_override,2,1,doublejoy8way,BUTTON1: Fire,unverified,unknown
@@ -2248,9 +2248,9 @@ arcade/wyvernf0.zip,Wyvern F-0,arcade,lr-fbneo,rom_override,,,,,unverified,unkno
 arcade/xmultipl.zip,"X Multiply (World, M81)",arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/xtheball.zip,X The Ball,arcade,lr-mame2010,rom_override,,,,,unverified,unknown
 arcade/xmen2pe.zip,X-Men (2 Players ver EAA),arcade,lr-mame2010,rom_override,,,,,unverified,unknown
-arcade/xmen.zip,X-Men (4 Players ver UBB),arcade,lr-mame2003,system_default,4,3,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Mutant Power,unverified,unknown
-arcade/xmvsf.zip,X-Men vs. Street Fighter (Euro 961004),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Punch - Light; BUTTON2: Punch - Medium; BUTTON3: Punch - Heavy; BUTTON4: Kick - Light; BUTTON5: Kick - Medium; BUTTON6: Kick - Heavy,unverified,unknown
-arcade/xmcota.zip,X-Men: Children of the Atom (Euro 950331),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Punch - Jab ; BUTTON2: Punch - Strong; BUTTON3: Punch - Fierce; BUTTON4: Kick - Short; BUTTON5: Kick - Forward; BUTTON6: Kick - Roundhouse,unverified,unknown
+arcade/xmen.zip,X-Men (4 Players ver UBB),arcade,lr-mame2003,system_default,4,3,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Mutant Power,source_reviewed,unknown
+arcade/xmvsf.zip,X-Men vs. Street Fighter (Euro 961004),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Punch - Light; BUTTON2: Punch - Medium; BUTTON3: Punch - Heavy; BUTTON4: Kick - Light; BUTTON5: Kick - Medium; BUTTON6: Kick - Heavy,source_reviewed,unknown
+arcade/xmcota.zip,X-Men: Children of the Atom (Euro 950331),arcade,lr-fbalpha2012,rom_override,2,6,joy8way,BUTTON1: Punch - Jab ; BUTTON2: Punch - Strong; BUTTON3: Punch - Fierce; BUTTON4: Kick - Short; BUTTON5: Kick - Forward; BUTTON6: Kick - Roundhouse,source_reviewed,unknown
 arcade/xsleena.zip,Xain'd Sleena (World),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Fire; BUTTON2: Jump,unverified,unknown
 arcade/xenophob.zip,Xenophobe,arcade,lr-mame2003,rom_override,3,3,joy8way,BUTTON1: Fire / Punch; BUTTON2: Left Button; BUTTON3: Right Button,unverified,unknown
 arcade/xevious.zip,Xevious (Namco),arcade,lr-mame2003,rom_override,2,2,joy8way,BUTTON1: Zapper; BUTTON2: Blaster,unverified,unknown

@@ -1,0 +1,1720 @@
+{
+  "schema_version": 1,
+  "release": "v2",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/simpsons.zip",
+      "slug": "simpsons",
+      "title": "The Simpsons",
+      "original": "simpsons.png",
+      "sidebar": [
+        1707,
+        141,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "59398dda09dc5f22d1652262e2ba57728ed30a646bbd7e006c95680c0300af17",
+      "preset": "simpsons.cfg",
+      "states": [
+        "simpsons-play.png",
+        "simpsons-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "Y": "Jump",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Attack",
+          "Y": "Jump"
+        },
+        "P3": {
+          "B": "Attack",
+          "Y": "Jump"
+        },
+        "P4": {
+          "B": "Attack",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/tmnt.zip",
+      "slug": "tmnt",
+      "title": "Teenage Mutant Ninja Turtles",
+      "original": "tmnt.png",
+      "sidebar": [
+        1703,
+        765,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          450,
+          220,
+          260
+        ]
+      ],
+      "placement_note": "Lower-right character art beneath HOW TO PLAY; instruction box retained.",
+      "guide_note": "",
+      "original_sha256": "be596cf98bd7e7eebd1658a5fb2c7aed1afec1405d4c2b81236dbb9dbdda63d9",
+      "preset": "tmnt.cfg",
+      "states": [
+        "tmnt-play.png",
+        "tmnt-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Jump",
+          "Y": "Attack",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Jump",
+          "Y": "Attack"
+        },
+        "P3": {
+          "B": "Jump",
+          "Y": "Attack"
+        },
+        "P4": {
+          "B": "Jump",
+          "Y": "Attack"
+        }
+      }
+    },
+    {
+      "id": "arcade/xmen.zip",
+      "slug": "xmen",
+      "title": "X-Men",
+      "original": "xmen.png",
+      "sidebar": [
+        8,
+        8,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        240,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          850,
+          220,
+          230
+        ]
+      ],
+      "placement_note": "Upper-left logo area; right-bottom HOW TO PLAY retained. Character biography art remains underneath the translucent panel.",
+      "guide_note": "",
+      "original_sha256": "2691a0c897e4dc941cbe051ad25a2e339c0399b71a2552a4ca7de0af8829bfe4",
+      "preset": "xmen.cfg",
+      "states": [
+        "xmen-play.png",
+        "xmen-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Mutant Power",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Mutant Power"
+        },
+        "P3": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Mutant Power"
+        },
+        "P4": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Mutant Power"
+        }
+      }
+    },
+    {
+      "id": "arcade/ssriders.zip",
+      "slug": "ssriders",
+      "title": "Sunset Riders",
+      "original": "ssriders.png",
+      "sidebar": [
+        1704,
+        175,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "3e338fa8923d01006627354297a8b10e5ae91d6ca59b77e966c950b4f7c2b962",
+      "preset": "ssriders.cfg",
+      "states": [
+        "ssriders-play.png",
+        "ssriders-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "Y": "Jump",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Shoot",
+          "Y": "Jump"
+        },
+        "P3": {
+          "B": "Shoot",
+          "Y": "Jump"
+        },
+        "P4": {
+          "B": "Shoot",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/captaven.zip",
+      "slug": "captaven",
+      "title": "Captain America and the Avengers",
+      "original": "captaven.png",
+      "sidebar": [
+        1704,
+        12,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "7368f9f8884e9fe5714aa7c31c3250e027acc158cf27839beaacf7b12d07f7b4",
+      "preset": "captaven.cfg",
+      "states": [
+        "captaven-play.png",
+        "captaven-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "Y": "Jump",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Attack",
+          "Y": "Jump"
+        },
+        "P3": {
+          "B": "Attack",
+          "Y": "Jump"
+        },
+        "P4": {
+          "B": "Attack",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/nbajam.zip",
+      "slug": "nbajam",
+      "title": "NBA Jam",
+      "original": "nbajam.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Right wood court above Midway logo.",
+      "guide_note": "Shoot / Block and Pass / Steal depend on offense or defense.",
+      "original_sha256": "5d87421d24c7c2a57e312436492094cd76b13cfe73b8222eb254aeb5eedd4e88",
+      "preset": "nbajam.cfg",
+      "states": [
+        "nbajam-play.png",
+        "nbajam-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal"
+        },
+        "P3": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal"
+        },
+        "P4": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal"
+        }
+      }
+    },
+    {
+      "id": "arcade/nbajamte.zip",
+      "slug": "nbajamte",
+      "title": "NBA Jam Tournament Edition",
+      "original": "nbajamte.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          980,
+          220,
+          100
+        ]
+      ],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "Shoot / Block and Pass / Steal depend on offense or defense.",
+      "original_sha256": "18f3c69ca16c8d444ee08471ed0601ce9b0da1f51870386fc9cef8dc41b304bb",
+      "preset": "nbajamte.cfg",
+      "states": [
+        "nbajamte-play.png",
+        "nbajamte-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal"
+        },
+        "P3": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal"
+        },
+        "P4": {
+          "B": "Turbo",
+          "Y": "Shoot Block",
+          "X": "Pass Steal"
+        }
+      }
+    },
+    {
+      "id": "arcade/gauntlet.zip",
+      "slug": "gauntlet",
+      "title": "Gauntlet",
+      "original": "gauntlet.png",
+      "sidebar": [
+        1704,
+        360,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Right green field between character cards.",
+      "guide_note": "Insert coin, then press Magic to start.",
+      "original_sha256": "e04b8b2f9db66c686ce66e2b32e71905299fa226de41f27845662d8495dcdd9c",
+      "preset": "gauntlet.cfg",
+      "states": [
+        "gauntlet-play.png",
+        "gauntlet-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Magic Start",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Fire",
+          "Y": "Magic Start"
+        },
+        "P3": {
+          "B": "Fire",
+          "Y": "Magic Start"
+        },
+        "P4": {
+          "B": "Fire",
+          "Y": "Magic Start"
+        }
+      }
+    },
+    {
+      "id": "arcade/gaunt2.zip",
+      "slug": "gaunt2",
+      "title": "Gauntlet II",
+      "original": "gaunt2.png",
+      "sidebar": [
+        1704,
+        260,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "Insert coin, then press Magic to start.",
+      "original_sha256": "00103ed16eff9d2cf17a18ccc2b23371591e143a47b80451af30f19eb5225b46",
+      "preset": "gaunt2.cfg",
+      "states": [
+        "gaunt2-play.png",
+        "gaunt2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Magic Start",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Fire",
+          "Y": "Magic Start"
+        },
+        "P3": {
+          "B": "Fire",
+          "Y": "Magic Start"
+        },
+        "P4": {
+          "B": "Fire",
+          "Y": "Magic Start"
+        }
+      }
+    },
+    {
+      "id": "arcade/tmnt2.zip",
+      "slug": "tmnt2",
+      "title": "TMNT: Turtles in Time",
+      "original": "tmnt2.png",
+      "sidebar": [
+        12,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        240,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          140,
+          220,
+          190
+        ]
+      ],
+      "placement_note": "Upper-left purple field below title; right-side HOW TO PLAY retained.",
+      "guide_note": "",
+      "original_sha256": "126ebd0414b58d3292b184b8dd575a59daf72c18ee113447e838fefd4c6676a4",
+      "preset": "tmnt2.cfg",
+      "states": [
+        "tmnt2-play.png",
+        "tmnt2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Jump",
+          "B": "Attack"
+        },
+        "P2": {
+          "A": "Jump",
+          "B": "Attack"
+        },
+        "P3": {
+          "A": "Jump",
+          "B": "Attack"
+        },
+        "P4": {
+          "A": "Jump",
+          "B": "Attack"
+        }
+      }
+    },
+    {
+      "id": "arcade/ddsom.zip",
+      "slug": "ddsom",
+      "title": "Dungeons & Dragons: Shadow over Mystara",
+      "original": "ddsom.png",
+      "sidebar": [
+        6,
+        1,
+        200,
+        276
+      ],
+      "safe_region": [
+        0,
+        0,
+        240,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          280,
+          240,
+          580
+        ],
+        [
+          1700,
+          140,
+          220,
+          700
+        ]
+      ],
+      "placement_note": "Upper-left title/background above item-use panels; all item/technique panels retained.",
+      "guide_note": "Select: cycle item / spell    Use: activate selected item / spell",
+      "original_sha256": "83ae5948627cd51425bb5299641615c293f74866f339edf040cee6f075191eac",
+      "preset": "ddsom.cfg",
+      "states": [
+        "ddsom-play.png",
+        "ddsom-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Select",
+          "X": "Use"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Select",
+          "X": "Use"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Select",
+          "X": "Use"
+        },
+        "P4": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Select",
+          "X": "Use"
+        }
+      }
+    },
+    {
+      "id": "arcade/ddtod.zip",
+      "slug": "ddtod",
+      "title": "Dungeons & Dragons: Tower of Doom",
+      "original": "ddtod.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          325,
+          240,
+          555
+        ]
+      ],
+      "placement_note": "Upper-right flames; left instructions retained.",
+      "guide_note": "Select: cycle item / spell    Use: activate selected item / spell",
+      "original_sha256": "9cdf348be1caa0243418b6758759f01d0cd5051f74f4afdb5d700e8500ffd7d6",
+      "preset": "ddtod.cfg",
+      "states": [
+        "ddtod-play.png",
+        "ddtod-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Use",
+          "X": "Select"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Use",
+          "X": "Select"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Use",
+          "X": "Select"
+        },
+        "P4": {
+          "B": "Attack",
+          "A": "Jump",
+          "Y": "Use",
+          "X": "Select"
+        }
+      }
+    },
+    {
+      "id": "arcade/batcir.zip",
+      "slug": "batcir",
+      "title": "Battle Circuit",
+      "original": "batcir.png",
+      "sidebar": [
+        1704,
+        710,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "fb676fc531bbc01736c68d01316d67f658c90d212d7d0d9d6762a4e4d0eab2c8",
+      "preset": "batcir.cfg",
+      "states": [
+        "batcir-play.png",
+        "batcir-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P3": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P4": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/sfa.zip",
+      "slug": "sfa",
+      "title": "Street Fighter Alpha",
+      "original": "sfa.png",
+      "sidebar": [
+        1704,
+        610,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "b12df181cd76bdd4e0611254ccce34016906fa78165ea64c51938eb67e3d5639",
+      "preset": "sfa.cfg",
+      "states": [
+        "sfa-play.png",
+        "sfa-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/sfa2.zip",
+      "slug": "sfa2",
+      "title": "Street Fighter Alpha 2",
+      "original": "sfa2.png",
+      "sidebar": [
+        1704,
+        610,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "ff4cbb5ca69a99bf5c4e09690cf713f07571c20041112d97721ecc5db0c16276",
+      "preset": "sfa2.cfg",
+      "states": [
+        "sfa2-play.png",
+        "sfa2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/sfa3.zip",
+      "slug": "sfa3",
+      "title": "Street Fighter Alpha 3",
+      "original": "sfa3.png",
+      "sidebar": [
+        1704,
+        520,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "cb3252f1f938f81eacac4f9f1296f4ceee011d9a2f721b2360cde2618ca03fbd",
+      "preset": "sfa3.cfg",
+      "states": [
+        "sfa3-play.png",
+        "sfa3-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/sfiii3.zip",
+      "slug": "sfiii3",
+      "title": "Street Fighter III: 3rd Strike",
+      "original": "sfiii3.png",
+      "sidebar": [
+        1704,
+        700,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "13d4d8506db771f0f03dbd5194a1b583f63649e759de8b6d9b6a601976ffefb2",
+      "preset": "sfiii3.cfg",
+      "states": [
+        "sfiii3-play.png",
+        "sfiii3-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/msh.zip",
+      "slug": "msh",
+      "title": "Marvel Super Heroes",
+      "original": "msh.png",
+      "sidebar": [
+        1704,
+        145,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          480,
+          230,
+          260
+        ]
+      ],
+      "placement_note": "Upper-right blue field above caption; left control diagram retained.",
+      "guide_note": "",
+      "original_sha256": "d58160f0c426e18374831649dd8bfe37ce1bbde7dd915b7d8f22e6f968450021",
+      "preset": "msh.cfg",
+      "states": [
+        "msh-play.png",
+        "msh-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/mvsc.zip",
+      "slug": "mvsc",
+      "title": "Marvel vs. Capcom",
+      "original": "mvsc.png",
+      "sidebar": [
+        1704,
+        370,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "f87df8b4762f827c39ca8beb163fe44de8670e23f2ed0ce419bb66deadb5b1d2",
+      "preset": "mvsc.cfg",
+      "states": [
+        "mvsc-play.png",
+        "mvsc-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/xmvsf.zip",
+      "slug": "xmvsf",
+      "title": "X-Men vs. Street Fighter",
+      "original": "xmvsf.png",
+      "sidebar": [
+        1704,
+        650,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "bea0de69424bfa0a8d193a74e282ca99c84d806bba9dd35fe874dea60b9b0e73",
+      "preset": "xmvsf.cfg",
+      "states": [
+        "xmvsf-play.png",
+        "xmvsf-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/xmcota.zip",
+      "slug": "xmcota",
+      "title": "X-Men: Children of the Atom",
+      "original": "xmcota.png",
+      "sidebar": [
+        1704,
+        135,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "45a2e8518ba38f4a61674be6afe3bd234da1bae801912192c6e0e2852dc2d27d",
+      "preset": "xmcota.cfg",
+      "states": [
+        "xmcota-play.png",
+        "xmcota-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/sf2ce.zip",
+      "slug": "sf2ce",
+      "title": "Street Fighter II: Champion Edition",
+      "original": "sf2ce.png",
+      "sidebar": [
+        1704,
+        500,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          980,
+          240,
+          100
+        ],
+        [
+          1700,
+          980,
+          220,
+          100
+        ],
+        [
+          1700,
+          250,
+          220,
+          250
+        ]
+      ],
+      "placement_note": "Right sidebar below PLAY AS A BOSS caption; caption and lower instruction panel preserved.",
+      "guide_note": "",
+      "original_sha256": "ddb12e8ef5f760f045bea7eb10a95404d4d6dbe181ded70eba51266b238ec302",
+      "preset": "sf2ce.cfg",
+      "states": [
+        "sf2ce-play.png",
+        "sf2ce-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/sf2hf.zip",
+      "slug": "sf2hf",
+      "title": "Street Fighter II: Hyper Fighting",
+      "original": "sf2hf.png",
+      "sidebar": [
+        1704,
+        125,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "9218ca9e635ecea8a1f82a14df645f98218c7d7ee198dc6b8e8a8cbe491e4926",
+      "preset": "sf2hf.cfg",
+      "states": [
+        "sf2hf-play.png",
+        "sf2hf-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/ssf2.zip",
+      "slug": "ssf2",
+      "title": "Super Street Fighter II",
+      "original": "ssf2.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "c282ea2922d18d7260d1da7eeeb442ff845ae0a917036a76287f5d0ecf9ebacc",
+      "preset": "ssf2.cfg",
+      "states": [
+        "ssf2-play.png",
+        "ssf2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        },
+        "P2": {
+          "Y": "Weak Punch",
+          "X": "Medium Punch",
+          "L": "Strong Punch",
+          "B": "Weak Kick",
+          "A": "Medium Kick",
+          "R": "Strong Kick",
+          "RT": "3x Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/ssf2t.zip",
+      "slug": "ssf2t",
+      "title": "Super Street Fighter II Turbo",
+      "original": "ssf2t.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "88aa0e594d151804c57a995b27e092ee2838e4f96b850c896f9ef15013015240",
+      "preset": "ssf2t.cfg",
+      "states": [
+        "ssf2t-play.png",
+        "ssf2t-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Weak Punch",
+          "B": "Medium Punch",
+          "X": "Strong Punch",
+          "Y": "Weak Kick",
+          "L": "Medium Kick",
+          "R": "Strong Kick"
+        },
+        "P2": {
+          "A": "Weak Punch",
+          "B": "Medium Punch",
+          "X": "Strong Punch",
+          "Y": "Weak Kick",
+          "L": "Medium Kick",
+          "R": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/mk.zip",
+      "slug": "mk",
+      "title": "Mortal Kombat",
+      "original": "mk.png",
+      "sidebar": [
+        1704,
+        730,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "96943835c70ce7bac0eed161ad2d86948f344d1dcdafe55b8dde3f4a4aa7a733",
+      "preset": "mk.cfg",
+      "states": [
+        "mk-play.png",
+        "mk-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Block",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Block"
+        }
+      }
+    },
+    {
+      "id": "arcade/mk2.zip",
+      "slug": "mk2",
+      "title": "Mortal Kombat II",
+      "original": "mk2.png",
+      "sidebar": [
+        1704,
+        270,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "545e995296ef1f99b900584732b452a6caf72001c28900331d48f69d1c721e80",
+      "preset": "mk2.cfg",
+      "states": [
+        "mk2-play.png",
+        "mk2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Block",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Block"
+        }
+      }
+    },
+    {
+      "id": "arcade/mk3.zip",
+      "slug": "mk3",
+      "title": "Mortal Kombat 3",
+      "original": "mk3.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "922e103d2b0e96cae10f218c5064bbccd879af639e82fa486cbe7922ab16f005",
+      "preset": "mk3.cfg",
+      "states": [
+        "mk3-play.png",
+        "mk3-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Run",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Run"
+        }
+      }
+    },
+    {
+      "id": "arcade/umk3.zip",
+      "slug": "umk3",
+      "title": "Ultimate Mortal Kombat 3",
+      "original": "umk3.png",
+      "sidebar": [
+        1704,
+        140,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "593f4374a52040c890d78f6feacea9c431f8a03095dd27c0c0ce6ca24f1084c6",
+      "preset": "umk3.cfg",
+      "states": [
+        "umk3-play.png",
+        "umk3-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Run",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Low Punch",
+          "Y": "High Punch",
+          "X": "High Kick",
+          "A": "Low Kick",
+          "L": "Block",
+          "R": "Run"
+        }
+      }
+    },
+    {
+      "id": "arcade/kof98.zip",
+      "slug": "kof98",
+      "title": "The King of Fighters '98",
+      "original": "kof98.png",
+      "sidebar": [
+        1704,
+        650,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "49f6fa9331d4bf489a7388e4b9250e8e8b564e341622b6d86d40382333875bdb",
+      "preset": "kof98.cfg",
+      "states": [
+        "kof98-play.png",
+        "kof98-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Light Punch",
+          "A": "Light Kick",
+          "Y": "Strong Punch",
+          "X": "Strong Kick"
+        },
+        "P2": {
+          "B": "Light Punch",
+          "A": "Light Kick",
+          "Y": "Strong Punch",
+          "X": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/kof2002.zip",
+      "slug": "kof2002",
+      "title": "The King of Fighters 2002",
+      "original": "kof2002.png",
+      "sidebar": [
+        1704,
+        700,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "2cd4a2f2d250bb8fa8ce58ccd9c86d30b1090a4fe0dbc62ca030ca7a11ac9230",
+      "preset": "kof2002.cfg",
+      "states": [
+        "kof2002-play.png",
+        "kof2002-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Light Punch",
+          "A": "Light Kick",
+          "Y": "Strong Punch",
+          "X": "Strong Kick"
+        },
+        "P2": {
+          "B": "Light Punch",
+          "A": "Light Kick",
+          "Y": "Strong Punch",
+          "X": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/samsho2.zip",
+      "slug": "samsho2",
+      "title": "Samurai Shodown II",
+      "original": "samsho2.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "B + A: strong slash    Y + X: strong kick (cabinet labels)",
+      "original_sha256": "2022c85f347d90798ded01e15caedc676dac8b1e84c3c217c8598c05be04a6e6",
+      "preset": "samsho2.cfg",
+      "states": [
+        "samsho2-play.png",
+        "samsho2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Light Slash",
+          "A": "Medium Slash",
+          "Y": "Light Kick",
+          "X": "Medium Kick"
+        },
+        "P2": {
+          "B": "Light Slash",
+          "A": "Medium Slash",
+          "Y": "Light Kick",
+          "X": "Medium Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/samsh5sp.zip",
+      "slug": "samsh5sp",
+      "title": "Samurai Shodown V Special",
+      "original": "samsh5sp.png",
+      "sidebar": [
+        1704,
+        120,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "B + A: strong slash (cabinet labels)",
+      "original_sha256": "83bdf82921175b05c26b5171cb4200f2957d31f6efdef3982ac7a6066ec87fcd",
+      "preset": "samsh5sp.cfg",
+      "states": [
+        "samsh5sp-play.png",
+        "samsh5sp-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Light Slash",
+          "A": "Medium Slash",
+          "Y": "Kick",
+          "X": "Meditate"
+        },
+        "P2": {
+          "B": "Light Slash",
+          "A": "Medium Slash",
+          "Y": "Kick",
+          "X": "Meditate"
+        }
+      }
+    },
+    {
+      "id": "arcade/fatfursp.zip",
+      "slug": "fatfursp",
+      "title": "Fatal Fury Special",
+      "original": "fatfursp.png",
+      "sidebar": [
+        1704,
+        80,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "d82c1f4e0b9b8b01869170724fc63e4a31cf44a5fa56d4cef1d2f7a5e7bfc14b",
+      "preset": "fatfursp.cfg",
+      "states": [
+        "fatfursp-play.png",
+        "fatfursp-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Light Punch",
+          "A": "Light Kick",
+          "Y": "Strong Punch",
+          "X": "Strong Kick"
+        },
+        "P2": {
+          "B": "Light Punch",
+          "A": "Light Kick",
+          "Y": "Strong Punch",
+          "X": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/rbff2.zip",
+      "slug": "rbff2",
+      "title": "Real Bout Fatal Fury 2",
+      "original": "rbff2.png",
+      "sidebar": [
+        1704,
+        170,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "",
+      "original_sha256": "c62f96dc0ddf5147e4bd435cf3ca8dcc5604a5bf79c803c9c26eee8f3ad88e79",
+      "preset": "rbff2.cfg",
+      "states": [
+        "rbff2-play.png",
+        "rbff2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Punch",
+          "A": "Kick",
+          "Y": "Power Attack",
+          "X": "Sway"
+        },
+        "P2": {
+          "B": "Punch",
+          "A": "Kick",
+          "Y": "Power Attack",
+          "X": "Sway"
+        }
+      }
+    }
+  ]
+}

@@ -11,7 +11,7 @@ The small sidebar must answer **what each button does in this game**. Use action
 1. Match the exact inventory ROM ID and configured core. Read core `retropie.pkg` for revision, and inspect core input code at that revision.
 2. Check global, system, actual core and game overrides, the active remap directory, selected controller device and core options. Metadata from a different core is only a lead.
 3. Resolve the controller's physical label → RetroPad input → core/game action. Record evidence in `controls/game-controls.overrides.json`; regenerate the catalog. Source review permits a draft with actions; physical checks are required for `cabinet_tested`.
-4. Never transfer clone or similarly named game mappings automatically. Never fill an unknown with a plausible guess. The initial Simpsons/Centipede layout-only presets are unfinished exceptions, not a template for completed guides.
+4. Never transfer clone or similarly named game mappings automatically. Never fill an unknown with a plausible guess. The initial Centipede layout-only preset is an unfinished exception, not a template for completed guides.
 5. Query the actual core's `retro_get_system_info` library name without initializing or loading content. **FB Alpha 2012 is not FB Alpha.** Using the wrong folder silently misses the per-game override.
 
 ## Build workflow
@@ -30,3 +30,11 @@ Use `tools/install_overlay_release.py` on the cabinet: plan-only first, `--apply
 Never announce physical success based only on file hashes. After the user launches the game, test sidebar rendering, Hotkey + P1 RT → full guide → sidebar, correct actions, pause/start/coin and existing hotkeys. The guide does not pause the game. Record physical confirmation separately from installation.
 
 Keep originals and prior releases. Preserve a deployment receipt and backup bytes. For rollback use `--restore BACKUP_DIRECTORY`; it refuses if overrides have changed since deployment. Review drift instead of forcing restoration. Removing a newly created override during rollback is intentional and must be within the authorized rollback request.
+
+## Mapping traps established by v2
+
+Read native MAME saved input configuration as well as RetroArch remaps. A saved entry can match its stored default; file presence alone does not imply remapping. Resolve button numbering through the installed core's RetroPad table.
+
+Mortal Kombat's historical controls.c labels disagree with the installed MAME 2003 driver input ordering. Match hardware port bits to named inputs in the pinned MAME driver evidence, then map installed button numbers through the installed core. Do not copy controls.dat labels by number. MAME 2010 and MAME 2003 also differ in RetroPad order. Preserve P1 RT's MAME-menu function and FBNeo's automatic three-kick mapping in action labels.
+
+Optional `guide_note` text belongs beneath the help subtitle; use it for combinations/context while keeping the sidebar short. See evidence-v2.json and controls/game-controls.overrides.json for exact per-title references.

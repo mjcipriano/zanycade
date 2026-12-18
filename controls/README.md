@@ -14,7 +14,7 @@ The catalog covers all **2,913 inventory file entries** captured December 13, 20
 | `installed-settings.json` | Sanitized selection facts from installed system defaults and ROM overrides, plus the discovered SNES remap file |
 | `arcade-reference.json` | Extracted input facts and action labels from pinned upstream sources, with URLs and SHA-256 hashes |
 
-Keys in the override file are **exact inventory-relative ROM paths**, including extension, such as `arcade/1943.zip`. Different versions and systems keep separate records. Titles are display labels, never lookup keys. The current override file is intentionally empty: no physical game-button mapping has been tested.
+Keys in the override file are **exact inventory-relative ROM paths**, including extension, such as `arcade/1943.zip`. Different versions and systems keep separate records. Titles are display labels, never lookup keys. The override file contains 36 source-reviewed game mappings, including the 35-game v2 overlay batch and Street Fighter II. None is marked cabinet-tested; physical checks remain pending.
 
 `reference_*` fields describe historical emulator metadata. `actions`, `bindings` and `led_channels` are reserved for reviewed cabinet-specific information. An upstream `BUTTON1` is not automatically panel A, Linux input 0 or PCA9685 channel 0. The configured emulator is the stored selection, not proof of which executable a custom launcher ultimately runs.
 

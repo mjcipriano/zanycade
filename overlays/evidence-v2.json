@@ -1,0 +1,790 @@
+{
+  "review_date": "2026-12-17",
+  "status": "source reviewed; no physical game tests",
+  "cores": {
+    "lr-mame2003": {
+      "name": "MAME 2003 (0.78)",
+      "version": "0.78 6728888",
+      "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-18T22:20:15-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mame2003-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"67288881c05f67d808646d6838043ca815f5535e\"\npkg_repo_date=\"2021-04-10T15:52:40+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-mame2010": {
+      "name": "MAME 2010",
+      "version": "0.139 932e6f2",
+      "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-21T01:38:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mame2010-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"932e6f2c4f13b67b29ab33428a4037dee9a236a8\"\npkg_repo_date=\"2021-04-12T17:24:29+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-fbalpha2012": {
+      "name": "FB Alpha 2012",
+      "version": "v0.2.97.29 7b731d0",
+      "library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-21T01:10:56-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/fbalpha2012.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"7b731d010339ecda87f147a104fdf19607690cbf\"\npkg_repo_date=\"2021-04-17T19:18:19+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-fbneo": {
+      "name": "FinalBurn Neo",
+      "version": "v1.0.0.01  8f90b8a",
+      "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "pkg": "pkg_origin=\"source\"\npkg_date=\"2021-04-26T19:07:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/FBNeo.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"8f90b8a38592a5e912058ecee9367077c426e1af\"\npkg_repo_date=\"2021-04-26T17:38:44+02:00\"\npkg_repo_extra=\"\"\n"
+    }
+  },
+  "source_files": [
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/input.c",
+      "sha256": "53f661cb5dc91585e70cfc79dda18787ec67cc6b3211969c6e0ba2f71bd90dd2"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/config.c",
+      "sha256": "3a82f83e08a56dda9f1574a9d75724a6d99a1ccfb27ef1cf52d5068943ae15d0"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.h",
+      "sha256": "d2445aac49ebd272c4d4f10aae75c49f4ffd17ba3435d2adb188367e0323c7d8"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+      "sha256": "db7a9a7aef9dcf17ffd8a4a6712d3793fb5db58e02aa5e4b154a403c1c6982db"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+      "sha256": "0fdb1339abe3d7265b676eb9e2bcb9dde1ebfe640130b6c26109cbd40443174f"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+      "sha256": "9505f9031d9ca0ade4be65fb9d576c5b3f36fb0bbe175257cf4bb4edfd3e855d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/xmen.c",
+      "sha256": "d5b881723cf0732e8f8a615cd52b3075d85f5d8b930022d513857f1180d02ebd"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+      "sha256": "e2b92c4e77c4de1fbbe7d832c0a4ec3c03cd1b76c5f6f0c121374fe830c61fba"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/simpsons.c",
+      "sha256": "f98ffacbc82d0a8c098ca1ca4676b18408a73f402a98354a301d817a61eb1295"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/deco32.c",
+      "sha256": "170b5c79736897ee940b90e026fa0e70789564adb88e069caffa3c8d635c2761"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+      "sha256": "bc77313af840683bff47a68d159009081fe33cabf1abfed6697746177bd8fc1f"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/tmnt.c",
+      "sha256": "36ef9880c93c3ea9ec8d95fe148c8ae93ff695f9ec7450b946c7667ccd38221b"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+      "sha256": "5ae71f0a5756ffd2a0ece09a5dd6a6ee2c0408d1c203ad785ceceb533be47a9d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/libretro_perf.h",
+      "sha256": "9578e9279da1bb901bc0bb46f15fd7ad541ae55f2b9cf2b61e5e13734fc35a7c"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+      "sha256": "f740fe142a8bb042d83bfd7a4aa1e044c00c580ac5de7467182582e5f0d5defb"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retroosd.c",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/video/tmnt.c",
+      "sha256": "da768f6ae6759a447f5c8a5410bcf2ac7a21e6e2707ebedf7bb2e57527f27f55"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c",
+      "sha256": "10fa4d645325165e1ddfc975cb15ab4e4d3f773fabae4f09da32ee68fa88b416"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c",
+      "sha256": "003d0aba1e5d690b431c5149288c9eed8e56184cd08217614fa10acf69bd336a"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+      "sha256": "3b11f5983949d201d051c2fe78a85e0de92d11a02952410140d710b87bffba69"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/libretro.cpp",
+      "sha256": "99f993fbbbb32069da1bbb1936c1913e49bda1ef1a1fe4637c5eae9fe0d515cd"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/cps3snd.cpp",
+      "sha256": "26dd950aa7bdd26e0a901cc627a9bd5704d8969eb9d762d0786a5739adf1ced0"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/cps3run.cpp",
+      "sha256": "f50073b51979db4def99b611f49fdeef61a7deed6d7d1700903c03305b04ba53"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp",
+      "sha256": "cae9af092849c0726bd1015a4cc73341f6e86cd301b73d2c88675efc7184f8d7"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/neogeo/d_neogeo.cpp",
+      "sha256": "e96e2a65da16d8ad51f6196acfb48496ceee283d468b6117dda77d05ad612b16"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps1.cpp",
+      "sha256": "c81cda9572d93b0c33f3ab41794199ee9f00e1201914047330c8e7636408d6a9"
+    },
+    {
+      "url": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+      "sha256": "f28f31c91ffd8c5b6fe8e4ddccfaa848860afd1cbe8b272ab0d5bcb654e1c07d"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.h",
+      "sha256": "b89a714b4ec6c11025e83a6b0907e519f940ec166a74c5dbdea439b2993ed897"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+      "sha256": "200a40a36ca5875c5ad73e87ee6b2ffa87ee09e523cdbc5ff5d348010cef8ac6"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/libretro.cpp",
+      "sha256": "edb05657b817d8f6e8fb3ccdf7062d22f2adaec9a9a3a50c393fc524c4412015"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp",
+      "sha256": "0fefe0fc1e335c99ec0579106e0e0a6e48e04ea593af84dd21cbced266c50faa"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+      "sha256": "abf64dd9cdb09881b6a224745e505e658b61726f4d08080ab728039ca6e7861c"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/neogeo.cpp",
+      "sha256": "d03594f367b8a0d91f6aff30f906c8d425facd0b82c124e7745ec522a365cc2b"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+      "sha256": "11d038b1d72dd18a0b220752298fd8d22415b1c754f76efa8733b15b4d41c230"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp",
+      "sha256": "a2fc045dffb840fcb4b18dfc0478f5d5af1d9869a486943992b9948e28a1c514"
+    }
+  ],
+  "native_config_result": "MAME2003 default and present per-game stored sequences equal saved defaults. MAME2010 only default P1 joystick Up keyboard assignment; no game button remaps.",
+  "games": {
+    "simpsons": {
+      "title": "The Simpsons",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Attack",
+        "Y": "Jump"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/simpsons.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": ""
+    },
+    "tmnt": {
+      "title": "Teenage Mutant Ninja Turtles",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Jump",
+        "Y": "Attack"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/tmnt.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Press Attack + Jump together for a special attack."
+    },
+    "xmen": {
+      "title": "X-Men",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Attack",
+        "Y": "Jump",
+        "X": "Mutant Power"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/xmen.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Mutant Power consumes energy; use it sparingly."
+    },
+    "ssriders": {
+      "title": "Sunset Riders",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Shoot",
+        "Y": "Jump"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/tmnt.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": ""
+    },
+    "captaven": {
+      "title": "Captain America and the Avengers",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Attack",
+        "Y": "Jump"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/deco32.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Attack also starts the selected character."
+    },
+    "nbajam": {
+      "title": "NBA Jam",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Turbo",
+        "Y": "Shoot Block",
+        "X": "Pass Steal"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Shoot / Block and Pass / Steal depend on offense or defense."
+    },
+    "nbajamte": {
+      "title": "NBA Jam Tournament Edition",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Turbo",
+        "Y": "Shoot Block",
+        "X": "Pass Steal"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Uses nbajam_ctrl and the separately checked nbajamte input ports. Shoot / Block and Pass / Steal depend on offense or defense."
+    },
+    "gauntlet": {
+      "title": "Gauntlet",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Fire",
+        "Y": "Magic Start"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Use the Magic button to start after inserting a coin."
+    },
+    "gaunt2": {
+      "title": "Gauntlet II",
+      "core": "lr-mame2003",
+      "players": 4,
+      "buttons": {
+        "B": "Fire",
+        "Y": "Magic Start"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Use the Magic button to start after inserting a coin."
+    },
+    "tmnt2": {
+      "title": "TMNT: Turtles in Time",
+      "core": "lr-mame2010",
+      "players": 4,
+      "buttons": {
+        "A": "Jump",
+        "B": "Attack"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tmnt.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "The selected MAME 2010 core maps buttons 1/2 to A/B, unlike TMNT in MAME 2003. Press Attack + Jump together for a special attack. Autofire disabled."
+    },
+    "ddsom": {
+      "title": "Dungeons & Dragons: Shadow over Mystara",
+      "core": "lr-fbalpha2012",
+      "players": 4,
+      "buttons": {
+        "B": "Attack",
+        "A": "Jump",
+        "Y": "Select",
+        "X": "Use"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Select cycles items/spells; Use activates the selected item/spell. The two D&D games swap Select and Use."
+    },
+    "ddtod": {
+      "title": "Dungeons & Dragons: Tower of Doom",
+      "core": "lr-fbalpha2012",
+      "players": 4,
+      "buttons": {
+        "B": "Attack",
+        "A": "Jump",
+        "Y": "Use",
+        "X": "Select"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Select cycles items/spells; Use activates the selected item/spell. The two D&D games swap Select and Use."
+    },
+    "batcir": {
+      "title": "Battle Circuit",
+      "core": "lr-fbalpha2012",
+      "players": 4,
+      "buttons": {
+        "B": "Attack",
+        "A": "Jump"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": ""
+    },
+    "sfa": {
+      "title": "Street Fighter Alpha",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "sfa2": {
+      "title": "Street Fighter Alpha 2",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "sfa3": {
+      "title": "Street Fighter Alpha 3",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "sfiii3": {
+      "title": "Street Fighter III: 3rd Strike",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "msh": {
+      "title": "Marvel Super Heroes",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "mvsc": {
+      "title": "Marvel vs. Capcom",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "xmvsf": {
+      "title": "X-Men vs. Street Fighter",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "xmcota": {
+      "title": "X-Men: Children of the Atom",
+      "core": "lr-fbalpha2012",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Exact driver input list checked; classic RetroPad layout. Configured fba macro assignments are None."
+    },
+    "sf2ce": {
+      "title": "Street Fighter II: Champion Edition",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick",
+        "RT": "3x Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+      ],
+      "notes": "Classic/default device mapping. RT alone is the automatic three-kick macro; Hotkey + RT switches the guide. No controller-device override or remap."
+    },
+    "sf2hf": {
+      "title": "Street Fighter II: Hyper Fighting",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick",
+        "RT": "3x Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp"
+      ],
+      "notes": "Classic/default device mapping. RT alone is the automatic three-kick macro; Hotkey + RT switches the guide. No controller-device override or remap."
+    },
+    "ssf2": {
+      "title": "Super Street Fighter II",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "Y": "Weak Punch",
+        "X": "Medium Punch",
+        "L": "Strong Punch",
+        "B": "Weak Kick",
+        "A": "Medium Kick",
+        "R": "Strong Kick",
+        "RT": "3x Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "Classic/default device mapping. RT alone is the automatic three-kick macro; Hotkey + RT switches the guide. No controller-device override or remap."
+    },
+    "ssf2t": {
+      "title": "Super Street Fighter II Turbo",
+      "core": "lr-mame2010",
+      "players": 2,
+      "buttons": {
+        "A": "Weak Punch",
+        "B": "Medium Punch",
+        "X": "Strong Punch",
+        "Y": "Weak Kick",
+        "L": "Medium Kick",
+        "R": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cps2.c",
+        "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp"
+      ],
+      "notes": "MAME 2010 buttons 1\u20136 map A/B/X/Y/L/R. CPS2 input bit positions match the named Capcom input table. Autofire disabled; saved game config has no input remaps."
+    },
+    "mk": {
+      "title": "Mortal Kombat",
+      "core": "lr-mame2003",
+      "players": 2,
+      "buttons": {
+        "B": "Low Punch",
+        "Y": "High Punch",
+        "X": "High Kick",
+        "A": "Low Kick",
+        "L": "Block",
+        "R": "Block"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midtunit.cpp"
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending."
+    },
+    "mk2": {
+      "title": "Mortal Kombat II",
+      "core": "lr-mame2003",
+      "players": 2,
+      "buttons": {
+        "B": "Low Punch",
+        "Y": "High Punch",
+        "X": "High Kick",
+        "A": "Low Kick",
+        "L": "Block",
+        "R": "Block"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midtunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midtunit.cpp"
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending."
+    },
+    "mk3": {
+      "title": "Mortal Kombat 3",
+      "core": "lr-mame2003",
+      "players": 2,
+      "buttons": {
+        "B": "Low Punch",
+        "Y": "High Punch",
+        "X": "High Kick",
+        "A": "Low Kick",
+        "L": "Block",
+        "R": "Run"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midwunit.cpp"
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending."
+    },
+    "umk3": {
+      "title": "Ultimate Mortal Kombat 3",
+      "core": "lr-mame2003",
+      "players": 2,
+      "buttons": {
+        "B": "Low Punch",
+        "Y": "High Punch",
+        "X": "High Kick",
+        "A": "Low Kick",
+        "L": "Block",
+        "R": "Run"
+      },
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+        "https://github.com/mamedev/mame/blob/3fbae46d1d23997cb20a4b57f711b56149fda172/src/mame/williams/midwunit.cpp"
+      ],
+      "notes": "Input bit positions, not stale controls.c button numbers: installed button2=IN0 0x0010 High Punch; button5=0x0020 Block; button3=0x0040 High Kick; button1=Low Punch and button4=Low Kick in auxiliary input. Button6 is second Block in MK/MK2 and Run in MK3/UMK3. UMK3 explicitly uses mk3 input ports. Physical test pending."
+    },
+    "kof98": {
+      "title": "The King of Fighters '98",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "B": "Light Punch",
+        "A": "Light Kick",
+        "Y": "Strong Punch",
+        "X": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://www.gamingalexandria.com/highquality/neogeo/King%20of%20Fighters%20%2798%2C%20The/King%20of%20Fighters%20%2798%2C%20The%20-%20Manual.pdf"
+      ],
+      "notes": "SNK manual controller settings; indexed manual table. Neo Geo A/B/C/D are cabinet B/A/Y/X."
+    },
+    "kof2002": {
+      "title": "The King of Fighters 2002",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "B": "Light Punch",
+        "A": "Light Kick",
+        "Y": "Strong Punch",
+        "X": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://www.snk-corp.co.jp/official/kof2002/english/e_kof2002_system.html"
+      ],
+      "notes": "SNK original controls; Neo Geo A/B/C/D are cabinet B/A/Y/X."
+    },
+    "samsho2": {
+      "title": "Samurai Shodown II",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "B": "Light Slash",
+        "A": "Medium Slash",
+        "Y": "Light Kick",
+        "X": "Medium Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://samuraianiv.snk-corp.co.jp/english/title/samurai-shodown2/index.php"
+      ],
+      "notes": "Cabinet B+A = strong slash; Y+X = strong kick. Slash becomes punch when unarmed."
+    },
+    "samsh5sp": {
+      "title": "Samurai Shodown V Special",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "B": "Light Slash",
+        "A": "Medium Slash",
+        "Y": "Kick",
+        "X": "Meditate"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://samuraianiv.snk-corp.co.jp/english/title/samurai-shodown9/index.php"
+      ],
+      "notes": "Cabinet B+A = strong slash. Meditate is the neutral D-button action; directional D actions are contextual."
+    },
+    "fatfursp": {
+      "title": "Fatal Fury Special",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "B": "Light Punch",
+        "A": "Light Kick",
+        "Y": "Strong Punch",
+        "X": "Strong Kick"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://rq87.flyingomelette.com/RQ/NG/MS/FFS/hh.jpg"
+      ],
+      "notes": "SNK instruction manual, pages 10\u201311: A/B/C/D attacks. Cabinet B+A changes fighting line; Y+X powerful attack."
+    },
+    "rbff2": {
+      "title": "Real Bout Fatal Fury 2",
+      "core": "lr-fbneo",
+      "players": 2,
+      "buttons": {
+        "B": "Punch",
+        "A": "Kick",
+        "Y": "Power Attack",
+        "X": "Sway"
+      },
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://db.hfsplay.fr/files/2018/10/06/40cc8990-9fb3-4570-9fad-83d4b7e80d98.pdf"
+      ],
+      "notes": "SNK manual page 8: A punch, B kick, C power attack, D sway movement (change plane)."
+    }
+  },
+  "limitations": [
+    "No ROM execution or physical button tests.",
+    "Primary attacks shown; directional attacks and multi-button combinations are contextual.",
+    "Original bezel copies do not imply original copyright ownership."
+  ]
+}

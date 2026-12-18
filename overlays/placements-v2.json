@@ -1,0 +1,815 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [
+    {
+      "id": "arcade/simpsons.zip",
+      "slug": "simpsons",
+      "title": "The Simpsons",
+      "original": "simpsons.png",
+      "sidebar": [
+        1707,
+        141,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/tmnt.zip",
+      "slug": "tmnt",
+      "title": "Teenage Mutant Ninja Turtles",
+      "original": "tmnt.png",
+      "sidebar": [
+        1703,
+        765,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          450,
+          220,
+          260
+        ]
+      ],
+      "placement_note": "Lower-right character art beneath HOW TO PLAY; instruction box retained.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/xmen.zip",
+      "slug": "xmen",
+      "title": "X-Men",
+      "original": "xmen.png",
+      "sidebar": [
+        8,
+        8,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        240,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          850,
+          220,
+          230
+        ]
+      ],
+      "placement_note": "Upper-left logo area; right-bottom HOW TO PLAY retained. Character biography art remains underneath the translucent panel.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/ssriders.zip",
+      "slug": "ssriders",
+      "title": "Sunset Riders",
+      "original": "ssriders.png",
+      "sidebar": [
+        1704,
+        175,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/captaven.zip",
+      "slug": "captaven",
+      "title": "Captain America and the Avengers",
+      "original": "captaven.png",
+      "sidebar": [
+        1704,
+        12,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/nbajam.zip",
+      "slug": "nbajam",
+      "title": "NBA Jam",
+      "original": "nbajam.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Right wood court above Midway logo.",
+      "guide_note": "Shoot / Block and Pass / Steal depend on offense or defense."
+    },
+    {
+      "id": "arcade/nbajamte.zip",
+      "slug": "nbajamte",
+      "title": "NBA Jam Tournament Edition",
+      "original": "nbajamte.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          980,
+          220,
+          100
+        ]
+      ],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "Shoot / Block and Pass / Steal depend on offense or defense."
+    },
+    {
+      "id": "arcade/gauntlet.zip",
+      "slug": "gauntlet",
+      "title": "Gauntlet",
+      "original": "gauntlet.png",
+      "sidebar": [
+        1704,
+        360,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Right green field between character cards.",
+      "guide_note": "Insert coin, then press Magic to start."
+    },
+    {
+      "id": "arcade/gaunt2.zip",
+      "slug": "gaunt2",
+      "title": "Gauntlet II",
+      "original": "gaunt2.png",
+      "sidebar": [
+        1704,
+        260,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "Insert coin, then press Magic to start."
+    },
+    {
+      "id": "arcade/tmnt2.zip",
+      "slug": "tmnt2",
+      "title": "TMNT: Turtles in Time",
+      "original": "tmnt2.png",
+      "sidebar": [
+        12,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        240,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          140,
+          220,
+          190
+        ]
+      ],
+      "placement_note": "Upper-left purple field below title; right-side HOW TO PLAY retained.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/ddsom.zip",
+      "slug": "ddsom",
+      "title": "Dungeons & Dragons: Shadow over Mystara",
+      "original": "ddsom.png",
+      "sidebar": [
+        6,
+        1,
+        200,
+        276
+      ],
+      "safe_region": [
+        0,
+        0,
+        240,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          280,
+          240,
+          580
+        ],
+        [
+          1700,
+          140,
+          220,
+          700
+        ]
+      ],
+      "placement_note": "Upper-left title/background above item-use panels; all item/technique panels retained.",
+      "guide_note": "Select: cycle item / spell    Use: activate selected item / spell"
+    },
+    {
+      "id": "arcade/ddtod.zip",
+      "slug": "ddtod",
+      "title": "Dungeons & Dragons: Tower of Doom",
+      "original": "ddtod.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          325,
+          240,
+          555
+        ]
+      ],
+      "placement_note": "Upper-right flames; left instructions retained.",
+      "guide_note": "Select: cycle item / spell    Use: activate selected item / spell"
+    },
+    {
+      "id": "arcade/batcir.zip",
+      "slug": "batcir",
+      "title": "Battle Circuit",
+      "original": "batcir.png",
+      "sidebar": [
+        1704,
+        710,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/sfa.zip",
+      "slug": "sfa",
+      "title": "Street Fighter Alpha",
+      "original": "sfa.png",
+      "sidebar": [
+        1704,
+        610,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/sfa2.zip",
+      "slug": "sfa2",
+      "title": "Street Fighter Alpha 2",
+      "original": "sfa2.png",
+      "sidebar": [
+        1704,
+        610,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/sfa3.zip",
+      "slug": "sfa3",
+      "title": "Street Fighter Alpha 3",
+      "original": "sfa3.png",
+      "sidebar": [
+        1704,
+        520,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/sfiii3.zip",
+      "slug": "sfiii3",
+      "title": "Street Fighter III: 3rd Strike",
+      "original": "sfiii3.png",
+      "sidebar": [
+        1704,
+        700,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/msh.zip",
+      "slug": "msh",
+      "title": "Marvel Super Heroes",
+      "original": "msh.png",
+      "sidebar": [
+        1704,
+        145,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          480,
+          230,
+          260
+        ]
+      ],
+      "placement_note": "Upper-right blue field above caption; left control diagram retained.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/mvsc.zip",
+      "slug": "mvsc",
+      "title": "Marvel vs. Capcom",
+      "original": "mvsc.png",
+      "sidebar": [
+        1704,
+        370,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/xmvsf.zip",
+      "slug": "xmvsf",
+      "title": "X-Men vs. Street Fighter",
+      "original": "xmvsf.png",
+      "sidebar": [
+        1704,
+        650,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/xmcota.zip",
+      "slug": "xmcota",
+      "title": "X-Men: Children of the Atom",
+      "original": "xmcota.png",
+      "sidebar": [
+        1704,
+        135,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/sf2ce.zip",
+      "slug": "sf2ce",
+      "title": "Street Fighter II: Champion Edition",
+      "original": "sf2ce.png",
+      "sidebar": [
+        1704,
+        500,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          980,
+          240,
+          100
+        ],
+        [
+          1700,
+          980,
+          220,
+          100
+        ],
+        [
+          1700,
+          250,
+          220,
+          250
+        ]
+      ],
+      "placement_note": "Right sidebar below PLAY AS A BOSS caption; caption and lower instruction panel preserved.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/sf2hf.zip",
+      "slug": "sf2hf",
+      "title": "Street Fighter II: Hyper Fighting",
+      "original": "sf2hf.png",
+      "sidebar": [
+        1704,
+        125,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/ssf2.zip",
+      "slug": "ssf2",
+      "title": "Super Street Fighter II",
+      "original": "ssf2.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/ssf2t.zip",
+      "slug": "ssf2t",
+      "title": "Super Street Fighter II Turbo",
+      "original": "ssf2t.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/mk.zip",
+      "slug": "mk",
+      "title": "Mortal Kombat",
+      "original": "mk.png",
+      "sidebar": [
+        1704,
+        730,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/mk2.zip",
+      "slug": "mk2",
+      "title": "Mortal Kombat II",
+      "original": "mk2.png",
+      "sidebar": [
+        1704,
+        270,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/mk3.zip",
+      "slug": "mk3",
+      "title": "Mortal Kombat 3",
+      "original": "mk3.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/umk3.zip",
+      "slug": "umk3",
+      "title": "Ultimate Mortal Kombat 3",
+      "original": "umk3.png",
+      "sidebar": [
+        1704,
+        140,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/kof98.zip",
+      "slug": "kof98",
+      "title": "The King of Fighters '98",
+      "original": "kof98.png",
+      "sidebar": [
+        1704,
+        650,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/kof2002.zip",
+      "slug": "kof2002",
+      "title": "The King of Fighters 2002",
+      "original": "kof2002.png",
+      "sidebar": [
+        1704,
+        700,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/samsho2.zip",
+      "slug": "samsho2",
+      "title": "Samurai Shodown II",
+      "original": "samsho2.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "B + A: strong slash    Y + X: strong kick (cabinet labels)"
+    },
+    {
+      "id": "arcade/samsh5sp.zip",
+      "slug": "samsh5sp",
+      "title": "Samurai Shodown V Special",
+      "original": "samsh5sp.png",
+      "sidebar": [
+        1704,
+        120,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": "B + A: strong slash (cabinet labels)"
+    },
+    {
+      "id": "arcade/fatfursp.zip",
+      "slug": "fatfursp",
+      "title": "Fatal Fury Special",
+      "original": "fatfursp.png",
+      "sidebar": [
+        1704,
+        80,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    },
+    {
+      "id": "arcade/rbff2.zip",
+      "slug": "rbff2",
+      "title": "Real Bout Fatal Fury 2",
+      "original": "rbff2.png",
+      "sidebar": [
+        1704,
+        170,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed side artwork; sidebar stays outside the transparent gameplay window.",
+      "guide_note": ""
+    }
+  ]
+}

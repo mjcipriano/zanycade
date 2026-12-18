@@ -7,7 +7,8 @@ Each game has two full-screen RGBA images in one RetroArch preset:
 
 ![Player-facing cabinet controls](cabinet-guide.svg)
 
-**Status:** release v1 installed December 14, 2026 for Simpsons, Street Fighter II and Centipede; presets load on the next launch of those games. Runtime rendering and the physical toggle await a cabinet test. Street Fighter II shows Weak/Medium/Strong Punch and Kick on the corresponding physical buttons, traced from the exact installed FB Alpha 2012 source revision and configuration. Physical presses and the toggle remain untested. Simpsons and Centipede remain layout drafts pending action tracing. Diagram coordinates follow the final artwork and photos; they are not measured drilling dimensions. Coin buttons are shown schematically below the top panel because they occupy front/outer faces.
+**Status:** Installed December 18, 2026, [v2](releases/v2/README.md) covers 13 four-player games and 22 fighters with source-reviewed actions, including an upgraded Simpsons guide. Street Fighter II and Centipede retain v1; Centipede remains a layout draft. Physical checks and in-game rendering remain pending. Diagram coordinates follow artwork and photographs, not measured drilling dimensions. Coin buttons are schematic front/outer-face positions.
+
 
 ## Toggle and compatibility
 
@@ -38,7 +39,7 @@ The exact installed build is stored in [releases/v1](releases/v1/), including or
 
 ## Installation and rollback
 
-The builder does not deploy. The versioned installer performs the backup, merge and readback steps below; v1 is installed with its [receipt](releases/v1/deployment.json).
+The builder does not deploy. The versioned installer performs the backup, merge and readback steps below; v2 has its own [receipt](releases/v2/deployment.json); prior v1 records remain available.
 
 1. Identify the core actually selected for the game. Installed configuration selects Simpsons `lr-mame2003`, SF2 `lr-fbalpha2012` and Centipede `lr-mame2010`; verify the running core before modifying an override. Do not assume every similarly named core directory is in use.
 2. Save the existing core/game `.cfg` byte-for-byte, its original path and SHA-256. Record whether the file existed. Back up any additional configuration edited. Preserve the original bezel PNG and preset as well.
@@ -47,7 +48,7 @@ The builder does not deploy. The versioned installer performs the backup, merge 
 5. Start the game normally. Confirm the small guide, unchanged game size, Hotkey + RT showing all four stations, and a second press returning to the sidebar. Check pause separately, original utility shortcuts, coin/start inputs and that the guide shortcut does not trigger a game action. Confirm the original instructions remain readable. Repeat for each selected core.
 6. **Rollback:** restore the saved core/game override bytes to the recorded path. If an override did not exist, remove only the newly created override after reviewing it. Restart the game normally; its original overlay reference and hotkeys are restored. Versioned generated assets can remain unused. No original artwork needs replacing.
 
-The initial three-game set is installed; physical testing is pending. Test this set before expanding coverage. Matching artwork to additional ROM variants requires checking their selected preset and physical action bindings, rather than assuming clone names share configurations.
+The initial three-game set is installed; physical testing is pending. Physical confirmation is recorded separately from source-reviewed expansion. Matching artwork to additional ROM variants requires checking their selected preset and physical action bindings, rather than assuming clone names share configurations.
 
 ## Street Fighter II action mapping
 
@@ -71,7 +72,7 @@ The same mapping is recorded for P1 and P2. P3/P4 are dimmed in this game's full
 | Game | Current guide | Files |
 |---|---|---|
 | Street Fighter II | Traced punch/kick actions; physical test pending | [Play](releases/v1/sf2-play.png) · [Full guide](releases/v1/sf2-help.png) · [Preset](releases/v1/sf2.cfg) |
-| The Simpsons | Physical-layout draft; actions still need tracing | [Play](releases/v1/simpsons-play.png) · [Full guide](releases/v1/simpsons-help.png) · [Preset](releases/v1/simpsons.cfg) |
+| The Simpsons | Source-reviewed actions in v2; physical test pending | [Play](releases/v2/simpsons-play.png) · [Full guide](releases/v2/simpsons-help.png) · [Preset](releases/v2/simpsons.cfg) |
 | Centipede | Physical-layout draft; actions still need tracing | [Play](releases/v1/centiped-play.png) · [Full guide](releases/v1/centiped-help.png) · [Preset](releases/v1/centiped.cfg) |
 
 ![SF2 action guide](releases/v1/sf2-sidebar.png)
@@ -109,3 +110,7 @@ python3 /path/to/install_overlay_release.py --restore /path/from/receipt/backup
 ```
 
 Restoration checks for later edits before writing anything, restores existing overrides, and removes only overrides created by that installation. It retains the versioned images. For v1, the correct FB Alpha 2012 override was newly created; the older FB Alpha/sf2.cfg remains untouched. No global hotkey file, emulator setting, viewport or ROM was modified.
+
+## Expanded release
+
+[v2 game list, previews and rebuild instructions](releases/v2/README.md) · [Evidence](evidence-v2.json). Supply `--placements overlays/placements-v2.json --release-name NEW_VERSION` for this batch. Use a new version for changes; v1 and v2 are immutable.
