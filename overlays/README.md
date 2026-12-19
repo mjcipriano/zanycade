@@ -1,5 +1,7 @@
 # Cabinet control overlays
 
+[Tetris coverage](TETRIS.md): v5 adds nine guides across arcade, Game Boy, Game Boy Color and PlayStation; four inventory entries remain unresolved. [Release, examples and rollback](releases/v5/README.md).
+
 Each game has two full-screen RGBA images in one RetroArch preset:
 
 1. **Play:** the original game bezel with a translucent Player 1 button guide in a reviewed sidebar location.

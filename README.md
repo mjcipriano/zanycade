@@ -1,5 +1,7 @@
 # Zanycade
 
+[Tetris control guides](overlays/TETRIS.md): nine installed guides, with source evidence, inline examples, rebuild instructions and four documented exceptions.
+
 Zanycade is a custom four-player Raspberry Pi arcade cabinet built around RetroPie and EmulationStation. It combines traditional arcade controls, illuminated buttons, a trackball, and custom games made with Godot, LÖVE and MakeCode.
 
 This repository is the cabinet's reference: what is installed, how the controls and lighting work, how games are built and deployed, and how the hardware can be tested. It also provides a home for cabinet photos, wiring diagrams, configuration snapshots and diagnostic tools.

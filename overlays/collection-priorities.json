@@ -998,7 +998,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/tmnt.zip",

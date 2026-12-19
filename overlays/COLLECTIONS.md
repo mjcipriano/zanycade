@@ -1,6 +1,6 @@
 # Favorites and personal collection guide coverage
 
-Snapshot: December 18, 2026. There are 118 distinct references across the saved favorites and six personal collection files. A saved reference does not prove that its ROM exists or launches. Inventory presence uses the existing cabinet inventory, not a gameplay test.
+Membership snapshot: December 18, 2026; guide coverage updated December 19, 2026. There are 118 distinct references across the saved favorites and six personal collection files. A saved reference does not prove that its ROM exists or launches. Inventory presence uses the existing cabinet inventory, not a gameplay test.
 
 Six favorite flags are saved, but automatic collections (including the Favorites menu) are disabled. Personal collections coralyn, michael, rose, violet and zanybots are enabled. Zanyworld is retained on disk but not enabled. No collection membership or menu setting is changed by overlay releases.
 
@@ -12,15 +12,15 @@ Six favorite flags are saved, but automatic collections (including the Favorites
 |---|---|---|---|
 | favorites | 6 | 1 | 5 |
 | michael | 31 | 13 | 18 |
-| rose | 19 | 4 | 15 |
+| rose | 19 | 5 | 14 |
 | violet | 3 | 3 | 0 |
 | coralyn | 7 | 1 | 6 |
-| zanybots | 93 | 30 | 63 |
-| Zanyworld | 91 | 30 | 61 |
+| zanybots | 93 | 31 | 62 |
+| Zanyworld | 91 | 31 | 60 |
 
 ## Remaining priorities
 
-Continue with saved favorites and personal collections before the general library. Bee Storm (`ddp2`) uses a shared PGM input table advertising four players and generic buttons; establish the real game's controls before labeling it. Tetris Grand Master 2 needs primary evidence for rotation directions, not just Button 1/2/3 labels. Neither was installed in v4.
+Continue with saved favorites and personal collections before the general library. Bee Storm (`ddp2`) uses a shared PGM input table advertising four players and generic buttons; establish the real game's controls before labeling it. Tetris Grand Master 2 now has a source-reviewed v5 guide; physical confirmation remains pending. See [all Tetris entries](TETRIS.md).
 
 Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific overlay and input paths reviewed. The three Godot favorites and standalone ports do not necessarily run under RetroArch; do not attach RetroArch presets to their launchers. Trackball, dial, driving and twin-stick games need their special controls traced. Stale collection paths remain listed for recovery work, rather than being silently deleted.
 
@@ -114,7 +114,7 @@ Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific
 | Sunset Riders (4 Players ver EAC) — `arcade/ssriders.zip` | zanybots, Zanyworld | [Action guide](releases/v2/ssriders-play.png) |
 | Tecmo Bowl (World) — `arcade/tbowl.zip` | zanybots, Zanyworld | Mapping pending |
 | Tempest (rev 3, Revised Hardware) — `arcade/tempest.zip` | zanybots, Zanyworld | Mapping pending |
-| Tetris The Absolute The Grand Master 2 — `arcade/tgm2.zip` | rose, zanybots, Zanyworld | Mapping pending |
+| Tetris The Absolute The Grand Master 2 — `arcade/tgm2.zip` | rose, zanybots, Zanyworld | [Action guide](releases/v5/tgm2-play.png) |
 | Teenage Mutant Ninja Turtles (World 4 Players, version X) — `arcade/tmnt.zip` | zanybots, Zanyworld | [Action guide](releases/v2/tmnt-play.png) |
 | Teenage Mutant Ninja Turtles: Turtles in Time (4 Players ver UAA) — `arcade/tmnt2.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v2/tmnt2-play.png) |
 | Twin Qix (Ver 1.0A 1995/01/17, prototype) — `arcade/twinqix.zip` | zanybots, Zanyworld | Mapping pending |

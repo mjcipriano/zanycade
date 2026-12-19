@@ -3995,6 +3995,446 @@
         "2026-12-18 live settings and exact core hash reviewed; overlays/evidence-v4.json."
       ],
       "notes": "Collections: zanybots, Zanyworld. Upright alternating turns share P1 controls; P2 Start selects two-player mode. Cocktail inputs are not simultaneous controls. Physical tests pending. No LED assignments."
+    },
+    "arcade/atetris.zip": {
+      "actions": {
+        "rotate": "Rotate"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "rotate",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_atetris.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 2,
+          "action": "rotate",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_atetris.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_atetris.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "B also starts the game; the separate Start input is not wired in this driver. Left/right: move. Down: faster fall. Physical tests pending. No LED assignments."
+    },
+    "arcade/tetris.zip": {
+      "actions": {
+        "rotate": "Rotate",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 1,
+          "action": "rotate",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 2,
+          "action": "rotate",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Left/right: move. Down: faster fall. One rotation button in the selected System16afire1 input table. Physical tests pending. No LED assignments."
+    },
+    "arcade/tetrisp.zip": {
+      "actions": {
+        "rotate": "Rotate",
+        "mame_menu": "MAME Menu",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        },
+        {
+          "player": 1,
+          "action": "rotate",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        },
+        {
+          "player": 1,
+          "action": "rotate",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        },
+        {
+          "player": 1,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        },
+        {
+          "player": 2,
+          "action": "rotate",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        },
+        {
+          "player": 2,
+          "action": "rotate",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        },
+        {
+          "player": 2,
+          "action": "mame_menu",
+          "panel_button": "RT",
+          "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c; https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Manual identifies two rotation inputs; direction labels await confirmation. RT opens the emulator menu without Hotkey. Physical tests pending. No LED assignments."
+    },
+    "arcade/tetrisp2.zip": {
+      "actions": {
+        "rotate_right": "Rotate Right",
+        "rotate_left": "Rotate Left",
+        "bomb": "Bomb",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 1,
+          "action": "rotate_right",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 1,
+          "action": "bomb",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 2,
+          "action": "rotate_right",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 2,
+          "action": "rotate_left",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 2,
+          "action": "bomb",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Left/right rotation means counterclockwise/clockwise. Bomb follows the upstream control-label record. Physical tests pending. No LED assignments."
+    },
+    "arcade/tgm2.zip": {
+      "actions": {
+        "rotate_left": "Rotate Left",
+        "rotate_right": "Rotate Right",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 1,
+          "action": "rotate_right",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "rotate_left",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "rotate_right",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "rotate_left",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://tetris.wiki/TGM_Guide#Controls"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://tetris.wiki/TGM_Guide#Controls"
+      ],
+      "notes": "Left/right: move. Down: faster fall / lock. Up: sonic drop (does not immediately lock). No Hold. Physical tests pending. No LED assignments."
+    },
+    "arcade/tgmj.zip": {
+      "actions": {
+        "rotate_left": "Rotate Left",
+        "rotate_right": "Rotate Right",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 1,
+          "action": "rotate_right",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "rotate_left",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "rotate_right",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        },
+        {
+          "player": 2,
+          "action": "rotate_left",
+          "panel_button": "X",
+          "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c",
+        "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c",
+        "https://tetris.wiki/TGM_Guide#Controls"
+      ],
+      "notes": "Left/right: move. Down: faster fall / lock. No sonic drop or Hold. Installed MAME 2015 uses A/B/X, unlike FBNeo. Physical tests pending. No LED assignments."
+    },
+    "gb/Tetris (World).zip": {
+      "actions": {
+        "rotate_right": "Rotate Right",
+        "rotate_left": "Rotate Left",
+        "start": "Start / Pause"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp; https://superluigibros.com/downloads/manuals/gameboy/Tetris_-_Manual_-_GB.pdf"
+        },
+        {
+          "player": 1,
+          "action": "rotate_right",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp; https://superluigibros.com/downloads/manuals/gameboy/Tetris_-_Manual_-_GB.pdf"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp; https://superluigibros.com/downloads/manuals/gameboy/Tetris_-_Manual_-_GB.pdf"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp",
+        "https://superluigibros.com/downloads/manuals/gameboy/Tetris_-_Manual_-_GB.pdf"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Start: pause. Local P1 only; Game Link is Not Connected. Physical tests pending. No LED assignments."
+    },
+    "gbc/Tetris DX (World).zip": {
+      "actions": {
+        "rotate_right": "Rotate Right",
+        "rotate_left": "Rotate Left",
+        "start": "Start / Pause"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp; https://www.thegameisafootarcade.com/wp-content/uploads/2017/06/Tetris-DX-Game-Manual.pdf"
+        },
+        {
+          "player": 1,
+          "action": "rotate_right",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp; https://www.thegameisafootarcade.com/wp-content/uploads/2017/06/Tetris-DX-Game-Manual.pdf"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp; https://www.thegameisafootarcade.com/wp-content/uploads/2017/06/Tetris-DX-Game-Manual.pdf"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp",
+        "https://www.thegameisafootarcade.com/wp-content/uploads/2017/06/Tetris-DX-Game-Manual.pdf"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Start: pause. Coin/Select: next-piece preview. Local P1 only; Game Link is Not Connected. Physical tests pending. No LED assignments."
+    },
+    "psx/Tetris Plus (USA).chd": {
+      "actions": {
+        "rotate_right": "Rotate Right",
+        "rotate_left": "Rotate Left",
+        "start": "Start / Pause"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c; https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+        },
+        {
+          "player": 1,
+          "action": "rotate_right",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c; https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+        },
+        {
+          "player": 1,
+          "action": "rotate_left",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c; https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c; https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+        },
+        {
+          "player": 2,
+          "action": "rotate_right",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c; https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+        },
+        {
+          "player": 2,
+          "action": "rotate_left",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c; https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+        }
+      ],
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c",
+        "https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+      ],
+      "notes": "Default controls: left/right move; down faster fall; Start pause. B/Cross confirms menus; A/Circle cancels. Game Options can change rotation bindings. Physical tests pending. No LED assignments."
     }
   }
 }

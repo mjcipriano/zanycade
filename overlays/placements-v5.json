@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [
+    {
+      "id": "arcade/atetris.zip",
+      "slug": "atetris",
+      "title": "Tetris (Atari)",
+      "original": "atetris.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "B rotates and starts; stick left/right moves, down drops faster.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/tetris.zip",
+      "slug": "tetris",
+      "title": "Tetris (Sega System 16A)",
+      "original": "tetris.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right moves; down drops faster. Rotation directions are named where verified.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/tetrisp.zip",
+      "slug": "tetrisp",
+      "title": "Tetris Plus (Arcade)",
+      "original": "tetrisp.png",
+      "sidebar": [
+        1704,
+        260,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          140
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right moves; down drops faster. Rotation directions are named where verified.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/tetrisp2.zip",
+      "slug": "tetrisp2",
+      "title": "Tetris Plus 2",
+      "original": "tetrisp2.png",
+      "sidebar": [
+        1704,
+        210,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          225,
+          100
+        ],
+        [
+          1700,
+          510,
+          220,
+          570
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right moves; down drops faster. Rotation directions are named where verified.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/tgm2.zip",
+      "slug": "tgm2",
+      "title": "Tetris: The Grand Master 2",
+      "original": "tgm2.png",
+      "sidebar": [
+        8,
+        80,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        225,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          550
+        ],
+        [
+          0,
+          520,
+          225,
+          560
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right move; down drops/locks; up sonic-drops without immediate lock. No Hold.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/tgmj.zip",
+      "slug": "tgmj",
+      "title": "Tetris: The Grand Master",
+      "original": "tgmj.png",
+      "sidebar": [
+        1704,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay, retained logos and controller illustrations. TGM1 preserves the active system bezel rather than activating unused game-specific artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right move; down drops/locks. No Hold or sonic drop. MAME uses A/B/X.",
+      "player_notes": {}
+    },
+    {
+      "id": "gb/Tetris (World).zip",
+      "slug": "gb-tetris",
+      "title": "Tetris (Game Boy)",
+      "original": "gb-tetris.png",
+      "sidebar": [
+        1640,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1580,
+        0,
+        340,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "P1 only: stick moves; down drops faster; Start pauses. Game Link is disconnected.",
+      "player_notes": {
+        "P2": "LINK NOT CONNECTED"
+      }
+    },
+    {
+      "id": "gbc/Tetris DX (World).zip",
+      "slug": "gbc-tetris-dx",
+      "title": "Tetris DX",
+      "original": "gbc-tetris-dx.png",
+      "sidebar": [
+        1640,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1580,
+        0,
+        340,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "P1 only: stick moves; down drops faster; Start pauses; Coin/Select toggles next preview.",
+      "player_notes": {
+        "P2": "LINK NOT CONNECTED"
+      }
+    },
+    {
+      "id": "psx/Tetris Plus (USA).chd",
+      "slug": "psx-tetris-plus",
+      "title": "Tetris Plus (PlayStation)",
+      "original": "psx-tetris-plus.png",
+      "sidebar": [
+        1704,
+        400,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          720,
+          225,
+          360
+        ],
+        [
+          1700,
+          740,
+          220,
+          340
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Default: stick moves; down drops faster; Start pauses. B confirms menus, A cancels.",
+      "player_notes": {}
+    }
+  ]
+}

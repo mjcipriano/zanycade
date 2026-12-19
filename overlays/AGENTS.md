@@ -44,3 +44,9 @@ Optional `guide_note` text belongs beneath the help subtitle; use it for combina
 Use COLLECTIONS.md and collection-priorities.json to prioritize saved favorites and personal collections; refresh the live memberships before relying on the snapshot. Favorite flags can exist while the Favorites menu is disabled. Preserve stale references and identify them rather than deleting them. Non-RetroArch custom launchers need their own display solution.
 
 A verified Start binding keeps a joystick-only station active in the renderer. Do not give unknown empty bindings this meaning. `sidebar_note` can identify movement; `player_notes` overrides the dimmed station message for shared-control games. Check cabinet DIP mode: two supported players may alternate on P1 controls in upright mode; cocktail inputs are not simultaneous stations. Generic shared driver tables can expose unused buttons/players; corroborate with the exact game's manual (R-Type II and Super Pang examples in evidence-v4.json).
+
+## Console paths and Tetris mapping traps
+
+Release v5 demonstrates `override_name` for exact console content stems (spaces and region tags included), distinct from the asset slug, and `original_relative_path` for the active system bezel. Both are validated by the installer. Preserve the actual inherited artwork instead of choosing an unused matching game PNG. Extend existing targets rather than changing their default interpretation.
+
+TGM1 on installed MAME 2015 uses A/B/X; TGM2 on FBNeo uses B/A/Y. Check every special input-mapping branch before applying a generic table. Generic three-button tables do not establish actions for Final Tetris or Puzzle King's subgames. Do not attach RetroArch overlays to standalone Mupen64Plus. See TETRIS.md for all pending entries and preserve Super Tetris 3's extensive override.

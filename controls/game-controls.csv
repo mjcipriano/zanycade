@@ -1916,12 +1916,12 @@ arcade/term2.zip,Terminator 2 - Judgment Day (rev LA4 08/03/92),arcade,lr-mame20
 arcade/terracre.zip,Terra Cresta (YM3526 set 1),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Fire; BUTTON2: Formation,unverified,unknown
 arcade/terraf.zip,Terra Force,arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Fire; BUTTON2: Formation,unverified,unknown
 arcade/cterrani.zip,"Terranean (DECO Cassette, US)",arcade,lr-mame2003,rom_override,2,2,stick,,unverified,unknown
-arcade/atetris.zip,Tetris (set 1),arcade,lr-fbneo,rom_override,2,1,joy4way,BUTTON1: Rotate,unverified,unknown
-arcade/tetris.zip,"Tetris (set 4, Japan, System 16a) (set 4, Japan, System 16A, FD1094 317-0093)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Rotate,unverified,unknown
-arcade/tetrisp.zip,Tetris Plus,arcade,lr-mame2003,rom_override,2,5,joy8way,BUTTON1: Rotate; BUTTON2: Rotate,unverified,unknown
-arcade/tetrisp2.zip,Tetris Plus 2 (World),arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Rotate Clockwise; BUTTON2: Rotate Anti Clockwise; BUTTON3: Bomb,unverified,unknown
-arcade/tgm2.zip,Tetris The Absolute The Grand Master 2,arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
-arcade/tgmj.zip,Tetris The Grand Master (Japan 980710),arcade,lr-mame2015,rom_override,2,3,joy4way,,unverified,unknown
+arcade/atetris.zip,Tetris (set 1),arcade,lr-fbneo,rom_override,2,1,joy4way,BUTTON1: Rotate,source_reviewed,unknown
+arcade/tetris.zip,"Tetris (set 4, Japan, System 16a) (set 4, Japan, System 16A, FD1094 317-0093)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Rotate,source_reviewed,unknown
+arcade/tetrisp.zip,Tetris Plus,arcade,lr-mame2003,rom_override,2,5,joy8way,BUTTON1: Rotate; BUTTON2: Rotate,source_reviewed,unknown
+arcade/tetrisp2.zip,Tetris Plus 2 (World),arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Rotate Clockwise; BUTTON2: Rotate Anti Clockwise; BUTTON3: Bomb,source_reviewed,unknown
+arcade/tgm2.zip,Tetris The Absolute The Grand Master 2,arcade,lr-fbneo,rom_override,2,3,joy8way,,source_reviewed,unknown
+arcade/tgmj.zip,Tetris The Grand Master (Japan 980710),arcade,lr-mame2015,rom_override,2,3,joy4way,,source_reviewed,unknown
 arcade/robby.zip,The Adventures of Robby Roto!,arcade,lr-mame2003,rom_override,2,1,joy4way,BUTTON1: Magic,unverified,unknown
 arcade/mrflea.zip,The Amazing Adventures of Mr. F. Lea,arcade,lr-fbneo,rom_override,1,1,joy4way,,unverified,unknown
 arcade/astyanax.zip,The Astyanax,arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
@@ -2392,7 +2392,7 @@ gb/Super Mario Land (World).zip,Super Mario Land,gb,lr-gambatte,system_default,,
 "gb/Super Mario Land 2 - 6 Golden Coins (USA, Europe).zip",Super Mario Land 2 : 6 Golden Coins,gb,lr-gambatte,system_default,,,,,unverified,unknown
 gb/Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA).zip,Teenage Mutant Ninja Turtles : Fall of the Foot Clan,gb,lr-gambatte,system_default,,,,,unverified,unknown
 gb/Tennis (World).zip,Tennis,gb,lr-gambatte,system_default,,,,,unverified,unknown
-gb/Tetris (World).zip,Tetris,gb,lr-gambatte,system_default,,,,,unverified,unknown
+gb/Tetris (World).zip,Tetris,gb,lr-gambatte,system_default,,,,,source_reviewed,unknown
 "gb/Legend of Zelda, The - Link's Awakening (USA, Europe).zip",The Legend of Zelda : Link's Awakening,gb,lr-gambatte,system_default,,,,,unverified,unknown
 gb/Wario Land - Super Mario Land 3 (World).zip,Wario Land : Super Mario Land 3,gb,lr-gambatte,system_default,,,,,unverified,unknown
 gba/Advance Wars (USA) (Rev 1).zip,Advance Wars,gba,lr-mgba,system_default,,,,,unverified,unknown
@@ -2439,7 +2439,7 @@ gbc/Mega Man Xtreme (USA).zip,Rockman X : Cyber Mission,gbc,lr-gambatte,system_d
 gbc/Shantae (USA).zip,Shantae,gbc,lr-gambatte,system_default,,,,,unverified,unknown
 "gbc/Super Mario Bros. Deluxe (USA, Europe) (Rev B).zip",Super Mario Bros. Deluxe,gbc,lr-gambatte,system_default,,,,,unverified,unknown
 gbc/Classic Bubble Bobble (USA).zip,Taito Memorial : Bubble Bobble,gbc,lr-gambatte,system_default,,,,,unverified,unknown
-gbc/Tetris DX (World).zip,Tetris DX,gbc,lr-gambatte,system_default,,,,,unverified,unknown
+gbc/Tetris DX (World).zip,Tetris DX,gbc,lr-gambatte,system_default,,,,,source_reviewed,unknown
 "gbc/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev B).zip",The Legend of Zelda : Link's Awakening DX,gbc,lr-gambatte,system_default,,,,,unverified,unknown
 "gbc/Tomb Raider - Curse of the Sword (USA, Europe).zip",Tomb Raider: Curse of the Sword,gbc,lr-gambatte,system_default,,,,,unverified,unknown
 gbc/Wario Land 3 (World).zip,Wario Land 3,gbc,lr-gambatte,system_default,,,,,unverified,unknown
@@ -2812,7 +2812,7 @@ psx/Star Wars - Masters of Teras Kasi (USA).chd,Star Wars : Masters of Teras Kas
 psx/Street Fighter Alpha 3 (USA).PBP,Street Fighter Alpha 3,psx,lr-pcsx-rearmed,system_default,,,,,unverified,unknown
 psx/Street Fighter Alpha 3 (USA).chd,Street Fighter Alpha 3,psx,lr-pcsx-rearmed,system_default,,,,,unverified,unknown
 psx/Tekken 3 (USA).PBP,Tekken 3,psx,lr-pcsx-rearmed,system_default,,,,,unverified,unknown
-psx/Tetris Plus (USA).chd,Tetris Plus,psx,lr-pcsx-rearmed,system_default,,,,,unverified,unknown
+psx/Tetris Plus (USA).chd,Tetris Plus,psx,lr-pcsx-rearmed,system_default,,,,,source_reviewed,unknown
 "psx/King of Fighters '99, The (USA).chd",The King of Fighters '99,psx,lr-pcsx-rearmed,system_default,,,,,unverified,unknown
 "psx/Simpsons, The - Wrestling (USA).PBP",The Simpsons Wrestling,psx,lr-pcsx-rearmed,system_default,,,,,unverified,unknown
 psx/True Pinball (USA).PBP,True Pinball,psx,lr-pcsx-rearmed,system_default,,,,,unverified,unknown

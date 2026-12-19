@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "release": "v5",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/atetris.zip",
+      "slug": "atetris",
+      "title": "Tetris (Atari)",
+      "original": "atetris.png",
+      "sidebar": [
+        1704,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "B rotates and starts; stick left/right moves, down drops faster.",
+      "player_notes": {},
+      "original_sha256": "9c1d4ee46e125c4db8fbc0cb8597072c794f0c21d2859fc4edc9613898e99aeb",
+      "preset": "atetris.cfg",
+      "states": [
+        "atetris-play.png",
+        "atetris-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Rotate"
+        },
+        "P2": {
+          "B": "Rotate"
+        }
+      }
+    },
+    {
+      "id": "arcade/tetris.zip",
+      "slug": "tetris",
+      "title": "Tetris (Sega System 16A)",
+      "original": "tetris.png",
+      "sidebar": [
+        1704,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right moves; down drops faster. Rotation directions are named where verified.",
+      "player_notes": {},
+      "original_sha256": "d2ae604b2d273b4bd80395da54aa9e21ea687939c36ff289a4bc65c44e6ab3c3",
+      "preset": "tetris.cfg",
+      "states": [
+        "tetris-play.png",
+        "tetris-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Rotate"
+        },
+        "P2": {
+          "B": "Rotate"
+        }
+      }
+    },
+    {
+      "id": "arcade/tetrisp.zip",
+      "slug": "tetrisp",
+      "title": "Tetris Plus (Arcade)",
+      "original": "tetrisp.png",
+      "sidebar": [
+        1704,
+        260,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          140
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right moves; down drops faster. Rotation directions are named where verified.",
+      "player_notes": {},
+      "original_sha256": "e7aa1ba38bcf41be04dde86ae7b1b2e1c47779d8755ab96f8d538bdef41dbb75",
+      "preset": "tetrisp.cfg",
+      "states": [
+        "tetrisp-play.png",
+        "tetrisp-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Rotate",
+          "Y": "Rotate",
+          "RT": "MAME Menu"
+        },
+        "P2": {
+          "B": "Rotate",
+          "Y": "Rotate",
+          "RT": "MAME Menu"
+        }
+      }
+    },
+    {
+      "id": "arcade/tetrisp2.zip",
+      "slug": "tetrisp2",
+      "title": "Tetris Plus 2",
+      "original": "tetrisp2.png",
+      "sidebar": [
+        1704,
+        210,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          225,
+          100
+        ],
+        [
+          1700,
+          510,
+          220,
+          570
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right moves; down drops faster. Rotation directions are named where verified.",
+      "player_notes": {},
+      "original_sha256": "de5b121e2f85a6d7b5cace0b1383a345914b6c440e4a71144b07cdb47d84ba7f",
+      "preset": "tetrisp2.cfg",
+      "states": [
+        "tetrisp2-play.png",
+        "tetrisp2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Rotate Right",
+          "A": "Rotate Left",
+          "Y": "Bomb"
+        },
+        "P2": {
+          "B": "Rotate Right",
+          "A": "Rotate Left",
+          "Y": "Bomb"
+        }
+      }
+    },
+    {
+      "id": "arcade/tgm2.zip",
+      "slug": "tgm2",
+      "title": "Tetris: The Grand Master 2",
+      "original": "tgm2.png",
+      "sidebar": [
+        8,
+        80,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        225,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          550
+        ],
+        [
+          0,
+          520,
+          225,
+          560
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right move; down drops/locks; up sonic-drops without immediate lock. No Hold.",
+      "player_notes": {},
+      "original_sha256": "4013eb27ab4484687bfe9a1cb37e09e0d5b2892b812cb60d9c712b21077a6864",
+      "preset": "tgm2.cfg",
+      "states": [
+        "tgm2-play.png",
+        "tgm2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Rotate Left",
+          "A": "Rotate Right",
+          "Y": "Rotate Left"
+        },
+        "P2": {
+          "B": "Rotate Left",
+          "A": "Rotate Right",
+          "Y": "Rotate Left"
+        }
+      }
+    },
+    {
+      "id": "arcade/tgmj.zip",
+      "slug": "tgmj",
+      "title": "Tetris: The Grand Master",
+      "original": "tgmj.png",
+      "sidebar": [
+        1704,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay, retained logos and controller illustrations. TGM1 preserves the active system bezel rather than activating unused game-specific artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right move; down drops/locks. No Hold or sonic drop. MAME uses A/B/X.",
+      "player_notes": {},
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353",
+      "preset": "tgmj.cfg",
+      "states": [
+        "tgmj-play.png",
+        "tgmj-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Rotate Left",
+          "B": "Rotate Right",
+          "X": "Rotate Left"
+        },
+        "P2": {
+          "A": "Rotate Left",
+          "B": "Rotate Right",
+          "X": "Rotate Left"
+        }
+      }
+    },
+    {
+      "id": "gb/Tetris (World).zip",
+      "slug": "gb-tetris",
+      "title": "Tetris (Game Boy)",
+      "original": "gb-tetris.png",
+      "sidebar": [
+        1640,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1580,
+        0,
+        340,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "P1 only: stick moves; down drops faster; Start pauses. Game Link is disconnected.",
+      "player_notes": {
+        "P2": "LINK NOT CONNECTED"
+      },
+      "original_sha256": "355420f28386494cf8b9220021e89293b4bde807b30e3c294644e102b84e8079",
+      "preset": "gb-tetris.cfg",
+      "states": [
+        "gb-tetris-play.png",
+        "gb-tetris-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Rotate Right",
+          "B": "Rotate Left"
+        }
+      }
+    },
+    {
+      "id": "gbc/Tetris DX (World).zip",
+      "slug": "gbc-tetris-dx",
+      "title": "Tetris DX",
+      "original": "gbc-tetris-dx.png",
+      "sidebar": [
+        1640,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        1580,
+        0,
+        340,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "P1 only: stick moves; down drops faster; Start pauses; Coin/Select toggles next preview.",
+      "player_notes": {
+        "P2": "LINK NOT CONNECTED"
+      },
+      "original_sha256": "eff8e32955956b1c4a2fa93de44f2f7cac5cb3eab84e24425e16914dc32bb65b",
+      "preset": "gbc-tetris-dx.cfg",
+      "states": [
+        "gbc-tetris-dx-play.png",
+        "gbc-tetris-dx-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Rotate Right",
+          "B": "Rotate Left"
+        }
+      }
+    },
+    {
+      "id": "psx/Tetris Plus (USA).chd",
+      "slug": "psx-tetris-plus",
+      "title": "Tetris Plus (PlayStation)",
+      "original": "psx-tetris-plus.png",
+      "sidebar": [
+        1704,
+        400,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          720,
+          225,
+          360
+        ],
+        [
+          1700,
+          740,
+          220,
+          340
+        ]
+      ],
+      "placement_note": "Reviewed original image; sidebar outside transparent gameplay and protected artwork.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Default: stick moves; down drops faster; Start pauses. B confirms menus, A cancels.",
+      "player_notes": {},
+      "original_sha256": "08a930866edd4f5ce786ae7d4e541917f2e932f137ce757a2dd693d8c10b2e51",
+      "preset": "psx-tetris-plus.cfg",
+      "states": [
+        "psx-tetris-plus-play.png",
+        "psx-tetris-plus-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Rotate Right",
+          "B": "Rotate Left"
+        },
+        "P2": {
+          "A": "Rotate Right",
+          "B": "Rotate Left"
+        }
+      }
+    }
+  ]
+}

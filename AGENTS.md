@@ -49,3 +49,5 @@ Release v2 expands to 35 games (13 four-player, 22 fighters); exact assets, sour
 Release v3 adds eight cooperative arcade guides (six three-player, two two-player). Exact driver input tables and generic B/A/Y RetroPad mapping are recorded in overlays/evidence-v3.json. Avsp and Armwar have different three-button ordering; Final Fight exposes a third Special input in the installed FBNeo driver. Physical verification remains pending.
 
 Release v4 adds ten games from saved favorites/personal collections. overlays/COLLECTIONS.md and collection-priorities.json track 118 references. Joystick-only and upright alternating-player guides use explicit movement/shared-control notes; generic driver button counts require corroboration from game manuals. Physical tests remain pending.
+
+Release v5 adds nine Tetris-family guides across five libretro cores. overlays/TETRIS.md records all 13 inventory entries and four unresolved cases. Console targets use exact content stems, separate from asset slugs. TGM1 MAME 2015 A/B/X differs from TGM2 FBNeo B/A/Y. Original system bezels, backups and source evidence are retained; physical tests pending.

@@ -1,0 +1,234 @@
+{
+  "review_date": "2026-12-19",
+  "status": "source_reviewed; physical tests pending",
+  "cores": {
+    "lr-fbneo": {
+      "name": "FinalBurn Neo",
+      "version": "v1.0.0.01  8f90b8a",
+      "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "pkg": "pkg_origin=\"source\"\npkg_date=\"2021-04-26T19:07:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/FBNeo.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"8f90b8a38592a5e912058ecee9367077c426e1af\"\npkg_repo_date=\"2021-04-26T17:38:44+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-gambatte": {
+      "name": "Gambatte",
+      "version": "v0.5.0-netlink",
+      "library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-20T22:12:18-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/gambatte-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"d7adc32658b9a3204422f075361f3315edc5d274\"\npkg_repo_date=\"2021-03-25T21:19:11+01:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-mame2003": {
+      "name": "MAME 2003 (0.78)",
+      "version": "0.78 6728888",
+      "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-18T22:20:15-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mame2003-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"67288881c05f67d808646d6838043ca815f5535e\"\npkg_repo_date=\"2021-04-10T15:52:40+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-mame2015": {
+      "name": "MAME 2015",
+      "version": "0.160 ef41361",
+      "library": "/opt/retropie/libretrocores/lr-mame2015/mame2015_libretro.so",
+      "sha256": "021ebaf6746ee5ade8ad8abc9a42781e48406a00c870b63b2725f052ffb28f17",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-02-23T10:21:42-05:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mame2015-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"ef41361dc9c88172617f7bbf6cd0ead4516a3c3f\"\npkg_repo_date=\"2020-12-21T11:59:57+01:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-pcsx-rearmed": {
+      "name": "PCSX-ReARMed",
+      "version": "r22 4ee722a",
+      "library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-20T22:18:05-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/pcsx_rearmed.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"4ee722a52cb0fb56260ccd3962537e5c772800e0\"\npkg_repo_date=\"2021-04-20T22:59:16+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-snes9x2010": {
+      "name": "Snes9x 2010",
+      "version": "1.52.4 753abcc",
+      "library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-23T08:36:12-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/snes9x2010.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"753abccb223a040b057feec4e163f0c14a7faa29\"\npkg_repo_date=\"2021-04-23T13:19:59+02:00\"\npkg_repo_extra=\"\"\n"
+    }
+  },
+  "games": {
+    "atetris": {
+      "id": "arcade/atetris.zip",
+      "title": "Tetris (Atari)",
+      "core": "lr-fbneo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_atetris.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "B also starts the game; the separate Start input is not wired in this driver. Left/right: move. Down: faster fall.",
+      "original_relative_path": "ArcadeBezels/atetris.png",
+      "active_stations": 2
+    },
+    "tetris": {
+      "id": "arcade/tetris.zip",
+      "title": "Tetris (Sega System 16A)",
+      "core": "lr-fbneo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Left/right: move. Down: faster fall. One rotation button in the selected System16afire1 input table.",
+      "original_relative_path": "ArcadeBezels/tetris.png",
+      "active_stations": 2
+    },
+    "tetrisp": {
+      "id": "arcade/tetrisp.zip",
+      "title": "Tetris Plus (Arcade)",
+      "core": "lr-mame2003",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ms32.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "https://manualzz.com/doc/11947960/jaleco-tetris-plus-arcade-game-instruction-manual"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Manual identifies two rotation inputs; direction labels await confirmation. RT opens the emulator menu without Hotkey.",
+      "original_relative_path": "ArcadeBezels/tetrisp.png",
+      "active_stations": 2
+    },
+    "tetrisp2": {
+      "id": "arcade/tetrisp2.zip",
+      "title": "Tetris Plus 2",
+      "core": "lr-fbneo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_tetrisp2.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Left/right rotation means counterclockwise/clockwise. Bomb follows the upstream control-label record.",
+      "original_relative_path": "ArcadeBezels/tetrisp2.png",
+      "active_stations": 2
+    },
+    "tgm2": {
+      "id": "arcade/tgm2.zip",
+      "title": "Tetris: The Grand Master 2",
+      "core": "lr-fbneo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyosh.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://tetris.wiki/TGM_Guide#Controls"
+      ],
+      "notes": "Left/right: move. Down: faster fall / lock. Up: sonic drop (does not immediately lock). No Hold.",
+      "original_relative_path": "ArcadeBezels/tgm2.png",
+      "active_stations": 2
+    },
+    "tgmj": {
+      "id": "arcade/tgmj.zip",
+      "title": "Tetris: The Grand Master",
+      "core": "lr-mame2015",
+      "sources": [
+        "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c",
+        "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c",
+        "https://tetris.wiki/TGM_Guide#Controls"
+      ],
+      "notes": "Left/right: move. Down: faster fall / lock. No sonic drop or Hold. Installed MAME 2015 uses A/B/X, unlike FBNeo.",
+      "original_relative_path": "MAME-Horizontal.png",
+      "active_stations": 2
+    },
+    "gb-tetris": {
+      "id": "gb/Tetris (World).zip",
+      "title": "Tetris (Game Boy)",
+      "core": "lr-gambatte",
+      "sources": [
+        "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp",
+        "https://superluigibros.com/downloads/manuals/gameboy/Tetris_-_Manual_-_GB.pdf"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Start: pause. Local P1 only; Game Link is Not Connected.",
+      "original_relative_path": "GameBezels/GB/Tetris (World).png",
+      "active_stations": 1
+    },
+    "gbc-tetris-dx": {
+      "id": "gbc/Tetris DX (World).zip",
+      "title": "Tetris DX",
+      "core": "lr-gambatte",
+      "sources": [
+        "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp",
+        "https://www.thegameisafootarcade.com/wp-content/uploads/2017/06/Tetris-DX-Game-Manual.pdf"
+      ],
+      "notes": "Left/right: move. Down: faster fall. Start: pause. Coin/Select: next-piece preview. Local P1 only; Game Link is Not Connected.",
+      "original_relative_path": "GameBezels/GBC/Tetris DX (World).png",
+      "active_stations": 1
+    },
+    "psx-tetris-plus": {
+      "id": "psx/Tetris Plus (USA).chd",
+      "title": "Tetris Plus (PlayStation)",
+      "core": "lr-pcsx-rearmed",
+      "sources": [
+        "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c",
+        "https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation/Manual/formated/Tetris_Plus_-_1996_-_Jaleco_Ltd..pdf"
+      ],
+      "notes": "Default controls: left/right move; down faster fall; Start pause. B/Cross confirms menus; A/Circle cancels. Game Options can change rotation bindings.",
+      "original_relative_path": "GameBezels/PSX/Tetris Plus (USA).png",
+      "active_stations": 2
+    }
+  },
+  "configuration": "Exact installed cores and global/system/core/game overrides examined. No applicable RetroArch remaps; the lone SNES remap belongs to Super Bomber Man 3. Game Boy link is Not Connected; PSX multitaps disabled. Native MAME default configurations checked separately. No controller bindings or viewport settings changed.",
+  "source_files": [
+    {
+      "path": "FBNeo/src/burn/drv/pst90s/d_tetrisp2.cpp",
+      "sha256": "683583cccbd4e23b70f2d4b0e25cfbd8e1242badbbe2849e0e94baa4f350a8fe"
+    },
+    {
+      "path": "FBNeo/src/burn/drv/pst90s/d_hyperpac.cpp",
+      "sha256": "02315cf387294cb436d6f9dd8508212c998b443998d6580aa5f844c2471a6706"
+    },
+    {
+      "path": "FBNeo/src/burn/drv/pst90s/d_tumbleb.cpp",
+      "sha256": "a3944e5cf7a1ac50ec88a604b9c00d524060355d38c58b80bd7ad29307e63632"
+    },
+    {
+      "path": "FBNeo/src/burn/drv/sega/d_sys16a.cpp",
+      "sha256": "a4cd04c0003c8581cfcb7b50c3dd30c32d77b8ba495dd277c4e709c90a54277a"
+    },
+    {
+      "path": "FBNeo/src/burn/drv/pre90s/d_atetris.cpp",
+      "sha256": "0118dd11efbf8fef2d9bb9aa7bcd4ee3ed6054b7af723903f0844d63ef65c158"
+    },
+    {
+      "path": "mame2003-libretro/src/drivers/ms32.c",
+      "sha256": "ec70a25b353399b832289d1422c44d6f1e493ce56e3778178f9fb8e09fbc7a32"
+    },
+    {
+      "path": "mame2015-libretro/src/osd/retro/retromain.c",
+      "sha256": "e0b3001d164e2bbd70b175a5434c5459bf919abe29f8ab46642163d32071434f"
+    },
+    {
+      "path": "mame2015-libretro/src/mame/drivers/zn.c",
+      "sha256": "02dacc2b48a9783c6eb9f4a1339713d779403448f4af8d391a5cc325e2cd7e40"
+    },
+    {
+      "path": "gambatte-libretro/libgambatte/libretro/libretro.cpp",
+      "sha256": "f403b3a2324f35186ad4741173cf7257b8a71bba0c31f7891089c9ffeea4ecd1"
+    },
+    {
+      "path": "pcsx_rearmed/frontend/libretro.c",
+      "sha256": "68c69344d72d8dbcd072283f15ff8a115e73cd6106401c1153b68ae9c8275feb"
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "arcade/finalttr.zip",
+      "reason": "Conflicting gameplay references; shared three-button driver does not identify actions. Need observed button functions."
+    },
+    {
+      "id": "arcade/4in1boot.zip",
+      "reason": "Four-game compilation shares a driver table. Tetris subgame action assignments not established; must not mislabel other subgames."
+    },
+    {
+      "id": "snes/Super Tetris 3 (Japan) (En).zip",
+      "reason": "Mode-specific controls and four-player/multitap configuration need confirmation; preserve extensive existing override."
+    },
+    {
+      "id": "n64/New Tetris, The (USA).n64",
+      "reason": "Selected standalone mupen64plus-gles2n64 does not consume RetroArch overlay presets; no emulator migration performed."
+    }
+  ],
+  "native_input_review": {
+    "mame2003_default_sha256": "2db98e5f822ff9bf2928282bab8db9f9dd220c012bcf15674c469f1bee6476fb",
+    "mame2003_default_matches_reviewed_no_remap": true,
+    "tetrisp_native_cfg": "absent",
+    "mame_default": "empty system default XML",
+    "mame2014_default": "empty system default XML",
+    "tgmj_native_cfg": "absent"
+  }
+}

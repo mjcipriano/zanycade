@@ -1,0 +1,86 @@
+{
+  "release": "v5",
+  "games": [
+    {
+      "slug": "atetris",
+      "override_name": "atetris",
+      "original_relative_path": "ArcadeBezels/atetris.png",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9c1d4ee46e125c4db8fbc0cb8597072c794f0c21d2859fc4edc9613898e99aeb"
+    },
+    {
+      "slug": "tetris",
+      "override_name": "tetris",
+      "original_relative_path": "ArcadeBezels/tetris.png",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d2ae604b2d273b4bd80395da54aa9e21ea687939c36ff289a4bc65c44e6ab3c3"
+    },
+    {
+      "slug": "tetrisp",
+      "override_name": "tetrisp",
+      "original_relative_path": "ArcadeBezels/tetrisp.png",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e7aa1ba38bcf41be04dde86ae7b1b2e1c47779d8755ab96f8d538bdef41dbb75"
+    },
+    {
+      "slug": "tetrisp2",
+      "override_name": "tetrisp2",
+      "original_relative_path": "ArcadeBezels/tetrisp2.png",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "de5b121e2f85a6d7b5cace0b1383a345914b6c440e4a71144b07cdb47d84ba7f"
+    },
+    {
+      "slug": "tgm2",
+      "override_name": "tgm2",
+      "original_relative_path": "ArcadeBezels/tgm2.png",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4013eb27ab4484687bfe9a1cb37e09e0d5b2892b812cb60d9c712b21077a6864"
+    },
+    {
+      "slug": "tgmj",
+      "override_name": "tgmj",
+      "original_relative_path": "MAME-Horizontal.png",
+      "core_name": "MAME 2015",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2015/mame2015_libretro.so",
+      "core_sha256": "021ebaf6746ee5ade8ad8abc9a42781e48406a00c870b63b2725f052ffb28f17",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "gb-tetris",
+      "override_name": "Tetris (World)",
+      "original_relative_path": "GameBezels/GB/Tetris (World).png",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "original_sha256": "355420f28386494cf8b9220021e89293b4bde807b30e3c294644e102b84e8079"
+    },
+    {
+      "slug": "gbc-tetris-dx",
+      "override_name": "Tetris DX (World)",
+      "original_relative_path": "GameBezels/GBC/Tetris DX (World).png",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "original_sha256": "eff8e32955956b1c4a2fa93de44f2f7cac5cb3eab84e24425e16914dc32bb65b"
+    },
+    {
+      "slug": "psx-tetris-plus",
+      "override_name": "Tetris Plus (USA)",
+      "original_relative_path": "GameBezels/PSX/Tetris Plus (USA).png",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "original_sha256": "08a930866edd4f5ce786ae7d4e541917f2e932f137ce757a2dd693d8c10b2e51"
+    }
+  ]
+}

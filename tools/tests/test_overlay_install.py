@@ -21,7 +21,7 @@ class OverlayInstallTests(unittest.TestCase):
         self.assertEqual(new.count(b'input_overlay ='),1)
         self.assertIn(b'input_overlay_next_btn = "5"',new)
 
-    def exercise(self,existed):
+    def exercise(self,existed,console=False):
         with tempfile.TemporaryDirectory(prefix='overlay-test-') as d:
             tmp=Path(d);config=tmp/'config';overlays=tmp/'overlays';source=ROOT/'overlays/releases/v1';release=tmp/'release';release.mkdir()
             original=overlays/'ArcadeBezels';original.mkdir(parents=True)
@@ -33,7 +33,11 @@ class OverlayInstallTests(unittest.TestCase):
             core=tmp/'core.so';core.write_bytes(b'test core')
             targets={'release':'test','games':[{'slug':'sf2','core_name':'Test Core','core_library':str(core),'core_sha256':m.digest(core.read_bytes()),'original_sha256':m.digest((original/'sf2.png').read_bytes())}]}
             (release/'targets.json').write_text(json.dumps(targets))
-            cfg=config/'Test Core/sf2.cfg';old=b'# keep this\ninput_overlay = "old.png"\nvideo_scale = "3"\n'
+            if console:
+                target=targets['games'][0];target['override_name']='Tetris (World)';target['original_relative_path']='GameBezels/GB/Tetris (World).png'
+                art=overlays/target['original_relative_path'];art.parent.mkdir(parents=True);shutil.copyfile(original/'sf2.png',art)
+                (release/'targets.json').write_text(json.dumps(targets))
+            cfg=config/'Test Core'/((targets['games'][0].get('override_name','sf2'))+'.cfg');old=b'# keep this\ninput_overlay = "old.png"\nvideo_scale = "3"\n'
             if existed:cfg.parent.mkdir(parents=True);cfg.write_bytes(old)
             with patch.object(m,'CONFIG',config),patch.object(m,'OVERLAYS',overlays),patch.object(m.Path,'home',return_value=tmp),contextlib.redirect_stdout(io.StringIO()):
                 m.install(release,False)
@@ -50,5 +54,6 @@ class OverlayInstallTests(unittest.TestCase):
 
     def test_existing_override_roundtrip(self):self.exercise(True)
     def test_new_override_roundtrip(self):self.exercise(False)
+    def test_console_named_override_roundtrip(self):self.exercise(True,console=True)
 
 if __name__=='__main__':unittest.main()
