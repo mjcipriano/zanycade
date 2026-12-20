@@ -51,3 +51,5 @@ Release v3 adds eight cooperative arcade guides (six three-player, two two-playe
 Release v4 adds ten games from saved favorites/personal collections. overlays/COLLECTIONS.md and collection-priorities.json track 118 references. Joystick-only and upright alternating-player guides use explicit movement/shared-control notes; generic driver button counts require corroboration from game manuals. Physical tests remain pending.
 
 Release v5 adds nine Tetris-family guides across five libretro cores. overlays/TETRIS.md records all 13 inventory entries and four unresolved cases. Console targets use exact content stems, separate from asset slugs. TGM1 MAME 2015 A/B/X differs from TGM2 FBNeo B/A/Y. Original system bezels, backups and source evidence are retained; physical tests pending.
+
+Release v6 adds four personal-collection guides: shinobi, mslugx, scontra and dkongjr. Shinobi input numbering differs across cores; use the hardware-bit correlation recorded in overlays/evidence-v6.json. Upright alternating/shared controls differ from simultaneous two-player guides. Physical checks pending.

@@ -12040,12 +12040,32 @@
         "BUTTON1": "JUMP"
       },
       "reference_label_function": "dkongjr_get_ctrl_name",
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "jump": "Jump",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_dkong.cpp"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_dkong.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_dkong.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "2026-12-20 live review; overlays/evidence-v6.json"
+      ],
+      "notes": "Exact dkongjr driver uses DkongInputInfo: bit 4 is the sole action input, fire 1. Original Nintendo instruction card reproduced in the installed bezel identifies Jump. Upright DIP default 0x80; no game cabinet override. Alternating turns share P1 controls. Physical tests pending. No LED assignments."
     },
     {
       "id": "arcade/donpachi.zip",
@@ -27621,12 +27641,71 @@
       "reference_runnable": "yes",
       "reference_actions": {},
       "reference_label_function": null,
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "shoot": "Shoot",
+        "jump": "Jump",
+        "grenade": "Grenade",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 1,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf"
+        },
+        {
+          "player": 1,
+          "action": "grenade",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp"
+        },
+        {
+          "player": 2,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf"
+        },
+        {
+          "player": 2,
+          "action": "grenade",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf"
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf",
+        "2026-12-20 live review; overlays/evidence-v6.json"
+      ],
+      "notes": "Original SNK Neo Geo manual printed page 6 (PDF page 4): A gun/cannon, B jump, C grenade/cannon, D unused. neogeoInputInfo maps A/B/C to fire 1/2/3. No modern device override or active remap; generic B/A/Y applies. Grenade becomes cannon while riding a vehicle. Physical tests pending. No LED assignments."
     },
     {
       "id": "arcade/msisaac.zip",
@@ -39572,12 +39651,50 @@
         "BUTTON3": "Ninja Magic"
       },
       "reference_label_function": "shinobi_get_ctrl_name",
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "ninja_magic": "Ninja Magic",
+        "attack": "Attack",
+        "jump": "Jump",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp"
+        },
+        {
+          "player": 1,
+          "action": "ninja_magic",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/shinobi.pdf; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system16.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/includes/system16.h; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/shinobi.pdf; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system16.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/includes/system16.h; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "Y",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/shinobi.pdf; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system16.c; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/includes/system16.h; https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/shinobi.pdf",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system16.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/includes/system16.h",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+        "2026-12-20 live review; overlays/evidence-v6.json"
+      ],
+      "notes": "System16afire3 bits 0/1/2 are generic fire 1/2/3, mapped to B/A/Y. MAME SYS16_JOY1 names those same bits BUTTON3/1/2; Shinobi controls.c and Sega manual identify Ninja Magic/Attack/Jump. No Shinobi-specific remapping branch. Upright default DIP 0xfc; no per-game cabinet override. Physical tests pending. No LED assignments."
     },
     {
       "id": "arcade/mp_shnb3.zip",
@@ -45683,12 +45800,58 @@
         "BUTTON2": "Jump"
       },
       "reference_label_function": "scontra_get_ctrl_name",
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "shoot": "Shoot",
+        "jump": "Jump",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp"
+        },
+        {
+          "player": 1,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://manuals.plus/m/22664a7c64fc57a505922267bdf84ce3c5c74e77f8a95268f5549bdec3dfd5e0"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://manuals.plus/m/22664a7c64fc57a505922267bdf84ce3c5c74e77f8a95268f5549bdec3dfd5e0"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp"
+        },
+        {
+          "player": 2,
+          "action": "shoot",
+          "panel_button": "B",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://manuals.plus/m/22664a7c64fc57a505922267bdf84ce3c5c74e77f8a95268f5549bdec3dfd5e0"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp; https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://manuals.plus/m/22664a7c64fc57a505922267bdf84ce3c5c74e77f8a95268f5549bdec3dfd5e0"
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://manuals.plus/m/22664a7c64fc57a505922267bdf84ce3c5c74e77f8a95268f5549bdec3dfd5e0",
+        "2026-12-20 live review; overlays/evidence-v6.json"
+      ],
+      "notes": "Konami wiring table labels JAMMA 22 Shoot and 23 Jump; shared Thunderx table exposes the matching two action bits. Exact scontra driver uses ThunderxInputInfo. Two simultaneous players. Physical tests pending. No LED assignments."
     },
     {
       "id": "arcade/sprcros2.zip",

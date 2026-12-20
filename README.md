@@ -1,5 +1,7 @@
 # Zanycade
 
+[Latest control guides: v6](overlays/releases/v6/README.md) — Shinobi, Metal Slug X, Super Contra and Donkey Kong Jr.
+
 [Tetris control guides](overlays/TETRIS.md): nine installed guides, with source evidence, inline examples, rebuild instructions and four documented exceptions.
 
 Zanycade is a custom four-player Raspberry Pi arcade cabinet built around RetroPie and EmulationStation. It combines traditional arcade controls, illuminated buttons, a trackball, and custom games made with Godot, LÖVE and MakeCode.

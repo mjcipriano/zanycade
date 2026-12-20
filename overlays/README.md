@@ -1,5 +1,7 @@
 # Cabinet control overlays
 
+[Release v6](releases/v6/README.md) adds Shinobi, Metal Slug X, Super Contra and Donkey Kong Jr. from personal collections, with action labels, inline previews and rollback records.
+
 [Tetris coverage](TETRIS.md): v5 adds nine guides across arcade, Game Boy, Game Boy Color and PlayStation; four inventory entries remain unresolved. [Release, examples and rollback](releases/v5/README.md).
 
 Each game has two full-screen RGBA images in one RetroArch preset:

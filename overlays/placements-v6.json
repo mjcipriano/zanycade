@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [
+    {
+      "id": "arcade/shinobi.zip",
+      "slug": "shinobi",
+      "title": "Shinobi",
+      "original": "shinobi.png",
+      "sidebar": [
+        1704,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          290
+        ],
+        [
+          1700,
+          0,
+          220,
+          290
+        ],
+        [
+          0,
+          980,
+          220,
+          100
+        ],
+        [
+          1700,
+          980,
+          220,
+          100
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; sidebar outside gameplay with instruction panels and logos protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/mslugx.zip",
+      "slug": "mslugx",
+      "title": "Metal Slug X",
+      "original": "mslugx.png",
+      "sidebar": [
+        8,
+        200,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        230,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          180
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; sidebar outside gameplay with instruction panels and logos protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Grenade becomes the vehicle cannon while riding.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/scontra.zip",
+      "slug": "scontra",
+      "title": "Super Contra",
+      "original": "scontra.png",
+      "sidebar": [
+        1704,
+        610,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          790,
+          480,
+          290
+        ],
+        [
+          1450,
+          940,
+          470,
+          140
+        ],
+        [
+          1450,
+          0,
+          470,
+          300
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; sidebar outside gameplay with instruction panels and logos protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/dkongjr.zip",
+      "slug": "dkongjr",
+      "title": "Donkey Kong Jr.",
+      "original": "dkongjr.png",
+      "sidebar": [
+        1460,
+        690,
+        210,
+        290
+      ],
+      "safe_region": [
+        1450,
+        0,
+        470,
+        1080
+      ],
+      "protected_regions": [
+        [
+          220,
+          0,
+          250,
+          490
+        ],
+        [
+          1450,
+          0,
+          470,
+          660
+        ]
+      ],
+      "placement_note": "Reviewed original artwork; sidebar outside gameplay with instruction panels and logos protected.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls in upright mode. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    }
+  ]
+}

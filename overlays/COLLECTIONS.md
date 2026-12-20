@@ -1,10 +1,10 @@
 # Favorites and personal collection guide coverage
 
-Membership snapshot: December 18, 2026; guide coverage updated December 19, 2026. There are 118 distinct references across the saved favorites and six personal collection files. A saved reference does not prove that its ROM exists or launches. Inventory presence uses the existing cabinet inventory, not a gameplay test.
+Membership snapshot: December 18, 2026; guide coverage updated December 20, 2026. There are 118 distinct references across the saved favorites and six personal collection files. A saved reference does not prove that its ROM exists or launches. Inventory presence uses the existing cabinet inventory, not a gameplay test.
 
 Six favorite flags are saved, but automatic collections (including the Favorites menu) are disabled. Personal collections coralyn, michael, rose, violet and zanybots are enabled. Zanyworld is retained on disk but not enabled. No collection membership or menu setting is changed by overlay releases.
 
-[Machine-readable priority queue](collection-priorities.json) · [Latest collection batch](releases/v4/README.md)
+[Machine-readable priority queue](collection-priorities.json) · [Latest collection batch](releases/v6/README.md)
 
 ## Coverage by collection
 
@@ -15,8 +15,8 @@ Six favorite flags are saved, but automatic collections (including the Favorites
 | rose | 19 | 5 | 14 |
 | violet | 3 | 3 | 0 |
 | coralyn | 7 | 1 | 6 |
-| zanybots | 93 | 31 | 62 |
-| Zanyworld | 91 | 31 | 60 |
+| zanybots | 93 | 35 | 58 |
+| Zanyworld | 91 | 35 | 56 |
 
 ## Remaining priorities
 
@@ -50,7 +50,7 @@ Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific
 | Dungeons & Dragons: Tower of Doom (Euro 940412) — `arcade/ddtod.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v2/ddtod-play.png) |
 | Cadillacs and Dinosaurs (World 930201) — `arcade/dino.zip` | zanybots, Zanyworld | [Action guide](releases/v3/dino-play.png) |
 | Donkey Kong (US set 1) — `arcade/dkong.zip` | rose, zanybots, Zanyworld | Mapping pending |
-| Donkey Kong Junior (US set F-2) — `arcade/dkongjr.zip` | zanybots, Zanyworld | Mapping pending |
+| Donkey Kong Junior (US set F-2) — `arcade/dkongjr.zip` | zanybots, Zanyworld | [Action guide](releases/v6/dkongjr-play.png) |
 | Vs. Dr. Mario — `arcade/drmario.zip` | rose, zanybots, Zanyworld | Mapping pending |
 | Dunk Mania (World, DM2/VER.C) — `arcade/dunkmnia.zip` | zanybots, Zanyworld | Mapping pending |
 | Elevator Action (5 pcb version, 1.1) — `arcade/elevator.zip` | zanybots, Zanyworld | Mapping pending |
@@ -80,7 +80,7 @@ Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific
 | Sonic The Hedgehog 2 (Mega Play) (Mega Play) — `arcade/mp_soni2.zip` | zanybots, Zanyworld | Mapping pending |
 | Mr. Do! — `arcade/mrdo.zip` | zanybots, Zanyworld | Mapping pending |
 | Marvel Super Heroes vs. Street Fighter (Japan 970707) — `arcade/mshvsfj.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v4/mshvsfj-play.png) |
-| Metal Slug X - Super Vehicle-001 — `arcade/mslugx.zip` | zanybots, Zanyworld | Mapping pending |
+| Metal Slug X - Super Vehicle-001 — `arcade/mslugx.zip` | zanybots, Zanyworld | [Action guide](releases/v6/mslugx-play.png) |
 | Ms. Pac-Man — `arcade/mspacman.zip` | rose, zanybots, violet, Zanyworld | [Action guide](releases/v4/mspacman-play.png) |
 | Magic Sword: Heroic Fantasy (World 900725) — `arcade/msword.zip` | zanybots, Zanyworld | Mapping pending |
 | Marvel vs. Capcom : Clash of Super Heroes (Euro 980123) — `arcade/mvsc.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v2/mvsc-play.png) |
@@ -100,10 +100,10 @@ Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific
 | R-Type II — `arcade/rtype2.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v4/rtype2-play.png) |
 | Samurai Shodown V Special — `arcade/samsh5sp.zip` | zanybots, Zanyworld | [Action guide](releases/v2/samsh5sp-play.png) |
 | Super Breakout (rev 04) — `arcade/sbrkout.zip` | zanybots, Zanyworld, michael | Mapping pending |
-| Super Contra — `arcade/scontra.zip` | zanybots, Zanyworld | Mapping pending |
+| Super Contra — `arcade/scontra.zip` | zanybots, Zanyworld | [Action guide](releases/v6/scontra-play.png) |
 | Street Fighter Zero 3 (Euro 980904) — `arcade/sfa3.zip` | zanybots, Zanyworld | [Action guide](releases/v2/sfa3-play.png) |
 | Street Fighter III : New Generation (Euro 970204) — `arcade/sfiii.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v4/sfiii-play.png) |
-| Shinobi (set 6, System 16A, unprotected) — `arcade/shinobi.zip` | zanybots, Zanyworld | Mapping pending |
+| Shinobi (set 6, System 16A, unprotected) — `arcade/shinobi.zip` | zanybots, Zanyworld | [Action guide](releases/v6/shinobi-play.png) |
 | Shuffleshot (v1.40) — `arcade/shufshot.zip` | michael | Mapping pending |
 | The Simpsons (4 Players World, set 1) — `arcade/simpsons.zip` | coralyn, zanybots, violet, Zanyworld, michael | [Action guide](releases/v2/simpsons-play.png) |
 | Smash T.v. (rev 8.00) — `arcade/smashtv.zip` | zanybots, Zanyworld | Mapping pending |

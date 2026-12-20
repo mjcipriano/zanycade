@@ -50,3 +50,7 @@ A verified Start binding keeps a joystick-only station active in the renderer. D
 Release v5 demonstrates `override_name` for exact console content stems (spaces and region tags included), distinct from the asset slug, and `original_relative_path` for the active system bezel. Both are validated by the installer. Preserve the actual inherited artwork instead of choosing an unused matching game PNG. Extend existing targets rather than changing their default interpretation.
 
 TGM1 on installed MAME 2015 uses A/B/X; TGM2 on FBNeo uses B/A/Y. Check every special input-mapping branch before applying a generic table. Generic three-button tables do not establish actions for Final Tetris or Puzzle King's subgames. Do not attach RetroArch overlays to standalone Mupen64Plus. See TETRIS.md for all pending entries and preserve Super Tetris 3's extensive override.
+
+## Shinobi and Neo Geo numbering
+
+Shinobi's installed FBNeo System16afire3 table orders bits 0/1/2 as Fire 1/2/3, while MAME SYS16_JOY1 calls the same bits BUTTON3/1/2. The reviewed actions are cabinet B Magic, A Attack, Y Jump. Match port bits before borrowing action labels. Metal Slug X uses generic B/A/Y only without the Neo Geo modern-device override; its fourth emulated button is unused according to the SNK manual. See evidence-v6.json.

@@ -1,0 +1,124 @@
+{
+  "review_date": "2026-12-20",
+  "status": "source_reviewed; physical tests pending",
+  "cores": {
+    "lr-fbneo": {
+      "name": "FinalBurn Neo",
+      "version": "v1.0.0.01  8f90b8a",
+      "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "pkg": "pkg_origin=\"source\"\npkg_date=\"2021-04-26T19:07:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/FBNeo.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"8f90b8a38592a5e912058ecee9367077c426e1af\"\npkg_repo_date=\"2021-04-26T17:38:44+02:00\"\npkg_repo_extra=\"\"\n"
+    }
+  },
+  "games": {
+    "shinobi": {
+      "id": "arcade/shinobi.zip",
+      "title": "Shinobi",
+      "active_stations": 1,
+      "collections": [
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "System16afire3InputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/shinobi.pdf",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system16.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/includes/system16.h",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c"
+      ],
+      "notes": "System16afire3 bits 0/1/2 are generic fire 1/2/3, mapped to B/A/Y. MAME SYS16_JOY1 names those same bits BUTTON3/1/2; Shinobi controls.c and Sega manual identify Ninja Magic/Attack/Jump. No Shinobi-specific remapping branch. Upright default DIP 0xfc; no per-game cabinet override."
+    },
+    "mslugx": {
+      "id": "arcade/mslugx.zip",
+      "title": "Metal Slug X",
+      "active_stations": 2,
+      "collections": [
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "neogeoInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf"
+      ],
+      "notes": "Original SNK Neo Geo manual printed page 6 (PDF page 4): A gun/cannon, B jump, C grenade/cannon, D unused. neogeoInputInfo maps A/B/C to fire 1/2/3. No modern device override or active remap; generic B/A/Y applies. Grenade becomes cannon while riding a vehicle."
+    },
+    "scontra": {
+      "id": "arcade/scontra.zip",
+      "title": "Super Contra",
+      "active_stations": 2,
+      "collections": [
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "ThunderxInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://manuals.plus/m/22664a7c64fc57a505922267bdf84ce3c5c74e77f8a95268f5549bdec3dfd5e0"
+      ],
+      "notes": "Konami wiring table labels JAMMA 22 Shoot and 23 Jump; shared Thunderx table exposes the matching two action bits. Exact scontra driver uses ThunderxInputInfo. Two simultaneous players."
+    },
+    "dkongjr": {
+      "id": "arcade/dkongjr.zip",
+      "title": "Donkey Kong Jr.",
+      "active_stations": 1,
+      "collections": [
+        "zanybots",
+        "Zanyworld"
+      ],
+      "input_table": "DkongInputInfo",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_dkong.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp"
+      ],
+      "notes": "Exact dkongjr driver uses DkongInputInfo: bit 4 is the sole action input, fire 1. Original Nintendo instruction card reproduced in the installed bezel identifies Jump. Upright DIP default 0x80; no game cabinet override. Alternating turns share P1 controls."
+    }
+  },
+  "source_files": [
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16a.cpp",
+      "sha256": "a4cd04c0003c8581cfcb7b50c3dd30c32d77b8ba495dd277c4e709c90a54277a"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+      "sha256": "abf64dd9cdb09881b6a224745e505e658b61726f4d08080ab728039ca6e7861c"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_thunderx.cpp",
+      "sha256": "78baee60e14540c5c2d032d9158fb1df3e3780876c112e0467c0d076e646fc56"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_dkong.cpp",
+      "sha256": "fd204f13b400d00e397e4ed084272943fd4cab94251a7040f8dd22ec19528267"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+      "sha256": "200a40a36ca5875c5ad73e87ee6b2ffa87ee09e523cdbc5ff5d348010cef8ac6"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system16.c",
+      "sha256": "8ba539e61a298e49d573ca32e1bf1c87d531ff7c3d5ea4d59542e96709b14248"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/includes/system16.h",
+      "sha256": "81a97a6ad6e7cff7470e6c171ec088a3814f3094d7060e50f1519e772c68b9b0"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/controls.c",
+      "sha256": "0fdb1339abe3d7265b676eb9e2bcb9dde1ebfe640130b6c26109cbd40443174f"
+    },
+    {
+      "url": "https://r.mprd.se/MAME/manuals/arcade/shinobi.pdf",
+      "sha256": "552d986f4ac06d143de2e4e1772edf77353e28a1e241b5ebaad6db2a1e5b3f69"
+    },
+    {
+      "url": "https://evercadia.co.uk/manuals/superpocket/neogeo/mslugx.pdf",
+      "sha256": "07513fc5740df0d8cf2ad1747aef8ee903b21d58d9d16b4d778a08d04b242ab6"
+    }
+  ],
+  "configuration": "Live core hash, emulator selection, global/system settings and normalized core options reviewed. Core options differ only in formatting from prior capture. No active arcade remaps or device overrides; actual core/game overrides only reference original bezels. Personal collections and favorites rechecked; membership unchanged. ES PID731 running."
+}

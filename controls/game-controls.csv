@@ -482,7 +482,7 @@ arcade/dommy.zip,Dommy,arcade,lr-fbneo,rom_override,2,1,joy4way,,unverified,unkn
 arcade/dondokod.zip,Don Doko Don (World),arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/dkong.zip,Donkey Kong (US set 1),arcade,lr-mame2003,rom_override,2,1,joy4way,BUTTON1: Jump,unverified,unknown
 arcade/dkong3.zip,Donkey Kong 3 (US),arcade,lr-fbneo,rom_override,2,1,joy4way,BUTTON1: SPRAY,unverified,unknown
-arcade/dkongjr.zip,Donkey Kong Junior (US set F-2),arcade,lr-fbneo,rom_override,2,1,joy4way,BUTTON1: JUMP,unverified,unknown
+arcade/dkongjr.zip,Donkey Kong Junior (US set F-2),arcade,lr-fbneo,rom_override,2,1,joy4way,BUTTON1: JUMP,source_reviewed,unknown
 arcade/donpachi.zip,DonPachi (US),arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
 arcade/dorachan.zip,Dorachan (Japan),arcade,lr-mame2003,rom_override,2,1,joy8way,,unverified,unknown
 arcade/dorodon.zip,Dorodon (set 1),arcade,lr-fbneo,rom_override,2,2,joy4way,,unverified,unknown
@@ -1105,7 +1105,7 @@ arcade/mslug3.zip,Metal Slug 3,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverif
 arcade/mslug4.zip,Metal Slug 4,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/mslug5.zip,Metal Slug 5,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/mslug3b6.zip,Metal Slug 6 (bootleg),arcade,lr-fbneo,rom_override,,,,,unverified,unknown
-arcade/mslugx.zip,Metal Slug X - Super Vehicle-001,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
+arcade/mslugx.zip,Metal Slug X - Super Vehicle-001,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/msisaac.zip,Metal Soldier Isaac II,arcade,lr-mame2003,rom_override,2,2,joy8way,,unverified,unknown
 arcade/metmqstr.zip,Metamoqester (International),arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/metamrph.zip,Metamorphic Force (ver EAA),arcade,lr-fbneo,rom_override,4,3,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
@@ -1577,7 +1577,7 @@ arcade/sharkatt.zip,Shark Attack,arcade,lr-mame2003,rom_override,2,2,joy8way,BUT
 arcade/sheriff.zip,Sheriff,arcade,lr-mame2003,rom_override,2,1,doublejoy8way,BUTTON1: Fire,unverified,unknown
 arcade/shienryu.zip,Shienryu (JUET 961226 V1.000),arcade,lr-mame2003,rom_override,2,6,joy8way,,unverified,unknown
 arcade/tshingen.zip,"Shingen Samurai-fighter (Japan, English)",arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
-arcade/shinobi.zip,"Shinobi (set 6, System 16A, unprotected)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Ninja Magic,unverified,unknown
+arcade/shinobi.zip,"Shinobi (set 6, System 16A, unprotected)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Attack; BUTTON2: Jump; BUTTON3: Ninja Magic,source_reviewed,unknown
 arcade/mp_shnb3.zip,Shinobi III (Mega Play) (Mega Play),arcade,advmame,rom_override,2,3,joy8way,,unverified,unknown
 arcade/shocktro.zip,Shock Troopers,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/shocktr2.zip,Shock Troopers : 2nd Squad,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
@@ -1798,7 +1798,7 @@ arcade/supbtime.zip,"Super Burger Time (World, set 1)",arcade,lr-fbneo,rom_overr
 arcade/sbasebal.zip,Super Champion Baseball (US),arcade,lr-mame2003,rom_override,2,3,joy8way,,unverified,unknown
 arcade/superchs.zip,Super Chase - Criminal Termination (World),arcade,lr-mame2010,rom_override,2,6,joy8way,,unverified,unknown
 arcade/scobra.zip,Super Cobra,arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Sidewinder Missile; BUTTON2: Bombs,unverified,unknown
-arcade/scontra.zip,Super Contra,arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Shoot; BUTTON2: Jump,unverified,unknown
+arcade/scontra.zip,Super Contra,arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Shoot; BUTTON2: Jump,source_reviewed,unknown
 arcade/sprcros2.zip,"Super Cross II (Japan, set 1)",arcade,lr-mame2003,rom_override,2,2,joy8way,,unverified,unknown
 arcade/suprgolf.zip,Super Crowns Golf (World),arcade,lr-mame2010,rom_override,,,,,unverified,unknown
 arcade/scfinals.zip,Super Cup Finals (Ver 2.2O 1994/01/13),arcade,lr-mame2003,rom_override,4,4,joy8way,,unverified,unknown

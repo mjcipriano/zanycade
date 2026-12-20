@@ -272,7 +272,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/drmario.zip",
@@ -607,7 +607,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/mspacman.zip",
@@ -837,7 +837,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/sfa3.zip",
@@ -871,7 +871,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/shufshot.zip",

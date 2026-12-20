@@ -1,0 +1,33 @@
+{
+  "release": "v6",
+  "games": [
+    {
+      "slug": "shinobi",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5d8fa70640ba085ab2cb99b87143858bae9804bd406eb4dfbc2a0229f882ae84"
+    },
+    {
+      "slug": "mslugx",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9ad89264f12a9859744aadaac2c86d5dd28d8baa0353e60bd72ac00e5189c878"
+    },
+    {
+      "slug": "scontra",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9360cf5976ad717639317b04b2c40af341c6d06a0ac23e9fc6edfd9f632f2196"
+    },
+    {
+      "slug": "dkongjr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "222cd04289582182463d13128f140b76535c03608d0455f27b466fdad656fa3e"
+    }
+  ]
+}
