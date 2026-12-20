@@ -49,7 +49,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/altbeast.zip",
@@ -203,7 +203,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/ddribble.zip",
@@ -631,7 +631,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/mvsc.zip",

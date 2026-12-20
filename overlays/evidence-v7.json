@@ -1,0 +1,135 @@
+{
+  "review_date": "2026-12-20",
+  "status": "source_reviewed; physical tests pending",
+  "cores": {
+    "lr-fbneo": {
+      "name": "FinalBurn Neo",
+      "version": "v1.0.0.01  8f90b8a",
+      "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "pkg": "pkg_origin=\"source\"\npkg_date=\"2021-04-26T19:07:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/FBNeo.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"8f90b8a38592a5e912058ecee9367077c426e1af\"\npkg_repo_date=\"2021-04-26T17:38:44+02:00\"\npkg_repo_extra=\"\"\n"
+    }
+  },
+  "mapping_review": "Generic fire1/2/3 = RetroPad B/A/Y, lines 1885-1896. No title-specific branch for these four exact parent drivers. None is Neo Geo or six-button Street Fighter layout; Sega MD/MSX/Coleco/Channel F hardware branches do not apply. Assumes joypad device and no remaps (parent validates live configuration).",
+  "configuration": "Live core and settings checked against prior capture; parsed core options unchanged. No arcade remaps, game options or device overrides. Actual core overrides only select original bezels. No ninjak/ddragon3 DIP override: default two-player modes retained. Personal collections/favorites unchanged.",
+  "games": {
+    "aliens": {
+      "id": "arcade/aliens.zip",
+      "title": "Aliens (World set 1)",
+      "active_stations": 2,
+      "supported_players": 2,
+      "panel_actions": {
+        "B": "Shoot 1",
+        "A": "Shoot 2"
+      },
+      "input_table": "AliensInputList",
+      "sources": [
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp",
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/aliens.pdf"
+      ],
+      "manual_pdf_pages": [
+        10,
+        12
+      ],
+      "notes": "Original Konami manual panel labels Shoot 1 / Shoot 2; do not substitute Jump from secondary web descriptions. Detailed difference between firing modes not established. Manual P2 pin22 typo says Shoot2 twice; panel diagram has Shoot1/Shoot2 and driver symmetric. Physical tests pending. No LED assignments."
+    },
+    "msword": {
+      "id": "arcade/msword.zip",
+      "title": "Magic Sword: Heroic Fantasy (World 900725)",
+      "active_stations": 2,
+      "supported_players": 2,
+      "panel_actions": {
+        "B": "Attack",
+        "A": "Jump"
+      },
+      "input_table": "MswordInputList",
+      "sources": [
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/msword.pdf"
+      ],
+      "manual_pdf_pages": [
+        16
+      ],
+      "notes": "Driver exposes fire3 but original manual JAMMA pin24 is N.C.; omit Y action. Named driver fire1 Attack/fire2 Jump match original manual. Physical tests pending. No LED assignments."
+    },
+    "ddragon3": {
+      "id": "arcade/ddragon3.zip",
+      "title": "Double Dragon 3 - The Rosetta Stone (US)",
+      "active_stations": 2,
+      "supported_players": 3,
+      "panel_actions": {
+        "B": "Punch",
+        "A": "Jump",
+        "Y": "Kick"
+      },
+      "input_table": "DrvInputList",
+      "sources": [
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp",
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+      ],
+      "manual_pdf_pages": [
+        9,
+        10
+      ],
+      "notes": "Driver max3 but DrvDIPList defaults 0x1d=0xff, Number of Players mask0x80=0x80 means 2. Parent reports no current DIP override. Enable P3 only after authorized DIP change. Manual JAMMA22/23/24 = Punch/Jump/Kick; connector P3 push1/2/3 same sequence. Physical tests pending. No LED assignments."
+    }
+  },
+  "source_files": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp",
+      "sha256": "dbc1b41109704eaf1df2152a9ff44eccee22de964bbd54772c3479619d7e82e0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+      "sha256": "200a40a36ca5875c5ad73e87ee6b2ffa87ee09e523cdbc5ff5d348010cef8ac6"
+    },
+    {
+      "url": "https://r.mprd.se/MAME/manuals/arcade/aliens.pdf",
+      "sha256": "90f361d5e03ca40134418d86e12122fc0d7aa408bd8631efba10ce7cfa38ead9",
+      "pdf_pages": [
+        10,
+        12
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+      "sha256": "11d038b1d72dd18a0b220752298fd8d22415b1c754f76efa8733b15b4d41c230"
+    },
+    {
+      "url": "https://r.mprd.se/MAME/manuals/arcade/msword.pdf",
+      "sha256": "345f711c3c6f1c258fe90b7d3e34e64f5f454063406559671f0bfba2ff093975",
+      "pdf_pages": [
+        16
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_taitof2.cpp",
+      "sha256": "c629fa0f066baa5aa896fb1ea7fbf6114f1f09f091807f358a0d8a52c1023ead"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp",
+      "sha256": "17e28d4323047aca5ffc0e6c8b892ab577d0109922bfce3ee4b6668241a5682a"
+    },
+    {
+      "url": "https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf",
+      "sha256": "9aaf7b2b63c66678a4980a6e169f8316afa84c43f031046304d47c0e3fc9d5e7",
+      "pdf_pages": [
+        9,
+        10
+      ]
+    }
+  ],
+  "pending": {
+    "arcade/ninjak.zip": {
+      "status": "unresolved_primary_action_evidence",
+      "notes": [
+        "NinjakDIPList defaults Dip2=0xdf, Cabinet Type mask0x0c=0x0c means 2 Players; max4 is capability, not current stations. Parent reports no override.",
+        "Primary manual https://www.arcade-museum.com/manuals-videogames/N/Ninja-Kids.pdf unavailable for visual review. Secondary Museum page lists Attack/Jump; candidate actions deliberately not promoted."
+      ],
+      "manual_lead": "https://www.arcade-museum.com/manuals-videogames/N/Ninja-Kids.pdf"
+    }
+  }
+}

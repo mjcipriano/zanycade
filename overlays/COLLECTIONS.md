@@ -4,7 +4,7 @@ Membership snapshot: December 18, 2026; guide coverage updated December 20, 2026
 
 Six favorite flags are saved, but automatic collections (including the Favorites menu) are disabled. Personal collections coralyn, michael, rose, violet and zanybots are enabled. Zanyworld is retained on disk but not enabled. No collection membership or menu setting is changed by overlay releases.
 
-[Machine-readable priority queue](collection-priorities.json) · [Latest collection batch](releases/v6/README.md)
+[Machine-readable priority queue](collection-priorities.json) · [Latest collection batch](releases/v7/README.md)
 
 ## Coverage by collection
 
@@ -15,10 +15,12 @@ Six favorite flags are saved, but automatic collections (including the Favorites
 | rose | 19 | 5 | 14 |
 | violet | 3 | 3 | 0 |
 | coralyn | 7 | 1 | 6 |
-| zanybots | 93 | 35 | 58 |
-| Zanyworld | 91 | 35 | 56 |
+| zanybots | 93 | 38 | 55 |
+| Zanyworld | 91 | 38 | 53 |
 
 ## Remaining priorities
+
+Ninja Kids remains pending primary action evidence; its default DIP mode is two-player. See [v7 evidence](evidence-v7.json).
 
 Continue with saved favorites and personal collections before the general library. Bee Storm (`ddp2`) uses a shared PGM input table advertising four players and generic buttons; establish the real game's controls before labeling it. Tetris Grand Master 2 now has a source-reviewed v5 guide; physical confirmation remains pending. See [all Tetris entries](TETRIS.md).
 
@@ -30,7 +32,7 @@ Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific
 |---|---|---|
 | 1941: Counter Attack (World 900227) — `arcade/1941.zip` | zanybots, Zanyworld, michael, favorites | [Action guide](releases/v4/1941-play.png) |
 | 720 Degrees (rev 4) — `arcade/720.zip` | zanybots, michael | Mapping pending |
-| Aliens (World set 1) — `arcade/aliens.zip` | zanybots, Zanyworld | Mapping pending |
+| Aliens (World set 1) — `arcade/aliens.zip` | zanybots, Zanyworld | [Action guide](releases/v7/aliens-play.png) |
 | Altered Beast (set 8, 8751 317-0078) — `arcade/altbeast.zip` | zanybots, Zanyworld | Mapping pending |
 | Apb - All Points Bulletin (rev 7) — `arcade/apb.zip` | zanybots | Mapping pending |
 | Arkanoid Returns (Ver 2.02O 1997/02/10) — `arcade/arkretrn.zip` | zanybots, Zanyworld, michael | Mapping pending |
@@ -44,7 +46,7 @@ Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific
 | Chase H.q. (World) — `arcade/chasehq.zip` | zanybots, Zanyworld | Mapping pending |
 | Cloak & Dagger (rev 5) — `arcade/cloak.zip` | zanybots, Zanyworld | Mapping pending |
 | DoDonPachi II - Bee Storm (World, ver. 102) — `arcade/ddp2.zip` | zanybots, Zanyworld, michael | Mapping pending |
-| Double Dragon 3 - The Rosetta Stone (US) — `arcade/ddragon3.zip` | zanybots, Zanyworld | Mapping pending |
+| Double Dragon 3 - The Rosetta Stone (US) — `arcade/ddragon3.zip` | zanybots, Zanyworld | [Action guide](releases/v7/ddragon3-play.png) |
 | Double Dribble — `arcade/ddribble.zip` | zanybots, Zanyworld | Mapping pending |
 | Dungeons & Dragons: Shadow over Mystara (Euro 960619) — `arcade/ddsom.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v2/ddsom-play.png) |
 | Dungeons & Dragons: Tower of Doom (Euro 940412) — `arcade/ddtod.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v2/ddtod-play.png) |
@@ -82,7 +84,7 @@ Ninja Commando (Neo Geo) and Batman (Game Boy) need their actual system-specific
 | Marvel Super Heroes vs. Street Fighter (Japan 970707) — `arcade/mshvsfj.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v4/mshvsfj-play.png) |
 | Metal Slug X - Super Vehicle-001 — `arcade/mslugx.zip` | zanybots, Zanyworld | [Action guide](releases/v6/mslugx-play.png) |
 | Ms. Pac-Man — `arcade/mspacman.zip` | rose, zanybots, violet, Zanyworld | [Action guide](releases/v4/mspacman-play.png) |
-| Magic Sword: Heroic Fantasy (World 900725) — `arcade/msword.zip` | zanybots, Zanyworld | Mapping pending |
+| Magic Sword: Heroic Fantasy (World 900725) — `arcade/msword.zip` | zanybots, Zanyworld | [Action guide](releases/v7/msword-play.png) |
 | Marvel vs. Capcom : Clash of Super Heroes (Euro 980123) — `arcade/mvsc.zip` | zanybots, Zanyworld, michael | [Action guide](releases/v2/mvsc-play.png) |
 | Nba Hangtime (rev L1.1 04/16/96) — `arcade/nbahangt.zip` | zanybots, Zanyworld, michael | Mapping pending |
 | Nba Jam (rev 3.01 04/07/93) — `arcade/nbajam.zip` | zanybots, Zanyworld | [Action guide](releases/v2/nbajam-play.png) |

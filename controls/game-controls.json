@@ -1652,12 +1652,58 @@
         "BUTTON2": "Shoot 2"
       },
       "reference_label_function": "aliens_get_ctrl_name",
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "shoot_1": "Shoot 1",
+        "shoot_2": "Shoot 2",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/aliens.pdf"
+        },
+        {
+          "player": 1,
+          "action": "shoot_1",
+          "panel_button": "B",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/aliens.pdf"
+        },
+        {
+          "player": 1,
+          "action": "shoot_2",
+          "panel_button": "A",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/aliens.pdf"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/aliens.pdf"
+        },
+        {
+          "player": 2,
+          "action": "shoot_1",
+          "panel_button": "B",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/aliens.pdf"
+        },
+        {
+          "player": 2,
+          "action": "shoot_2",
+          "panel_button": "A",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/aliens.pdf"
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_aliens.cpp",
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/aliens.pdf",
+        "2026-12-20 live review; overlays/evidence-v7.json"
+      ],
+      "notes": "Original Konami manual panel labels Shoot 1 / Shoot 2; do not substitute Jump from secondary web descriptions. Detailed difference between firing modes not established. Manual P2 pin22 typo says Shoot2 twice; panel diagram has Shoot1/Shoot2 and driver symmetric. Physical tests pending. No LED assignments."
     },
     {
       "id": "arcade/aafb.zip",
@@ -12229,12 +12275,71 @@
         "BUTTON3": "Kick"
       },
       "reference_label_function": "ddragon3_get_ctrl_name",
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "punch": "Punch",
+        "jump": "Jump",
+        "kick": "Kick",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        },
+        {
+          "player": 1,
+          "action": "punch",
+          "panel_button": "B",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        },
+        {
+          "player": 1,
+          "action": "kick",
+          "panel_button": "Y",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        },
+        {
+          "player": 2,
+          "action": "punch",
+          "panel_button": "B",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        },
+        {
+          "player": 2,
+          "action": "kick",
+          "panel_button": "Y",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf"
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_ddragon3.cpp",
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/ddragon3.pdf",
+        "2026-12-20 live review; overlays/evidence-v7.json"
+      ],
+      "notes": "Driver max3 but DrvDIPList defaults 0x1d=0xff, Number of Players mask0x80=0x80 means 2. Parent reports no current DIP override. Enable P3 only after authorized DIP change. Manual JAMMA22/23/24 = Punch/Jump/Kick; connector P3 push1/2/3 same sequence. Physical tests pending. No LED assignments."
     },
     {
       "id": "arcade/ddragon2.zip",
@@ -25873,12 +25978,58 @@
         "BUTTON2": "Jump"
       },
       "reference_label_function": "msword_get_ctrl_name",
-      "actions": {},
-      "bindings": [],
+      "actions": {
+        "attack": "Attack",
+        "jump": "Jump",
+        "start": "Start"
+      },
+      "bindings": [
+        {
+          "player": 1,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/msword.pdf"
+        },
+        {
+          "player": 1,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/msword.pdf"
+        },
+        {
+          "player": 1,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/msword.pdf"
+        },
+        {
+          "player": 2,
+          "action": "start",
+          "panel_button": "Start",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/msword.pdf"
+        },
+        {
+          "player": 2,
+          "action": "attack",
+          "panel_button": "B",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/msword.pdf"
+        },
+        {
+          "player": 2,
+          "action": "jump",
+          "panel_button": "A",
+          "evidence": "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp; https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp; https://r.mprd.se/MAME/manuals/arcade/msword.pdf"
+        }
+      ],
       "led_channels": null,
-      "verification": "unverified",
-      "evidence": [],
-      "notes": ""
+      "verification": "source_reviewed",
+      "evidence": [
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+        "https://raw.githubusercontent.com/libretro/FBNeo/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/msword.pdf",
+        "2026-12-20 live review; overlays/evidence-v7.json"
+      ],
+      "notes": "Driver exposes fire3 but original manual JAMMA pin24 is N.C.; omit Y action. Named driver fire1 Attack/fire2 Jump match original manual. Physical tests pending. No LED assignments."
     },
     {
       "id": "arcade/mcatadv.zip",

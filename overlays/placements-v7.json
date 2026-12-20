@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [
+    {
+      "id": "arcade/aliens.zip",
+      "slug": "aliens",
+      "title": "Aliens (World set 1)",
+      "original": "aliens.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Original instruction panels retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/msword.zip",
+      "slug": "msword",
+      "title": "Magic Sword: Heroic Fantasy (World 900725)",
+      "original": "msword.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          85
+        ],
+        [
+          1700,
+          980,
+          220,
+          100
+        ]
+      ],
+      "placement_note": "Original instruction panels retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Attack + Jump: magic attack.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/ddragon3.zip",
+      "slug": "ddragon3",
+      "title": "Double Dragon 3 - The Rosetta Stone (US)",
+      "original": "ddragon3.png",
+      "sidebar": [
+        8,
+        660,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          230
+        ],
+        [
+          0,
+          320,
+          220,
+          320
+        ],
+        [
+          0,
+          990,
+          220,
+          90
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Original instruction panels retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Current DIP mode: two players. Three-player support requires a separate settings change.",
+      "player_notes": {
+        "P3": "DISABLED IN 2P MODE"
+      }
+    }
+  ]
+}

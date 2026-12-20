@@ -53,3 +53,5 @@ Release v4 adds ten games from saved favorites/personal collections. overlays/CO
 Release v5 adds nine Tetris-family guides across five libretro cores. overlays/TETRIS.md records all 13 inventory entries and four unresolved cases. Console targets use exact content stems, separate from asset slugs. TGM1 MAME 2015 A/B/X differs from TGM2 FBNeo B/A/Y. Original system bezels, backups and source evidence are retained; physical tests pending.
 
 Release v6 adds four personal-collection guides: shinobi, mslugx, scontra and dkongjr. Shinobi input numbering differs across cores; use the hardware-bit correlation recorded in overlays/evidence-v6.json. Upright alternating/shared controls differ from simultaneous two-player guides. Physical checks pending.
+
+Release v7 adds Aliens, Magic Sword and Double Dragon 3. Use overlays/BATCH_WORKFLOW.md and tools/build_overlay_batch.py for concise repeatable batches. Player-count capability is not the active DIP mode; Double Dragon 3 remains two-player. Ninja Kids awaits primary action evidence. Physical tests pending.

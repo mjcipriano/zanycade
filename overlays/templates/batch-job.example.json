@@ -1,0 +1,8 @@
+{
+  "release": "NEW_VERSION",
+  "originals": "originals",
+  "output": "build",
+  "placements": "/path/to/zanycade/overlays/placements-NEW_VERSION.json",
+  "targets": "targets.json",
+  "chromium": "/path/to/chromium"
+}

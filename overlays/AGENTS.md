@@ -54,3 +54,9 @@ TGM1 on installed MAME 2015 uses A/B/X; TGM2 on FBNeo uses B/A/Y. Check every sp
 ## Shinobi and Neo Geo numbering
 
 Shinobi's installed FBNeo System16afire3 table orders bits 0/1/2 as Fire 1/2/3, while MAME SYS16_JOY1 calls the same bits BUTTON3/1/2. The reviewed actions are cabinet B Magic, A Attack, Y Jump. Match port bits before borrowing action labels. Metal Slug X uses generic B/A/Y only without the Neo Geo modern-device override; its fourth emulated button is unused according to the SNK manual. See evidence-v6.json.
+
+## Efficient batches and player-count defaults
+
+Use [BATCH_WORKFLOW.md](BATCH_WORKFLOW.md) and `tools/build_overlay_batch.py` for subsequent sets. One limited-context research subagent may handle exact input tables/manuals; keep deployment with the parent. Reuse revision-pinned source and capture settings once per batch. Print concise summaries, retain full logs on disk.
+
+v7 confirms Aliens Shoot 1/Shoot 2 (not Jump), Magic Sword's unused third generic input, and Double Dragon 3's Punch/Jump/Kick ordering. Double Dragon 3 and Ninja Kids default to two players despite supporting three/four. Check actual DIP options before enabling additional stations. Ninja Kids action evidence remains pending.

@@ -61,7 +61,7 @@ arcade/astorm.zip,"Alien Storm (World, 2 Players, FD1094 317-0154)",arcade,lr-fb
 arcade/aliensyn.zip,"Alien Syndrome (set 4, System 16B, unprotected)",arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Fire,unverified,unknown
 arcade/avsp.zip,Alien VS Predator (Euro 940520),arcade,lr-fbalpha2012,rom_override,3,3,joy8way,BUTTON1: Shoot; BUTTON2: Attack; BUTTON3: Jump (Dash),source_reviewed,unknown
 arcade/alien3.zip,Alien3: The Gun (World),arcade,lr-mame2003,rom_override,2,2,lightgun,BUTTON1: Fire; BUTTON2: Secondary Weapon,unverified,unknown
-arcade/aliens.zip,Aliens (World set 1),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Shoot 1; BUTTON2: Shoot 2,unverified,unknown
+arcade/aliens.zip,Aliens (World set 1),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Shoot 1; BUTTON2: Shoot 2,source_reviewed,unknown
 arcade/aafb.zip,All American Football (Rev E),arcade,lr-mame2003,rom_override,4,1,joy8way,BUTTON1: Action,unverified,unknown
 arcade/alleymas.zip,Alley Master,arcade,lr-mame2003,rom_override,1,2,stick,BUTTON1: Left; BUTTON2: Right,unverified,unknown
 arcade/aligatorun.zip,"Alligator Hunt (unprotected, set 1)",arcade,lr-fbneo,rom_override,,,,,unverified,unknown
@@ -489,7 +489,7 @@ arcade/dorodon.zip,Dorodon (set 1),arcade,lr-fbneo,rom_override,2,2,joy4way,,unv
 arcade/dblaxle.zip,Double Axle (US),arcade,lr-fbneo,rom_override,1,6,joy8way,,unverified,unknown
 arcade/doubledr.zip,Double Dragon,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown
 arcade/ddragon.zip,Double Dragon (Japan),arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Kick; BUTTON2: Jump; BUTTON3: Punch,unverified,unknown
-arcade/ddragon3.zip,Double Dragon 3 - The Rosetta Stone (US),arcade,lr-fbneo,rom_override,3,3,joy8way,BUTTON1: Punch; BUTTON2: Jump; BUTTON3: Kick,unverified,unknown
+arcade/ddragon3.zip,Double Dragon 3 - The Rosetta Stone (US),arcade,lr-fbneo,rom_override,3,3,joy8way,BUTTON1: Punch; BUTTON2: Jump; BUTTON3: Kick,source_reviewed,unknown
 arcade/ddragon2.zip,Double Dragon II - The Revenge (World),arcade,lr-fbneo,rom_override,2,3,joy8way,BUTTON1: Attack Left; BUTTON2: Jump; BUTTON3: Attack Right,unverified,unknown
 arcade/ddribble.zip,Double Dribble,arcade,lr-mame2003,rom_override,2,3,joy8way,BUTTON1: Dribble; BUTTON2: Shoot; BUTTON3: Pass,unverified,unknown
 arcade/dplay.zip,Double Play,arcade,lr-mame2010,rom_override,2,3,joy8way,,unverified,unknown
@@ -1042,7 +1042,7 @@ arcade/mplanets.zip,Mad Planets,arcade,lr-fbneo,rom_override,1,2,joy8way,BUTTON1
 arcade/madshark.zip,Mad Shark,arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/magmax.zip,Mag Max,arcade,lr-mame2003,rom_override,2,2,joy8way,,unverified,unknown
 arcade/magicbub.zip,Magic Bubble,arcade,lr-fbneo,rom_override,2,1,joy8way,,unverified,unknown
-arcade/msword.zip,Magic Sword: Heroic Fantasy (World 900725),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,unverified,unknown
+arcade/msword.zip,Magic Sword: Heroic Fantasy (World 900725),arcade,lr-fbneo,rom_override,2,2,joy8way,BUTTON1: Attack; BUTTON2: Jump,source_reviewed,unknown
 arcade/mcatadv.zip,Magical Cat Adventure,arcade,lr-fbneo,rom_override,2,3,joy8way,,unverified,unknown
 arcade/mgcrystl.zip,"Magical Crystals (World, 92/01/10)",arcade,lr-fbneo,rom_override,2,2,joy8way,,unverified,unknown
 arcade/magdrop2.zip,Magical Drop II,arcade,lr-fbneo,rom_override,2,4,joy8way,,unverified,unknown

@@ -1,0 +1,26 @@
+{
+  "release": "v7",
+  "games": [
+    {
+      "slug": "aliens",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "efe5294d8469a6b382295da2bb590f58bd89e746ea75ff543e92312241ee6f7d"
+    },
+    {
+      "slug": "msword",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "01f2ef57a50197148fd86ec031d5b6deeb6158b72f0c1049b231cc79abcfbf86"
+    },
+    {
+      "slug": "ddragon3",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ad422a6b28007dc8aa68d9273fdd2c6a445a657371e9c4c13bf36ac2fab3455c"
+    }
+  ]
+}

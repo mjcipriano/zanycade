@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "release": "v7",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/aliens.zip",
+      "slug": "aliens",
+      "title": "Aliens (World set 1)",
+      "original": "aliens.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Original instruction panels retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "original_sha256": "efe5294d8469a6b382295da2bb590f58bd89e746ea75ff543e92312241ee6f7d",
+      "preset": "aliens.cfg",
+      "states": [
+        "aliens-play.png",
+        "aliens-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot 1",
+          "A": "Shoot 2"
+        },
+        "P2": {
+          "B": "Shoot 1",
+          "A": "Shoot 2"
+        }
+      }
+    },
+    {
+      "id": "arcade/msword.zip",
+      "slug": "msword",
+      "title": "Magic Sword: Heroic Fantasy (World 900725)",
+      "original": "msword.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          85
+        ],
+        [
+          1700,
+          980,
+          220,
+          100
+        ]
+      ],
+      "placement_note": "Original instruction panels retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Attack + Jump: magic attack.",
+      "player_notes": {},
+      "original_sha256": "01f2ef57a50197148fd86ec031d5b6deeb6158b72f0c1049b231cc79abcfbf86",
+      "preset": "msword.cfg",
+      "states": [
+        "msword-play.png",
+        "msword-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/ddragon3.zip",
+      "slug": "ddragon3",
+      "title": "Double Dragon 3 - The Rosetta Stone (US)",
+      "original": "ddragon3.png",
+      "sidebar": [
+        8,
+        660,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          230
+        ],
+        [
+          0,
+          320,
+          220,
+          320
+        ],
+        [
+          0,
+          990,
+          220,
+          90
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Original instruction panels retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Current DIP mode: two players. Three-player support requires a separate settings change.",
+      "player_notes": {
+        "P3": "DISABLED IN 2P MODE"
+      },
+      "original_sha256": "ad422a6b28007dc8aa68d9273fdd2c6a445a657371e9c4c13bf36ac2fab3455c",
+      "preset": "ddragon3.cfg",
+      "states": [
+        "ddragon3-play.png",
+        "ddragon3-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Punch",
+          "A": "Jump",
+          "Y": "Kick"
+        },
+        "P2": {
+          "B": "Punch",
+          "A": "Jump",
+          "Y": "Kick"
+        }
+      }
+    }
+  ]
+}

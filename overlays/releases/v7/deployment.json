@@ -1,0 +1,39 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v7",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v7-kswb5bbv",
+  "assets": {
+    "aliens.cfg": "03a0b13470fb3d8f8fb878068d1df3b931fa8cc530d95b1fafa0b3a379b04ee5",
+    "aliens-play.png": "acbbb6265624a87520a83095d6221be0636c1cb6958597c720e0e406fb5601d5",
+    "aliens-help.png": "4c5e5fa3b01997c8f51c12ad5747e232a29ad5f7254ce7979f7aa2aecbc33f4d",
+    "msword.cfg": "c0b579e14689b2e27ac7d83a5b62b9cb24d6072f7011db1d7a71d355118ed328",
+    "msword-play.png": "a56c47a9640103086ae78035aa132881487b37bf7367cee006b7b882e4a03940",
+    "msword-help.png": "95116c03f8cb6a3b7de3c8ef43d235f9ccee516beed65b4401b551514dd51690",
+    "ddragon3.cfg": "4d225105e14270049f1da5476b603871eca31708b6354d6a9feca7728d0f249d",
+    "ddragon3-play.png": "7b4c61429987a256d3063cd544d5c0ca3bb8faa777dcd0860a94a4565f535f42",
+    "ddragon3-help.png": "7cc0802b7b5a6c119c487272464f057db074ebf6c7290929d3fca00502eb7c44"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/aliens.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cb415eb95a950b5b1a0ad06aa7abbd90f4c5a7939bfd39de644b53a657fb1a4e",
+      "after_sha256": "3767d53fba5d60ddde7dc990bfd7cb10f32a58aa451c7a10e35719a92e7ea4ff"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/msword.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "501c7d06e73f2de25f7dbf8db177ad565d4de9504550860c088b953239578d82",
+      "after_sha256": "b623fff26050221f7ea934472df64845fcdf7869862fcd57cf9107e73ff6149f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/ddragon3.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a7b81d049e29f1c095a02ade30f5d2f44482a15e9dd9b9caa2d6484532254de7",
+      "after_sha256": "bd2cc5137a2d0ec8c019b3a1a59b2e00294e0843fd9e452c5af550b41bd77a98"
+    }
+  ],
+  "runtime_test": "pending"
+}
