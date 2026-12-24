@@ -1,0 +1,68 @@
+{
+  "release": "v19",
+  "games": [
+    {
+      "slug": "astrass",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ec7491d64d02378e29becab3542e6350a4aaa455187832367bd02c3e16c946de"
+    },
+    {
+      "slug": "groovef",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "49b2ae1809668e5901bb3c3254988e63624b1af6c0d41b4a1e885a631a83d2d9"
+    },
+    {
+      "slug": "grdforce",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "7af76269537ea88fc028e6bff7771b229714c953efdcc218507f7a5fe0c736cc"
+    },
+    {
+      "slug": "pblbeach",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "2e9d41a63ee70e9156d2cca25782cb0ef8e74904f4d1a4a33d839b29107b0554"
+    },
+    {
+      "slug": "prikura",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "12b85b43db01b6de6b81ca7bc774c14906c5a4b3bea019d8551d87d532befb7f"
+    },
+    {
+      "slug": "sokyugrt",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "2024aee992bdd4d38e19dab3d13fb5f877fe12d81670720707a6e25d70caaba0"
+    },
+    {
+      "slug": "sss",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "7c7df2f335916f9b3e7675a7931ef3115892d89c8f38f05ccadd98084e4e7fe5"
+    },
+    {
+      "slug": "tws96",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "7c846d1374c3ebab785a4499189b63935ec8751074f4a10b08d6cbc8fb17d759"
+    },
+    {
+      "slug": "bakubaku",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "6f009f0337d01aaafffaa125a4d39509d57dbf87e3ef0a97784091f114d86fa2"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+ "schema_version": 1,
+ "background_alpha": 0.62,
+ "games": [
+  {
+   "id": "arcade/astrass.zip",
+   "slug": "astrass",
+   "title": "Astra SuperStars",
+   "original": "astrass.png",
+   "sidebar": [
+    8,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "P2 buttons differ: see below.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/groovef.zip",
+   "slug": "groovef",
+   "title": "Groove on Fight - Gouketsuji Ichizoku 3",
+   "original": "groovef.png",
+   "sidebar": [
+    1702,
+    510,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "P2 buttons differ: see below.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/grdforce.zip",
+   "slug": "grdforce",
+   "title": "Guardian Force",
+   "original": "grdforce.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Turn Left and Turn Right aim the turret. Press both for a bomb.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/pblbeach.zip",
+   "slug": "pblbeach",
+   "title": "Pebble Beach - The Great Shot",
+   "original": "pblbeach.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/prikura.zip",
+   "slug": "prikura",
+   "title": "Princess Clara Daisakusen",
+   "original": "prikura.png",
+   "sidebar": [
+    8,
+    560,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Tap a direction twice to dash.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/sokyugrt.zip",
+   "slug": "sokyugrt",
+   "title": "Soukyugurentai / Terra Diver",
+   "original": "sokyugrt.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/sss.zip",
+   "slug": "sss",
+   "title": "Steep Slope Sliders",
+   "original": "sss.png",
+   "sidebar": [
+    1702,
+    110,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tws96.zip",
+   "slug": "tws96",
+   "title": "Tecmo World Soccer '96",
+   "original": "tws96.png",
+   "sidebar": [
+    8,
+    430,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "First action with the ball, second without it.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/bakubaku.zip",
+   "slug": "bakubaku",
+   "title": "Baku Baku Animal",
+   "original": "bakubaku.png",
+   "sidebar": [
+    1702,
+    580,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "The buttons rotate the falling blocks; no source says which way each one turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  }
+ ]
+}

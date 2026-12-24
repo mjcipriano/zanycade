@@ -1,0 +1,99 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v19",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v19-avk5esn4",
+  "assets": {
+    "astrass.cfg": "6d529c82baf73d943854db83acb68882b8378c5a8c5023c5c9522b4a6d394e08",
+    "astrass-play.png": "227378030c0b767a4a50359e4a2ef8a5c166edf6bec85e5826d35cb5deb46e43",
+    "astrass-help.png": "9926395edaf4ab177ab8ac1b64a73e7984533af5ec02f7ea82cbccfb65ea3aed",
+    "groovef.cfg": "25c587573925dc8ed45e35aaf9daef941122353880750d073163bb3c0bcc9fd6",
+    "groovef-play.png": "51608f756acf1e27c50aa8b6f3b7fe73761089bc9d078b943a00090a3d4ef9e8",
+    "groovef-help.png": "a0ec41f838624e5d1b261251a465244d4b3fa2cbbd0f2ca77ff4ab03b96814ea",
+    "grdforce.cfg": "0ed338e04a690e89f28b32c34f29a693c28b01be80ad2970baa738410ecf2598",
+    "grdforce-play.png": "da5e322903284b8aa246f5ec8a6cefce3b239cf4117bf6cc1248dc6fda56ee54",
+    "grdforce-help.png": "8637aca40d5afa7d9409a1624dedc4ef8fcf1f3d861de808d51e6991d1d98d9b",
+    "pblbeach.cfg": "58d31ef8afefc7da99413cbef5f2944c9126c9e231729ea1f0e6a8e5493a2982",
+    "pblbeach-play.png": "7b102d2c0056dff6583d9e723b1ff668a21ef88d375a7ea3cd1da954e6033d2f",
+    "pblbeach-help.png": "00ad74eeecbb14fdfc3418e1b4ad0e6e81aa87dd4f73c057469b779ddd7d41cc",
+    "prikura.cfg": "a0182ffadeb2adfc61df6b63d386864063d9e767af309e852fa5c718d8128ee7",
+    "prikura-play.png": "cc0c913e2d180f5ecfec98e49a3a0fb75b0301f12af122bbdd0dae0e4b0dd327",
+    "prikura-help.png": "8245d49e9baeba21602202ce5dc837108d0b7396eb95e862d3166738be8cc88f",
+    "sokyugrt.cfg": "405d4fe264d2aa9a02deaafcccde0b8e7849f2c1b3ef7662a563e58066920a86",
+    "sokyugrt-play.png": "d8ca3922270302977108812d5b202d75be7808074b70040cda5ea2f2f6151ff8",
+    "sokyugrt-help.png": "072d2538d21de613d5dccf29b3fae3629ff4fd7ebad2bfbce4e19dc3aff200c0",
+    "sss.cfg": "e2382c5afea540708635b578ee04779652f3e090802b6135c335c84a0c2db74f",
+    "sss-play.png": "3279971bc1eb61542880b2f0bfd5ae9bfa4d2d09fe57d697b447a17acbffb07e",
+    "sss-help.png": "9c081e52798fe5625407d82638e894fe66b68ab837fe04ca0e5ce428947d5f56",
+    "tws96.cfg": "e039b8cc797a4784dcf43c470de2fa9ccf77462b30999fb0685a30d0dc25d3a3",
+    "tws96-play.png": "0ec5f9eea0fe2327218b5613ad7afb7dfe5d493799302bdd1a1f5252cddbfc41",
+    "tws96-help.png": "671e811c3dafbf5252b052dd1e1969afdcbda0cb0c82963dd4ec26c945cab691",
+    "bakubaku.cfg": "0e1956d8784642d8a439d826003c54ba2be787569b0eeb733ca116031dfa7e6b",
+    "bakubaku-play.png": "8afd79c04781235419d4985a2d35acf17b01373c1c055a097cc4bb8fdb907a1f",
+    "bakubaku-help.png": "d246b81eb4e27af77596af61df6c2a2b4e17d1f2242781d17e9367d4e10a4be4"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/astrass.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6e8d43589e6dc0fe29271ab9f68f4503854257dc6364787f72c3e0a89b5b6b6f",
+      "after_sha256": "e222681babb4220d85b38a540ec967aac4feebde989486ecfe003bf6530ce411"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/groovef.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e792608e8a57015c2a74570276384d1cab845dffa776ea27c551c53c59b76678",
+      "after_sha256": "13048b14a3bcca6d923d022f652b5fb08aa7ed2ea4a5ea2398547933e7905636"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/grdforce.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5b5f0462275cdd3797649f22e31d8a111dc02c7e965a198af4afae4934a4084e",
+      "after_sha256": "f534911bfd8970b206280e91c18d82917ceeb4de73a6139eb7acac1ea3a08380"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/pblbeach.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8dc5015dd1b26c05433dfc1589ba86c2135a04f56a133bd165ca055c4d50d5d0",
+      "after_sha256": "2c28b7004f5279a72123a0cbd3480adc9976e3f535ee3f08335dad056912a878"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/prikura.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fc054d01d17edb2db7623f7cfc3508177d78de6803c265bd410b7b9346c385f7",
+      "after_sha256": "b55a0023a47d3e8dacdbb727b093d336b022d5e7790e91eaa0475a33c74257a6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sokyugrt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "237b88d829ba733518e56439efd3a06263d22715f83c0be4eb5168fe0c644e9e",
+      "after_sha256": "3480c7c9dd76b25288edf10f570b0ef898cc718c81a1a32452c6f5213825cdec"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sss.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5365126ceb9556b65f74bd34ecc778fef024ace60c74ab0be98a45faab2ccaa7",
+      "after_sha256": "b42568a115bae8d36ee6d27123a76522236022ad5f4e0495a6cc7b8504eab91a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tws96.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bd92cd1d25c8439f52298d0ab3788479c3cae6dd76e805ff49813c529a37a92a",
+      "after_sha256": "9159665530abc875a66c9d1ac32481c87038616a94a38e1459bff8ceb395f9c0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/bakubaku.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6833214a6b956b805177ad14f2d600b9ffc62983666925b4e21f91f87308b7f1",
+      "after_sha256": "cf1f60a3def19483a96e332cacdbea39a6892fa58db92120349056a23e2c5eb6"
+    }
+  ],
+  "runtime_test": "pending"
+}

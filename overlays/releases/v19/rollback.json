@@ -1,0 +1,11 @@
+{
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/astrass.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/astrass.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/groovef.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/groovef.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/grdforce.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/grdforce.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/pblbeach.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/pblbeach.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/prikura.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/prikura.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sokyugrt.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/sokyugrt.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sss.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/sss.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/tws96.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/tws96.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/bakubaku.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/bakubaku.cfg\"\n"
+}

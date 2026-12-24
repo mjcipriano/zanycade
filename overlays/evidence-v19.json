@@ -1,0 +1,254 @@
+{
+ "review_date": "2026-12-24",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-mame2003": {
+   "name": "MAME 2003 (0.78)",
+   "version": "0.78 6728888",
+   "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+   "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704"
+  },
+  "lr-mame2010": {
+   "name": "MAME 2010",
+   "version": "0.139 932e6f2",
+   "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+   "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "astrass": {
+   "id": "arcade/astrass.zip",
+   "title": "Astra SuperStars",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Far Light",
+     "Y": "Far Medium",
+     "X": "Far Heavy",
+     "A": "Near Light",
+     "L": "Near Medium",
+     "R": "Near Heavy"
+    },
+    "P2": {
+     "B": "Far Light",
+     "Y": "Far Medium",
+     "X": "Far Heavy",
+     "A": "Near Light"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c",
+    "https://images.launchbox-app.com/8e21167e-8d07-4a34-986c-e0939ad81891.png (LaunchBox controls image)",
+    "https://images.launchbox-app.com/6e560fe4-a782-40cf-8dd1-254c3384e06c.png (LaunchBox controls image)"
+   ],
+   "notes": "P2 buttons differ: see below. Physical tests pending.",
+   "popularity_rank": 951
+  },
+  "groovef": {
+   "id": "arcade/groovef.zip",
+   "title": "Groove on Fight - Gouketsuji Ichizoku 3",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "X": "Overhead Attack",
+     "A": "Weak Kick",
+     "L": "Strong Kick",
+     "R": "Dash Attack"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "X": "Overhead Attack",
+     "A": "Weak Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c",
+    "https://www.gamesdatabase.org/mame-rom/groovef : 6 (WEAK PUNCH, STRONG PUNCH, OVERHEAD ATTACK, WEAK KICK, STRONG KICK, DASH ATTACK)"
+   ],
+   "notes": "P2 buttons differ: see below. Physical tests pending.",
+   "popularity_rank": 659
+  },
+  "grdforce": {
+   "id": "arcade/grdforce.zip",
+   "title": "Guardian Force",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Turn Left",
+     "Y": "Shoot",
+     "X": "Turn Right"
+    },
+    "P2": {
+     "B": "Turn Left",
+     "Y": "Shoot",
+     "X": "Turn Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c",
+    "https://strategywiki.org/wiki/Guardian_Force/Controls",
+    "https://shmups.system11.org/viewtopic.php?p=440990"
+   ],
+   "notes": "Turn Left and Turn Right aim the turret. Press both for a bomb. Physical tests pending.",
+   "popularity_rank": 1457
+  },
+  "pblbeach": {
+   "id": "arcade/pblbeach.zip",
+   "title": "Pebble Beach - The Great Shot",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Button 1",
+     "Y": "Button 2",
+     "X": "Button 3",
+     "A": "Button 4",
+     "L": "Button 5",
+     "R": "Button 6"
+    }
+   },
+   "verification": "input_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c",
+    "web search, no control text found"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending.",
+   "popularity_rank": 2369
+  },
+  "prikura": {
+   "id": "arcade/prikura.zip",
+   "title": "Princess Clara Daisakusen",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Close Attack",
+     "X": "Special"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Close Attack",
+     "X": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c",
+    "https://gamesdb.launchbox-app.com (Metadata.xml overview)"
+   ],
+   "notes": "Tap a direction twice to dash. Physical tests pending.",
+   "popularity_rank": 2399
+  },
+  "sokyugrt": {
+   "id": "arcade/sokyugrt.zip",
+   "title": "Soukyugurentai / Terra Diver",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot\u00a0& Laser",
+     "Y": "Bomber",
+     "X": "Change Laser"
+    },
+    "P2": {
+     "B": "Shot\u00a0& Laser",
+     "Y": "Bomber",
+     "X": "Change Laser"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 821
+  },
+  "sss": {
+   "id": "arcade/sss.zip",
+   "title": "Steep Slope Sliders",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump",
+     "Y": "Trick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c",
+    "https://www.arcade-museum.com/Videogame/steep-slope-sliders (search excerpt: 2 buttons, Jump | Tricks)",
+    "https://almarsguides.com/retro/walkthroughs/saturn/games/steepslopesliders/misc/controls/ (Saturn: A jump, B grab)"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1093
+  },
+  "tws96": {
+   "id": "arcade/tws96.zip",
+   "title": "Tecmo World Soccer '96",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Pass/ Slide",
+     "B": "Shoot/ Switch",
+     "X": "Long Pass"
+    },
+    "P2": {
+     "A": "Pass/ Slide",
+     "B": "Shoot/ Switch",
+     "X": "Long Pass"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/neogeo.c",
+    "history.dat:tws96 (MAME 2003-Plus)"
+   ],
+   "notes": "First action with the ball, second without it. Physical tests pending.",
+   "popularity_rank": 1680
+  },
+  "bakubaku": {
+   "id": "arcade/bakubaku.zip",
+   "title": "Baku Baku Animal",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Button 1",
+     "Y": "Button 2",
+     "X": "Button 3",
+     "A": "Button 4",
+     "L": "Button 5",
+     "R": "Button 6"
+    },
+    "P2": {
+     "B": "Button 1",
+     "Y": "Button 2",
+     "X": "Button 3",
+     "A": "Button 4",
+     "L": "Button 5",
+     "R": "Button 6"
+    }
+   },
+   "verification": "input_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/stv.c"
+   ],
+   "notes": "The buttons rotate the falling blocks; no source says which way each one turns. Physical tests pending.",
+   "popularity_rank": 811
+  }
+ }
+}

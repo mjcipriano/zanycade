@@ -18,26 +18,32 @@ Star Wars was also launched normally on the cabinet screen: the game, side guide
 
 ## FBNeo games
 
-151 games lack a file that FBNeo lists. **144 start anyway**, because the missing files are optional. A file list alone therefore does not show that a game is broken.
+151 games lack a file that FBNeo lists. **All 151 start anyway**, because the missing files are optional. A file list alone therefore does not show that a game is broken.
 
-Seven closed the test program and still need a launch on the cabinet: Aurail (set 3, US, unprotected), Bay Route (set 3, World, FD1094 317-0116), Cabal (World, Joystick), Cotton: Fantastic Night Dreams (set 4, World, FD1094 317-0181a), Image Fight (World, revision A), Tough Turf (set 2, Japan, 8751 317-0104), Wonder Boy III - Monster Lair (set 6, World, System 16B, 8751 317-0098).
+Seven of them closed the headless test program, so they were started in the cabinet's own RetroArch instead. All seven run: Aurail, Bay Route, Cabal, Cotton: Fantastic Night Dreams, Image Fight, Tough Turf and Wonder Boy III - Monster Lair.
 
-## Need a system file beside the game
+## System files added beside the games
 
-These games do not start today. MAME reads system (BIOS) files only from the game's own folder, and the cabinet keeps them in the BIOS folder. The test placed copies beside the games in a temporary folder.
+MAME reads system (BIOS) files only from the game's own folder, and the cabinet kept them in the BIOS folder. On December 24, 2026 ten archives were added to `/home/pi/RetroPie/roms/arcade`, built from the cabinet's own BIOS folder: `tps`, `stvbios`, `maxaflex`, `decocass`, `cvs`, `konamigx`, `crysbios`, `taitofx1`, `cpzn1` and `neogeo`. Nothing was replaced. **60 of the 63 games now start.** They were tested again from the real folder.
+
+Tecmo World Soccer '96 and Baku Baku Animal also needed an emulator that knows them. Seven ST-V games stalled in MAME 2010 once they found the file, so they now use MAME 2003, where they start and can be closed normally. See [emulator choices](EMULATOR_CHOICES.md).
+
+- The archives can appear as entries in the Arcade menu. They are not games.
+- FBNeo finds `neogeo.zip` in this folder first, so it contains everything from the BIOS folder's copy plus the names MAME expects. Ten Neo Geo games were tested with it before installation and behave as before.
+- The file list and checksums are in `/home/pi/.local/share/zanycade/bios-copies/receipt.json` on the cabinet. Deleting those ten files undoes the change.
 
 | System | Start with the file | Speed | Still do not work |
 |---|---|---|---|
 | Data East cassette | 14: Disco No.1 (DECO Cassette) (DECO Cassette, US); Fighting Ice Hockey (DECO Cassette, US); Flying Ball (DECO Cassette, US); Cluster Buster (DECO Cassette, US); Rootin' Tootin' / La-pa-pa (DECO Cassette, US); Night Star (DECO Cassette, US, set 1); Peter Pepper's Ice Cream Factory (DECO Cassette, US, set 1); Pro Bowling (DECO Cassette, US); Tournament Pro Golf (DECO Cassette, US); Pro Soccer (Cassette); Pro Tennis (DECO Cassette, US); Scrum Try (DECO Cassette, US, set 1); Super Astro Fighter (DECO Cassette, US); Terranean (DECO Cassette, US) | full speed; each loads its tape first |  |
 | Century CVS | 11: Video Eight Ball; Cosmos; Dazzler; Gold Bug; Heart Attack; Hunchback (set 1); Hunchback at the Olympics; Logger (Rev.3); Radar Zone; Space Fortress (CVS); Superbike | full speed or close |  |
 | Tecmo PlayStation board | 8: 1 On 1 Government (Japan); Flame Gunner; Gallop Racer 3 (Export); Logic Pro Adventure (Japan); Monster Farm Jump (Japan); The Block Kuzushi (Japan); Tecmo World Cup Millennium (Japan); Tondemo Crisis (Japan) | about half speed |  |
-| Sega ST-V | 7: Baku Baku Animal (J 950407 V1.000); Columns '97 (JET 961209 V1.000); Hanagumi Taisen Columns - Sakura Wars (J 971007 V1.010); Mausuke no Ojama the World (J 960314 V1.000); Puyo Puyo Sun (J 961115 V0.001); Shienryu (JUET 961226 V1.000); Winter Heat (JUET 971012 V1.000) | about 9 frames a second, too slow to play | Astra SuperStars (J 980514 V1.002) (stalls); Critter Crusher (EA 951204 V1.000) (stalls); Guardian Force (JUET 980318 V0.105) (stalls); Groove on Fight - Gouketsuji Ichizoku 3 (J 970416 V1.001) (stalls); Pebble Beach - The Great Shot (JUE 950913 V0.990) (stalls); Princess Clara Daisakusen (J 960910 V1.000) (stalls); Soukyugurentai / Terra Diver (JUET 960821 V1.000) (stalls); Steep Slope Sliders (JUET 981110 V1.000) (stalls) |
+| Sega ST-V | 14: Astra SuperStars; Baku Baku Animal; Columns '97; Groove on Fight; Guardian Force; Hanagumi Taisen Columns; Mausuke no Ojama the World; Pebble Beach; Princess Clara Daisakusen; Puyo Puyo Sun; Shienryu; Soukyugurentai / Terra Diver; Steep Slope Sliders; Winter Heat | under 10 frames a second, too slow to play | Critter Crusher (MAME 2010 stalls while loading it; no other installed emulator knows it) |
 | Konami GX | 4: Crazy Cross (ver JAA); Rushing Heroes (ver UAB); Soccer Superstars (ver EAC); Versus Net Soccer (ver EAD) | one full speed, three about half |  |
 | Max-A-Flex | 3: Astro Chase (Max-A-Flex); Bristles (Max-A-Flex); Flip and Flop (Max-A-Flex) | full speed or close |  |
 | Crystal System | 2: The Crystal of Kings; Evolution Soccer | about half speed |  |
 | Taito PlayStation board | 2: G-darius Ver.2 (Ver 2.03J); Super Football Champ (Ver 2.5O) | about a third |  |
 | Capcom PlayStation board | 1: Gallop Racer (English Ver 10.17.K) | about half speed |  |
-| Neo Geo | 1: Tecmo World Soccer '96 | full speed or close |  |
+| Neo Geo | 1: Tecmo World Soccer '96 (Arcade menu; the copy in the Neo Geo menu still does not start) | full speed or close |  |
 | Super Kaneko Nova | 0:  |  | Cyvern - The Dragon Weapons (US) (own files missing) |
 | Konami GV | 0:  |  | Hyper Athlete (GV021 Japan 1.00) (own files missing) |
 

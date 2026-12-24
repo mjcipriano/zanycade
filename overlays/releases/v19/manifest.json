@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "release": "v19",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/astrass.zip",
+      "slug": "astrass",
+      "title": "Astra SuperStars",
+      "original": "astrass.png",
+      "sidebar": [
+        8,
+        720,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "P2 buttons differ: see below.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "ec7491d64d02378e29becab3542e6350a4aaa455187832367bd02c3e16c946de",
+      "preset": "astrass.cfg",
+      "states": [
+        "astrass-play.png",
+        "astrass-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Far Light",
+          "Y": "Far Medium",
+          "X": "Far Heavy",
+          "A": "Near Light",
+          "L": "Near Medium",
+          "R": "Near Heavy"
+        },
+        "P2": {
+          "B": "Far Light",
+          "Y": "Far Medium",
+          "X": "Far Heavy",
+          "A": "Near Light"
+        }
+      }
+    },
+    {
+      "id": "arcade/groovef.zip",
+      "slug": "groovef",
+      "title": "Groove on Fight - Gouketsuji Ichizoku 3",
+      "original": "groovef.png",
+      "sidebar": [
+        1702,
+        510,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "P2 buttons differ: see below.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "49b2ae1809668e5901bb3c3254988e63624b1af6c0d41b4a1e885a631a83d2d9",
+      "preset": "groovef.cfg",
+      "states": [
+        "groovef-play.png",
+        "groovef-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Weak Punch",
+          "Y": "Strong Punch",
+          "X": "Overhead Attack",
+          "A": "Weak Kick",
+          "L": "Strong Kick",
+          "R": "Dash Attack"
+        },
+        "P2": {
+          "B": "Weak Punch",
+          "Y": "Strong Punch",
+          "X": "Overhead Attack",
+          "A": "Weak Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/grdforce.zip",
+      "slug": "grdforce",
+      "title": "Guardian Force",
+      "original": "grdforce.png",
+      "sidebar": [
+        1702,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Turn Left and Turn Right aim the turret. Press both for a bomb.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "7af76269537ea88fc028e6bff7771b229714c953efdcc218507f7a5fe0c736cc",
+      "preset": "grdforce.cfg",
+      "states": [
+        "grdforce-play.png",
+        "grdforce-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Turn Left",
+          "Y": "Shoot",
+          "X": "Turn Right"
+        },
+        "P2": {
+          "B": "Turn Left",
+          "Y": "Shoot",
+          "X": "Turn Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/pblbeach.zip",
+      "slug": "pblbeach",
+      "title": "Pebble Beach - The Great Shot",
+      "original": "pblbeach.png",
+      "sidebar": [
+        1702,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "2e9d41a63ee70e9156d2cca25782cb0ef8e74904f4d1a4a33d839b29107b0554",
+      "preset": "pblbeach.cfg",
+      "states": [
+        "pblbeach-play.png",
+        "pblbeach-help.png"
+      ],
+      "action_bindings": "input_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Button 1",
+          "Y": "Button 2",
+          "X": "Button 3",
+          "A": "Button 4",
+          "L": "Button 5",
+          "R": "Button 6"
+        }
+      }
+    },
+    {
+      "id": "arcade/prikura.zip",
+      "slug": "prikura",
+      "title": "Princess Clara Daisakusen",
+      "original": "prikura.png",
+      "sidebar": [
+        8,
+        560,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Tap a direction twice to dash.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "12b85b43db01b6de6b81ca7bc774c14906c5a4b3bea019d8551d87d532befb7f",
+      "preset": "prikura.cfg",
+      "states": [
+        "prikura-play.png",
+        "prikura-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "Y": "Close Attack",
+          "X": "Special"
+        },
+        "P2": {
+          "B": "Shoot",
+          "Y": "Close Attack",
+          "X": "Special"
+        }
+      }
+    },
+    {
+      "id": "arcade/sokyugrt.zip",
+      "slug": "sokyugrt",
+      "title": "Soukyugurentai / Terra Diver",
+      "original": "sokyugrt.png",
+      "sidebar": [
+        8,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "2024aee992bdd4d38e19dab3d13fb5f877fe12d81670720707a6e25d70caaba0",
+      "preset": "sokyugrt.cfg",
+      "states": [
+        "sokyugrt-play.png",
+        "sokyugrt-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shot\u00a0& Laser",
+          "Y": "Bomber",
+          "X": "Change Laser"
+        },
+        "P2": {
+          "B": "Shot\u00a0& Laser",
+          "Y": "Bomber",
+          "X": "Change Laser"
+        }
+      }
+    },
+    {
+      "id": "arcade/sss.zip",
+      "slug": "sss",
+      "title": "Steep Slope Sliders",
+      "original": "sss.png",
+      "sidebar": [
+        1702,
+        110,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": false,
+      "original_sha256": "7c7df2f335916f9b3e7675a7931ef3115892d89c8f38f05ccadd98084e4e7fe5",
+      "preset": "sss.cfg",
+      "states": [
+        "sss-play.png",
+        "sss-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Jump",
+          "Y": "Trick"
+        }
+      }
+    },
+    {
+      "id": "arcade/tws96.zip",
+      "slug": "tws96",
+      "title": "Tecmo World Soccer '96",
+      "original": "tws96.png",
+      "sidebar": [
+        8,
+        430,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "First action with the ball, second without it.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "7c846d1374c3ebab785a4499189b63935ec8751074f4a10b08d6cbc8fb17d759",
+      "preset": "tws96.cfg",
+      "states": [
+        "tws96-play.png",
+        "tws96-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Pass/ Slide",
+          "B": "Shoot/ Switch",
+          "X": "Long Pass"
+        },
+        "P2": {
+          "A": "Pass/ Slide",
+          "B": "Shoot/ Switch",
+          "X": "Long Pass"
+        }
+      }
+    },
+    {
+      "id": "arcade/bakubaku.zip",
+      "slug": "bakubaku",
+      "title": "Baku Baku Animal",
+      "original": "bakubaku.png",
+      "sidebar": [
+        1702,
+        580,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "The buttons rotate the falling blocks; no source says which way each one turns.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "6f009f0337d01aaafffaa125a4d39509d57dbf87e3ef0a97784091f114d86fa2",
+      "preset": "bakubaku.cfg",
+      "states": [
+        "bakubaku-play.png",
+        "bakubaku-help.png"
+      ],
+      "action_bindings": "input_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Button 1",
+          "Y": "Button 2",
+          "X": "Button 3",
+          "A": "Button 4",
+          "L": "Button 5",
+          "R": "Button 6"
+        },
+        "P2": {
+          "B": "Button 1",
+          "Y": "Button 2",
+          "X": "Button 3",
+          "A": "Button 4",
+          "L": "Button 5",
+          "R": "Button 6"
+        }
+      }
+    }
+  ]
+}

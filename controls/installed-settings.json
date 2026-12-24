@@ -558,7 +558,7 @@
       "command_available": true
     },
     "arcade/astrass.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -678,7 +678,7 @@
       "command_available": true
     },
     "arcade/bakubaku.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -1978,7 +1978,7 @@
       "command_available": true
     },
     "arcade/critcrsh.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3778,7 +3778,7 @@
       "command_available": true
     },
     "arcade/groovef.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3808,7 +3808,7 @@
       "command_available": true
     },
     "arcade/grdforce.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -6383,7 +6383,7 @@
       "command_available": true
     },
     "arcade/pblbeach.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -6758,7 +6758,7 @@
       "command_available": true
     },
     "arcade/prikura.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -8263,7 +8263,7 @@
       "command_available": true
     },
     "arcade/sokyugrt.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -8718,7 +8718,7 @@
       "command_available": true
     },
     "arcade/sss.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -9503,7 +9503,7 @@
       "command_available": true
     },
     "arcade/tws96.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },

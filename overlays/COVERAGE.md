@@ -1,10 +1,10 @@
 # Guide coverage
 
-2,882 of 2,913 library entries have a control guide: 2,594 name every button, 203 show original numbers for at least one button, and 85 show a card while the game loads. No guide has been tested in play yet.
+2,884 of 2,913 library entries have a control guide: 2,595 name every button, 204 show original numbers for at least one button, and 85 show a card while the game loads. No guide has been tested in play yet.
 
 | System | Entries | Every button named | Some numbers | Launch card | No guide |
 |---|---|---|---|---|---|
-| Arcade | 2283 | 2061 | 197 | 19 | 6 |
+| Arcade | 2283 | 2062 | 198 | 19 | 4 |
 | Neo Geo | 136 | 134 | 1 | 0 | 1 |
 | PlayStation | 69 | 69 | 0 | 0 | 0 |
 | Godot games | 41 | 0 | 0 | 41 | 0 |
@@ -28,7 +28,7 @@
 | LÖVE games | 5 | 0 | 0 | 5 | 0 |
 | PSP | 4 | 0 | 0 | 3 | 1 |
 | Nintendo 64 | 3 | 0 | 0 | 3 | 0 |
-| **All** | 2913 | 2594 | 203 | 85 | 31 |
+| **All** | 2913 | 2595 | 204 | 85 | 29 |
 
 - **Every button named:** a source names each action. In play, **Hotkey + P1 RT** opens the full guide.
 - **Some numbers:** the button positions are exact, but no source names every action, so the guide shows the original button number.
@@ -40,10 +40,10 @@
 |---|---|
 | Starts outside RetroArch and RetroPie's launcher, so no guide can be shown | Bombermaaan; Coralyn-Flappy-bird; Jump 'n Bump; Mr. Boom; Steam Link; Super Flappy Birds; Super Mario War; SuperTux; Viole-Flappy-Bird; Violet-MiniQuests1; arcade-TestFourPlayer; arcade-TestTwoPlayer |
 | No source found for its controls | 3, 2, 1... Supercrash!; Hard Dunk (World); I Kill Zombies; Let's Golf!; N.o.v.a. (near Orbital Vanguard Alliance); Pac-man Championship Edition; Retro Cave Flyer; Sky Force; T-mek (v5.1, The Warlords); The Terminator; Zombie Racers |
-| The installed emulators that know it need a system BIOS file beside the game | Baku Baku Animal (J 950407 V1.000); Tecmo World Soccer '96 |
 | Not a game | +Start Reicast; ZZZ(notgame):Pgm (Polygame Master) |
 | Light-gun game; the installed emulator has no light-gun input | Meltdown; Sentinel |
 | The installed ROM lacks one file every installed emulator needs | Rumba Lumber |
+| The installed emulators that know it need a system BIOS file beside the game | Tecmo World Soccer '96 |
 
 ## Games that show numbers
 
@@ -59,6 +59,7 @@ A press on the cabinet, a manual or an instruction card that ties an action to i
 | Altair | `arcade/altair.zip` |
 | Ambush | `arcade/ambush.zip` |
 | Astropal | `arcade/astropal.zip` |
+| Baku Baku Animal (J 950407 V1.000) | `arcade/bakubaku.zip` |
 | Beach Festival World Championship 1997 | `arcade/wbbc97.zip` |
 | Best of Best | `arcade/bestbest.zip` |
 | Big Fight - Big Trouble In The Atlantic Ocean | `arcade/bigfight.zip` |

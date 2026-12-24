@@ -27,6 +27,23 @@ These arcade games were set to an emulator that could not start them. On Decembe
 | Vindicators Part II (rev 3) | `arcade/vindctr2.zip` | `advmame-0.94` | `lr-mame2003` |
 | Zektor (Revision B) | `arcade/zektor.zip` | `advmame-0.94` | `lr-mame2003` |
 
+Ten more were changed the same day, when [system files were added beside the games](GAME_START_TESTS.md#system-files-added-beside-the-games):
+
+| Game | Entry | Before | Now |
+|---|---|---|---|
+| Tecmo World Soccer '96 | `arcade/tws96.zip` | `lr-fbneo` | `lr-mame2010` |
+| Baku Baku Animal | `arcade/bakubaku.zip` | `lr-fbneo` | `lr-mame2003` |
+| Astra SuperStars | `arcade/astrass.zip` | `lr-mame2010` | `lr-mame2003` |
+| Critter Crusher | `arcade/critcrsh.zip` | `lr-mame2010` | `lr-mame2003` |
+| Groove on Fight | `arcade/groovef.zip` | `lr-mame2010` | `lr-mame2003` |
+| Guardian Force | `arcade/grdforce.zip` | `lr-mame2010` | `lr-mame2003` |
+| Pebble Beach | `arcade/pblbeach.zip` | `lr-mame2010` | `lr-mame2003` |
+| Princess Clara Daisakusen | `arcade/prikura.zip` | `lr-mame2010` | `lr-mame2003` |
+| Soukyugurentai / Terra Diver | `arcade/sokyugrt.zip` | `lr-mame2010` | `lr-mame2003` |
+| Steep Slope Sliders | `arcade/sss.zip` | `lr-mame2010` | `lr-mame2003` |
+
+MAME 2003 does not know Critter Crusher, so that game returns to the menu at once. In MAME 2010 it would stall on a frozen screen.
+
 `advmame-0.94` was selected for eleven of them, but that version is not installed.
 
 - **Title Fight** uses MAME 2003-Plus because it connects the neighbouring joystick as the second fist. FBNeo leaves the second stick unconnected.
@@ -37,7 +54,8 @@ These arcade games were set to an emulator that could not start them. On Decembe
 
 | Game | Needs |
 |---|---|
-| Baku Baku Animal, Tecmo World Soccer '96 | A system BIOS archive beside the game; tested, and both then start. World Soccer runs well, Baku Baku too slowly to play. |
+| Tecmo World Soccer '96 in the Neo Geo menu | The Neo Geo folder has no system file for MAME 2010. Use the entry in the Arcade menu |
+| Critter Crusher | No installed emulator runs it |
 | Rumba Lumber | `a23_11.bin`, missing from the installed ROM |
 
 The original settings are in `~/.local/share/zanycade/emulator-backups/` on the cabinet. To undo one game, choose its emulator from the runcommand menu while it loads.
