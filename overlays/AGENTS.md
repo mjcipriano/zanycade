@@ -67,6 +67,7 @@ v7 confirms Aliens Shoot 1/Shoot 2 (not Jump), Magic Sword's unused third generi
 - FBNeo has per-game branches in `retro_input.cpp`. Chase H.Q. and Hang-On do not follow the generic table; read the branch first.
 - MAME 2003 Warlords defaults to cocktail mode, so four stations are active.
 - A game with no Start input in its driver needs a `guide_note`, not an invented Start action.
+- In MAME 2003 games P1 RT is also MAME's menu button. RetroArch blocks it only after Hotkey has been held briefly, so pressing both together opens the guide and MAME's menu. Hold Hotkey, then press RT.
 - An action on RetroPad button 4 (Hotkey) can be intercepted by RetroArch. Say so in `guide_note`; do not remap.
 - Two actions can share one button in saved settings (Final Lap 3 Gas and Shift). Label both.
 - Some override files do not exist yet (Elevator Action, Pole Position II). The installer creates them and its restore removes them.

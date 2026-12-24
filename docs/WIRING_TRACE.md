@@ -95,9 +95,8 @@ still conflicts with the configured Hotkey+B action.
 
 Outer stations' three-conductor-looking button plugs are consistent with the supplied
 switch/lamp encoder references. The center stations have visibly different harnesses.
-This makes separate outer-player lighting plausible, but **does not prove always-on
-lighting or exclusion from PCA9685 control**. The actual split or shared grounds may be
-inside taped sections. The orange board's role remains open.
+The lamp test confirmed that outer-player lighting is separate from the PCA9685 and always on.
+The actual split or shared grounds may be inside taped sections. The orange board's role remains open.
 
 ## PCA9685 channel map
 
@@ -145,12 +144,11 @@ numbers as permanent identifiers. Player-to-interface associations still need a 
 
 | Priority | Evidence needed | Resolves |
 |---|---|---|
-| 1 | A clear continuous view from numbered PCA9685 output plugs through each taped junction to lamp terminals | Actual channel-to-button wiring, shared loads and outer-player participation |
+| 1 | Supply path of the P3, P4, Start, Select and trackball lamps | Where a second lamp controller can take over |
 | 2 | Both ends of each center-station lead, including separate switch and lamp terminals | Input versus illumination circuits and any shared ground |
 | 3 | Encoder connector labels with every ribbon endpoint visible | Exact P3/P4 and center-player socket assignments |
 | 4 | Front button and utility-row terminal paths | Select identities and utility input wiring |
 | 5 | Trackball supply/PS2 adapter path and perfboard close-ups | Trackball lamp source and unknown circuit role |
 
-After passive tracing, a separately authorized channel-by-channel lamp test and one
-physical press per control can confirm the candidate joins. Existing still photographs
+One physical press per control can confirm the remaining candidate joins. Existing still photographs
 cannot recover conductors inside opaque tape or establish electrical continuity.

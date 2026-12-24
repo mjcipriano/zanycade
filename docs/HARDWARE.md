@@ -65,7 +65,7 @@ provided by the separate CHESEN adapter.
 | Stable event path | `/dev/input/by-path/platform-3f980000.usb-usb-0:1.3.6:1.1-event-mouse` |
 | Stable mouse path | `/dev/input/by-path/platform-3f980000.usb-usb-0:1.3.6:1.1-mouse` |
 | Game integration | ZanySing uses mouse position for navigation and mapped controls to synthesize clicks |
-| Visible illumination | Green; lighting channel and color-change capability unverified |
+| Visible illumination | Green, always on; not wired to the lamp controller |
 | Ball diameter | Unverified; not specified in the supplied listing |
 | Resolution, axis orientation, acceleration and mouse-button mapping | Unverified |
 
@@ -85,4 +85,4 @@ The [cabinet construction guide](CABINET_BUILD.md) documents panel source files,
 
 ## Wiring trace
 
-The [photo/source wiring trace](WIRING_TRACE.md) matches player stations, photographed button colors and visible harness segments. It includes a 34-control inventory and a provisional PCA9685 map derived from animation geometry. Candidate channels are kept separate from electrically verified assignments; no output has been operated for this trace.
+The [wiring trace](WIRING_TRACE.md) matches player stations, photographed button colors and visible harness segments. It includes a 34-control inventory and the lamp channels confirmed by the filmed test of 23 December 2026.

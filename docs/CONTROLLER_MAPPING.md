@@ -13,16 +13,16 @@ All four report USB 0079:0006 and SDL GUID `03000000790000000600000010010000`. T
 
 | Physical label | Players documented | Linux/ES/RetroArch zero-based button | LÖVE raw one-based button | Cobalt Sweep action | Pocket Heist action | Wardens action | LED output |
 |---|---|---|---|---|---|---|---|
-| A | all | 0 | 1 | reveal/rescue | interact/revive | build/upgrade | unknown |
-| B | all | 1 | 2 | mark | attack | primary fire | unknown |
-| X | all | 2 | 3 | scan | special | special | unknown |
-| Y | all | 3 | 4 | chord | ability | cycle tower | unknown |
+| A | all | 0 | 1 | reveal/rescue | interact/revive | build/upgrade | P1 0, P2 8 |
+| B | all | 1 | 2 | mark | attack | primary fire | P1 1, P2 9 |
+| X | all | 2 | 3 | scan | special | special | P1 2, P2 10 |
+| Y | all | 3 | 4 | chord | ability | cycle tower | P1 3, P2 11 |
 | Hotkey / L2 | physical location unverified | 4 | 5 | with P1 Start quits | verify implementation | with P1 Start quits | unknown |
-| RT / R2 | P1/P2 | 5 | 6 | optional/not core | optional/not core | optional/not core | unknown |
-| L | P1/P2 | 6 | 7 | optional/not core | optional/not core | optional/not core | unknown |
-| R | P1/P2 | 7 | 8 | optional/not core | optional/not core | optional/not core | unknown |
-| Coin / Select | all | 8 | 9 | with P1 Start quits | weapon swap in play; debug elsewhere | fallback quit with P1 Start | unknown |
-| Start | all | 9 | 10 | join/pause | join/pause/confirm | ready/launch/restart | unknown |
+| RT / R2 | P1/P2 | 5 | 6 | optional/not core | optional/not core | optional/not core | P1 6, P2 14 |
+| L | P1/P2 | 6 | 7 | optional/not core | optional/not core | optional/not core | P1 4, P2 12 |
+| R | P1/P2 | 7 | 8 | optional/not core | optional/not core | optional/not core | P1 5, P2 13 |
+| Coin / Select | all | 8 | 9 | with P1 Start quits | weapon swap in play; debug elsewhere | fallback quit with P1 Start | always on |
+| Start | all | 9 | 10 | join/pause | join/pause/confirm | ready/launch/restart | always on |
 | Stick X/Y | all | axes 0/1 | axes 1/2 | movement/menu | movement/aim | movement/menu | n/a |
 
 ES confirms A/B/X/Y, Select, Start and pageup/pagedown=6/7. RetroArch adds Hotkey=4, R2=5, L=6, R=7 and exit=Start with Hotkey. LÖVE input code agrees. Godot indices are engine-specific: consult each project's InputMap or raw event handling instead of mechanically applying the LÖVE offset. Historical games do not necessarily use the same action labels.
@@ -55,4 +55,4 @@ The [electronics source reference](../references/electronics/README.md) includes
 
 ## Wiring trace
 
-The [photo/source wiring trace](WIRING_TRACE.md) matches player stations, photographed button colors and visible harness segments. It includes a 34-control inventory and a provisional PCA9685 map derived from animation geometry. Candidate channels are kept separate from electrically verified assignments; no output has been operated for this trace.
+The [wiring trace](WIRING_TRACE.md) matches player stations, photographed button colors and visible harness segments. It includes a 34-control inventory and the confirmed lamp channels.

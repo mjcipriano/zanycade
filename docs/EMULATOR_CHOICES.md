@@ -1,6 +1,6 @@
 # Emulator choices changed
 
-These arcade games were set to an emulator that could not start them. On December 24, 2026 each was moved to an installed emulator that knows the game and whose expected ROM files all match the installed set by checksum. Starting each game on the cabinet is still to be confirmed.
+These arcade games were set to an emulator that could not start them. On December 24, 2026 each was moved to an installed emulator that knows the game and whose expected ROM files all match the installed set by checksum. All of them start; [test results](GAME_START_TESTS.md) include the few that run slowly.
 
 | Game | Entry | Before | Now |
 |---|---|---|---|
@@ -37,7 +37,7 @@ These arcade games were set to an emulator that could not start them. On Decembe
 
 | Game | Needs |
 |---|---|
-| Baku Baku Animal, Tecmo World Soccer '96 | A system BIOS archive beside the game. MAME 2003 and MAME 2010 read ROMs and BIOS only from the game's own folder. |
+| Baku Baku Animal, Tecmo World Soccer '96 | A system BIOS archive beside the game; tested, and both then start. World Soccer runs well, Baku Baku too slowly to play. |
 | Rumba Lumber | `a23_11.bin`, missing from the installed ROM |
 
 The original settings are in `~/.local/share/zanycade/emulator-backups/` on the cabinet. To undo one game, choose its emulator from the runcommand menu while it loads.
