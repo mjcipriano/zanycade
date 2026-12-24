@@ -65,7 +65,7 @@ def main():
               'bios': json.loads(a.bios.read_text()) if a.bios else {}}
     code = (HERE/'game_start_remote.py').read_text().replace('__CONFIG__', repr(json.dumps(config)))
     with a.out.open('wb') as f:
-        subprocess.run(['ssh', *ssh, 'python3 -u -'], input=code.encode(), stdout=f, check=True)
+        subprocess.run(['ssh', *ssh, 'setarch linux32 -X python3 -u -'], input=code.encode(), stdout=f, check=True)
     rows = [json.loads(line) for line in a.out.read_text().splitlines()]
     for r in rows:
         state = r.get('stopped') or ('started' if r.get('load') else 'did not start')
