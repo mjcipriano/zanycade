@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "SHA-256 checksums of installed guide files; names such as mickey or donkey look like key names"
+regexTarget = "match"
+regexes = ['''[a-z0-9-]+(-play|-help)?\.(cfg|png)": ?"[0-9a-f]{64}''']
