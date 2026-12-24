@@ -1,6 +1,8 @@
 # Zanycade
 
-[Latest control guides: v8](overlays/releases/v8/README.md) — 61 games from the saved favorites and personal collections.
+[Control guides for the whole library](overlays/COVERAGE.md) — what each button does, shown on the game's own bezel. [How they were made](overlays/METHOD.md).
+
+[Per-game button lights](lighting/controller/LAMPS.md) — only the buttons a game uses stay lit.
 
 [Tetris control guides](overlays/TETRIS.md): nine installed guides, with source evidence, inline examples, rebuild instructions and four documented exceptions.
 

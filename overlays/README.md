@@ -1,6 +1,12 @@
 # Cabinet control overlays
 
-[Release v8](releases/v8/README.md) adds 61 games and completes every saved reference whose controls could be established. [Coverage and remaining games](COLLECTIONS.md).
+**[Coverage of the whole library](COVERAGE.md)** · [How the library-wide guides are made](METHOD.md)
+
+Releases [v9](releases/v9/README.md), [v10](releases/v10/README.md), [v11](releases/v11/README.md), [v12](releases/v12/README.md), [v13](releases/v13/README.md), [v14](releases/v14/README.md) and [v15](releases/v15/README.md) cover the library from most to least popular. [v16](releases/v16/README.md) and [v17](releases/v17/README.md) add the last games and correct earlier guides. A later release replaces an earlier guide for the same game.
+
+Games that run outside RetroArch show a [launch card](LAUNCH-CARDS.md) instead.
+
+[Release v8](releases/v8/README.md) adds 61 games from the saved favorites and personal collections.
 
 [Release v7](releases/v7/README.md) adds Aliens, Magic Sword and Double Dragon 3. [One-command batch workflow](BATCH_WORKFLOW.md) documents cached evidence, limited-context delegation and reproducible builds.
 
@@ -29,7 +35,7 @@ Source verification: [RetroArch overlay switching at the installed revision](htt
 ## Sources and building
 
 - `layout.json`: top-facing control positions. Compare with [wiring/photo evidence](../docs/WIRING_TRACE.md) and [final artwork](../references/README.md). Do not use underside button sheets without correcting orientation.
-- `placements.json`: separately reviewed sidebar rectangles and protected instruction panels for each game. Avoid automatic placement across the whole bezel library.
+- `placements.json`: separately reviewed sidebar rectangles and protected instruction panels for each game. From v9 on, `../tools/suggest_placements.py` proposes positions and each bezel is checked by eye.
 - `../hardware/control-trace.json`: photographed button colors and identities.
 - `../controls/game-controls.overrides.json`: established source for future verified game actions. The renderer consumes reviewed bindings from the generated control catalog. It never interprets historical emulator BUTTONn names as physical bindings. Unreviewed games retain physical-label drafts.
 

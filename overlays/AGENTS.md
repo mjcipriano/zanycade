@@ -71,3 +71,18 @@ v7 confirms Aliens Shoot 1/Shoot 2 (not Jump), Magic Sword's unused third generi
 - Two actions can share one button in saved settings (Final Lap 3 Gas and Shift). Label both.
 - Some override files do not exist yet (Elevator Action, Pole Position II). The installer creates them and its restore removes them.
 - Generic two-button drivers stay pending unless a source ties an action to the exact input bit or button number.
+
+## Library-wide releases (v9 and later)
+
+Read [METHOD.md](METHOD.md) first. Rules learned while covering the whole library:
+
+- **Never copy a button number between emulators.** Match the hardware bit. MAME 0.78 and 0.139 number some games differently, FBNeo has its own order, and controls.dat usually follows the older order where they differ.
+- MAME 2010 has special layouts for several fighting games (`SF_LAYOUT`, `MK_LAYOUT`, `TEKKEN_LAYOUT` in `retromain.c`). FBNeo has per-game branches in `retro_input.cpp`, for example Alien vs. Predator.
+- In MAME 2010's default layout, player 2 has no buttons 5 and 6.
+- Every Taito F3 game shares one input table with a dial and up to six buttons. It does not say what a game uses. The same is true for Neo Geo, ST-V and other shared tables.
+- Driver player counts include cocktail inputs. Use the nplayers list with the current DIP switches.
+- A game can lack a Start input, or have a control that this panel does not reach. The guide says so.
+- Do not fetch from launchbox-app.com: its robots.txt refuses Anthropic agents. Some v11 to v17 evidence cites its images; they were read before this was noticed, and no copies are kept.
+- One browser message is limited to 4 MB. `render_overlays.mjs` reads large pictures in parts.
+
+Full-size images are not stored in this repository from v9 on. Keep it that way: the library would add several gigabytes.

@@ -12,7 +12,7 @@ Releases v9 and later cover the whole RetroArch library in batches. They keep th
 
 ## Button numbers are matched by hardware bit
 
-The same button can have different numbers in different emulators. In MAME 0.78, Mortal Kombat's Button 1 is Low Punch; in MAME 0.139 it is High Punch. Names are therefore carried from one emulator to another only when the hardware input bits line up. The pipeline was tested against 90 of the hand-reviewed games before use; this found the Mortal Kombat problem and errors in five installed guides.
+The same button can have different numbers in different emulators. In MAME 0.78, Mortal Kombat's Button 1 is Low Punch; in MAME 0.139 it is High Punch. Names are therefore carried from one emulator to another only when the hardware input bits line up. The pipeline was tested against 103 hand-reviewed games before use; this found the Mortal Kombat problem and errors in five installed guides.
 
 ## Status words
 

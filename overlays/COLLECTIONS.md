@@ -4,6 +4,8 @@ Membership snapshot: December 18, 2026; guide coverage updated December 23, 2026
 
 Six favorite flags are saved, but automatic collections (including the Favorites menu) are disabled. Personal collections coralyn, michael, rose, violet and zanybots are enabled. Zanyworld is retained on disk but not enabled. No collection membership or menu setting is changed by overlay releases.
 
+**Superseded by [library coverage](COVERAGE.md)**, which includes later releases. This page records the state at v8.
+
 [Machine-readable priority queue](collection-priorities.json) · [Latest collection batch](releases/v8/README.md)
 
 ## Coverage by collection

@@ -57,3 +57,5 @@ Release v6 adds four personal-collection guides: shinobi, mslugx, scontra and dk
 Release v7 adds Aliens, Magic Sword and Double Dragon 3. Use overlays/BATCH_WORKFLOW.md and tools/build_overlay_batch.py for concise repeatable batches. Player-count capability is not the active DIP mode; Double Dragon 3 remains two-player. Ninja Kids awaits primary action evidence. Physical tests pending.
 
 Release v8 adds 61 collection games; 99 of 118 saved references now have guides. The other 19 and their reasons are in overlays/COLLECTIONS.md. Read "v8 mapping traps" in overlays/AGENTS.md before mapping MAME 2010 or FBNeo driving games. Physical tests pending.
+
+Releases v9 to v17 cover the whole library from most to least popular: see overlays/COVERAGE.md and overlays/METHOD.md. Button positions come from running each installed core's own input code. Per-game lights use the same data: lighting/controller/LAMPS.md. The P1 and P2 lamp channels were confirmed on video on December 23, 2026. After changing the catalogue, run tools/build_game_controls.py, then tools/build_game_lamps.py. Physical tests pending.
