@@ -1,0 +1,23 @@
+{
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/archrivl.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/archrivl.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/omegrace.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/omegrace.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/spacduel.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/spacduel.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/spyhunt2.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/spyhunt2.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/starwars.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/starwars.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/esb.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/esb.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/vindictr.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/vindictr.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/vindctr2.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/vindctr2.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/zektor.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/zektor.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/wc90.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/wc90.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sonic.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/sonic.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sboblbobla.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/sboblbobla.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/vendetta2pu.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/vendetta2pu.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mspacmnf.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/mspacmnf.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/robocop2j.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/robocop2j.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/ssridersubc.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/ssridersubc.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/svcsplus.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/svcsplus.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/uccopsar.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/uccopsar.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kf2k5uni.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/kf2k5uni.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/titlef.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/titlef.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/combatsct.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/combatsct.cfg\"\n"
+}

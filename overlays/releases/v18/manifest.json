@@ -1,0 +1,1201 @@
+{
+  "schema_version": 1,
+  "release": "v18",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/archrivl.zip",
+      "slug": "archrivl",
+      "title": "Arch Rivals",
+      "original": "archrivl.png",
+      "sidebar": [
+        1702,
+        200,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "a9c38170bf88fd836133675b846050d25ad924910fa7e32c6a825a209516597a",
+      "preset": "archrivl.cfg",
+      "states": [
+        "archrivl-play.png",
+        "archrivl-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot/ Jump",
+          "Y": "Pass/ Punch"
+        },
+        "P2": {
+          "B": "Shoot/ Jump",
+          "Y": "Pass/ Punch"
+        }
+      }
+    },
+    {
+      "id": "arcade/omegrace.zip",
+      "slug": "omegrace",
+      "title": "Omega Race",
+      "original": "omegrace.png",
+      "sidebar": [
+        8,
+        510,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Turn",
+      "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "24c3916aec11f855e2a7b16ae555c6d17a8cad49118dcce16b413d9de372b2a1",
+      "preset": "omegrace.cfg",
+      "states": [
+        "omegrace-play.png",
+        "omegrace-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Thrust",
+          "B": "Fire"
+        }
+      }
+    },
+    {
+      "id": "arcade/spacduel.zip",
+      "slug": "spacduel",
+      "title": "Space Duel",
+      "original": "spacduel.png",
+      "sidebar": [
+        1702,
+        440,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Turn",
+      "guide_note": "P1 L, R or P2 Start picks the game type. P2 Thrust and Shield are swapped in this emulator.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "ab04150046180ced33dbbee09a2055dc3b2b64113f324917879473d00dc053c1",
+      "preset": "spacduel.cfg",
+      "states": [
+        "spacduel-play.png",
+        "spacduel-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Thrust",
+          "X": "Shield",
+          "L": "Select",
+          "R": "Select"
+        },
+        "P2": {
+          "B": "Fire",
+          "Y": "Shield",
+          "X": "Thrust"
+        }
+      }
+    },
+    {
+      "id": "arcade/spyhunt2.zip",
+      "slug": "spyhunt2",
+      "title": "Spy Hunter II",
+      "original": "spyhunt2.png",
+      "sidebar": [
+        8,
+        580,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Steer",
+      "guide_note": "B is also the gas pedal. Gear 3 is on the Hotkey button and may not work in play.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "f852b0e336eeab67fd20c13387a421b3456538d629a4e6b8332c75aa4233a16f",
+      "preset": "spyhunt2.cfg",
+      "states": [
+        "spyhunt2-play.png",
+        "spyhunt2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "L": "Gear 1",
+          "R": "Gear 2",
+          "X": "Left Trigger",
+          "Y": "Left Button",
+          "B": "Right Trigger",
+          "A": "Right Button"
+        },
+        "P2": {
+          "L": "Gear 1",
+          "R": "Gear 2",
+          "X": "Left Trigger",
+          "Y": "Left Button",
+          "B": "Right Trigger",
+          "A": "Right Button"
+        }
+      }
+    },
+    {
+      "id": "arcade/starwars.zip",
+      "slug": "starwars",
+      "title": "Star Wars",
+      "original": "starwars.png",
+      "sidebar": [
+        1702,
+        560,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Aim",
+      "guide_note": "No Start button: insert a coin, then try the action buttons.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [],
+      "trackball": true,
+      "original_sha256": "111229e8863452a507d6c550a2083568d28da447de6664bff83c5ed34a820468",
+      "preset": "starwars.cfg",
+      "states": [
+        "starwars-play.png",
+        "starwars-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Fire",
+          "B": "Fire",
+          "X": "Fire",
+          "Y": "Fire"
+        }
+      }
+    },
+    {
+      "id": "arcade/esb.zip",
+      "slug": "esb",
+      "title": "The Empire Strikes Back",
+      "original": "esb.png",
+      "sidebar": [
+        1702,
+        490,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Aim",
+      "guide_note": "Cable: tow cable in the walker stages. No Start button: insert a coin, then try the action buttons.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [],
+      "trackball": true,
+      "original_sha256": "f66ed16aad9877c104f44cc92476122740f1f8afb589438fdb330a3d6ae01aaf",
+      "preset": "esb.cfg",
+      "states": [
+        "esb-play.png",
+        "esb-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Fire",
+          "B": "Fire",
+          "X": "Fire/ Cable",
+          "Y": "Fire/ Cable"
+        }
+      }
+    },
+    {
+      "id": "arcade/vindictr.zip",
+      "slug": "vindictr",
+      "title": "Vindicators",
+      "original": "vindictr.png",
+      "sidebar": [
+        1702,
+        510,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Left Tread",
+      "guide_note": "X also drives the right tread forward, B drives it back.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "11539df869da0072dc1abc9b688e78e9943f0ba7ccf0fb3efff524e270b6548a",
+      "preset": "vindictr.cfg",
+      "states": [
+        "vindictr-play.png",
+        "vindictr-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Special",
+          "X": "Fire",
+          "Y": "Rotate Left",
+          "A": "Rotate Right"
+        },
+        "P2": {
+          "B": "Special",
+          "X": "Fire",
+          "Y": "Rotate Left",
+          "A": "Rotate Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/vindctr2.zip",
+      "slug": "vindctr2",
+      "title": "Vindicators Part II",
+      "original": "vindctr2.png",
+      "sidebar": [
+        1702,
+        640,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Left Tread",
+      "guide_note": "X also drives the right tread forward, B drives it back.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "d0883703cb5b2d325db0696d30b879ba3484bb5f3e6eed69a16a4b3c2fb969a4",
+      "preset": "vindctr2.cfg",
+      "states": [
+        "vindctr2-play.png",
+        "vindctr2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Special",
+          "X": "Fire",
+          "Y": "Rotate Left",
+          "A": "Rotate Right"
+        },
+        "P2": {
+          "B": "Special",
+          "X": "Fire",
+          "Y": "Rotate Left",
+          "A": "Rotate Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/zektor.zip",
+      "slug": "zektor",
+      "title": "Zektor",
+      "original": "zektor.png",
+      "sidebar": [
+        1702,
+        160,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Turn",
+      "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "d96d16b579b701c5291adcbec8b027ec3c3a9d34fadd853ec75a9927eeda0430",
+      "preset": "zektor.cfg",
+      "states": [
+        "zektor-play.png",
+        "zektor-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Thrust"
+        }
+      }
+    },
+    {
+      "id": "arcade/wc90.zip",
+      "slug": "wc90",
+      "title": "Tecmo World Cup '90",
+      "original": "wc90.png",
+      "sidebar": [
+        1702,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "484b5ddc35ffb582c4d14177a13ad51209cf0409e230dfae7193c69217b8077e",
+      "preset": "wc90.cfg",
+      "states": [
+        "wc90-play.png",
+        "wc90-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Low\u00a0Kick/ Tackle",
+          "Y": "High\u00a0Kick/ Jump"
+        },
+        "P2": {
+          "B": "Low\u00a0Kick/ Tackle",
+          "Y": "High\u00a0Kick/ Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/sonic.zip",
+      "slug": "sonic",
+      "title": "Segasonic The Hedgehog",
+      "original": "sonic.png",
+      "sidebar": [
+        8,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Run",
+      "guide_note": "Up to three players. The trackball is not used in this emulator.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "starts": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "trackball": false,
+      "original_sha256": "6d84fb590d7d51e2bca270eef4933e443d5286b76d163e28b07e684d0af0189c",
+      "preset": "sonic.cfg",
+      "states": [
+        "sonic-play.png",
+        "sonic-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Jump"
+        },
+        "P2": {
+          "B": "Jump"
+        },
+        "P3": {
+          "B": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/sboblbobla.zip",
+      "slug": "sboblbobla",
+      "title": "Super Bobble Bobble",
+      "original": "sboblbobla.png",
+      "sidebar": [
+        1702,
+        730,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "163a4c6197c95c1f83ccf985b29339965e6242fbf50da6827f2cc771b25930f3",
+      "preset": "sboblbobla.cfg",
+      "states": [
+        "sboblbobla-play.png",
+        "sboblbobla-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Bubble",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Bubble",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/vendetta2pu.zip",
+      "slug": "vendetta2pu",
+      "title": "Vendetta",
+      "original": "vendetta2pu.png",
+      "sidebar": [
+        1702,
+        280,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "0c96eff3312bf55dc1bdaf0eb6c99e66b3bcf4b7afa685fb15d527e3080b32b1",
+      "preset": "vendetta2pu.cfg",
+      "states": [
+        "vendetta2pu-play.png",
+        "vendetta2pu-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Punch",
+          "A": "Kick"
+        },
+        "P2": {
+          "B": "Punch",
+          "A": "Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/mspacmnf.zip",
+      "slug": "mspacmnf",
+      "title": "Ms. Pac-Man",
+      "original": "mspacmnf.png",
+      "sidebar": [
+        1545,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "17efe4b884b4ac677a3bcd88dd3ba08b8532aa2e3778015ffd057b42dd5560c4",
+      "preset": "mspacmnf.cfg",
+      "states": [
+        "mspacmnf-play.png",
+        "mspacmnf-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {}
+      }
+    },
+    {
+      "id": "arcade/robocop2j.zip",
+      "slug": "robocop2j",
+      "title": "Robocop 2",
+      "original": "robocop2j.png",
+      "sidebar": [
+        1702,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "4edf2e209646c6e495b4a03f6ef205b10c9c9a3204b5c9d491a6252ff86375fb",
+      "preset": "robocop2j.cfg",
+      "states": [
+        "robocop2j-play.png",
+        "robocop2j-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot Left",
+          "Y": "Jump",
+          "A": "Shoot Right"
+        },
+        "P2": {
+          "B": "Shoot Left",
+          "Y": "Jump",
+          "A": "Shoot Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/ssridersubc.zip",
+      "slug": "ssridersubc",
+      "title": "Sunset Riders",
+      "original": "ssridersubc.png",
+      "sidebar": [
+        1702,
+        130,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "9764e578a571151636fadfddaba93390c125014a9c8fd44074b3bba41719584d",
+      "preset": "ssridersubc.cfg",
+      "states": [
+        "ssridersubc-play.png",
+        "ssridersubc-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Shoot",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/svcsplus.zip",
+      "slug": "svcsplus",
+      "title": "SVC Chaos - SNK Vs. Capcom",
+      "original": "svcsplus.png",
+      "sidebar": [
+        1702,
+        490,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "369222b49feb392b6052b56a31085adbd215d394e37db6404254a89a8a9b93b2",
+      "preset": "svcsplus.cfg",
+      "states": [
+        "svcsplus-play.png",
+        "svcsplus-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Weak Punch",
+          "Y": "Strong Punch",
+          "A": "Weak Kick",
+          "X": "Strong Kick"
+        },
+        "P2": {
+          "B": "Weak Punch",
+          "Y": "Strong Punch",
+          "A": "Weak Kick",
+          "X": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/uccopsar.zip",
+      "slug": "uccopsar",
+      "title": "Undercover Cops",
+      "original": "uccopsar.png",
+      "sidebar": [
+        8,
+        630,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Attack + Jump together is the special move.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "f62d1d0bf89c1f975e0d6e251fe47763b06e3cd606198ba5b237c255b540c84c",
+      "preset": "uccopsar.cfg",
+      "states": [
+        "uccopsar-play.png",
+        "uccopsar-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/kf2k5uni.zip",
+      "slug": "kf2k5uni",
+      "title": "The King of Fighters 2002",
+      "original": "kf2k5uni.png",
+      "sidebar": [
+        1702,
+        230,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "0ad8abc6129abf3ece689273f3db5009e542dd1f8f6c2144bfa382d0093e64fa",
+      "preset": "kf2k5uni.cfg",
+      "states": [
+        "kf2k5uni-play.png",
+        "kf2k5uni-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Weak Punch",
+          "Y": "Strong Punch",
+          "A": "Weak Kick",
+          "X": "Strong Kick"
+        },
+        "P2": {
+          "B": "Weak Punch",
+          "Y": "Strong Punch",
+          "A": "Weak Kick",
+          "X": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/titlef.zip",
+      "slug": "titlef",
+      "title": "Title Fight",
+      "original": "titlef.png",
+      "sidebar": [
+        8,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Left Fist",
+      "guide_note": "Each boxer uses two joysticks and no buttons: P1 + P2 sticks for player one, P3 + P4 sticks for player two.",
+      "player_notes": {
+        "P1": "PLAYER ONE LEFT FIST",
+        "P2": "PLAYER ONE RIGHT FIST",
+        "P3": "PLAYER TWO LEFT FIST",
+        "P4": "PLAYER TWO RIGHT FIST"
+      },
+      "stations": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "4c334ddfe403812fcdd617b8f268c25e4194d6a17f573ce000aa81e925608ef0",
+      "preset": "titlef.cfg",
+      "states": [
+        "titlef-play.png",
+        "titlef-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {},
+        "P2": {},
+        "P3": {},
+        "P4": {}
+      }
+    },
+    {
+      "id": "arcade/combatsct.zip",
+      "slug": "combatsct",
+      "title": "Combat School",
+      "original": "combatsct.png",
+      "sidebar": [
+        1702,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "f7cc731c69413038b34174549e00c7ae766c52474b6ca14ec4e866021bf76393",
+      "preset": "combatsct.cfg",
+      "states": [
+        "combatsct-play.png",
+        "combatsct-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Attack",
+          "B": "Jump/ Shoot"
+        },
+        "P2": {
+          "A": "Attack",
+          "B": "Jump/ Shoot"
+        }
+      }
+    }
+  ]
+}

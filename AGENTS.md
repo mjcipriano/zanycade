@@ -58,4 +58,6 @@ Release v7 adds Aliens, Magic Sword and Double Dragon 3. Use overlays/BATCH_WORK
 
 Release v8 adds 61 collection games; 99 of 118 saved references now have guides. The other 19 and their reasons are in overlays/COLLECTIONS.md. Read "v8 mapping traps" in overlays/AGENTS.md before mapping MAME 2010 or FBNeo driving games. Physical tests pending.
 
-Releases v9 to v17 cover the whole library from most to least popular: see overlays/COVERAGE.md and overlays/METHOD.md. Button positions come from running each installed core's own input code. Per-game lights use the same data: lighting/controller/LAMPS.md. The P1 and P2 lamp channels were confirmed on video on December 23, 2026. After changing the catalogue, run tools/build_game_controls.py, then tools/build_game_lamps.py. Physical tests pending.
+Releases v9 to v18 cover the whole library from most to least popular: see overlays/COVERAGE.md and overlays/METHOD.md. Button positions come from running each installed core's own input code. Per-game lights use the same data: lighting/controller/LAMPS.md. The P1 and P2 lamp channels were confirmed on video on December 23, 2026. After changing the catalogue, run tools/build_game_controls.py, then tools/build_game_lamps.py. Physical tests pending.
+
+Before changing a game's emulator, compare the installed ROM's checksums with that emulator's own list, including parent and BIOS sets. MAME 2003 and MAME 2010 look only in the game's folder; FBNeo also reads `/home/pi/RetroPie/BIOS`. Changes so far: docs/EMULATOR_CHOICES.md.

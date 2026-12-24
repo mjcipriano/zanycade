@@ -9552,7 +9552,7 @@
   "arcade/sonicwi2.zip": {
    "actions": {
     "start": "Start",
-    "shot": "Shot",
+    "main_shot": "Main Shot",
     "special_weapon": "Special Weapon"
    },
    "bindings": [
@@ -9560,44 +9560,44 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/neogeo.c; https://images.launchbox-app.com/ffff15e2-2ab2-4cb1-a885-195f7817be30.jpg; https://www.gamesdatabase.org/mame-rom/sonicwi2"
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; controls.dat:neogeo@mame2010; history.dat"
     },
     {
      "player": 1,
-     "action": "shot",
+     "action": "main_shot",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/neogeo.c; https://images.launchbox-app.com/ffff15e2-2ab2-4cb1-a885-195f7817be30.jpg; https://www.gamesdatabase.org/mame-rom/sonicwi2"
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; controls.dat:neogeo@mame2010; history.dat"
     },
     {
      "player": 1,
      "action": "special_weapon",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/neogeo.c; https://images.launchbox-app.com/ffff15e2-2ab2-4cb1-a885-195f7817be30.jpg; https://www.gamesdatabase.org/mame-rom/sonicwi2"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; controls.dat:neogeo@mame2010; history.dat"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/neogeo.c; https://images.launchbox-app.com/ffff15e2-2ab2-4cb1-a885-195f7817be30.jpg; https://www.gamesdatabase.org/mame-rom/sonicwi2"
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; controls.dat:neogeo@mame2010; history.dat"
     },
     {
      "player": 2,
-     "action": "shot",
+     "action": "main_shot",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/neogeo.c; https://images.launchbox-app.com/ffff15e2-2ab2-4cb1-a885-195f7817be30.jpg; https://www.gamesdatabase.org/mame-rom/sonicwi2"
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; controls.dat:neogeo@mame2010; history.dat"
     },
     {
      "player": 2,
      "action": "special_weapon",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/neogeo.c; https://images.launchbox-app.com/ffff15e2-2ab2-4cb1-a885-195f7817be30.jpg; https://www.gamesdatabase.org/mame-rom/sonicwi2"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; controls.dat:neogeo@mame2010; history.dat"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/neogeo.c",
-    "https://images.launchbox-app.com/ffff15e2-2ab2-4cb1-a885-195f7817be30.jpg",
-    "https://www.gamesdatabase.org/mame-rom/sonicwi2",
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
    "notes": "Physical tests pending."
@@ -143561,6 +143561,1173 @@
     "2026-12-24 library review; overlays/METHOD.md"
    ],
    "notes": "Physical tests pending."
+  },
+  "arcade/archrivl.zip": {
+   "actions": {
+    "start": "Start",
+    "shoot_jump": "Shoot/ Jump",
+    "pass_punch": "Pass/ Punch"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; controls.dat:archrivl"
+    },
+    {
+     "player": 1,
+     "action": "shoot_jump",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; controls.dat:archrivl"
+    },
+    {
+     "player": 1,
+     "action": "pass_punch",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; controls.dat:archrivl"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; controls.dat:archrivl"
+    },
+    {
+     "player": 2,
+     "action": "shoot_jump",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; controls.dat:archrivl"
+    },
+    {
+     "player": 2,
+     "action": "pass_punch",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; controls.dat:archrivl"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c",
+    "controls.dat:archrivl",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/omegrace.zip": {
+   "actions": {
+    "start": "Start",
+    "thrust": "Thrust",
+    "fire": "Fire"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/omegrace.c; controls.dat:omegrace"
+    },
+    {
+     "player": 1,
+     "action": "thrust",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/omegrace.c; controls.dat:omegrace"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/omegrace.c; controls.dat:omegrace"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/omegrace.c",
+    "controls.dat:omegrace",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending."
+  },
+  "arcade/spacduel.zip": {
+   "actions": {
+    "start": "Start",
+    "fire": "Fire",
+    "thrust": "Thrust",
+    "shield": "Shield",
+    "select": "Select"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 1,
+     "action": "thrust",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 1,
+     "action": "shield",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 1,
+     "action": "select",
+     "panel_button": "L",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 1,
+     "action": "select",
+     "panel_button": "R",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 2,
+     "action": "fire",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 2,
+     "action": "shield",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    },
+    {
+     "player": 2,
+     "action": "thrust",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c; controls.dat:spacduel; driver"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c",
+    "controls.dat:spacduel",
+    "driver",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "P1 L, R or P2 Start picks the game type. P2 Thrust and Shield are swapped in this emulator. Physical tests pending."
+  },
+  "arcade/spyhunt2.zip": {
+   "actions": {
+    "start": "Start",
+    "gear_1": "Gear 1",
+    "gear_2": "Gear 2",
+    "left_trigger": "Left Trigger",
+    "left_button": "Left Button",
+    "right_trigger": "Right Trigger",
+    "right_button": "Right Button"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 1,
+     "action": "gear_1",
+     "panel_button": "L",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 1,
+     "action": "gear_2",
+     "panel_button": "R",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 1,
+     "action": "left_trigger",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 1,
+     "action": "left_button",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 1,
+     "action": "right_trigger",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 1,
+     "action": "right_button",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 2,
+     "action": "gear_1",
+     "panel_button": "L",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 2,
+     "action": "gear_2",
+     "panel_button": "R",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 2,
+     "action": "left_trigger",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 2,
+     "action": "left_button",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 2,
+     "action": "right_trigger",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    },
+    {
+     "player": 2,
+     "action": "right_button",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c; Input comments in the installed emulator source: mcr68.c, spyhunt2"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c",
+    "Input comments in the installed emulator source: mcr68.c, spyhunt2",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Trackball works. B is also the gas pedal. Gear 3 is on the Hotkey button and may not work in play. Physical tests pending."
+  },
+  "arcade/starwars.zip": {
+   "actions": {
+    "fire": "Fire"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:starwars"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:starwars"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:starwars"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:starwars"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c",
+    "controls.dat:starwars",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Trackball works. No Start button: insert a coin, then try the action buttons. Physical tests pending."
+  },
+  "arcade/esb.zip": {
+   "actions": {
+    "fire": "Fire",
+    "fire_cable": "Fire/ Cable"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:esb"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:esb"
+    },
+    {
+     "player": 1,
+     "action": "fire_cable",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:esb"
+    },
+    {
+     "player": 1,
+     "action": "fire_cable",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c; controls.dat:esb"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c",
+    "controls.dat:esb",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Trackball works. Cable: tow cable in the walker stages. No Start button: insert a coin, then try the action buttons. Physical tests pending."
+  },
+  "arcade/vindictr.zip": {
+   "actions": {
+    "start": "Start",
+    "special": "Special",
+    "fire": "Fire",
+    "rotate_left": "Rotate Left",
+    "rotate_right": "Rotate Right"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 1,
+     "action": "special",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 1,
+     "action": "rotate_left",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 1,
+     "action": "rotate_right",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 2,
+     "action": "special",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 2,
+     "action": "fire",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 2,
+     "action": "rotate_left",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    },
+    {
+     "player": 2,
+     "action": "rotate_right",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c; controls.dat:vindictr"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c",
+    "controls.dat:vindictr",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "X also drives the right tread forward, B drives it back. Physical tests pending."
+  },
+  "arcade/vindctr2.zip": {
+   "actions": {
+    "start": "Start",
+    "special": "Special",
+    "fire": "Fire",
+    "rotate_left": "Rotate Left",
+    "rotate_right": "Rotate Right"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 1,
+     "action": "special",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 1,
+     "action": "rotate_left",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 1,
+     "action": "rotate_right",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 2,
+     "action": "special",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 2,
+     "action": "fire",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 2,
+     "action": "rotate_left",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    },
+    {
+     "player": 2,
+     "action": "rotate_right",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c; controls.dat:vindctr2"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+    "controls.dat:vindctr2",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "X also drives the right tread forward, B drives it back. Physical tests pending."
+  },
+  "arcade/zektor.zip": {
+   "actions": {
+    "start": "Start",
+    "fire": "Fire",
+    "thrust": "Thrust"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/sega.c; https://www.gamesdatabase.org/mame-rom/zektor; https://arcade-museum.com/Videogame/zektor"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/sega.c; https://www.gamesdatabase.org/mame-rom/zektor; https://arcade-museum.com/Videogame/zektor"
+    },
+    {
+     "player": 1,
+     "action": "thrust",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/sega.c; https://www.gamesdatabase.org/mame-rom/zektor; https://arcade-museum.com/Videogame/zektor"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/sega.c",
+    "https://www.gamesdatabase.org/mame-rom/zektor",
+    "https://arcade-museum.com/Videogame/zektor",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending."
+  },
+  "arcade/wc90.zip": {
+   "actions": {
+    "start": "Start",
+    "low_kick_tackle": "Low\u00a0Kick/ Tackle",
+    "high_kick_jump": "High\u00a0Kick/ Jump"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c; history.dat"
+    },
+    {
+     "player": 1,
+     "action": "low_kick_tackle",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c; history.dat"
+    },
+    {
+     "player": 1,
+     "action": "high_kick_jump",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c; history.dat"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c; history.dat"
+    },
+    {
+     "player": 2,
+     "action": "low_kick_tackle",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c; history.dat"
+    },
+    {
+     "player": 2,
+     "action": "high_kick_jump",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c; history.dat"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c",
+    "history.dat",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/sonic.zip": {
+   "actions": {
+    "start": "Start",
+    "jump": "Jump"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp; https://www.sega-16.com/?p=23565; history.dat (MAME 2003-Plus)"
+    },
+    {
+     "player": 1,
+     "action": "jump",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp; https://www.sega-16.com/?p=23565; history.dat (MAME 2003-Plus)"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp; https://www.sega-16.com/?p=23565; history.dat (MAME 2003-Plus)"
+    },
+    {
+     "player": 2,
+     "action": "jump",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp; https://www.sega-16.com/?p=23565; history.dat (MAME 2003-Plus)"
+    },
+    {
+     "player": 3,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp; https://www.sega-16.com/?p=23565; history.dat (MAME 2003-Plus)"
+    },
+    {
+     "player": 3,
+     "action": "jump",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp; https://www.sega-16.com/?p=23565; history.dat (MAME 2003-Plus)"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp",
+    "https://www.sega-16.com/?p=23565",
+    "history.dat (MAME 2003-Plus)",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Up to three players. The trackball is not used in this emulator. Physical tests pending."
+  },
+  "arcade/sboblbobla.zip": {
+   "actions": {
+    "start": "Start",
+    "bubble": "Bubble",
+    "jump": "Jump"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp; controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables"
+    },
+    {
+     "player": 1,
+     "action": "bubble",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp; controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables"
+    },
+    {
+     "player": 1,
+     "action": "jump",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp; controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp; controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables"
+    },
+    {
+     "player": 2,
+     "action": "bubble",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp; controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables"
+    },
+    {
+     "player": 2,
+     "action": "jump",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp; controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp",
+    "controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/vendetta2pu.zip": {
+   "actions": {
+    "start": "Start",
+    "punch": "Punch",
+    "kick": "Kick"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp; controls.dat:vendetta@mame2010"
+    },
+    {
+     "player": 1,
+     "action": "punch",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp; controls.dat:vendetta@mame2010"
+    },
+    {
+     "player": 1,
+     "action": "kick",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp; controls.dat:vendetta@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp; controls.dat:vendetta@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "punch",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp; controls.dat:vendetta@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "kick",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp; controls.dat:vendetta@mame2010"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp",
+    "controls.dat:vendetta@mame2010",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/mspacmnf.zip": {
+   "actions": {
+    "start": "Start"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending."
+  },
+  "arcade/robocop2j.zip": {
+   "actions": {
+    "start": "Start",
+    "shoot_left": "Shoot Left",
+    "jump": "Jump",
+    "shoot_right": "Shoot Right"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    },
+    {
+     "player": 1,
+     "action": "shoot_left",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    },
+    {
+     "player": 1,
+     "action": "jump",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    },
+    {
+     "player": 1,
+     "action": "shoot_right",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "shoot_left",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "jump",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "shoot_right",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp; controls.dat:robocop2@mame2010"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp",
+    "controls.dat:robocop2@mame2010",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/ssridersubc.zip": {
+   "actions": {
+    "start": "Start",
+    "shoot": "Shoot",
+    "jump": "Jump"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp; controls.dat:ssriders@mame2010"
+    },
+    {
+     "player": 1,
+     "action": "shoot",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp; controls.dat:ssriders@mame2010"
+    },
+    {
+     "player": 1,
+     "action": "jump",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp; controls.dat:ssriders@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp; controls.dat:ssriders@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "shoot",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp; controls.dat:ssriders@mame2010"
+    },
+    {
+     "player": 2,
+     "action": "jump",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp; controls.dat:ssriders@mame2010"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp",
+    "controls.dat:ssriders@mame2010",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/svcsplus.zip": {
+   "actions": {
+    "start": "Start",
+    "weak_punch": "Weak Punch",
+    "strong_punch": "Strong Punch",
+    "weak_kick": "Weak Kick",
+    "strong_kick": "Strong Kick"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 1,
+     "action": "weak_punch",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 1,
+     "action": "strong_punch",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 1,
+     "action": "weak_kick",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 1,
+     "action": "strong_kick",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 2,
+     "action": "weak_punch",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 2,
+     "action": "strong_punch",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 2,
+     "action": "weak_kick",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    },
+    {
+     "player": 2,
+     "action": "strong_kick",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; https://adb.arcadeitalia.net/?mame=svc"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "https://adb.arcadeitalia.net/?mame=svc",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/uccopsar.zip": {
+   "actions": {
+    "start": "Start",
+    "attack": "Attack",
+    "jump": "Jump"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp; history.dat (MAME 2003-Plus): uccops; https://adb.arcadeitalia.net/?mame=uccops"
+    },
+    {
+     "player": 1,
+     "action": "attack",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp; history.dat (MAME 2003-Plus): uccops; https://adb.arcadeitalia.net/?mame=uccops"
+    },
+    {
+     "player": 1,
+     "action": "jump",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp; history.dat (MAME 2003-Plus): uccops; https://adb.arcadeitalia.net/?mame=uccops"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp; history.dat (MAME 2003-Plus): uccops; https://adb.arcadeitalia.net/?mame=uccops"
+    },
+    {
+     "player": 2,
+     "action": "attack",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp; history.dat (MAME 2003-Plus): uccops; https://adb.arcadeitalia.net/?mame=uccops"
+    },
+    {
+     "player": 2,
+     "action": "jump",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp; history.dat (MAME 2003-Plus): uccops; https://adb.arcadeitalia.net/?mame=uccops"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp",
+    "history.dat (MAME 2003-Plus): uccops",
+    "https://adb.arcadeitalia.net/?mame=uccops",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Attack + Jump together is the special move. Physical tests pending."
+  },
+  "arcade/kf2k5uni.zip": {
+   "actions": {
+    "start": "Start",
+    "weak_punch": "Weak Punch",
+    "strong_punch": "Strong Punch",
+    "weak_kick": "Weak Kick",
+    "strong_kick": "Strong Kick"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 1,
+     "action": "weak_punch",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 1,
+     "action": "strong_punch",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 1,
+     "action": "weak_kick",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 1,
+     "action": "strong_kick",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 2,
+     "action": "weak_punch",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 2,
+     "action": "strong_punch",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 2,
+     "action": "weak_kick",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    },
+    {
+     "player": 2,
+     "action": "strong_kick",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp; King of Fighters 2002 controls: same program base, same A-D buttons"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "King of Fighters 2002 controls: same program base, same A-D buttons",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "arcade/titlef.zip": {
+   "actions": {
+    "start": "Start"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/multi32.c"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/multi32.c"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/multi32.c",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Each boxer uses two joysticks and no buttons: P1 + P2 sticks for player one, P3 + P4 sticks for player two. Physical tests pending."
+  },
+  "arcade/combatsct.zip": {
+   "actions": {
+    "start": "Start",
+    "attack": "Attack",
+    "jump_shoot": "Jump/ Shoot"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c; https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)"
+    },
+    {
+     "player": 1,
+     "action": "attack",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c; https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)"
+    },
+    {
+     "player": 1,
+     "action": "jump_shoot",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c; https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)"
+    },
+    {
+     "player": 2,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c; https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)"
+    },
+    {
+     "player": 2,
+     "action": "attack",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c; https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)"
+    },
+    {
+     "player": 2,
+     "action": "jump_shoot",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c; https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c",
+    "https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Trackball works. Physical tests pending."
   }
  }
 }

@@ -1,0 +1,515 @@
+{
+ "review_date": "2026-12-24",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-mame2003": {
+   "name": "MAME 2003 (0.78)",
+   "version": "0.78 6728888",
+   "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+   "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704"
+  },
+  "lr-fbneo": {
+   "name": "FinalBurn Neo",
+   "version": "v1.0.0.01  8f90b8a",
+   "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+   "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255"
+  },
+  "lr-mame2003-plus": {
+   "name": "MAME 2003-Plus",
+   "version": " 8136403",
+   "library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+   "sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8"
+  },
+  "lr-mame2010": {
+   "name": "MAME 2010",
+   "version": "0.139 932e6f2",
+   "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+   "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "archrivl": {
+   "id": "arcade/archrivl.zip",
+   "title": "Arch Rivals",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot/ Jump",
+     "Y": "Pass/ Punch"
+    },
+    "P2": {
+     "B": "Shoot/ Jump",
+     "Y": "Pass/ Punch"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c",
+    "controls.dat:archrivl"
+   ],
+   "notes": "Physical tests pending."
+  },
+  "omegrace": {
+   "id": "arcade/omegrace.zip",
+   "title": "Omega Race",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Thrust",
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/omegrace.c",
+    "controls.dat:omegrace"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending."
+  },
+  "spacduel": {
+   "id": "arcade/spacduel.zip",
+   "title": "Space Duel",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Thrust",
+     "X": "Shield",
+     "L": "Select",
+     "R": "Select"
+    },
+    "P2": {
+     "B": "Fire",
+     "Y": "Shield",
+     "X": "Thrust"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c",
+    "controls.dat:spacduel",
+    "driver"
+   ],
+   "notes": "P1 L, R or P2 Start picks the game type. P2 Thrust and Shield are swapped in this emulator. Physical tests pending."
+  },
+  "spyhunt2": {
+   "id": "arcade/spyhunt2.zip",
+   "title": "Spy Hunter II",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "L": "Gear 1",
+     "R": "Gear 2",
+     "X": "Left Trigger",
+     "Y": "Left Button",
+     "B": "Right Trigger",
+     "A": "Right Button"
+    },
+    "P2": {
+     "L": "Gear 1",
+     "R": "Gear 2",
+     "X": "Left Trigger",
+     "Y": "Left Button",
+     "B": "Right Trigger",
+     "A": "Right Button"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mcr68.c",
+    "Input comments in the installed emulator source: mcr68.c, spyhunt2"
+   ],
+   "notes": "Trackball works. B is also the gas pedal. Gear 3 is on the Hotkey button and may not work in play. Physical tests pending."
+  },
+  "starwars": {
+   "id": "arcade/starwars.zip",
+   "title": "Star Wars",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Fire",
+     "B": "Fire",
+     "X": "Fire",
+     "Y": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c",
+    "controls.dat:starwars"
+   ],
+   "notes": "Trackball works. No Start button: insert a coin, then try the action buttons. Physical tests pending."
+  },
+  "esb": {
+   "id": "arcade/esb.zip",
+   "title": "The Empire Strikes Back",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Fire",
+     "B": "Fire",
+     "X": "Fire/ Cable",
+     "Y": "Fire/ Cable"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/starwars.c",
+    "controls.dat:esb"
+   ],
+   "notes": "Trackball works. Cable: tow cable in the walker stages. No Start button: insert a coin, then try the action buttons. Physical tests pending."
+  },
+  "vindictr": {
+   "id": "arcade/vindictr.zip",
+   "title": "Vindicators",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Special",
+     "X": "Fire",
+     "Y": "Rotate Left",
+     "A": "Rotate Right"
+    },
+    "P2": {
+     "B": "Special",
+     "X": "Fire",
+     "Y": "Rotate Left",
+     "A": "Rotate Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vindictr.c",
+    "controls.dat:vindictr"
+   ],
+   "notes": "X also drives the right tread forward, B drives it back. Physical tests pending."
+  },
+  "vindctr2": {
+   "id": "arcade/vindctr2.zip",
+   "title": "Vindicators Part II",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Special",
+     "X": "Fire",
+     "Y": "Rotate Left",
+     "A": "Rotate Right"
+    },
+    "P2": {
+     "B": "Special",
+     "X": "Fire",
+     "Y": "Rotate Left",
+     "A": "Rotate Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+    "controls.dat:vindctr2"
+   ],
+   "notes": "X also drives the right tread forward, B drives it back. Physical tests pending."
+  },
+  "zektor": {
+   "id": "arcade/zektor.zip",
+   "title": "Zektor",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Thrust"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/sega.c",
+    "https://www.gamesdatabase.org/mame-rom/zektor",
+    "https://arcade-museum.com/Videogame/zektor"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending."
+  },
+  "wc90": {
+   "id": "arcade/wc90.zip",
+   "title": "Tecmo World Cup '90",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Low\u00a0Kick/ Tackle",
+     "Y": "High\u00a0Kick/ Jump"
+    },
+    "P2": {
+     "B": "Low\u00a0Kick/ Tackle",
+     "Y": "High\u00a0Kick/ Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wc90.c",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1451
+  },
+  "sonic": {
+   "id": "arcade/sonic.zip",
+   "title": "Segasonic The Hedgehog",
+   "core": "lr-fbneo",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump"
+    },
+    "P2": {
+     "B": "Jump"
+    },
+    "P3": {
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_segas32.cpp",
+    "https://www.sega-16.com/?p=23565",
+    "history.dat (MAME 2003-Plus)"
+   ],
+   "notes": "Up to three players. The trackball is not used in this emulator. Physical tests pending."
+  },
+  "sboblbobla": {
+   "id": "arcade/sboblbobla.zip",
+   "title": "Super Bobble Bobble",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Bubble",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Bubble",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_bublbobl.cpp",
+    "controls.dat: bublbobl; same hardware bits in the FBNeo and MAME 2010 input tables"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 165
+  },
+  "vendetta2pu": {
+   "id": "arcade/vendetta2pu.zip",
+   "title": "Vendetta",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "A": "Kick"
+    },
+    "P2": {
+     "B": "Punch",
+     "A": "Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_vendetta.cpp",
+    "controls.dat:vendetta@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 757
+  },
+  "mspacmnf": {
+   "id": "arcade/mspacmnf.zip",
+   "title": "Ms. Pac-Man",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {}
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending.",
+   "popularity_rank": 41
+  },
+  "robocop2j": {
+   "id": "arcade/robocop2j.zip",
+   "title": "Robocop 2",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot Left",
+     "Y": "Jump",
+     "A": "Shoot Right"
+    },
+    "P2": {
+     "B": "Shoot Left",
+     "Y": "Jump",
+     "A": "Shoot Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp",
+    "controls.dat:robocop2@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 808
+  },
+  "ssridersubc": {
+   "id": "arcade/ssridersubc.zip",
+   "title": "Sunset Riders",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_tmnt.cpp",
+    "controls.dat:ssriders@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 341
+  },
+  "svcsplus": {
+   "id": "arcade/svcsplus.zip",
+   "title": "SVC Chaos - SNK Vs. Capcom",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "https://adb.arcadeitalia.net/?mame=svc"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 339
+  },
+  "uccopsar": {
+   "id": "arcade/uccopsar.zip",
+   "title": "Undercover Cops",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp",
+    "history.dat (MAME 2003-Plus): uccops",
+    "https://adb.arcadeitalia.net/?mame=uccops"
+   ],
+   "notes": "Attack + Jump together is the special move. Physical tests pending.",
+   "popularity_rank": 773
+  },
+  "kf2k5uni": {
+   "id": "arcade/kf2k5uni.zip",
+   "title": "The King of Fighters 2002",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "King of Fighters 2002 controls: same program base, same A-D buttons"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 187
+  },
+  "titlef": {
+   "id": "arcade/titlef.zip",
+   "title": "Title Fight",
+   "core": "lr-mame2003-plus",
+   "active_stations": 4,
+   "panel_actions": {
+    "P1": {},
+    "P2": {},
+    "P3": {},
+    "P4": {}
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/multi32.c"
+   ],
+   "notes": "Each boxer uses two joysticks and no buttons: P1 + P2 sticks for player one, P3 + P4 sticks for player two. Physical tests pending."
+  },
+  "combatsct": {
+   "id": "arcade/combatsct.zip",
+   "title": "Combat School",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Attack",
+     "B": "Jump/ Shoot"
+    },
+    "P2": {
+     "A": "Attack",
+     "B": "Jump/ Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/combatsc.c",
+    "https://www.arcade-history.com/game/487/ ([A] Attack, [B] Jump/Shoot)"
+   ],
+   "notes": "Trackball works. Physical tests pending.",
+   "popularity_rank": 1467
+  }
+ }
+}

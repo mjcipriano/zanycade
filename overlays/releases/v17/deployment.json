@@ -1,0 +1,2949 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v17",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v17-pjdwjpng",
+  "assets": {
+    "kyros.cfg": "12355a444cdcafc0f68a11a3d66186c32285f55c0af7fda1a4bb05de9ec62cbb",
+    "kyros-play.png": "9bf554a6daeea3e8c057beccb7d189985b099e38d6feb5bf07a13a56a480332b",
+    "kyros-help.png": "2379e9d4517d615a78a204c2412762b18d32d5175ffe21b75f3aca9edd055790",
+    "laststar.cfg": "b8ebe933330bc05221b58b8bbfad441cf29a2d284ea5464f474bc3f54c938293",
+    "laststar-play.png": "5362a909d86f1831c9e8f8b11d0565f779331918fd707f3701aeeb21156e1fd1",
+    "laststar-help.png": "366a61db36fd1c1a19eba89a172432265c0aeed624cc4250d60fb74dc991d7a6",
+    "qb3.cfg": "949f31349d7ba573c07e66c97734e3d479f5848393144e254e54118d076b9c11",
+    "qb3-play.png": "2e8cee902f10d4760b11b6caa5dac8ac88bcedec77cdd2b6b402fb164f200afe",
+    "qb3-help.png": "f2b3d2fd44c5ce676cf1c33b6da5a6c7792d5e248aaac6a65963ed1ce11e853e",
+    "ridleofp.cfg": "1be3b1a7b901f009343c489ca0bc822f0a811617990aa0f3371d4041d72e2755",
+    "ridleofp-play.png": "d131edfe6946016fa4eae11db370b51eadb00b1b9209413d38db146d70c32da4",
+    "ridleofp-help.png": "5b35110456a0b6e25d889fc0e5302f448070187602758456b284b9e24b0446e0",
+    "rockrage.cfg": "92b9ae9247b9491fec6363c74dba1d7263402ba277cd9e309478a7fd4aff7b7f",
+    "rockrage-play.png": "78be24ee18cb90621eeddfa316d19778513f8555ab338c3cf4e41b3036b8cb7a",
+    "rockrage-help.png": "251798ac8a75350546a4d307b87f72bf6278b0704c817e16639f0eece86e2cf6",
+    "spy.cfg": "533a6c67cf4e67ae216db8e780c3fa1b0c54f26128fae436d3b0147d0b7ca084",
+    "spy-play.png": "673fe14ee05fa2fb691ccb03a58529f428839e1301ac09a16d028ba50804772b",
+    "spy-help.png": "9866ac6247b4256cfc68f9d7248ca571340689b9f3bed91ee4b29cc6f4bb93af",
+    "sengekis.cfg": "0ddae6a4a01fe29197960629af9f7c17589342115fbbd9e232e084c9b0117cf4",
+    "sengekis-play.png": "640cfb8da999277d11fea13ad336ecb64c989db0e5b35938f8285ea7480fc586",
+    "sengekis-help.png": "772e2fe121aca4cc722d0362c4166bbebe05fe5f082fcfd5ae802be8228650e7",
+    "1on1gov.cfg": "525934b2c67d599b44ef5cc7bd20d721da6a9424a4fb4a263d3fc8007e7ba504",
+    "1on1gov-play.png": "92823464b347d56c8a37199c9fdb97de734d063ac2cc9f172573ff5e2b80811f",
+    "1on1gov-help.png": "25867fe636559477a252db662fac8a108bb4a60c64522d5e9652f67aa4d5f74f",
+    "1945kiii.cfg": "d3aa346037bcf88ce40451f43904a0293ea82c4b3b2ff2b3a8a3d02973709b22",
+    "1945kiii-play.png": "d0d5d4509d059d6480ac5ba122f34866f6933d75eb91fe9e72d302f15954509c",
+    "1945kiii-help.png": "1f7c7b5264ecbf0e56bc351a514090f75863a584813788f4ac5078c1d3b407e4",
+    "9ballsht.cfg": "147639ed048fb4d37ac999df1a97da418d674ad346047f7c5e6071f7cb6d1d4d",
+    "9ballsht-play.png": "d9c273f0616bb1be97ecb59442af27880643c950188ade3b1756688c6d6b93da",
+    "9ballsht-help.png": "352ab0840f59a7b0cee9a9e10ab501357c35c2b5b1c8bd3886cc70834c6b81dd",
+    "aoh.cfg": "8c1f17cb484ae7af1851f1b36e99dedb0507b13dc400e470776493c9f4bcde4d",
+    "aoh-play.png": "be58d7ce56da70e5b6563996ea78813959c2194fb18a5cafd7700fa3661cf770",
+    "aoh-help.png": "740ecd1930727a16a414f22321feb6bc4af8b93d210c091b2bb4a213c0ee2cc3",
+    "alinvade.cfg": "65a9ad38d1bb6d8c6e393bb4d67e4d7960ca1d07100c4ce0d14c9ae23524a166",
+    "alinvade-play.png": "655aecc17ca945608e6858b0b2952a232c976662b9854eb651b740053f8e231b",
+    "alinvade-help.png": "892c312fa0c90a616e5c757dbd25f0b1dfa8b59482fd4dbfa574c731d9f8b6d3",
+    "altair.cfg": "39e89013836ae7c01b84d00cbe3daae31c1ec1ced047097399208296007b0e17",
+    "altair-play.png": "facc3e5eec239dd388d77c6bf7de6466af3e489e552c26464ba7449873398bfb",
+    "altair-help.png": "34ab5fece1adc604857cbd2ae83b61cfc93947c913e7a176c2e9ed0ecd818d3f",
+    "amspdwy.cfg": "6327b9cc84c1c73107d7b6636367baaf52a25b66e69365b9688b6221ff4f951e",
+    "amspdwy-play.png": "973e7f3aedda7d8e465e9316de146002b5e19dea4ad6982ff381758c5cb606d6",
+    "amspdwy-help.png": "520fd45b8f0d2814bbacc74e3c72614401b0930171719790a37ac39fd4c6282f",
+    "astropal.cfg": "7e540a8bb235bd0faf1df40e52ed255b1d2aaf0f8a0a7d6aeb46a8b91ae28bdd",
+    "astropal-play.png": "7001e4e75330c5c40eba334a5bbe646e14c29a41367d4b028a2ee7c18159300d",
+    "astropal-help.png": "2e1947a2af1fbb8d02950d5b6b3062377bc6aeff8b2883def180dccb64a6c086",
+    "backfirt.cfg": "82b14f94e9c1229a9acedb58f5b07f66105c8feef5d4f24aa722d7309ebb8f63",
+    "backfirt-play.png": "d03ffcbe56e70b511ac4e008ae976b14c24f62cc961c0ba2c604da5cebfd1d47",
+    "backfirt-help.png": "1ab26b0b7bcaf0680853419225d040f2fb5f0e49b894aa81826c50949ff0be0e",
+    "bestbest.cfg": "2dd9fe8a8c35fda7fa185c0a0a879c7a0b1414f9a263b05612197c83c6445a5b",
+    "bestbest-play.png": "a52d9d2c6d3c71a5e7286cbdda5be1fc58cc8cfc63b4142df25c5887411c9bb6",
+    "bestbest-help.png": "7bda684e9f38785cf6aab92a3d52df2a3b263352d3698f54b50877c1186f3900",
+    "bilyard.cfg": "7aadbae5d0d9996678559215e1985e523997d82c47c8fb5c03cd3b6ff9311687",
+    "bilyard-play.png": "3937b3bdfb7e3597203951e163b20b898005605380a552a99484f500e425a311",
+    "bilyard-help.png": "e09787681210f3744b24f603631f044133a5ea46a2e7ec1d6052733ca197b43d",
+    "blockcar.cfg": "9c3a5487d258860d53b7e4e59c30e80a2b83061d60f62ebbfa7c3bf08af4955f",
+    "blockcar-play.png": "c88f44224da092314a6b6a183dfc411b4b573bfe70a044033a790e7ba036c09e",
+    "blockcar-help.png": "0a4af257fe479d543a157caaf8ac39c069c3cd612af619cbc4a015b121bb8401",
+    "blocken.cfg": "375a07dfebc5540fe4ccbcc5db41046b10a03144e84c0928f25335dfb7b4e5e6",
+    "blocken-play.png": "f61c73509283e98919fdfbff8e3c1e261db2449180f79c93a4875c39d84a3a32",
+    "blocken-help.png": "dedbee4d3744cc2bea509984298b2476bf9a858d45a3b5bcbbfa8d3054bf4507",
+    "bluehawk.cfg": "a297b0ed50f181114ad1b037a61fbe71c075bc14eddbaf8e9631de5973a3d5aa",
+    "bluehawk-play.png": "5beeb998f5226cc5df1e0023fdd7d02783cffb1c7c596e74c2bc6873ea74ac2c",
+    "bluehawk-help.png": "a4abf02372bfd449486e73d26da773582f19d158c881d30a907074be77bea383",
+    "blueshrk.cfg": "ad63b43a100e421387b4c5129353315732b723c064441398a860d4afa899fb7f",
+    "blueshrk-play.png": "83913dc222b3e6ea6d1fcab958d788189ae4649c66187920cc4bfb0647a647ab",
+    "blueshrk-help.png": "426be7d4fc0a1fe729150c471d3c3c606e94977c0d1ca973ef633ba6442f906b",
+    "boggy84.cfg": "057d554a4b0aa1603ba3da9c88d4fbaae8f725f3c9a1e67e4a057ed77f7dcf2b",
+    "boggy84-play.png": "0255e63e00928b9fc29d2c8d7c50a55d26068ce0acf81d1ab4fb17e5ef0b6e94",
+    "boggy84-help.png": "5a30bc8581a7aded3415ca6394f786582b99228bacd4f22f5cb1200a29dea4b4",
+    "bottom9.cfg": "97c511e378e0aa3cd95c0d0e049b298851ea65fa28ce8bde7eb9bf33351e9fdd",
+    "bottom9-play.png": "ef50abc2be8244e9a364f4fde43807daa4527189a279b04e503d5755fccb7788",
+    "bottom9-help.png": "940bb0d1e50fb312b60ed8b4ff17819f5d83be8540b9549d7cb80f854abae8bc",
+    "buccanrs.cfg": "38debfe1c747fc0f0851ca7188a5d19748d49a0a009e051e10376fdaf77cccb4",
+    "buccanrs-play.png": "9cfc5ffe2ac8b57911f557af04d06aa4694f5375542f0ba3b70dae5d0967f508",
+    "buccanrs-help.png": "59dd08c0cbd505f12ec42311b64f8fbd8b1db5a4d575c519e1df058b1c642d46",
+    "buggyboy.cfg": "47f7bf8acb8d561187f8755bc72d0aef6d8ea50867be8b7b24b391ad5d17d375",
+    "buggyboy-play.png": "e99f4923055417b9708aa11a7c363f1901b409e04dbd8219ad7093de67e81dec",
+    "buggyboy-help.png": "a45888fbf13bd21f1cf61525864c633ca086364f21f594e5d0983004d2cd864e",
+    "bygone.cfg": "7527ad60f6ef8211ef8c5c0fe0e7b653ce91c77e0492cf80f96d5b4d2fca1de3",
+    "bygone-play.png": "94d7406824a23acbbd9a7f8bdcf9183ed385b604b648a6363097e2f77c79d78e",
+    "bygone-help.png": "af228fac0f2aaec75bbbb89b28be32d2397f72385d0254695538c47fe387dff9",
+    "calipso.cfg": "59dac59969fdc1cf5bb3e016b1fef0ef7fe8b6c8396773af9ed3f9f20b89ae40",
+    "calipso-play.png": "6104fe88b7529eb99a96609d6aa76e19ddbcb222d1ee4a7210edb2aa9310bac1",
+    "calipso-help.png": "14416742b32297534ba675a7ba1b20da7ca1c805cdd2b47392c13026497d09f9",
+    "cannonbp.cfg": "486dec5a8751f5432ada47337e412376dc38b77c7afa2677c3b2d70a3b918492",
+    "cannonbp-play.png": "602e5b463e02fe0fe14d3181b1b8dc8aedbce28da5edb8e34afba45b649a9ce4",
+    "cannonbp-help.png": "1e839353c2d36a67c50aa3d8ba4f12849648891c4bb7db599760ebd1593223d2",
+    "carjmbre.cfg": "c28aca7b08398c6e94937cdcdb4535b5113068d4f79a6c0b127311f94cd40e4b",
+    "carjmbre-play.png": "85608c28f162df685e24a49f5cf690cb6889eee47d5482264385364a64243008",
+    "carjmbre-help.png": "52473dc62a3867fbc65fb79d54d3ecc078f5b10bd84e719c4d089ad91a6d9319",
+    "carpolo.cfg": "819fde5f5dc37aad77bfe0e590b7d6c476dc8f8f4b246bd23dbf053fd3aac3dc",
+    "carpolo-play.png": "e4b7318eaf9dc017f843663457c16b8022cdac92276dc05633c6c7a456a87523",
+    "carpolo-help.png": "029a1d7b80dbee41bff78c5de348017ab49b730acdb8404fbeecf4d2c5e22182",
+    "carrera.cfg": "02b61a87a904ff9cbe2bccab2c1ec8610cb7e56a48b8f072c7a0a06e5b6d47fc",
+    "carrera-play.png": "481b55dc5b93c07a851023e8207c3d8e88feb28dc4b1230b6526d4ceada97319",
+    "carrera-help.png": "8c87c57885c6a8c387a357bc4b85e5aef23401f5b8d0d6037769248c1fb7430e",
+    "cerberus.cfg": "832e253c07955a102a09375b9ab4918964e125bb0061b8962fa034ac0a50afbe",
+    "cerberus-play.png": "d36dbbe6f0c1eab5a33e8d4002f98b75a74757ef581bf2822ea5d1b70b9b72b5",
+    "cerberus-help.png": "558c1b66896f346920aa65af54f896d84929d4e5705808e0f000e45d6be9003c",
+    "chwrestl.cfg": "11cb54303fcc81b23987408efd55048410615024c2d8479fcc0287c7f4d9e787",
+    "chwrestl-play.png": "efa4d9de88976312f4202162eb8b9715159d209a8170a503e9c3d52dc3177349",
+    "chwrestl-help.png": "96d26b57f62ea27c90cbe06b1bafa4b4e734f7cefd64a34e31cddab36483b1e7",
+    "charlien.cfg": "1fb4a3a00855cedea06bcaeaf2c30aa30c7f528fb9d295df427bb678174b3e6a",
+    "charlien-play.png": "1ba196840bbbd6e87d2f947eb5cbda1cb41dd60a1d94bfa70b8c2bd54dab84ba",
+    "charlien-help.png": "1942403f1c96259994c1f1a7f960f8e76511e3f5234936032f8bd44827ca816f",
+    "chokchok.cfg": "f6ecc10cbf2a5bcf737c3f88c6680fb87f5635f6c0b161078f76cc8cca0362ef",
+    "chokchok-play.png": "c694008022ec1128a11cf0c4820ff2a6a13573ee7cd34fdb49382bbf5bec7f7e",
+    "chokchok-help.png": "b484d1798715e1d9c0a49429815508d5247b69779a5332069a52cf17048390f9",
+    "combh.cfg": "e791bc7c221d6717ea2236a3c931da39f657ae0f9fdb8b8b606346c7cf069ff6",
+    "combh-play.png": "32200b5063b29918c934d96a25d2d737caf1822de33ac5ae502967057a93d073",
+    "combh-help.png": "c04be7f0f981eb127a8536615f2479a1ec450c9037f4a2fbbd6e5feaa72415f2",
+    "toto.cfg": "39bd442064502e0d74d8113ead0b0b4f5157ca6cf50ec5fed69a541caa57d7e0",
+    "toto-play.png": "dbe9fbc19e10e465ef34cc8c924b4d4819d1e41ce57b1bb45169bc8ef4ec7ed0",
+    "toto-help.png": "3992519c295dfba3d7a2c34578e97a69bd59f8e6380b9983efb1c010b1bb27ea",
+    "commandw.cfg": "a97aacd6ea764034d664c7dd4820d68e0c395f51484cd39110a26c86a030aeb5",
+    "commandw-play.png": "d3c19ba52748e80aeb5256e1dff320fcaff0cdac52ce79556c56c4518d4f0225",
+    "commandw-help.png": "b313d8d044acc2502aeef8379282415750e3533b15f5fb6750b882f2ecdf68a1",
+    "complexx.cfg": "bce5be2303a0adef8653b55b2b706326b517a67876d520605c004b5955580826",
+    "complexx-play.png": "54c49c719ba0a047560aba71d3ebc13b5e63ce05715863f30bb92c37df377c23",
+    "complexx-help.png": "affa153720fee65983a440919593db80f63f3f7eb156f3164411df8cc0b13f8e",
+    "cookbib.cfg": "bc123427dff686d241496f1e4b7b0134d3be3c85fcb9e695f290911745a96bf3",
+    "cookbib-play.png": "ecbf5625ccb63c2c292e804dbce449e1f47480fb87ee88bcef973dd941c8a3fe",
+    "cookbib-help.png": "319c6e44b922a94b6a789c14467f1aea2c057deac2865710ffda5a42ee2fa0b6",
+    "cookbib2.cfg": "3dbb4fd1a25c97a8d7b0c536745b9eefc4f0fde341878e4fc45ae4b755b98556",
+    "cookbib2-play.png": "794e3af0359214e5fdaef42e6b3319f7f17e014b85fe100add5274c7bcbbd61b",
+    "cookbib2-help.png": "b3f796b0a662feedd222b37d482a088cffc790bfc1948641f8ba9c6be9943a5f",
+    "cookbib3.cfg": "e1e73b9828bd0d62bcbc8771446381829424ed6a147a8bfb687bd7356b2a278d",
+    "cookbib3-play.png": "290f7fa8b832dc5690b7258001e2b4bf309dd58dcd35058c1cc8a4f9d37a26e5",
+    "cookbib3-help.png": "fd88358ece03a33edb17c801c5da59a096bb8a7629f2c3677e1ed3695cd2ef40",
+    "crater.cfg": "806dcf1f6219cba222731322c5a544912451a96597f9b59dc5543ef242fd0409",
+    "crater-play.png": "32682d34b2b7c8aaf3d5e8892fae2919cff3db3b7cbc533ac1c817a767f628e1",
+    "crater-help.png": "b56150d620471d8db7cea3ce773d38623f0cad3c820c8ea925dabe0cce311f03",
+    "crazyfgt.cfg": "3fdf57eda3073929ced52fe2ee04268c5e4994fc790ed4e387df3b75abbe9443",
+    "crazyfgt-play.png": "12b3a3bb46952072344a1e2499d1dd77aed130f52bd47b966893e9b6ecda8bff",
+    "crazyfgt-help.png": "ebe059038cc8cb54597fb20615241eec5f8e14b76d5e7333f7026778d8d437a0",
+    "crgolfhi.cfg": "9ec135223714e02610b29717221732e44769115d3f6ec824887b038282ec3cfc",
+    "crgolfhi-play.png": "a1dc78de2e659ea0037b47e3ff39f9f9080aaf2d1246db20a4c7a416f809844c",
+    "crgolfhi-help.png": "e77b3db13ca2281eb99796e231fd26fc6d96bf82044ea0ef78c161e4a78beb42",
+    "crusherm.cfg": "54e398890c3c21132a46f3483c3ca770dedf2ede8806ed2b943f33b60a04c550",
+    "crusherm-play.png": "d0a93c6e3558021266821ba23f0b9f045f9c748fd2c5f43acaa018df2d9a02c0",
+    "crusherm-help.png": "f971a70a8ffb466ff2d79995f45386f0053e0f703c2d4902bda0be5e432d4efd",
+    "cubybop.cfg": "6b4eb4f13b1d0d1fa4956e6f8856b9b1b400c07f44edf283ef3340a82accede2",
+    "cubybop-play.png": "f23f496c8f8b09b764134bdf4304f0154c64177fb27aa40fa599487dac00ddb6",
+    "cubybop-help.png": "4f86a493c22f656a095d7acfe93f6a2035d0f1a636970d55e38d7b7391940889",
+    "curvebal.cfg": "2c2a1a367d6f2319c11e208c9cdc021445b8a6f559601c4a8000b82b13f732b4",
+    "curvebal-play.png": "239beff830610c87e7b780b6ac6be09439668f42e6eeb78976ddafdb897242b6",
+    "curvebal-help.png": "36fc3404f13a4827eb01feaa64aee487600d78e43e520c916045b75a8c558fd5",
+    "dcon.cfg": "850110cb67bba3d885e3e4fa2646a5222288f5b8e222e2e486c484bbcecba7b8",
+    "dcon-play.png": "beb5ba3a79b719e41b0dc5b62eb12fdefdd022be2f397a0aa630201c11141db3",
+    "dcon-help.png": "fbc95ce5a85bd138ee6740876e67f79deffddb239d616efaeaed3a48e7e8f75a",
+    "desertwr.cfg": "867bdbb5882e25336391ee2d89ebc83df967f42fc643924c73a79452f875d08d",
+    "desertwr-play.png": "c9873b677b624fffa26097336e607667760514af3d9bf3331bf886436b74db13",
+    "desertwr-help.png": "fb0c39e4a5998f2604c28ff4425ab509a4d3c1bc171bb98c74ecb04aeacd668e",
+    "diamond.cfg": "e43d88bdbe8b54da641f40503fcc5a696b2416f6ce8a05d260ed7cd7064a2515",
+    "diamond-play.png": "5bebe7204d8ee28f85a15d0cc058302b8185f472cc1f66657db9a0c41e4eec07",
+    "diamond-help.png": "8a379821171e1e16010b9a5ce7e1322e81a22a3cf5a69cb37ddf8fe1adb2e3d5",
+    "porter.cfg": "d87e4a89f66ae7374969c23abf5a8ad5317fd644ef39357330b2b2c126c86009",
+    "porter-play.png": "3759b3765e3e06659c187491ef59abcc5e9a0302402c10e3eab18c86b040449f",
+    "porter-help.png": "a51e14e18b8ea306a563ad70d64a54d4188d19c3f91040cbc278f4fcbe0df879",
+    "dogpatch.cfg": "d6f5258eeadb0e1324230dfa6baafa13420424b7cf0b6165b8c7e3e2d59c88e2",
+    "dogpatch-play.png": "3ef5d23d98c648770bf268c7e63d130e6fa5376c26bccd5d9d5f3cedd11ea1ff",
+    "dogpatch-help.png": "3713fd09b3e86abe5659c37e2855ae96b939c0ed106b9201010cd01a2025e350",
+    "dolmen.cfg": "512483d4b3f4e2ff015a36087452c47db0644fe011faf1a0b11953bf970d835e",
+    "dolmen-play.png": "88e3bcbdfeeca42c5d06daa6ba935ee2cb9ec469a84bb6705e612c3d34427c6c",
+    "dolmen-help.png": "c45505ed8f007e33f27bfd9f18b4aaa8e47eb7a8d701bd600df7a425ac92ca09",
+    "dorachan.cfg": "3e3216245185f9798f5e57f5a072a1155b649ea5b976eddd0c9468aca3e95945",
+    "dorachan-play.png": "6e632b9fbab58a86945d9564a3b114a40a06da785b1729c2238ab4a85fe1ec3f",
+    "dorachan-help.png": "3d51965d4172c36017df5065141fead1d67718bd18c4e46809d90338c810ad60",
+    "drtoppel.cfg": "f294a32a6cf970edf59576c016341fe648091166d47615005fa28dc3023b3aa2",
+    "drtoppel-play.png": "78421ebef2295d7f601128aa893756671550953d796c6cd7e4e5fd20ed7b81b7",
+    "drtoppel-help.png": "9b6943ebd45a15bd97d27ce70623d4ae4847b7e05faae6d39ddc018c16a897fb",
+    "drivfrcp.cfg": "07539d28ad6df37537cf7035e0d0587b03374e1d7fcc753014cf8ee1182a64b4",
+    "drivfrcp-play.png": "904ad512766b2978e464b56de8bcb018d9bea1b4d7624bcf704228f0a883c02f",
+    "drivfrcp-help.png": "bed5929af41b8c06d2617e67b037dbb64e3319761ea4f03782cc1f12e1da1527",
+    "dyger.cfg": "7e2a13b5f7fe64813224a4616bef73915613c6e9ce6b138513d6ea5dfc891d6e",
+    "dyger-play.png": "65d85af4d32b898ec53f94a2654223be6493790c7bef95c7c0ed315665c698b6",
+    "dyger-help.png": "963b7a1ea7b14381440ed7f2970b99e7a489d5364a5f9952b21a646b20174158",
+    "dynashot.cfg": "78465dfe72867379c95f7fbbfd72f8ecdb2032f304a2ff2cf0b1d0e2e90efefd",
+    "dynashot-play.png": "5ed7e86ffb58d4734bf7f8f84d8feda586bb7c0c441696f9a16215cf29042392",
+    "dynashot-help.png": "e48c0ac6cb2757fbe250eeb106b3727c82d01a8e50d325d625d7cb56e7f7c28e",
+    "dynamski.cfg": "f013e2ebaad3135b0a40d6a86224ffd6c6e9a490437118423e3a7d947732a9f0",
+    "dynamski-play.png": "a4c4ce7a2f9fa30889d6f2545550cbed8930feaa138261c5a9fa4fe082d0670a",
+    "dynamski-help.png": "098c92ed55c2151a1e96820d02d5dc175ae56405525f0bd6febad57da8fdac2c",
+    "dleague.cfg": "31ce06f7b2da9d59f0f2aec713d3c3ed4d9b022e5af77b5a4ed579cd16ab3caa",
+    "dleague-play.png": "0b061c72c9801ba6b1445b46acd8f5f89d3f093156cda8ab6bc92ac75fefb97f",
+    "dleague-help.png": "713f2e776c455b8292a2c594621751a4d7c7817da4755fee78b04c5a60bfe163",
+    "eaglshot.cfg": "ef30f5daeff52a6f4b10dafaafb7d484894553ff56e6a6601dc6151e35fbf356",
+    "eaglshot-play.png": "3a8ed89b607519efa0cb8025d46920828eef7c144828678c030adac9a50af751",
+    "eaglshot-help.png": "bce50a8081c00a3f757f1312aa1e97d67e91326d68052873980841adcab85f16",
+    "egghunt.cfg": "f856e80d8a88d4305bffb0f04c29a5f749b6276bfb98a34294d445ff8b59e09e",
+    "egghunt-play.png": "d45d136af2674243c25d5b80bc1a9d9c77b4526bc7f949716941ec40969e7989",
+    "egghunt-help.png": "67b1b0785dd46480cc0a0704a41f23e597ecf3cd2168d45240ff031b5495ab80",
+    "8ballact.cfg": "0a0a67c9eea205c89e9b151f30a9b8b2fd17b2f15b7624c391f4afdbb80e9c2f",
+    "8ballact-play.png": "9f474f1fae05a60296db729195122311884e99ec8e66657c76f290869029cc7f",
+    "8ballact-help.png": "d2d983ce7e1941d004e341c4ef022ac903c697d97f41444762ca74b34a005d07",
+    "evosocc.cfg": "2d0ee170eacc12228f1a838b1f7b906a771b2fa8adaab875103dba2b038260ae",
+    "evosocc-play.png": "cc495f1743d0bbbc71999c763b0fcf0a6d3543f40e12e8553c8024bf8243812f",
+    "evosocc-help.png": "c59a8298d111979fdf2491ba458a04555a76f6a658e4067d8f90e490176289c9",
+    "fncywld.cfg": "e99dcf08afe913e4b91b5037683478f4020b29b9a4e3fd8bd6be2cd5ce8f2d76",
+    "fncywld-play.png": "f2e4a8a4e74a047d332ffaae1f3778c69a9013d25960c293cbb3debe793fcf51",
+    "fncywld-help.png": "c663980ffde02f140cfc14601de9917a51dfa2fa0af1f3769d0541ac5f3bbfd9",
+    "fantland.cfg": "a49c47128915c894d274c1d0a72a170c5574951b7d700091577ea79ca17938c9",
+    "fantland-play.png": "01f3a3634da4bfeb74187d1cc1f460b82063df62dd415f21624ac5b6d077f82f",
+    "fantland-help.png": "12bc27e7f5ecd420871ade09602ed976f04e914c3743277a1beac452ac7c7faf",
+    "hippodrm.cfg": "48ff61dfa0015298ac8d1ae1c84228f919fe4f5a6df239055927962c723c16b7",
+    "hippodrm-play.png": "0e7a5ed0044686a3e4af16e81a1cf09ae13ae8a9b01fbc10831e4bcee64c205a",
+    "hippodrm-help.png": "d9990d187e2e8acbea7ada46259e8a4ac690971fb520086b5f618882f851365b",
+    "cfghtice.cfg": "24e1187d0e1765d91c15ff2cabfdce55a4c7bff83fb2ed8a0236023f75807b1c",
+    "cfghtice-play.png": "210c094f5504d48ccffcd95e88005d8c57a2237dc83c0d54f52674abaccb3c49",
+    "cfghtice-help.png": "6ee451a6af7585fe0429574de4325e7461980e89a4cbc820ac51d351f1e25aea",
+    "finalttr.cfg": "149a3cbe27b0570eaebb4f60b2ff78848233ce568382ef76fd6c389e2c57a5e5",
+    "finalttr-play.png": "17ea440e144520d9b75262e55d79f56b25373c722579d284294b78c1afd3a4cc",
+    "finalttr-help.png": "23714269d2c2e9b7faf5774e130c1a1e663fc08194137864027ea2b03e7cfbff",
+    "firebeas.cfg": "66b30ab62540728ae32904ee6db9352cf5d8c96ea9d8e87ca26e0593e1193220",
+    "firebeas-play.png": "9f83620e7c1aaefd5ced5c80e65f7f14da93d1e583a7b6aa429b949ee0d8803a",
+    "firebeas-help.png": "230974bd20f9f67ffa516d56efc70622a3dc8abcee176bf59740d2c74063ac02",
+    "fitfight.cfg": "87da1b13e470e8f6d670ace9103ceb144ead10857ef5e1460626a415471df8b2",
+    "fitfight-play.png": "9bae5ac6a06a7b313fac43aaaba8a18b4623254c76c9e8d277d96aa3615d508f",
+    "fitfight-help.png": "d86bd8a7125422cadb55689bd0332a2f3ac629c41b96e7fdadc9071cbd6d5c64",
+    "flamegun.cfg": "1e800d1e74fad6e2b9a79b2914ab70bdaef7a535a3f785dfda7a04ef3609904d",
+    "flamegun-play.png": "e4a020b5261f053884da88362cfaf479431aa0297adb7a3326a5a23e28821e36",
+    "flamegun-help.png": "b00a7a642c0054a04b5e4d055b905f103d13a2bdbbb1c59440d3a984538dfa68",
+    "flyboyb.cfg": "b0c59d0659bbe0bb797c95be22977a4bfb531f0266668ebd40e2940f23518abb",
+    "flyboyb-play.png": "0a6c62023761a1b0e071d98abf97260fddb70d8ba6c0032a72fac812ef738a4a",
+    "flyboyb-help.png": "1cec53dd6d5c96b9fcadbe9147442d3dfa57839f917b52ba8b1d9ecb5b9776ab",
+    "cflyball.cfg": "2dc42fa016d1a69ab2c01094ee8032657d9f8845892b95f6d48448ae0360f163",
+    "cflyball-play.png": "1d86c679e540461f9528ff48779001086bc746a5f6e6a22be6240f410d69c387",
+    "cflyball-help.png": "6f2d54415abd5811d18156187e1770d74b81233917ecd696fd1595bd26272698",
+    "flytiger.cfg": "9bfdd99adbe3406f39c6a5796783c321829f8c9118063f04595d08bd6ff783c4",
+    "flytiger-play.png": "64eae5ca51c314d6e617551eb01a2db2f8934ffb2f45f05ffff1e4b5d0722366",
+    "flytiger-help.png": "595e041bc9419c0941ae8e100ff0d4cce029d2b3ea42b42c8d50aea0c760546d",
+    "40love.cfg": "47feda292ee1cea56c8ef8ad5cea831f846179610923696e710fb694034da380",
+    "40love-play.png": "f2e7c118aaa395b6a11c2bb97d0773a24774ed087ad9e8586f87eace5c582e99",
+    "40love-help.png": "a70041e850c4588ac89872b36e90e00e595039b3679700e32a7156113236c43d",
+    "fredmem.cfg": "b38a87eb11605f53db7d983f2e8edd53207f2e402866a7ee50c2648e5fc9f792",
+    "fredmem-play.png": "d4ddd1d4a062d0fedd1d30a3c7607a974c44eab0a04b4f8ae24b94989c2a80ae",
+    "fredmem-help.png": "c998139964b0e8512e6b1de5545802a1275c1d29619e824fb33c3ebb1e8d66ac",
+    "freekick.cfg": "adfe6f708e8353f714c7aba27e96b0778bd94970c9947abd314418f6f06fd22f",
+    "freekick-play.png": "4f6a2268fcd63cd0408719fbc9445c9fad46088aae6045f590db92b6a32086c0",
+    "freekick-help.png": "8820c8cb1b1e5d15d519f9d72c5d727859acec0e7339542705e19b153bfce41f",
+    "freezeat.cfg": "5592e2da426499584918c23bbb4df53b86152633de459d2416086a01dd2a6e01",
+    "freezeat-play.png": "fe353f23aeff38d6e1479fa3357b8936c905e3065324eeacc1c51f28e899f704",
+    "freezeat-help.png": "eb7789738f94e42c2504a7822b172db70442a23dfcdb087aa6703bb9f9813362",
+    "fspiderb.cfg": "3ded7112ad5362f89df4a2c5b95cb6ed2672adff8bb6187d030094dfc212f8d3",
+    "fspiderb-play.png": "7fa52d971b93318f99984e1f51735bab988d3a897b5ad0e355d31b104032c24a",
+    "fspiderb-help.png": "d733d48cf6a7ec857a76d553e59d7eb3d56c3ae534a55fe3d4c1e08e424e7a6c",
+    "suprslam.cfg": "fd0c3e88b71ac3e8bb4df6f2a30f747adc819f5626ff51c89915320828a20384",
+    "suprslam-play.png": "ce571e53fc6b05d746823baa9572d01d37d6dc162a307e0a31ac268d7381ad39",
+    "suprslam-help.png": "e509461b0d1f48dfc2d9a25f597f179c59c4f896a07197afaf633ca93aa3075e",
+    "gekisou.cfg": "8e90bf2ceedb808c4a359cb1615a42d05a235522e1023d17b5329edd208ee16e",
+    "gekisou-play.png": "7a7f5320655e99519c930184114488ce89285f131cb075311c51bd5ac7de6b23",
+    "gekisou-help.png": "d26d203e7de37d37cd46906c72b9a080f68c2b3aa820fcbd2985dff34e8b4656",
+    "genix.cfg": "72cb0a10f9fbcafd1689f74e30c3e97c593c65f5868261533ed7fb3a6c71f675",
+    "genix-play.png": "5f72a0b3df670f81eea4df08df6da1d62a7ff83cfe160089a6937d6bdb3ca569",
+    "genix-help.png": "203e78b61a7a6dd0193db97c99830dd116bbf1d5cde681b7d1f4674e78969ede",
+    "gigasb.cfg": "b5c404d7355ced3850ebdd8e9bde0f835a182bdd66ef1a9306c559678cfefcef",
+    "gigasb-play.png": "39f6a55b03c6acac7bd9cea7d92b36578817fcab16c8487592a61d3005a68eff",
+    "gigasb-help.png": "4dfe47d65823d8434c67970b349f280ff4c1dcc709f1aed0c189ef77702c5da0",
+    "theglad.cfg": "faa1e1100450bbe197d4df19dc4bc37e23e03e978cd368b315122af7d0feece6",
+    "theglad-play.png": "fa8f9de4c190021082d6cf5b08dcdea2c3ad3a644a253ce3f7d389e474dfd7ab",
+    "theglad-help.png": "7b070eda69d1eee32e38f235e75b4c890abfc5d81f19d226f7983fe14da213ff",
+    "yamagchi.cfg": "a70236b9bfd5b5416888120c65607c151f3c066d13f0b9d562a5dc79072f00bc",
+    "yamagchi-play.png": "89f6cfd699b028471180498b1d6a4657fb9e449bf3d060773d28ceb519141a8c",
+    "yamagchi-help.png": "01028dfe66e8d5697e5570358579a233b17bf7fd0d6c56b15917fd3fb3d148ef",
+    "gghost.cfg": "62aca5d8035060ebe0d7bcd82e9e3d01ef9224967db31e13c4ed5ce928103779",
+    "gghost-play.png": "e568ca8ce2a65db6319ebf00360f2c76da48c0c8b6df0c47ec04580d2eddefa5",
+    "gghost-help.png": "57443c9e0d348d153023e30fb464a6f07cb5a05dc95ed95135b49df59446c13f",
+    "plegends.cfg": "1298b1d12388dfea1d8a99379d4b977bcca90b8e86a37a3054a2fdbd139c6c9b",
+    "plegends-play.png": "19543771901a7167c7ad7eab3a4127b98374fd2d13be5096fedf813090f3044d",
+    "plegends-help.png": "e4d91892d88f515afb19c0bd510ae083370b557f60c5a48777eb9d3217805e69",
+    "goindol.cfg": "e9b73daae814804100de622a8af1554d5d595ce04854714025068beeb37de9fb",
+    "goindol-play.png": "3a2796b0ad1a72034e2eb670793fc0bdc38d042f67dc980958676c1e233d7e32",
+    "goindol-help.png": "f7cb059cc728e2064caec690db8ce0b34968ed9c1fd9ea8ba6505f3c9710738f",
+    "grchamp.cfg": "627e5a0896c12aef8bc4c64d61e353232864c0e1bd67fd63450d3829f7c8d6aa",
+    "grchamp-play.png": "eb8d35bbe08adf9cc98d08d2c3762bf8c272c76325fe842f3edd47abc2639c67",
+    "grchamp-help.png": "8fd5e12c635f8b9021f200bd56e66aba454d5fbd930e7fb1c1c746891b38dd01",
+    "grasspin.cfg": "da88325dff10798980b05b8d92e253911af5a14319116bc49aeb20f34b7d7d81",
+    "grasspin-play.png": "4db73b98772bff9d6c0f99928e8695998a594ab74908522552d4bcd73eb5f659",
+    "grasspin-help.png": "2cac67ee205463c4826550c2b71d1d5b0453299c2041fb92af65b3d87ad76764",
+    "groundfx.cfg": "cbb7e20b7a201c0dd1d0c15b53c8abdbe791e812c61dab7003a33c747b7027d7",
+    "groundfx-play.png": "571997e21d3fddb450208d588fc109898bb636e841c5f008fc761d7e1cf51aac",
+    "groundfx-help.png": "fe8666fcbbd05cb020d7499c5ef46edb5139ae7716c9cc43e18be8ea7ac08aca",
+    "grdnstrm.cfg": "9a5761c4133d32d4dabeeb07a97bdfd775cb19365f0fc4e77ec7e9af91703019",
+    "grdnstrm-play.png": "25785afb920c8a6a1b4efe3750ac4deac6ea75abe0d6d884f2849818de03e9d1",
+    "grdnstrm-help.png": "f7cd6bdcfba27c7138177d64babe085d7c3bdaffad974d85a39a140a706f7fde",
+    "gnbarich.cfg": "a91bd0cb60d6052cad0d8bd40acfbcf127609b662e8116fe3a17db29105530f7",
+    "gnbarich-play.png": "b82279ab447f6de49bcc2a4866c0520af5d163473a6da3a81829aa8befe83a06",
+    "gnbarich-help.png": "e9a5ca5ff5b1b247119fcd89f7296d10cad2e2957f761c244175db112f723571",
+    "gutsn.cfg": "8d8674dcab8620611006595f794678b465f74c7bf4e2fe8f520f73d974976cf7",
+    "gutsn-play.png": "f5b9ab71e83f7a301ea2b852e81af45b4df5616b0e829eb191dc617e2627a853",
+    "gutsn-help.png": "62e14ad314eaacada5fdbcac6b645772090e5d826930eb107712722eaa2109f5",
+    "hamaway.cfg": "ec135bb46a7cab3cc822e5a6a93a39c12f6e12c6fd909225e8044e7a3e362c01",
+    "hamaway-play.png": "68ee1da33a4455f315f8359d9ad77c1d42967d8729eca294132c9610177993bd",
+    "hamaway-help.png": "63e8fd689b0b069444fc208fe70cadd6d0fd6974ad7851e6262cb34384af00ec",
+    "hdrivair.cfg": "a7264a6641c2c34cd1442f59c744de100103c9f115daef15941e793db0890bd9",
+    "hdrivair-play.png": "455bdaa672cfe8614e0fe7b611561f0181a3e19e642673be474d7320c1245322",
+    "hdrivair-help.png": "cc67c8604cb18968a442ae9d47508ab6e2dddef6bced93c85095cbedfbdd8fc6",
+    "htchctch.cfg": "98f8abbdc8ebbfb61b52e9be6390ce0f13ca8cb633bfab79a89b19fead844cba",
+    "htchctch-play.png": "2cbb898d5cc3cc3d32223545cfb7503a5026ced51eae21fc33849081981f4da2",
+    "htchctch-help.png": "698da9621a2ef61bf0c27fcf5d4d17277eb56bc4119cf7944213b39a4d7f5d1c",
+    "hvymetal.cfg": "d16f215d5cb4c6460316f2d1715095e5324d8a8a61c4cb30542dd86178bab120",
+    "hvymetal-play.png": "10262c81240ce8dd9345c9b8d4f6a9aba438337ec8b0ace9e463561d37e7d4a3",
+    "hvymetal-help.png": "99ed609f412f58e840f1b2ca75c9aca5a7e70599ffb39dcef3208ff708c6b1c3",
+    "heuksun.cfg": "c89ce8f03534a1e0feae3794c9f4d78edde0fb15af9cf570fff7b3bdd58c51d7",
+    "heuksun-play.png": "16d873b2fb1c8a098d25022b95d775df3f5a28311f403f591af0edb198f6a34b",
+    "heuksun-help.png": "a5bfa7980edece6ba009456ea959aa2f03bd48b808b28f2ca4fab5211d12e390",
+    "hvoltage.cfg": "1884c0c15060dada0714348fbf142de7d470a4a12ca759d313214176e5f7f8af",
+    "hvoltage-play.png": "870189315cb97e9aa13c00ae3d418476f8cb67c7a3a2f29a604c33d476dc3de4",
+    "hvoltage-help.png": "adfcf171961521d4cae3fc123418bd777c8295c519dab91fa862384fad9f11a8",
+    "hstennis.cfg": "00f5402f192ea10535a74d313f4179246f7d5a211cd5ea9119bbc652085338b3",
+    "hstennis-play.png": "421b0e41844d1b7da8462f4043afe79ed81f67cbad348b12485eaea977f72a8b",
+    "hstennis-help.png": "69c7c82fc0c943478fa630c103bf88062958ea8090c27aa59d5e44050e50987e",
+    "igmo.cfg": "1aef4bd20dad4b862ecd5e4778e7020ec8fc542963e67f5b1c9d69941a368984",
+    "igmo-play.png": "fc31ffced6031b19b1d3b9770db367d62c306a46a1c9dac250b2bddc044d952b",
+    "igmo-help.png": "00c4a93a52672f8cbe1d934df232ebe1279635442d1bc75b6cbdceff2578cc96",
+    "imago.cfg": "3c1f74c65438757410b54275f153825e4d9d93641afca69f123bb70bc0772d3c",
+    "imago-play.png": "a43ee51aafeec879ffd04a86660d474c5c1f45b7f5b3cbf618368849d4a25d67",
+    "imago-help.png": "3a564c4cb975588c5760627dc722c881bbc63b6d379dae1dffd275d02cdf6626",
+    "insector.cfg": "ef1af60e4b069698c961cff4bd5037c962c3f3231a3e33916ef5ef88a38c8d3f",
+    "insector-play.png": "ad65118d1448a6a1a4ad76f4d87b0b89ae8cb2e6b73a2bcc8b63fea38cb088f9",
+    "insector-help.png": "fe2bc17d0f618eeddb8fd50c9f4a7944a7827beb2a59ab16d6ccc55fb2105460",
+    "intcup94.cfg": "b249763f88328ac3dfc9ab4aa52ed39a1072276a13fa217ecf9073cab88c2a1c",
+    "intcup94-play.png": "2de26fc2db954a195e93207a7ba4d2c5a8d8ebe56bb0e0ef200374954ad7ed3b",
+    "intcup94-help.png": "31a38a9ca954957476b1da7b55bdd033f127fdb126dcc6f1302a609293151080",
+    "ipminvad.cfg": "e6ee9a42a78a1bb765b3999079f9b64719e97e1b88e19438653f45cee3cd62a4",
+    "ipminvad-play.png": "6a7cb3290d40967350cade3e390be3d2bb0d74093b705bfbefa2a9a99da02899",
+    "ipminvad-help.png": "2f2777da5f7529cc0e3418da468f9513d9775ee281d4c052b1379bf4b2384c5c",
+    "offroad.cfg": "f845f5da6115b6dc720d79de1b3afb1cdd6de78144a3eb081979cdc82e155ede",
+    "offroad-play.png": "7c9be46cff3be0421b27b8c8a2449e107b070d3c71bbb8bcabf3e7bd09ffa269",
+    "offroad-help.png": "6df497a08d9df5bbacb8b36fecd374c4c43d1fe1f0813412e390227b1fe8bc7f",
+    "offroadt.cfg": "19cf26f57d96f91e92902baca8a9066ee0997e3847d4574d1f66f66e3b272879",
+    "offroadt-play.png": "e425caec470cb5a51711f21d957486b6c7c9c2341b1fbd2cbb93ea4a59fe39da",
+    "offroadt-help.png": "5ff4a5e8fc6a4ee9be60e05968a4bf4ee0c118c3d6771dd74eefabeb7ed9c9dd",
+    "vshoot.cfg": "6a65755ac92f2e1b80052f95c705c78691bbcb6dea6c9614a143e424e178e4f4",
+    "vshoot-play.png": "f34c600324f6dd05d4af71f9f9dfebb57baea1eda3221c52f92f9ece0d2b4055",
+    "vshoot-help.png": "4703ce01622701485a39c661819cc71ff6db7c661b8d9db7dd3428e5085a873c",
+    "jockeygp.cfg": "37710dfdd7a01bf9494c5e94d44793b0ba010c61065c01e4996934aca7dc4972",
+    "jockeygp-play.png": "502ccee916ebdd2f04748d8207b3c3de2b4d90958fa1e92adc88b72855d1d16d",
+    "jockeygp-help.png": "42789bf3ec67d770567badd2af268e9addbd9b5ac3dd686fc12fa2b0422ea2dd",
+    "karianx.cfg": "4c8c2ab0a5417e600398728c3d05693e6f4f9a0620a331fb148a217a4633acb2",
+    "karianx-play.png": "28afef52ee63a78cc839eebf9c52c0c7a25032cfa9c1b3022147caaa9c91a8d7",
+    "karianx-help.png": "0ee6a8161a76da5ec0427d4d5ccf2327678b8bf3b7d0a3fe3b97bd93ec3dc558",
+    "kickgoal.cfg": "1cf3920f4a1858a2391b6b06f68a556dea0d277e26107477756ff568b2b4fa49",
+    "kickgoal-play.png": "4032f808f0290d0db89313bce8e09621bd71c2aa7b2da54ed1648c7dd8b6aed5",
+    "kickgoal-help.png": "9b70be6e89ab37abfeb75eb0aafb5a8360d4fa8f52bab81a2ee5f1578d3a2f73",
+    "kickridr.cfg": "beb72aa50d45fa6534fb78ad202d8806ca3c801cf4e387874deb0750d5b502bc",
+    "kickridr-play.png": "3777294c59b6617cff8ebf38ccad91caaa6934c2697317852bf2a44a9cc5b492",
+    "kickridr-help.png": "61f63fc924d70634b9b8aedbe239c7f18c8f906b0671a6f8309a225f08845040",
+    "konek.cfg": "6274c12be05a216a77faf839c00ce025b564f8aad85941f97820c30f2c7698ed",
+    "konek-play.png": "9859788fe7c0ae8c37683b81457db73aab31e299557497abb0b6b72f614c0c35",
+    "konek-help.png": "26d9947113b218a78a48e72bcb4914b0b4fdf6641e7a43998b25b5db60c8335a",
+    "kong.cfg": "f81ae15c5697d41fbfe3c3421c8f9df94fbde05b3aa0de8c99d78a7a3c1377b0",
+    "kong-play.png": "d2fcc4af34ecb96afbd64d8123abec893b295287827dd8634919cf1c21753a32",
+    "kong-help.png": "db57773608a4b32d337387d6d178004c9467659439821ef91341fc159c2748a7",
+    "bmcbowl.cfg": "cf2231c9095dde95065fcdc36aa0373e2c75a9aac303260e0129eb62a4e6b24e",
+    "bmcbowl-play.png": "3acf6b8afab6798e3a31b81919b7e2fe0ae39a74c344be3cf9a6c3fe1dbe208e",
+    "bmcbowl-help.png": "a2c30794cf5027c9430a80505da62b786a4da4bf769cda6fbefbbdb5ecb50010",
+    "kouyakyu.cfg": "92ed46160590b7e6ffddbe0aeae5945697bb021b2ebeda854338c700f4dc36ff",
+    "kouyakyu-play.png": "02dfbee1e6e87523b9a4ba51110869e72809e3a305096090c62da8239dc4b9fa",
+    "kouyakyu-help.png": "2d8ddcae13c4e50f9cdcfe86b6c11de1d192f53db84d5917f78a63e212757881",
+    "kungfut.cfg": "b3452989e9c792dbc7d48ce80a359b5735c5a971f15f3be899f02bead6afca9a",
+    "kungfut-play.png": "0a9e4078cdd119e9dd01d713f4d4472ae523fc48342c3b3256b894b359e34d97",
+    "kungfut-help.png": "7a642bc100148ee652baccd9827e4527e46af21f549575e3510a9ae3772ced7b",
+    "ksayakyu.cfg": "0b91bde4b9d741b60cc97364ec50de2ed5f3b7b2c25c1951f4232792012e459e",
+    "ksayakyu-play.png": "a902d065f22583925288c86244aeeede59b4cf6cf8c66fe1dff260059bac9d64",
+    "ksayakyu-help.png": "a46f10cdbdd8268a02d006ba817f081ec668d0cc31fa33bed6b776f2ce0dd156",
+    "ladymstr.cfg": "974f21ab3d366da42f00369ccfcda4e11f889bcfba6b9092898a2fe255be9c73",
+    "ladymstr-play.png": "3e5063052cf0344b743412cba54474205d1004128550ef2abc5acece85363971",
+    "ladymstr-help.png": "656606511fefaa26379ea15d418c9aa50bb2833615a9772f2d518a51f93bd977",
+    "lastday.cfg": "b2254494a7df6af32f9c51ada0ad34dedbad2ea47f31d2848cb3e1faf08e8693",
+    "lastday-play.png": "f20b4e5853428809dbca03149f0b303368d9dc21ecabec7a8218a6997e632601",
+    "lastday-help.png": "753fd5b3bdfee1f129f2d42425146d397a926f3bdfa277532c5921a26ce24ae4",
+    "lastsurv.cfg": "a1c40ec5ff8e224bd074c37b35aa30e02ec69723f41f4f1ebb930615aabfed64",
+    "lastsurv-play.png": "0b17d430acfe7ebdd1a5abc625c9e42470037949c76fe02bbdbc251c44e4692a",
+    "lastsurv-help.png": "516cd8e75d131585355fd4706c781727aedf7be4bce6b7246a72d09d98946282",
+    "silkroad.cfg": "25afd38c42d20ed0661fc72a73922f27f73b5735178d1a6d7d7414182696461e",
+    "silkroad-play.png": "2c6ddf94bd8872eb5375faf78e78d8114399da583e8159af30f2b10790520754",
+    "silkroad-help.png": "81ed1d8ec28402e647b29c53cbb835dbf764c124634bfcc81f830554dab6587a",
+    "logger.cfg": "bde832d81f91dc6b3fde0ee185f9a5b55716dae8fc34d467d00bafdbe00d8d06",
+    "logger-play.png": "d93650285a609519aeb7ad09311ebba2fe54734bf7bef90d21b85c8f55c99edb",
+    "logger-help.png": "26b247c41e5d0ff3286531babe674f235da89a1d08f9d956dd33390335b00ac5",
+    "lpadv.cfg": "930af091d76377d61e7c38053a4e724568aec5283be05b28bdcc62efc1214c2c",
+    "lpadv-play.png": "e1222554a78cea9d1c1fa1b64c3c3bb1d2db805808afde04b2ddad16499b998a",
+    "lpadv-help.png": "04102ed360bff030f05fa7e8d04f5979686add0d7159265009ddc7109341cd21",
+    "darkmist.cfg": "6c1205664d97795d653311ca0d884b8e5bdd597260ed99ee4d9e810712919005",
+    "darkmist-play.png": "2c8c8e709d72683b75d7a75e4aec6b183416d7dd9bcacbce92498e843fc59eee",
+    "darkmist-help.png": "4efc490b799beb53c1c7057f77a5cae3d78758db8d9129614e8a906c97c1bbf1",
+    "m79amb.cfg": "a3c6aec5677cdfc16516e299ead80f668fa48252e7c1a721fd2f5e71103cb757",
+    "m79amb-play.png": "723b75fe22c2258b6b0aa62b2be4b12ad21c492778cdfa4e505196bca0fb22dd",
+    "m79amb-help.png": "d22886d30b09d8445bc1afd49eabb98cf7df345c98909139ea78eaa5d974a0a3",
+    "madmotor.cfg": "957d3bc98e16c53f7ef6bca231a6bfdf889ae40383cec266aaa651f43a140e2d",
+    "madmotor-play.png": "6ef06d37ff974b7303ed7453b3ab72919e9504f38058162a3fb8b1145b40e776",
+    "madmotor-help.png": "7ddfdf3f7912240d88bab4e5f83fb2ff641ee9a69ecb2dae783564bf2c35e654",
+    "mgcrystl.cfg": "c33cb1b02619c347f29784a9a36670df89f228229c9eaae3f40328b3b5eb12bd",
+    "mgcrystl-play.png": "b447c4f52d651e2711e7d6f418a2e0507fcdfb78ef9af3a98d32ce0ebed43b97",
+    "mgcrystl-help.png": "7aa363b2ac39ce732879d595458213e5e6285766938e4cee3205478b36f59bc7",
+    "mjleague.cfg": "c30508b4540ee5817a394ce157fdfe8ddb3dbf6f077048315da760a7155ff101",
+    "mjleague-play.png": "f7ca2250ac4aa652d0fd2830366d5e60028d74a4b36a134e3ca31447ffef5b14",
+    "mjleague-help.png": "92a8f3d5eab069e805a7a30528ceb8e9ef95d2fcb851dbec6b46e5e19cc86d5a",
+    "mangchi.cfg": "a92262d677fa6347f1f9386fb699522ab8643ad3b9e853aa1998e43e0062e9a5",
+    "mangchi-play.png": "a1a59e6445f56436f6b86a3308305eb31da0f27b33cce2c2b6f277304d3723cd",
+    "mangchi-help.png": "aa29ef9f992514e0f66815d1e0ae4a8b0c8b736295471e828eba09526c8cdbfd",
+    "mastkin.cfg": "891ac4f852bdad9bdf1deb662c83c2c4ac91fbca58504bf699edb6a04c21873f",
+    "mastkin-play.png": "e93e7d8c8381ab269d45b2607902a9b02423328f6e002fc751470f75e11ce213",
+    "mastkin-help.png": "b06bc57616643e321a1244ab99dc7caebc2f971b3a371decf851d83be19fe341",
+    "mausuke.cfg": "98edb5dbbef6db8b47bb7fa0ad0b67e5c9a3fec098738d4bd135ecfb5b908294",
+    "mausuke-play.png": "f76593f7153e044f7b670fdda2681e797b119952365db3050a9571355a58e894",
+    "mausuke-help.png": "98db1e7a273bad77ea4fa4cf0e6894ee5ebe823a5f3167512e35832a4d6a10e3",
+    "mazeinv.cfg": "e9cdb9e2543ea7e55b1cb44d0b815255ec909a92416d657487f4bc35096efde1",
+    "mazeinv-play.png": "04177e4de08f61bc0cceebb2ca8518552d1420c8c69fff9b6672594e4210e6c7",
+    "mazeinv-help.png": "2251aed11c5a71723b5bb6e25f7945d605ba11f466097152c65eaf02f9b4722d",
+    "mofflott.cfg": "12844fef3bd9a4de1f70ba994f819744001edf82d94aa0f75db148aebd58380f",
+    "mofflott-play.png": "a55b28c8c971f0bf486335a2c4272bdc9121fd60d436bdec66108e82f60ffbe8",
+    "mofflott-help.png": "d3cc0eeb07ded329c450083c23c0eb1a7d33cf91b434357b45657b0abc0b95a8",
+    "megatack.cfg": "804497f635d0fe49e6ffd86a0f764686e2427f9bf4fce0c44607e1600b34eb87",
+    "megatack-play.png": "9f67976e171b6e84f9201611b744d900245d1f87c9b8f8178dfbe3dda59dc041",
+    "megatack-help.png": "dbaa78dde64d6f26943dada3fd17226e21374f7ef5f2c36be336623147818d21",
+    "metlsavr.cfg": "c93e5f9344bccfbf70b4b78c7e7240d3a8496b2fe8842a90eee92cab2f9f5a98",
+    "metlsavr-play.png": "124643fa402c60916603db119298d7886dc0b4b938deac820d76ba43758052ea",
+    "metlsavr-help.png": "9ed81ec643cc05edff9960129951133139600ff73bb64d7442ae6567a9dcba84",
+    "msisaac.cfg": "c2d10ca9ce42656b6f207d7b9b79429d9947999df4a5f4692816bf30e89011ff",
+    "msisaac-play.png": "80a4cad31a0815a8cc2e7a429e0fbe6721c496a8c4f9d3cba788e9ac7034812b",
+    "msisaac-help.png": "35c519ddedf92097fb7831360c181b1f8ce8dc5d632e6edaf2f1a0de6d1b80d2",
+    "mineswpr.cfg": "053b07070993568536a12bbdc70d67807f321be6f82a59c13161a54932d1fcf8",
+    "mineswpr-play.png": "ec64a8663e08c72cd3307ad4def43ad5093d2c489449755f82cc10ac3744c626",
+    "mineswpr-help.png": "68b51689235ac9f316481af3d1680fbf8dd4ab94d1cdf7b952ae6746d3c7c315",
+    "minivadr.cfg": "4f9d03781d3d0d0a34608651cf2fe037b1cb9d838eccbd4876e5fcd31ac0761e",
+    "minivadr-play.png": "6730cebd3710da7ab42bcbc5bfa101cd2cdee4bdfc3f093a629078005b57c704",
+    "minivadr-help.png": "7d16cf49b789f4ee26d049970a324325121fea8cdf08bbc568a6ba52e92b343f",
+    "cmissnx.cfg": "1342c7d60997c90002d3c5b2d89045fa4949cd13a0bf7775ee728476ade4abed",
+    "cmissnx-play.png": "c314b3fee51abcbfc1dd4216736d4629fb12e48b08db8115895620d19d004508",
+    "cmissnx-help.png": "bc556a73bcd009819d6b4ca4aa29074cb76982a8c43c64bf5f3eb812ec66c9d2",
+    "gdfs.cfg": "f49b8b0543069b3f5c0cad592730a39ed6d51b57957472a7adcc0d75112aa821",
+    "gdfs-play.png": "fc3005fbcf176dee320e0159fe72b6122993396eea67bfe5514849d829099eba",
+    "gdfs-help.png": "989b865e759430d951deb51333822992665a0c27b536de91f345782249df6bfe",
+    "homerun.cfg": "9cd32e987769335f5c0f61e8c66dd7130fc9ffa4aad814a9369e0a0d8dc6257a",
+    "homerun-play.png": "390b40fe48ffa952ff1927545806ab3502f7cbf619686f925580f1ea8768c3f2",
+    "homerun-help.png": "9c55a18f39183b226f75c1340cca797fc9934c2518a76d7e1ec60a7f8dce9da4",
+    "moguchan.cfg": "57b09c745fc9d9badd82829c19b82ccab460e512bb19ce0bba9dcd6e31288dbb",
+    "moguchan-play.png": "ebc5e094a8f854c325085baee58eae66be98733648721ed3eaaac7099d78d942",
+    "moguchan-help.png": "46211ec84ab859155f51886987b3fe5b0feb923616e7d43852228dc75bbab54e",
+    "mslider.cfg": "c480c2150094d2f2cf5f85e123b31eb7a3eecf18f1cd01055d49dfe2de8c7cd9",
+    "mslider-play.png": "449d0cbf20ef7eab89e347d512562ea625ca2fb6a40634c1f3f679f88f830443",
+    "mslider-help.png": "8bc57730cdfc07fe79bba0b2be5022bf09b03d51d1312fddcc62c86f928ecee6",
+    "montecar.cfg": "434626ae06bde2b90ea7b56f081f5778d4f15ff559fa81f9f547f51185f740f2",
+    "montecar-play.png": "fa60e10ccf9243b367e98542a4525716abe5c8960cf3994ce4c52a1ceb5f373e",
+    "montecar-help.png": "8b10fedde6b96908407ab85afac7714fe83d4b91fed02408656ca590bf8ac85a",
+    "msgogo.cfg": "70eaee436565627d82f6e753712a559d2b132fd9a5cd13e118368f063c68b21f",
+    "msgogo-play.png": "77c3b7cb76fc3377e5fb6a93f95c893a6748f8e765a09eb789c62364ef6318d7",
+    "msgogo-help.png": "27dba90228ff43f477a41d4e275bf1ca3d35b417de0bcfb9c27951196551ea16",
+    "mrdig.cfg": "d8352e424e9e12db4c93baf0555e23cc1060dfa590e835b84f86cb123cdd4c5f",
+    "mrdig-play.png": "07c5c09a664aaa81ef272fc9453f99101ff41af5e15108d02e0bf5a946c17863",
+    "mrdig-help.png": "64afbf313d29ed841a05145b8db23b677fd02773b11a6e09201d052d0f20e29e",
+    "mrkougar.cfg": "e4e26ab58f6fb9032bd5671e9d0e9674e1d961bc9a8989d144862fb72e5c7198",
+    "mrkougar-play.png": "4536390d36119e18386a62a1a5741740811ff1fa31a7f8ae6f445af877b4ec8f",
+    "mrkougar-help.png": "c0279ded6a848bd32ca052e75dd816207c843d9dd8a9297939b158126957c018",
+    "mrtnt.cfg": "5f0bbecdf75f4304f2f28864bda856569d194e937c3735b32e1af28ef32283cc",
+    "mrtnt-play.png": "f0db1d1773755af0f4f2a19ca027be39371f3459d606ff7c48e44bb5b4a63114",
+    "mrtnt-help.png": "2976ff0af2d452f9567a82693e37faad215177a709fe9c80666da71d6efc00e3",
+    "20pacgal.cfg": "1e2af1b6844368a40fdfc47fa8400f2d81518edb05bf093d14d474c5ee5bf1a3",
+    "20pacgal-play.png": "ba40e280be58f0a2d4c6816369552275fe6b50c0991f93c7950272012575e133",
+    "20pacgal-help.png": "5369ad974ef40ce7267906d2f8e05f1898c68bdde9ad274d5df65009c5234f92",
+    "mugsmash.cfg": "1b0f34a5bd089b32837831751549a66d321a4618033ac03259169d95ff89708e",
+    "mugsmash-play.png": "bfe5653e07287a1b9bb8f7c06ab7f7d459c5b0d5fe1bfaa76d85fd3b13586628",
+    "mugsmash-help.png": "a12e1bfed865c2d770829c0c8f6761a2d4633536e6bd7aa5197ed8bf763ab67a",
+    "semibase.cfg": "0ba6d3ef8d7ceee5922e2f5b89f289aca32aca9fb785d64589d338f2932ad8f2",
+    "semibase-play.png": "222da3c6e565e978ddca5513642a542015ce4c87f01f0983b8e1f9852e324b55",
+    "semibase-help.png": "3b939048aa40bd5ccf8925f72d1935445029ec5ed4147bd8fa20016093aebdd5",
+    "mvp.cfg": "3e44c16a32125aac53fcd9ecc79b6536e85355fec74b1a38a6d74c23ac60b00f",
+    "mvp-play.png": "d5eb66687dba62365e6c5d0391239d545fea814115d2523eb1f9a396fd4ce860",
+    "mvp-help.png": "3c83af2e9957e8d0a3806d06d7fe93b15fb27c4c30cd95c66df173ee83bbe02f",
+    "naname.cfg": "17885aca1d160a28472896401c590c21a690554ea4964ffaa876fce8685f240e",
+    "naname-play.png": "7872eae5269c57736a7fa4e1efb7c9d3b88107b4c5a8276edbbb39008c7da1da",
+    "naname-help.png": "8d76295e6b6a1a9ebea6ae70f5e771764f98772c51f03826f5145c54b1b0d391",
+    "neonopon.cfg": "968b6ad43323b9f3d3b9725b2d2cdbcc05540562a1b608a928022cfcaac73e06",
+    "neonopon-play.png": "556989eb78c0ee79c296b6cfd4f9cdfb6c47a70472fde2bec06e9565b19f2b60",
+    "neonopon-help.png": "4e1462394718065fb2cba54895739d36ddced2b8bafef1888d6add1ccc1a4572",
+    "neopong.cfg": "c46b6cb1c0e61de5de86ef4e4878208b0c4a0d47dfb5c3a1e14da29d6772a96d",
+    "neopong-play.png": "bc48f9166170f493c63bdbec9845cbd1cc58a6ffd9479284e7f5c72c3efb59f9",
+    "neopong-help.png": "bf091b962dd53e8d2047c43e6eacb050602aaf4285a7f9a9829d78b22e778cae",
+    "nratechu.cfg": "22493ad628e32cf8717470f2deb10fb32a05752784841ce8231d9c960af68163",
+    "nratechu-play.png": "ae15e77e5f5dd9beaf9e5399c14b50bcbb5882cd6b4e65f972c0ce766a87adcb",
+    "nratechu-help.png": "9604ff1d20db39ebf6a8113beabdfae27604ce57c41fa2465dacbd8051d2e79e",
+    "news.cfg": "6cfe422595d82405d9b559fe0dd7ba2e2b4d3ab2b199fe31f3abbeef74822722",
+    "news-play.png": "3f22b219289ae2698e89c40c4252fae16c43372800a419eb796fa60786b13894",
+    "news-help.png": "609cc592861c2d34a57bb7eeedbea0bd2adf79a77dcd770cee45f3140178251c",
+    "cnightst.cfg": "d5df221b9f1fc48c926e11d7f6710de0957e60af3cd095ac14a18d142d935886",
+    "cnightst-play.png": "4908bac9bfaea304de8523915297a93425d18073f068bee8f4edb1cb38c0515a",
+    "cnightst-help.png": "7c4ae63d8a5097358ad8fb26d3bffdc5f488cf7416086734d11bc36c9b792701",
+    "nstocker.cfg": "215d8c27c115eb0a482a229cc5fbef8bda363377aed82615ca60a1cc249cb350",
+    "nstocker-play.png": "1da3a7e3ab613a0fba52eedd84a8b6429b7a31e1e6400b9e7009462a315ecc2c",
+    "nstocker-help.png": "734a337344ce5bd7837828f9ffdbc9b99a888cabd57f3c321f007ed9a1ce508f",
+    "noahsark.cfg": "45259d22b98003d594159acf7c24e9dabbf3f264c1bc7281af399e7e3101a09d",
+    "noahsark-play.png": "6e245d766f42a7eda93e458ef73eb4a9f86b80f85be418ad8632fdcefc553817",
+    "noahsark-help.png": "f3bb192f9601b4ed7bd1084a843ffa52f313ae76623a75dfcad2630bdd4fc4d3",
+    "olibochu.cfg": "cc8e1667378b2c21f17521322983ceec00a6b8aeb0f16d1fdffcd9f18affbf16",
+    "olibochu-play.png": "a213ed27b1359e97c1bfb9a9ecbac5eac0e9ec5f12bef1683cce7695ba00b048",
+    "olibochu-help.png": "f96ef991664a73842482545216c5fd34135a7fc24474403960b4fd09cfd7c0ad",
+    "orbit.cfg": "33ffc91f05ac533a6bc50efc6cdb22160548b609e1b9eee64984abef475e62ba",
+    "orbit-play.png": "67c360865679926191d6d9ce55b3cfad13c3791ce060acd0adb40b707f31d70e",
+    "orbit-help.png": "bf5be4ba39b4fba22c1779054306207d796464a2f4e69b8a93eee0b7702575a6",
+    "othldrby.cfg": "e5f1222807c6b187e282badcc73ec360545cbf6656560c81e48b1e8086d204a1",
+    "othldrby-play.png": "a96e5989bb5db83f84bac076aadb3021d7962a32f497391616cda561dbd3c30f",
+    "othldrby-help.png": "8bf2f4ae880c935e46ad65c6bfe58f26c983cb5ad7ec491f0cdef394c6e6c5ea",
+    "packbang.cfg": "e5c17d368710061caf1e6949a05453963beaff0bc2b1d9a7adc5761a9f006494",
+    "packbang-play.png": "69be107183470bbb253d56799a387a8ead4fbb75ea551ccb92df5261c12929b0",
+    "packbang-help.png": "15b2e76b6bfff59d4d072aad0032af52e483d08266e22b22d70cc8fb867d1dd6",
+    "pasha2.cfg": "85002d0b51a90eaa57d11947ab8fdeea2c5d8976d781e60566fe6828c4fdb633",
+    "pasha2-play.png": "86163fc717dc2da75fcdb17b48e0e6717d481b0fbc67643a78a1edb8803fd2fb",
+    "pasha2-help.png": "df8a86dd8bc575b9c6c92e24b63b668be006e5d88324d5f17c0d08b0b1ad5e2a",
+    "pass.cfg": "8119b41ed67bae0496711e913404cc0fc0115b54bc58ec08acaf5b23539f8ea0",
+    "pass-play.png": "c4a393f284ebd67b7a11eac7be33d46296aab2fb2f5c311af30adc4cf616542c",
+    "pass-help.png": "580400fae7c20e748e958efc6fe3a7749f3c60555baf25a2e9fd95c86c28e7fa",
+    "passshtb.cfg": "ec7690378654b195e380c0dbdcdc55647499623b5b0f15b7343c50aed957facd",
+    "passshtb-play.png": "0678aca6d6e6420c526ce6714e10d17d6b3139215f708bccfc9589311ad6df12",
+    "passshtb-help.png": "adec93b03f51987ec2ccbdd151774046ca38bba9855dec45058991e7f43c4214",
+    "pblbeach.cfg": "58d31ef8afefc7da99413cbef5f2944c9126c9e231729ea1f0e6a8e5493a2982",
+    "pblbeach-play.png": "d165a83cbb8b56c841ed8187856266520d6ea391c6c491573e981922a99f8f8b",
+    "pblbeach-help.png": "d1ede4c732bad85cc9b1dbc0058b122ef274df1159982ffb52b0c2099caa00d9",
+    "percuss.cfg": "5c08584c9bb1ee194e2879f466eb7716d92f5db371ebf33a87a203d8f66d90c3",
+    "percuss-play.png": "aee889ef5b5822376982d651cc475aaa53f2afe78d9c50510864d012d3536406",
+    "percuss-help.png": "ab25227407b3492f8df327ba4408c66b86afececa37505513edd5a0120b8a269",
+    "phantom2.cfg": "6e8958bf57ab1b2ef1b1024c18bca545ccc20cda9ed018fcaaa09395cf7004f2",
+    "phantom2-play.png": "09baf05dfd25fc9ddd1cd328eb72916edf6d984fe6f1a52eba5cbc01bbd9fa49",
+    "phantom2-help.png": "c92ca62d567a05947765711f08ff369219430046c8392ee999f9609f03ae3d7b",
+    "pickin.cfg": "7baa0d06d567ac48a47d7005474e0ba1f04f94c3cf08beb7fadfb03abf25bebf",
+    "pickin-play.png": "857759b3174f11fdb64899c2b2992db3be9c09e2ed3362d1208b45acfb16872f",
+    "pickin-help.png": "7138c5d30f62d80d9704ebcac503a78301ac52a0679edc65639b1ace47a34c78",
+    "pinbo.cfg": "a8c73d6f5311c0c4203a522e8025d415cb03b9ceb1de90cf13fa6887b08697f4",
+    "pinbo-play.png": "921c5a5f849f4e04572adc4cee913dc70a8b535a3d94af34a0573bd9d61e2fa1",
+    "pinbo-help.png": "fbc252fec3c2c70270f9b6628a84d22b3738efddf9370de9fc86bb571217e23b",
+    "pirates.cfg": "6488199d3dfcdbdd4517faecc9e6a992c405ae0c1422284aca9cf9c67898959f",
+    "pirates-play.png": "ddf1b47fee46c7c4a36c6a0c53aa2c85e1937160367fc05cffa6cbb9e182f866",
+    "pirates-help.png": "561e53fcfddb78904937d7241ce3f101cc13eddb3651fb957746ea3bc0c2dbd8",
+    "pitboss2.cfg": "6fd6a6800a007159d3c6ca7f8d2739f7049bbea190a53164acdd784badf07cb8",
+    "pitboss2-play.png": "f1a4fe3c092899f1480aabacb262d0c85152ec0c63147dfccb868a2e4bee8b77",
+    "pitboss2-help.png": "81bd5c7ca64d117b48b9220a6e544e8e47b3cdce6790eb5af5d549d0304bda3a",
+    "pprobe.cfg": "f59cd538f994e9386b2fda7d0e44ad7beff3ac12950ceb6f7b1063203ec83ee1",
+    "pprobe-play.png": "26408259d4ea3e83382ba4ea73524ff8cfd91f9aa860d375f16d7491ca8df24b",
+    "pprobe-help.png": "e4dd60dad10b5424c0f67985979ab8bd215a558653973ce9c28d3092ede4da89",
+    "playball.cfg": "596d2449ee99bc0b9cb309138e0bbce6ff2b4bfa39b1c095410a7c9dbeae461b",
+    "playball-play.png": "f361e4b433f3ba60d590f3c0094c0a4c16fbe3ef272d557533610c7f538cf623",
+    "playball-help.png": "a36238fb7e91695ef9329b2075c17721e8d90dbcbe15f3d375203af47b175df3",
+    "pnickj.cfg": "4bb8dd5b99ca9d0634609ab39a1b1825e70544c1f444a20da9a6cba4477e42c4",
+    "pnickj-play.png": "3db14a33229a70ea96531f5630c64c5c1f26b71830d5892f6af5553d516b38bc",
+    "pnickj-help.png": "c3d7768b8feb054c3d62b0239e7ed48b1473807540510c7e75971eae79321536",
+    "poitto.cfg": "185bf85eb7082ec7abd81e61f8b1a55c039805eef2337d3c8bab9f04e1e887ba",
+    "poitto-play.png": "863f932594e691bed1cfa07a002f0d7c588892facfc1e061b0d64d8cefa2688a",
+    "poitto-help.png": "542e2eed42f0ae5bdccb7591ac999b6b95b725bff95bfc201fd8da7e70b3b5e8",
+    "popspops.cfg": "c432607d71202f16141847770c2b563b6e39dfc12c2c57bcd3db855fbf26639a",
+    "popspops-play.png": "2a5d128e3e2a01145511464990eda9ab35b03d69ca8173b758c945535dd14604",
+    "popspops-help.png": "993a3ba6d1bee11d0b6a7cdd84c91087e0a339ae6e2929e06aad5b3c61f734de",
+    "poundfor.cfg": "7df75b7b33944835ce457c586712bc62f2616e1a127a7c4a4675e9b177edb50b",
+    "poundfor-play.png": "418eac328e4a03a82087403b0bd4b17a813281f688a8187621763f8d535d6199",
+    "poundfor-help.png": "223b5354e3f3e25fd6f314f488c637f0fe71addc2aa68ed147b0e0219041d12b",
+    "powerbal.cfg": "e40089c8505ba6165df1e087585a0e8b7758dcdb03e8e9c120cbf96ccfe320ed",
+    "powerbal-play.png": "fe7565568afb755e2eae280418a2982359fd5b6f1f239b1537ee5a0f07acda49",
+    "powerbal-help.png": "8855db49331531075c1e694d2ff1a2e6c0b056e37e3481ed164cc794d0ff8079",
+    "psurge.cfg": "52246a14841cb208dfedfafa676e1d449cf3cd1f87edba8d44e4f35cc377cf93",
+    "psurge-play.png": "2ef40872835f6ea55874d0954a0c02db0498912daf9055d48f97077beeb91a4e",
+    "psurge-help.png": "fa8fcb4abcdfe77f95031d72f986b310edbed902c2644548b920b09bd65903de",
+    "primglex.cfg": "59145014f703929468a65a956cf802be9e22add6ae98b4a2670de868c2d684cc",
+    "primglex-play.png": "4a5e68e152a64230de61a4597513a827c66d8e3c01f6b312f6394f16c9992207",
+    "primglex-help.png": "24e95c41dcede95e06ade41f114fe2d0e9e8aade7122402043dad25fb454e7db",
+    "tryout.cfg": "8acf4ce7564b3429a7de031d25b7f60b56e0ac95b4af9ce583c55bc7883d6016",
+    "tryout-play.png": "0b9f2c4d124ef6387a27ec8cf2e68ca1b54114139c3066c925e07ff4062baa7e",
+    "tryout-help.png": "199f4ecc92a2be18faa7a3e3d8bb516c4337c8d50f035650501274df2ca1cdd7",
+    "cprobowl.cfg": "d77e26928c24f030f7f78cc9573527d7873105d5dd24fbb233cdaa0a476ac07b",
+    "cprobowl-play.png": "ef015d8b187467ee86f90890c869c65b5981ce391fcb15a9586230f9f8356d6d",
+    "cprobowl-help.png": "90a2c67de563079330017405d9b440ac81e77baf82357b875c8415d8f608de87",
+    "cprosocc.cfg": "5b6b5bacf42b7ca0c8a4fb1f542e9e8e017661c926c88004465de1d7a5ef4227",
+    "cprosocc-play.png": "d0788d08dd63359dd7f138dce0fa2b1bbc8395230b2fd75c6a4e5b79b21bd49f",
+    "cprosocc-help.png": "d48bc8c4b25b4cb582cd576be0d470297614903386f29c10a96fbbe9620ed7c8",
+    "prosport.cfg": "0f34078126c7c210a12aa729f590a5a32dac66665db37b687f32145af1e6d4f2",
+    "prosport-play.png": "6f2ab856bc2d7778a2c23beaf685c0f05bb53f9e84363b88db772a6008356ffe",
+    "prosport-help.png": "915ea8208c3368e1fbc85b1cf42d969925e59dd96356ec7c4e212197c705238a",
+    "cptennis.cfg": "3676fca617b5a1364e0b836ffdf272894322c09f45ebc749fc9f0bb7b8a031eb",
+    "cptennis-play.png": "7a9b18784dca0ed6d042fbc5c0e6a0c9e26f7af7ec86271123c5132705f075c0",
+    "cptennis-help.png": "6ba936f7c468e68e7c878674430ff8be8c5f7df1e22a9b0e337e5560021d1a8a",
+    "progress.cfg": "da6f928d34d6ce0017dbf7c73e37b5275f48fd2006d08ef4d59b1b9c03edff90",
+    "progress-play.png": "19894ba66b759831be9b347e06fbe382b57efe8504b70cee9fe3a80f28d1b013",
+    "progress-help.png": "391b53eb8f6ba035d583d15c40426699cedd715842562769343b3b91cdb88803",
+    "puckpkmn.cfg": "2b8cb208a915b5d391ca02c0937a10ce150a191cd26e79c3b7d7fc5fce13dbfc",
+    "puckpkmn-play.png": "558bfed07293e0643045597024294cbfadcb3605af8e563c81214b7ec7919a82",
+    "puckpkmn-help.png": "2a1cfe3a580473fe183de9c311d025677df2a2fd633a969f4a4aae834c280093",
+    "pururun.cfg": "f5dd35e94fabb81e565d5ffdfd7c68b5cb703e15cf51f6de96fa1706d9b857c4",
+    "pururun-play.png": "a44b7fac9d8708e31623a99e847cf2bf8f19c9a0abc466422dcc68cf8c6f8535",
+    "pururun-help.png": "1658974cc559d2ea7ccb1412ff8171629bd3055e7b1bd56457040cd30a3533ea",
+    "4in1boot.cfg": "24cb0472a1b22c1ec35f3bd5af62afaac74d4c38e42c8c8dbbd85635688102a7",
+    "4in1boot-play.png": "4363aecb1671e5d4d4eb6eada78d671e12c5e6de70be5fe5a47a753c5df1cac3",
+    "4in1boot-help.png": "85d77c9f55ed858e6ae1969d2bd1339801d44bfa0f72aa670a2271c70cacdb81",
+    "phpython.cfg": "14b98d35a5da1ad615de460a86425c11f0a48de52f065cc1a3aa2653fd780e34",
+    "phpython-play.png": "09764aee9b18a8b0be918c2126f5536cd6390001a87296da426b85865f4cdaac",
+    "phpython-help.png": "dffaf35fdfe05ab87b43ba0cac048d6f3e9a3c8cc4299ff906e908a9fe5d01f2",
+    "radarzon.cfg": "6044182557a72f1fb0254b86ccae4fd60beba012abf976107f9054b43c5726e7",
+    "radarzon-play.png": "7f37b7562efcde3c271842c4d7fb9abe4de92d1809e917fc3787c3488b959613",
+    "radarzon-help.png": "5d3c1614e2aeba94b950fed786caa6de46b4acd21e5cad2933cb49f06ebe40e8",
+    "raiders.cfg": "cc44d0fac1308c1fc0393ae8b67bcba0c177fec8d183c517469c429aeecf1b2b",
+    "raiders-play.png": "2cce0cfba4d8b954e0a96ae73e5ab1cb86b5c166d6780d92b06aea2a843b462b",
+    "raiders-help.png": "e324b4a335ff16b17993b8a6e9a26d6bf5a230f530a444269aae0d3b15502a78",
+    "razmataz.cfg": "aad073d80155f08642bfb3904cb62c11723b2c5d3649f00f10a12c5354f309d2",
+    "razmataz-play.png": "97e881248837392963013bb64dde0619a03ee98dd54a2853610f9b2ae7b2bb4c",
+    "razmataz-help.png": "86e1664304af7f970bbf9b7258c423c1474c35881df829761821bb3da4c06836",
+    "reaktor.cfg": "dc478feb4373e52e87e6a159878e407235e4a9d601599d4269fe9bf3ca471459",
+    "reaktor-play.png": "e3c7f8e238074e5384c32a5e514f54e5c338f58556f7071bc2ed7405ad42087e",
+    "reaktor-help.png": "8f27c3ee01503976892823653996df51c4a88a2b4b2e41833e663dd5c1fdfeca",
+    "recalh.cfg": "42cbe5c3c436758ab02b3ef6e18594c89ddbea1a22048cbe700673009a97d251",
+    "recalh-play.png": "8464a5df0c6813a84d2b714a2ad1fe126cd392c077ac225b572b2594187c2231",
+    "recalh-help.png": "86a3c2488d775ef44d47785e307180bf83cd787e36c48c725bf7a6923c85b8db",
+    "redrobin.cfg": "c4048a8ed3d8914a4c1a98622e1c9cececcabe6ec152c701dcc9ee56f3a4fa4e",
+    "redrobin-play.png": "c320cd0f529f26276dd7c3aaea67a03fbf8593edc751e1758f45a6f0f3645c6b",
+    "redrobin-help.png": "3da9724e5896e1e695c538fbb65be1dd2fefc3c355c7d307e7435525d6cde74d",
+    "ripribit.cfg": "df4c220631acade894296195af56d756e81e4e12217318e50f9454b991f5dfe6",
+    "ripribit-play.png": "92a9d7eb3db93111f8a1aee8b3725f7fdaf6874f084e5933618a89405e7b76bd",
+    "ripribit-help.png": "a577d84946e33e45aa536b8d5ab220b339f2c9c26f0fed4d9c14e5000d93dcc6",
+    "rockduck.cfg": "c8a7bff936a275ac91115f2a23564ced15cd4384070e9bdca7cd9832efbb2435",
+    "rockduck-play.png": "25f64e071636abcdc222dd9fd44c7d00b345097a926659e9a7842d1c04421b14",
+    "rockduck-help.png": "a647544f70f2f177ef92037eb3217f8373b09c11666423f83c23ef2be02384cb",
+    "clapapa.cfg": "f1ea943b60bfae333494dc253c9c4ac398b56738bf0582a587ea4c54ecce5df1",
+    "clapapa-play.png": "ca591dfd77746e459cf78d9b3d64b4af0431c3839d4742ab693e729f64448eb1",
+    "clapapa-help.png": "da6f15efad2bd2e9ddd27b8a0bf9c94cdfa56d3628b5b85e52b753df041a1204",
+    "rushhero.cfg": "1b683c9025ea2f45a36e6aaef6f0d2067e8b263e74e29b4994c6f80687c5d257",
+    "rushhero-play.png": "e9ea129265fd60bdd4a8a3c3fa6cb42a5266efad00916f1a7875b8e6317a0071",
+    "rushhero-help.png": "2a34c59510229e089bf8368f67333cd2b373bd38c6fcdfbc4c3776df8208e4ad",
+    "ryujin.cfg": "997db8be3879915088214bde261dad067eeca10eb1fabddc18e8a343ca411ba9",
+    "ryujin-play.png": "2af2c2ff618290b15029902905590353fe0e7fd0b9d2ddd3ad43d687e30c674f",
+    "ryujin-help.png": "94d8e82192b111b80874d7ef290f32444c6fec8ec0cdcf9481eb183ca9e90cf1",
+    "svg.cfg": "c456a2af6e66eb0343a6f7391991cb2c2fb5d20cf0d07987bacb14037e94ae49",
+    "svg-play.png": "4aba087cbdb6a16a52599d0a20648dafc3de07771e83c51bc8c0e2906fe9c893",
+    "svg-help.png": "2287bb7148d275fc935595948957f28b05987b66331229e46c24cf8abd6657f0",
+    "safari.cfg": "43bded58b5536b25bb2823bff94b3cfdc0e97b3a4aec3afd8049a8285b65bc75",
+    "safari-play.png": "05f393e66b8be2b593180ee8e9050026949a459caaf2a42a52bfdf1d5fe28fb8",
+    "safari-help.png": "6c63323e2fbd9f57a6f9c1475be96ae8c4df62ebb55ba3ff17c6a778105e2e12",
+    "tsamurai.cfg": "420f4f4582e9b148da4a20a995c32f779ca5ff0d2e2ad5b73443f0e16ac8b32d",
+    "tsamurai-play.png": "ba6c4096f73501ba144251c7556b762b976302b7a3a5b3df8c5fac9d9fae4a35",
+    "tsamurai-help.png": "f0cbe56485fda5fd8da849a408a0bcbcb6c98a8e15fcbbc49c18a89fd8eafeff",
+    "saturn.cfg": "a850b56268b75fd32a461573861c4caf62fa233f9ad0b1041e8300e9032bbe68",
+    "saturn-play.png": "cc49ba3561974bfa392180ee4791decf33d0528d4043e192f64e30e86e382e17",
+    "saturn-help.png": "9386495056e6107b65524baba5be7726e9e4c7527d08b1001d51e01827cb7afb",
+    "sauro.cfg": "8d77e2301c0c2229a04dbf2156c9bd582d832b96bb4300268264991b31bab270",
+    "sauro-play.png": "1519ca4e987b715b37fff0886893669192d7f8e6a0e91641beebbde2fa6c268a",
+    "sauro-help.png": "8643ebe6bb0c9d4bd5be1ca97b9ac36705329c76d5bb9fccf9a7ccec61007563",
+    "cscrtry.cfg": "b13c3bb8155507fe9be2768f493313ad1bc8a6cf1ccca3011c6b6d3e25198f6c",
+    "cscrtry-play.png": "8193acf5030c363862602600d349401d921b1887807d53289079da421638f91c",
+    "cscrtry-help.png": "40f73f72d3171a7a8fb6d738573600e43e84e15fca321b8e2ad6a67a90faf80a",
+    "sdfight.cfg": "124a67dbf6cd4b83140c36f5da0d02aba14553ebbf961ebc8f28cf8f5ed9f820",
+    "sdfight-play.png": "1e8d7326679b66f73ad24430f4c8d22fc8ac5dda9213f669296a7fe6e66bf5a1",
+    "sdfight-help.png": "7f2905b770652145916af0bdc27512a197a4cd49ba529f619e4a2d930a052ada",
+    "senknow.cfg": "a84dd270d1c6ecfc750e4754ca97e26e47e89376da6f8f59d31cdd44e8832c91",
+    "senknow-play.png": "acc6fe8e01aa1e4993604fabde3cbb7f6b94b8806e115381c9614d6639157483",
+    "senknow-help.png": "9dc030a4c27f28b36e4f0b76d02ba641c5ed3a072b318f5b6b3cfd632867cd9b",
+    "sfx.cfg": "9493ca4afb13bb96b345aa74980691c64b240a0b14716093bbc44248e0e8a379",
+    "sfx-play.png": "da1225ec7a7ee8b0ec3188f3d178d05c8a423857b43e5a8a24408b1756ffcc01",
+    "sfx-help.png": "bc02c06085b3b729dc0a8289738767509577681fa650ad97b69bdddb7fcfd400",
+    "shrike.cfg": "23d8db9e46b33775e73f8073378cb42f04941ad7645412f6676fbe1ce4fd8362",
+    "shrike-play.png": "963c7d95725925dba734fbbcc55e9dae6416ab9d87ade50e8a864db2b8703b9a",
+    "shrike-help.png": "7adf21007cfc5df16928c5faaa5ecd8237c7dc8cd43a58ab18059224530b62af",
+    "shuuz.cfg": "d04cac1c99a1f43666e269f54e676c6798f37dcbfb4885542e3153e0a9abdfb7",
+    "shuuz-play.png": "15459468a28c78e69775ecf05a2d314680190c27bcdff8ec7a03f2c5c3c4c725",
+    "shuuz-help.png": "0e157e8037095f2436f27853c674251021c9e3fa1ff5207e58a2f3543e9589e9",
+    "skimaxx.cfg": "2bdd2a49267185f40bb0afadf1553eb21590521ce0919fff0e0b13f27f82ec4b",
+    "skimaxx-play.png": "f67035fed00e7459c60edda171513741023a5d28c592e101d1ffe84ce6aea859",
+    "skimaxx-help.png": "4d97a58ccdbc51cba411020792c81e1d5d4fcf8b2a5623db2c9e64c4776c4305",
+    "skyarmy.cfg": "c9394d40ca482d67f7cb0c8c5fcd66b8d6425251503b6ed5628ac9e8ff8609d7",
+    "skyarmy-play.png": "b3b1b921366c4f4c17f03033e18aaa08480c7463aa49f4abcb2394db0183f6c7",
+    "skyarmy-help.png": "4b4d368a613b8583ef938fc9ba23d9d0afc8d1b6399c29aff79f704e89623ba3",
+    "skybase.cfg": "1924f2871ad6e0fd71fd94cc11ba72617b772d9970358e5df0442c4d1a5935ac",
+    "skybase-play.png": "69eb77b59e5ae5a74582a4cf60ea213b0ab16daa482b3ce81ed9eae7455e095a",
+    "skybase-help.png": "ae4e65afed348bd51143afdef68f1764a0e2e7f9dd5d6977dd7b96c5f860f417",
+    "slapshot.cfg": "c7d9cfa9996a9ce6f213f925df551c2f5eeeaf2807fe13c7d06075dce69c06d3",
+    "slapshot-play.png": "f8164e4e9108779ca9014e04d0efb1cbeb748588210a06c9ec76089ac1c42100",
+    "slapshot-help.png": "07d02bbf0468684dc937f4e77e4e923f236a6d2e1794dbf20433637e577fb6ca",
+    "slikshot.cfg": "cf3c30bae90feace7916e3cdc5a1a5242e11dda0d842aaade406bd5198da1e48",
+    "slikshot-play.png": "61b42bf6af4ef5b88bd84303b8a2b565d28f4abc87ea2982fefdd83a141abc24",
+    "slikshot-help.png": "159ef5dbb436775e884d4095ad2d182d462b89d67bec40abd62f8eeb18bb0150",
+    "koroleva.cfg": "1a2da819825aff5f750ece7c911327876a8a31ab6954eb0ed0cd2d712dbf0fa9",
+    "koroleva-play.png": "f7d7bb81113b8e7d3f54db593a04b21906227036ab15471aaece29f8fbbc6702",
+    "koroleva-help.png": "e4cdb437a48ada51a7a6e12a3f5702f7df330a8680bf7a5d5a453011e1c47719",
+    "snowboar.cfg": "304ac341cf6e8b12c4429dbc95929d443db6a08b17ae18aad5ba1cd53bcc63de",
+    "snowboar-play.png": "942a3e48c8ce117d724f7bfa9a70d37bd3c8ff28b9667e3a2d757202b40fec9f",
+    "snowboar-help.png": "3b5cebaa131ec02b51309b209571f8f7cd9f664ecaacaca6f5fe637ccd0af630",
+    "sokonuke.cfg": "bc4b95791b4606c3c8641805a6a54208327eed153d8349d197b6dadbf60a7ac1",
+    "sokonuke-play.png": "bf418e18546d624e0d79e1194c74e364174faa0e556549b69b6a1ff3b312794f",
+    "sokonuke-help.png": "6540e39b068f535913f654ba4976455167bc436f96387106d4d59d8e7422a12e",
+    "sotsugyo.cfg": "f4f4e0c776ca9ef3960f0d5657ba768615bae4a53d8c13607bdb9fb87a28cc6e",
+    "sotsugyo-play.png": "1cda69ba4281ed32b8ef09a63725051f5e928e959cf30e8e8f32c34ce3050d9e",
+    "sotsugyo-help.png": "95e49050cddbb0bfc137d581d0f81d32ed0520d01776f29b23f19ee03218a60f",
+    "sstrngr2.cfg": "824167309f943cd8571e35f9f44508882c51ca281e673148f0445ff7cfcd16fd",
+    "sstrngr2-play.png": "328bbe2d9975e7b92c5a84665aa22f3a2311abcc743aa103e8770b2d3f8c9572",
+    "sstrngr2-help.png": "632aefe6f8f428244829ee1eafd11c86847651f9dc347562660baad9a0d4f62b",
+    "sparkman.cfg": "df050aee77799ad8d23df02911888f09f73f8c6f68f4f777413450f546346d2e",
+    "sparkman-play.png": "76cb1a5fbd8888f56ae2a4dde2e1c60e5b6c63d7d5fd991ea0820131b6506663",
+    "sparkman-help.png": "f7de793f9c56f2fd8f50ed269ba720ef968830feca9cb4b02b7df86deb35eafc",
+    "sparkz.cfg": "dc8e088979165c7eb1b9bf2f36c1518621184a99a2cced82b7a3bede8e0176cf",
+    "sparkz-play.png": "be6dad103f3e63dfdd578c1bc42f2dd82dfdaee20e1d5e11ce009ea109899519",
+    "sparkz-help.png": "66cdba4569457b5eaf40542383683897c8dea7740d0aabbe787dd3022d750bbe",
+    "spclforc.cfg": "4ec2a2e73ec9025401f1d8fe277a844f18bbc4ac9f7cccd217077a6e64e62202",
+    "spclforc-play.png": "08430b0b02794854af43cb0ead144d3fdc88fbf6b87224e023d2f1e004a3f674",
+    "spclforc-help.png": "09fbbcf3ded3475ba917f0098a37dde8801614da69ddf75c9422cf23f8c196a7",
+    "spcfrcii.cfg": "5ad79e07442a50427713f600c9ed271b25224024b73118b6da4a406f3c52bc80",
+    "spcfrcii-play.png": "9742d72631f9d7ce9a22217a924b6118e5463de3354f03d22cd9f81d5e81cb06",
+    "spcfrcii-help.png": "b0941fdcae4da65fc665e00c476f1a57fb9570c1fdacc25fea3893edf23586ca",
+    "speedspn.cfg": "99714225632883018ff3f6c88e7e27dbd93d133d3d579804c60d4a9d66eb0a14",
+    "speedspn-play.png": "c63b83b1e09bd8b0d09b524af536f2a6045f149c4477b34a970c3b8b44f13427",
+    "speedspn-help.png": "912b6d92f303ee6edab6f5d5493e48bc2a3c68ba143d8da7a413121b10a32340",
+    "spiker.cfg": "c416516565c332d60c150f5892872db85e5714f1e1b899f60a867c9632881128",
+    "spiker-play.png": "1d8dd29ba6d31660b467b5e11eea3f60f5b3c766cdb5c3c95bcc08708259cb95",
+    "spiker-help.png": "94b1ff90b14c6a87790f4a91fb89300e427143c1503900532dbeba563f0943f0",
+    "splndrbt.cfg": "9b79d35b2fbf5a23379d81f8f7eee1ca682c3a6fe7d04cd7a3e6efeed23b8656",
+    "splndrbt-play.png": "6660bad6a1811f7ef4892d6dbf1dac4b23201b359477ac81a4b70cec2e415103",
+    "splndrbt-help.png": "240032d0fd241d28d4d99ee756384cae4f8aa1068d3d4dc6aba405f3e5364fc6",
+    "squaitsa.cfg": "5129af68cba1378e440f7dd0446ad86110922db6f10db1a331b8097310ca8cd9",
+    "squaitsa-play.png": "b743ab13a1aa79a8f212f5fbb74d130b86f9a09aa2ba33693d05dae5ff02dad0",
+    "squaitsa-help.png": "71c40771af2444f65d14d128d1a79cc69e6421964d01628c13405d7e1d6a4aee",
+    "starcrus.cfg": "b3fbebf95835af6d885fec01c1a2e4f315d579d311c9cdbd6c1d30d838bac716",
+    "starcrus-play.png": "6f0e91536ccb34442c46fc1ea6df7d67ccaf22ba271ba5424a0a4ce65ca36634",
+    "starcrus-help.png": "fc817ee2b7ae5e5d1343a41c41b4253d40e57b02d4f38e7a2d4d83f5b7d93564",
+    "starfigh.cfg": "9981569168d96703bb1339c51a10599ca50fddd623ed65ccf115170f09cdbcb8",
+    "starfigh-play.png": "4dab2bba5f09c30e7447c126293ecd7a0b72ff02c87c82e8a49c7eb43c91a2cf",
+    "starfigh-help.png": "0d5c9e55661348fccb737159a4a050a0609c79d2a010afd58038b5a197b68e4c",
+    "stlforce.cfg": "fdddcc194ebdcf491abbe0d4aa4bc068addfce99524b939a8f11210e4761776b",
+    "stlforce-play.png": "006ecd9ff45545d6c532afa4ff5c2937b23f4cfc796926258b2b69e7ded80298",
+    "stlforce-help.png": "bbfa72af3383ed3da2983e9aea83b15b226ff84efb58340848df31d52163ec8d",
+    "strtheat.cfg": "2eff567fc38d18f2882fec2c4dfb8f315b016d159e9292ef96714f2f1f111833",
+    "strtheat-play.png": "fe47f5f58c54dee2ffb0ce7f589db2be230b944eb4491069b9c0cf2c0ed8e41f",
+    "strtheat-help.png": "1ce441127f1d122851938cc2fce0b11311fe2e5d9f23a4a51e0e8176e053498c",
+    "suprgolf.cfg": "22ea8f943a5fda105fd104ff20a4b22dc8a2be08ca524c8c73746080a4b00ec4",
+    "suprgolf-play.png": "e220dac630566e123a66f5b57dd36f52e372decb008e3f98b8588f28d3230dd2",
+    "suprgolf-help.png": "1bb4d982c88673777b50ee93c5006f5a540178849e0d9934e18c6a68215efe83",
+    "sfkick.cfg": "cd618d9c79e1406e269fd7a3d67a5b4eabfe2183cabc3716ecd5d4e48fc1cffd",
+    "sfkick-play.png": "c8ae4bac76fa330874ddfb9ef578ca4e7f3bd9b3c500a9373c90682dd4d57765",
+    "sfkick-help.png": "790c78ba18997fb65fa37047dea9e27eb665512cc035940deeb21d7f68abed8e",
+    "sgmastc.cfg": "1c25c273640fdb7e838f9062483586501ee37d9a402f0bca84ffab07efb934c9",
+    "sgmastc-play.png": "3c5a1c18c45554a758de9430bc0cbb9ed57666d6f5dee71c8b21af690fe16f62",
+    "sgmastc-help.png": "1ef04cdecf418db9632a61e0cdc8f2c3880524414bf727e105e019967805a1b5",
+    "spitboss.cfg": "74ad92e8c13a35a5e4da5fa4c5e8385c2ac3ae29d41e099e1fa7e927ecdc9737",
+    "spitboss-play.png": "2a9e0ba55f17e4a11026af45cdb8f6d2d04838d910e173e07dd78be6fc85bc08",
+    "spitboss-help.png": "9ffc1509020729c8edf8f7875a319dbd4bcc4f162d6c8a39008e37f442ed9240",
+    "ssrj.cfg": "fd3a0460c41519af950b5ff54cac440a3244f5c6720ee93acb5d0a78b801adde",
+    "ssrj-play.png": "0d7835641d58caaeb4e8b62f2447cb19eb26ee4a45506a3e619ab6c6e96436a0",
+    "ssrj-help.png": "e219827f954e6249a5b3994e4c9f7d2c8305c6bd396989d86143561aeae742ac",
+    "sstingry.cfg": "344a839131fb9dfdae36add5d065dd813fddd742778d3dfde38003eac71894ab",
+    "sstingry-play.png": "53013d5b4de5f42c6a0f72790145253ab8f93555fa0c9a9552ecd660268ea649",
+    "sstingry-help.png": "fff28b24314ffc12e327e43146ee020223a60d7b2b804a28894be0510f9c2231",
+    "suprtrio.cfg": "cc985180ad21088a255b4186fb9b3ef28a273b480abfd33b57d8b0ad07d23ad5",
+    "suprtrio-play.png": "20bff4b02eb58b395af79c0578af66c1688e056e0c73505028ef87f4567ee526",
+    "suprtrio-help.png": "b89dda3cca9ed74292e48e2673b8f408cc5e7d6c0d71268f0bac19991d0d5d7b",
+    "svf.cfg": "2c4c7ae825a9d53698ace09cbee5c7b99cca98e82c6e8abd882632a2fa8a40cc",
+    "svf-play.png": "6d304c36d206c06723b0d5be88d71522cee051d44d04d3d0c3f80d6f86180d65",
+    "svf-help.png": "0946849e97df4d790976a11380d4051b1bda456cae4518c28a6b42d471f048ee",
+    "superx.cfg": "b67c0fe18c87ad4d1e5488212f63b4f0db11a10528ba0f9764a8378929472651",
+    "superx-play.png": "0064f07a30ea21f4a9cb84d480596faee7877a082425f3e4a7fe953fbcbbd6c7",
+    "superx-help.png": "6989e1a29f1b440ccc0b760ae58433b0bbd7971ea7fb88c95e4032dd94e53fc6",
+    "superbik.cfg": "786aa803c3b5b1a777e670cc03e26047fa75b06083d2ce48d4d1156549e0cbff",
+    "superbik-play.png": "63bfe050ca9c6c2694023f9b96b192067edc6feabdb162660f90a487e124264f",
+    "superbik-help.png": "2b05aa01eb0f771296c508ca1ca7c63b77853a43f0ee9205931fe2d4accf7c21",
+    "cupfinal.cfg": "bcad133fffd9158ce32e811c48f29598e3f42ee973d56fa7c4d9b329fc848ef6",
+    "cupfinal-play.png": "bbcd8ddaee37218689c1e67fc3071ae9c0921bbba9cd558581b8e064e1c5013d",
+    "cupfinal-help.png": "ef83f3f0230d9a18139fba9946fb4032a05145c6e8a0aadf02b29b11bffb326e",
+    "talbot.cfg": "59031e66c0e717ee7af2e00099e418d60a94374414bf12ffec788f769538f197",
+    "talbot-play.png": "8f6dfa16adcc4a76880dfa6a4c730429a12299d584349a3dce6f225b10cf638e",
+    "talbot-help.png": "ec334d21660be408139236047b842e7d3c41a04ff64596024f99ab9acbeaadcd",
+    "tankbatl.cfg": "2d684439e16032a83e0e3269b79b0687f535c19fe5414ed44d9c90f8880782a1",
+    "tankbatl-play.png": "ca203aa4b58f71a580dcd3e3ea606340451b7307203fbfd0c688c5e2b2bae7e6",
+    "tankbatl-help.png": "5077735f2151914a509953627f1e644d47c0435719afad7eaf3f712424bd4682",
+    "tgtpanic.cfg": "ba09d0c9c4b7f2eb53dc61cc17873e8f39a1d550a63679a120db4eff1d9399dd",
+    "tgtpanic-play.png": "ceb09a8c60fda156b49e95d628331ebeacdfcc85a8fdafc2a52d43e974c7b56b",
+    "tgtpanic-help.png": "0015c1f9afbe48adae5dea0db69a34077c73fab1299770a2174408e7f9696a06",
+    "taxidrvr.cfg": "47a9e36a1b19b3f30d8fa6ae5e9d7e271f3473815c99d6137c2d7f8c8e2f3cb3",
+    "taxidrvr-play.png": "6363edc883ed8f355acc0de52eff1fb2ea4ca948ffcfe3ad6f4bef2bb640383b",
+    "taxidrvr-help.png": "f77c5b617861a479ba55fa09c2e67e62822a97221c6d5fd40454c79828e07bf2",
+    "3stooges.cfg": "89cda5cd15b44fff59f3345856ef257d47c761980c3a7a0bf4ff01fa00489014",
+    "3stooges-play.png": "39421d4b81bc6563201297ee0c3a830626020686f94d9872d405d98014e23cc3",
+    "3stooges-help.png": "c4437994e5d497adc2b9e06f3e84b36c5c18d8ba2e1912216e1399a0b72e1c7a",
+    "toffy.cfg": "f7aa16946a5c78c52e9d46aada1217efcd85ab4ebe60ec5680af102fe0932297",
+    "toffy-play.png": "4cf965bbab5ce7fe51f32ee00813568e880a8f29bd36578d103b4e5289af4ff9",
+    "toffy-help.png": "9441e00e931cb532b2158374a892b2e91839d0347e546c5b23118c2feff4309e",
+    "tokisens.cfg": "b169fabadd933153decc1705637428748429e2abffb63ed1dc668bcf45d11b48",
+    "tokisens-play.png": "fde69c9288c8bc97231fc27073b845d914c26774e465506c050c5d1db8f4141c",
+    "tokisens-help.png": "29c4516a7aed873ea258bc09ec285bc6e758bd23d95c26ea2468062d8dda0ebf",
+    "tomcat.cfg": "92f40c486edb800764422eef588509219b273b769b687e8cf01a0b9422910a68",
+    "tomcat-play.png": "859c38761557ceed13bb707d62485200f4df304e1544511e68850fbd96b3b269",
+    "tomcat-help.png": "906adda23d2e01e1f23dcf3099c458da27e10fc6a8ff04fe17ac470572cbd9c1",
+    "topshoot.cfg": "adedebf9327ed5fdf9bdc209e509ad93a1281a7dcaf65ecf7db1ac2e75ce4139",
+    "topshoot-play.png": "ef545f585a5f6ce78c52646fe75ad01cebd8746416f9944b91e23ca4bcdb1b19",
+    "topshoot-help.png": "fb43d9b5b9e9b165eaf40f42e3a554d77c5c3317ea8c16fce9da3bbd3b4800c9",
+    "toppyrap.cfg": "7d42ea5b8f998f3ccc26585abaa1f96ea873b6fcf3cc1287cdd175be2c939958",
+    "toppyrap-play.png": "1cde326fdba2b17f5bf5bfd8a8ddb3a1eecbe4de67a45e14b74f3e11b88e4d18",
+    "toppyrap-help.png": "b6c3ec2c29218da699b4c792db2bdd081558c23e0e9be9ee78854d97ed08a724",
+    "cprogolf.cfg": "396fd538af835ec6064d13522a37b56ed736ebf6bd66fa337962d9e0af86d0df",
+    "cprogolf-play.png": "8752f53bf445e573a7a025301285ef8dbf32708a09df3ef6d6ec3df83f5514d6",
+    "cprogolf-help.png": "72ee12dd83ad4b5d74556d69b26fef47995d0958fb28f1c614a280aa7165ca5e",
+    "transfrm.cfg": "bbfb3868dc6419cd2b58d84f410fa67b82b07d59e422542ed68c4d25e9853f5c",
+    "transfrm-play.png": "82e734d72cd388bf87a475c5e7acb9b680eeb652205aa8720acb726218e739bf",
+    "transfrm-help.png": "2f78dd8e1e43f172a297fc226954b1243d7aac55a30db6b406d2727fd6c9a22e",
+    "totc.cfg": "fb3ca6f8ea792bf94a757d7f65b3452e412aefa30fe7353ea68cb5e934ad1a74",
+    "totc-play.png": "34bc8a48cd50fbc286b84792d1f0524eb48a329fcc5b6dd6ca29580c6d5d632f",
+    "totc-help.png": "0d4f21cd50018957f47614c8ffcb5110605cfa1ee52394aaf04a700477e962ff",
+    "tripool.cfg": "e3374be46431c7d4c46c26da136a89e8e461eb0ea0556cbebf8b10a71b55775d",
+    "tripool-play.png": "d8101dd305c4bcd9c39d70e6a3d36090bae14aa1744af8edf9ddfdb7569074b3",
+    "tripool-help.png": "f503f5002e7ded10bcbdd8c06ba09a1202fd47213823eb08330d4e5f8de38fd0",
+    "trisport.cfg": "6e3008412cf14602c6ddad3f18dd5e36ed38a64288b0541376f41e66f80da40c",
+    "trisport-play.png": "5bcb0bf1b90bbd77e3cd8a4375898faf29b1a191840c7716240ce04052130952",
+    "trisport-help.png": "93b792a7888131aca8da71309a06b81467571c8c697e5c0ba0942a83bdfc5055",
+    "tutstomb.cfg": "43c5fab817f0958faaf8a4559ec159bc83b4a51a297f16590a0f397c33f52bbe",
+    "tutstomb-play.png": "e1a7b7940fa336b9dbacab67758a883099acb886645037dcc6d109d888880797",
+    "tutstomb-help.png": "d5825c8eba5541ada6dbd64ecb6924d9b59f7c6e9c777f080d21463f9ccd234d",
+    "twinadv.cfg": "05bf9aba0523503a565b2c571abef9f90a392634dc738afdd2a54ecaee2e241c",
+    "twinadv-play.png": "0fa55ce1f03e4ba7832f1c21c154af1523e7b01b30bacfa220b0e8ae063260db",
+    "twinadv-help.png": "918a32b81938b7380019948dff4b0c612796956f019b47e6488b2e3d2e01e01f",
+    "twinqix.cfg": "d236a9021e78de15cac03cf153c51b1dfe8f2538d6fe709335a5f02ae73e1cc5",
+    "twinqix-play.png": "b0a4377914895004f14f2ec4e6ea174019abb3d226a354596f2d0ee1460f6cf4",
+    "twinqix-help.png": "5a48d88e6380319e8bcf731cb36f4f02ddaef144f58145f9d1b6c2c6450ad9ba",
+    "usclssic.cfg": "2ceeb57e1660f25fe977e3c4bb0b235cf5dfd10376f9322db87239e715f3ae60",
+    "usclssic-play.png": "edeacdc16422ab26b9ffd8a55a23325342d1e8e8953e830263adfdfb54b0fa3e",
+    "usclssic-help.png": "6cb812d5f914eeeee8e30a77542ae443c27560f8b63e073c439b176d91e3fef0",
+    "uballoon.cfg": "632b4e618deaba81d9e1509233ebb019d66bdfe2f30ef436384b5d2de28eb877",
+    "uballoon-play.png": "840d4324cf121e40b75a67d9d3aa9234384ab7ab74527c862c45c814db0e9de3",
+    "uballoon-help.png": "c04480217c0495b5456b5fc447b402b99a2eafe37f152f350d2c1054799b4b7e",
+    "upscope.cfg": "06be53b77a5798d27253700597d79590d866b8432f78f3802883eb9346ddb9e1",
+    "upscope-play.png": "5437b8623a51423d408a9dfe568c9312631b24e11312bfffbd768d76c9ec68e1",
+    "upscope-help.png": "480387c0b20c85fddab4355da80c4aa94f006596cd7761892654bed745be3a03",
+    "upyoural.cfg": "3c5807ec747e03e3b715bdec2cadb070a51985ceeb14895006eff1be7ff0a5b7",
+    "upyoural-play.png": "f0244d2cf22a82165f06c3ebcf1271f7fbc54fa59805b38204f5b4bd3542c54b",
+    "upyoural-help.png": "e521c2f5eb0896efe59090501ce045f988cf7780a222e39fdb2cf0978d41b7b0",
+    "vamphalf.cfg": "40e47f6126d040d8a4ffa91609c5219b74ac66e3ba613f77c87d3f75c07dfebf",
+    "vamphalf-play.png": "0efa5b91fc0e1677e093e1c4efc044faed14d130bc4810b77155a1d41e7b762f",
+    "vamphalf-help.png": "44c55ad8c2ebcf1d41c0e5e0fcf147c238b41c493708c38f03ad5483922cdb22",
+    "victnine.cfg": "6d7a875b66c998a5ef7536373567a168cda8ce2e33105819b7be032c70c1b8da",
+    "victnine-play.png": "a6615f53269db4c085e419d522d0cf35c586933ddd15b5093793073029f74691",
+    "victnine-help.png": "eece6b8d22c69234257636739f5f30e651a528b1bb64757dd4f5224f9aef1aa9",
+    "8ball.cfg": "5b953c9099c1b342c8d84cfb6208de5723d0d41a7db4009cc27fd595089645d7",
+    "8ball-play.png": "4eb51b9397786c3e469790defad0c56015c97e40e10894dfa0ee801b77aad47e",
+    "8ball-help.png": "8a3f471f941aa65fd98041b6e9789cae407449de7482844357bae3688e9a3324",
+    "vidvince.cfg": "3c28a294e5822a7c7e585fd248b22b76ea30404a0a4a1299f82e0eec4d438e55",
+    "vidvince-play.png": "96116adbdaa525a7d01c85806eadcf33c0f68dc1688f0cebd50263d9b368669a",
+    "vidvince-help.png": "2bae843e1b0b875008f18b38e3e57996abe1a4e23c73b05e41c5f03c45440831",
+    "vsskykid.cfg": "a6881c22c7d961bdd692d4145b858ea1915aa784fa43621a834cd33e29ffe736",
+    "vsskykid-play.png": "6143fb0b950471af56149900ba724914d6e5cc33c1527b24e3d52635208090d5",
+    "vsskykid-help.png": "6e4fad247577cfeb74e5dac5bfb0c787c049b4ee07b4ee09dd953b27956e4cdb",
+    "tkoboxng.cfg": "e524e3022033caea5b1d0872739926fe138dc1a9da7a38609c10db973a1d2c9a",
+    "tkoboxng-play.png": "8999600176bb79352243b6ebdc82275419000af8a0938feec81baa16beb8b234",
+    "tkoboxng-help.png": "1d9a28c69adefd12afc65b5f8b54a576f340659842ce2994004ecbefaacbe249",
+    "wwjgtin.cfg": "5f305f924be0f75a75e0d9f26855f17adf20a98951efbc3468ae2faa0a5062a7",
+    "wwjgtin-play.png": "5d96fc0482727334170284cadd43ed2c43d942fd832ff642a19471129970c073",
+    "wwjgtin-help.png": "498cd88dc05e332d67e05505319c1105f8b9967bcd4be834fe2a36df5f3edc9a",
+    "wwallyj.cfg": "721d6ced1a8bb8ccb79d2985eca86b30aab95211b9e26cb77c672c9fbb0433f8",
+    "wwallyj-play.png": "23874c45d0565d76e760951ac1e5ac8eb7db1321af3d16c15d5405125553f231",
+    "wwallyj-help.png": "2745e63e05039fb0f2a72253303fbeed5216314ec44e19de2bd2ed8527bb087b",
+    "warofbug.cfg": "09321468db0eb11d7bf6786f152b4677be25ee9961592c331b53daa6cfc82851",
+    "warofbug-play.png": "a287ae6464a5c89d537a4f75405bd6bcbab6629cf32a7d0ca608ba99d6ea7ff4",
+    "warofbug-help.png": "e836bb0b2f0e81f3a10226781f6a9d2271ee1ba1bd2c177c9d222a3a4126dfb7",
+    "wotw.cfg": "0358651e2386eddda999936d136717f69e250b79143b2cfee880dc83e90b4af0",
+    "wotw-play.png": "d881ff9a50d6917d8e43a03bb5413d0f324bd7b4d1a811b10475e7b5ab830b72",
+    "wotw-help.png": "9cd2f9435300234b729c39c7eca5d9177ac8e3490f767d2cb6de1a1375769ad1",
+    "watrball.cfg": "d9534478df2982b92adaaad9b4ec6a902884fd176c4664b8aaf0f80cc5efda39",
+    "watrball-play.png": "da450430282f87f79d0b4d788d5442922ffc6bf9325284e8a5de45482a2d9c98",
+    "watrball-help.png": "feca4afb4ad54161125a471ee3cf47efd9f17c7c2e6303d956ae2d5a86c2c82e",
+    "wheelrun.cfg": "ee1b6f87d5ba83e05cfc20c0b3c1fc2c523de3dda134c33d3d992a1cfc2e3383",
+    "wheelrun-play.png": "aeb2fc433f61b645b6ff04598490c51e62204f1955586eed43472d6b71f7fbe0",
+    "wheelrun-help.png": "0196d1c4c35ccd1ba32a396151bc6aefd8a7d9ea15863b4bfbe9dce9be666260",
+    "wilytowr.cfg": "e0e98343a03cf6cd5eb20c6ff16fd04a572ffda62668080511c05befe8c543db",
+    "wilytowr-play.png": "930d7271f4a3c9040243070aa1eaaa3d5945c6424c12faa7019c35fb6d31683a",
+    "wilytowr-help.png": "46fb13ef5c896f4f2b9ec8165c5ebe56fe4a61317d9b0b0869489c35f04a7490",
+    "wits.cfg": "d753c7d029a43ce1b6a112354ccdb15c14c491b8ab39ab6c268c8d4450caebaa",
+    "wits-play.png": "646a4f3ee883abb5aae9314b3f048fbaad19a3cb0848759dd06f2fe7c6522b0b",
+    "wits-help.png": "5e54e72c7253597d3c1157e0c3ebc6f7407b9e9a3b5713138b833529c1396ba6",
+    "wizwarz.cfg": "be848c70781c63328026d397e204f8a618c57825a0cfb661660adad464818ad4",
+    "wizwarz-play.png": "3696030afbecba478590a0c1fa63841d407e1a92555d80c7c6904abd020708de",
+    "wizwarz-help.png": "c7b5be6ca3d1c2a751b951de76ae840c665b79b319ac15e6825370569a168c70",
+    "wlstar.cfg": "db6495f0470bcb32b1f4df0186dfde44cb8762bd4269aa086d507eecfcf0dc03",
+    "wlstar-play.png": "c223c2f0683fcdd871405a771c83e66583edfcfebf55ea18d1cb4af25966fc6f",
+    "wlstar-help.png": "5a52e69a050c377b7d0fe2332bd3d60f55924073249eb458a858c3733e5f14e0",
+    "wbeachvl.cfg": "9bce1c833c6bbc921a4117202b5c3baf1a804f634a82c5e2b9045c42461c8527",
+    "wbeachvl-play.png": "2fbdd32efba503c1ea54212ce53c750fa5f0ce5c2cb5227cd83a8db9f1567bd1",
+    "wbeachvl-help.png": "a1ccc702c2adb4618f6da04e3f8597b237c6ca161484f1490d9d73067ece041a",
+    "wpksocv2.cfg": "eda57962fad3ddf8f4026611f0b94c3bd0c524480af746520072f8a03cb658b3",
+    "wpksocv2-play.png": "ff687f878cd9eb28d0cb3ed838715c2caef107cc825a32e7dd1feddb47c398a4",
+    "wpksocv2-help.png": "1f0b3c53a8453d62710e9f434c8d723bde765ac46a475ec25f8f79067b52eee5",
+    "xtheball.cfg": "36ddfe37ba76364cdf19142cac5ae190ff3f8ca1769f77350bb437b450e82a4b",
+    "xtheball-play.png": "349e6ea61ef6564fbe734a0ab85c406cdf662aca17a4c248758ab9ba8da2e42a",
+    "xtheball-help.png": "3ab471a88bf5d8d4ba972cb7a11669e1ab22bc8ea729589e085dad53b0e4e670"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kyros.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "59d3345e970c719107d4cdccfced2167c211f4447956088ad2a8e4b23a264223",
+      "after_sha256": "356feb8118840dd677f38b02013b58672c5df9fcf6cade226b254ec315e344f6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2015/laststar.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "da6e69be3a1449ea8176f54967c5ffd69209ea8dfb0fb7a2151c7e6ad396b0e7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/qb3.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d3239b60a00297b77c61f7217161616c1fec836769a5b5a034aaffe4c3a9afa6",
+      "after_sha256": "a384b4b12bae1a6d304796aa43e6146979d7c8aea955f5a9210ea062369fe14c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/ridleofp.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "858e857bd76917cf683cde628ec13f3ceace8a857f08b4b89006ef5ec82b33b7",
+      "after_sha256": "0156eed649c23a772a0541f41096eca6b7c9c95d3a78698d8f1c09e99b385689"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/rockrage.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c5f43e2740658878626d3dc84ad6e066174c174e3f8fa540d334df5e1b80c975",
+      "after_sha256": "c0fc8516afcf852c28578154fca9a92e7f8aa17d4a476459466701fbeed5df08"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/spy.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7338ca634404912011d1c898a9192b130ca369a4f6406ce55a9a8bcdae275753",
+      "after_sha256": "ab68fce1b7a293e659bd5353199cd42c5fd8c1fb7a46114cae76a7a3a28f3882"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sengekis.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9a428d36d1d48f8c07493a6559b384f0609f42e0e137409bcbcdd16631dce58f",
+      "after_sha256": "ae86a302eb55ebd40a38306f4b196bc3120e82ce7f3cff3cb3d915047dfbc260"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/1on1gov.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ab3d6b10c40cb5852b5a606554abaa9b7d8532216b7c36d17b75ed73d616cda1",
+      "after_sha256": "4a64d188b0436017cb9ec4addec56ec4cd6ae6f69bee3325dc04b3246893a1e9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/1945kiii.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c0acb3076d2be7dc194d5fdb2599c7f296f602722e4e56d92fbe1d3116c6e336",
+      "after_sha256": "4052bbb7aa060bc0bc7755f43449eafc3403834449010b857d113b0ab639be14"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/9ballsht.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fe57d480a0f75127f5ebd1c371be09b30ddf441303480087c1d9a4ed9eae9428",
+      "after_sha256": "4fb876b98a2685a8b8f1f7397165daecb409dd229059348492156110e2f1c316"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/aoh.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "272b3de950e029abaeffd9ea09b1df60ce69f960453f1ce4ff6a13724c73942a",
+      "after_sha256": "0de505d5272fc73fd55b4c3beca7eb0d6cacdc067bf047dcde780dadafd62f6e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/alinvade.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "84b5685e06e91b36a9c9f5ab1ae61fef3475adfd676a1be59b0beea0d17cadb7",
+      "after_sha256": "222604d4142133927f7e5eb81bd044da0012ea0d87a390a0ae15f0664d47cf97"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/altair.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cedf76166ba3cac093a739ae856422a1f7960af5a5aeff8c1470be21076bbd47",
+      "after_sha256": "8d1082fd33960ab4b097ad71ea7663f7ab7a7213ef354439a93af01584ee4dd6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/amspdwy.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "142734173ca95a9127ef333f0a30a76cf5b8e0955b5bcdcb411a6e3468b91644",
+      "after_sha256": "c357301c2bce052c9b6ad09de67449c852e63ddf9cabf855f16553a1265f2e5e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/astropal.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3680db312d92e13dabf149aa74e85fe21145d66d9d1ff7ed9dddd0ec8d06ed5b",
+      "after_sha256": "8e098edc0016b5029ee17cc2848c7c8ecf0b90c206ee9aff1bc92f8a17211f88"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/backfirt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4bc5465a6216d2a18c83285263c707964c9510ed2dd6cbf1b915a6e3d39c351f",
+      "after_sha256": "645008b8f9bb1114fa4dab57e3eb4aa1abbf1d0d1a6241b1860fbdc0e88c4342"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/bestbest.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6639f586a3989bfe74820b8c07657272597653dc0f4d4e2ba28b8702f86d5b4e",
+      "after_sha256": "d85b9ec374fbe861a6c1f09e2927d8b7c33ee616ec2d094f9834f21441ec6e9d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/bilyard.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d02b0ca19f3316a79e3a8dc3721e9713c7ca784d9627923bcd573679fbb36104",
+      "after_sha256": "e3955cdf45ecf61e202ffbc20158bc8e9df28de08740e4b6fac6b73cd5bce9f4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/blockcar.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d6e93d8c2175a70cc4d718e4d14d7491d0e7c8b5e5fd669e2c2a3a0dea3b1e04",
+      "after_sha256": "cd86baf0257725674d2490ea09b988cb9943f8176def9f63aa6dd70d64ce0d4d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/blocken.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c87651e4749235e5a345065b392dc1ff7d0920055e37d004fbd6688b17198084",
+      "after_sha256": "276d03edc1b934b67bae379a6702952db8ff9a6171d47a305367da55b16c3b5a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/bluehawk.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0e7a0bcf92284c293d13c4fa32421de44f7936d94bbbdae1e16e8018b4f9ad0d",
+      "after_sha256": "6c42f63f6cb637d80446a99a3ca7431a4d1859500ba4439d086b29a800407a4b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/blueshrk.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "710a81800d26aec706ad43a6f640284d34f1685cb3890aab6843e08dbab09cd8",
+      "after_sha256": "fce1f60a71ddf01470ecd6c836075a961178cee5fc6d17f05bf5db093490ca5e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/boggy84.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2b84d4ee0817fd3d0893927a0abbe4ed5a4cec4cf60563866c59ec9019617b20",
+      "after_sha256": "85b364fc345617308bf5ab0adf2fa035aea021a941d3c49de488e47b77cd7c24"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/bottom9.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8f42b310fe2e092283b995869dbdc67dd6430e6ee2bd41c4b01bedf5f35dc0f9",
+      "after_sha256": "7eb8a80344d51e17fe979a64687ff1554b1de2731fb87d48ace7fe6353af44e6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/buccanrs.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "51c9f0ef6a1ae0d2582b4cf67f58cee2fccce35930d2fe9d929ee12be5477e3b",
+      "after_sha256": "19cf7a0634a56b58e965be3831820269ff84b594f30d9dcb0ab6692f88c81808"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2015/buggyboy.cfg",
+      "existed": true,
+      "mode": 420,
+      "before_sha256": "27e731befdba31eaedec4dd88935c3395835c63065f8b16eff519d79f2bba159",
+      "after_sha256": "1cca722259ed021b5fe7a0ef0c1f8eb63f8291613d9ab2cdcb3cd041b4c29373"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/bygone.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "81da4c63693b999c748fa6ac09f61f9287070a2c6a67607c65a103c731527a6d",
+      "after_sha256": "6efb8bb392bc00216583042dbbfeab50bc6475c497ae9be25e28a3c0313aabef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/calipso.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d440c8aaaaa5363bb065ca3260acac10a4126c47858f2035e74611c22525dbda",
+      "after_sha256": "620e145a83df106fb6528ca0514d02e776704d30b8d859c48f4fb42ace6fa94e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/cannonbp.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cbe745c18d0c99c3161b141111b73621c5005f80712575abe7e8c751a7d74532",
+      "after_sha256": "feb8248c074d567835a4cd31a2bb6588dfb0294b7ad38104f966474dfd178ad3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/carjmbre.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a06450dbb1464e0cf18f32fde9e0a17ea10438ceba5497b28687afcb7183a90b",
+      "after_sha256": "45cb20b1d0f425e983b78bf36b0d34050c4e9276e096e73981dde74fa887e3fa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/carpolo.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "86f97d7f9d9918e509baaa47a9bca2f0b9f69e6eb249687c2a9862d5b0896bc4",
+      "after_sha256": "58153da722fe7134bd930e506b2b7981a9af5d70b198bb300c2080ae6629f2ab"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/carrera.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7d1c281d6bf7de3fccc531168a12d4f66d97f29c19c7d3f49c24f1470cbd59a9",
+      "after_sha256": "b7b1c5e8ebc524da96438d64b8c628a5d955b9b1a69b4a1bbd5a5b44536d1c13"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cerberus.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a95e0ff9dee8b1ff28b4aeb0d9893fbd053eaa6827307fb882351011899f0e67",
+      "after_sha256": "3821187986685b827cd888ee4e0129199d4c9c9f11ccf8cf3c0c14114919d0cf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/chwrestl.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7360cda5b4d029a80a5e51dafeabf3e34d64b2751331a0634ed69b0ab03d2d98",
+      "after_sha256": "162f08f40d7b6ca5bed818217fa09e88c825685e978fc871f567b8fed37d874f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/charlien.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1fcdeeef3682d071da25421220d77c890f74596990edeb7933dabc15fa4f6680",
+      "after_sha256": "ca0067333aa35cd034151b02cab739f15c7595fb6228984aca2b2b4d6293c951"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/chokchok.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4564025980ae29630c8739bc97981446a8fdab1d90b4d2521497c5b28fe13326",
+      "after_sha256": "b49ce16860db216ee2bddf178660adcadbe2fa9be0911a2bda6f124f1d1dae1b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/combh.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7bb2ec21a1bae810c15f5426683e53e8959025d486fc83176fb5f946b1d8ae9e",
+      "after_sha256": "f17e0732551be38d2bf475bacb67a1859f7961d71193a6290dd8217de6d08996"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/toto.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b2f77b47cb35c60b7058db32bff0ac6c2886b710604e3fa92201750e6ad368f4",
+      "after_sha256": "12d9da47162216d3df1381b00810f6758ef647b1aa961e0df24b04ac7c81d281"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/commandw.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0b2dd588a4078ca0e2903cab4b564c7010fca43ba2e0b6dcff3121ec2c069c05",
+      "after_sha256": "be9113cf5843d6a4db95ca43a6920a7cf1bf494f1e8822396ddb4a8a0ab59766"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/complexx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ec54b74074bc828b4e9aa5ecd0e8be013aa39c9ca5f381d73c464fa99521e080",
+      "after_sha256": "3b9232f3ed3587c0fd7f67899bcb98503ca3e2542375728eafa856ca0603863d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/cookbib.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9d62c89b2c062601ede2720da3573053e9b60a3d9a3b929d726bc6c977e511f2",
+      "after_sha256": "5e6016d66c67489c4256a2a6307243e5073b41c348cb285a02c4965e91a97748"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/cookbib2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6a7fcf1800251136e28d129adb4d8bc18b19fa09f06e7405055f1a31426e29ff",
+      "after_sha256": "0df10a7ed3e2eb5c46c8cbcf5c3b4450f7b564e7f13763208cdf37863216fc15"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/cookbib3.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "88fdb495d964383d9b09014d807caee9f6aecde7796203145aefceb20c9dc62f",
+      "after_sha256": "59454b3175bc240b7641e281a1ac409072ce5e0b7f95122757ccb03e28c59ab5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/crater.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1c03174c52d921f02a83cfded36b56144801f2ce8dceb0700e347e6cc2dc273d",
+      "after_sha256": "51bae674f0188aceb2c3091c7d968e6dbd37216f6a21abe362e4ff2ff1a3098f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/crazyfgt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fd8ec37fb916fb1d88e32c5d110bcd62462414e8a1ced9e4dbb5d30220efd2c4",
+      "after_sha256": "c4a74ae99e61bfe72b8ad22bfa9cd15ed8b15666b151db71d4a0190425e1e9d1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/crgolfhi.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "35a5b084b435aa696f4ceb60c457483ce3c61e55028eebfdd3b5d24daa51ef84",
+      "after_sha256": "0aeb1b34df36e1cff7f0a78c38d57f6744ffe0d41e7f9a10365076ccad055149"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/crusherm.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "253e178c0798e3d6368364c12135c4e9d5cfb64883185fbc5a38e0dda4fcd51c",
+      "after_sha256": "998188e7f264e56d9d5f34509b1ae522647b24b3bc96d16013d1d2a6591239ca"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cubybop.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8443212bb53a69265ed9cc9773d748946050e31b4d1200d02bd43f1c9ee1ff27",
+      "after_sha256": "c012dd1c3e158b9a8d1907362ee2b06106d648c9bdc51f43ca74f074c4b4da4b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/curvebal.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4def6f09e84b65c627ecfe7f055e72d721171dcaea8bd626cc7e03a3d33c7968",
+      "after_sha256": "dabc92a4fa4b086e607051253cba5c7f074db1e8dd8f49e5a451e9dcc12a5450"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/dcon.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "37348888f8f2b7406065095edc78d76378c6d4affa751ae35216fbb4559e41b5",
+      "after_sha256": "715a1ef21cd8fbe976277b25e1e1b4ee9484624a098cad3cb0d7dc34509780a5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/desertwr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3e0de6ca09e65aca18979d118f8ea2e9099d34228c2dd18df2efffd3d67eaf3f",
+      "after_sha256": "f88af8d85ff2d48d38f1a7b81587816453b53af635a3b33d87ea1fc6e7a6e4e8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/diamond.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "aa5d45662c320c2630f3622a7641f35361486db4844126c99dcd91e5f0fc37b0",
+      "after_sha256": "030e123fe149add2ae4579d0d79e320239bcafb66f7727f4b7b599ebc1371f89"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/porter.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fa6da68e12724948fdaaff9c5f06abcd8a33cd0f69ea948006a151c263aa9d08",
+      "after_sha256": "a1b548de625733cbc571924ed34ba48130f7e5a7fc85b9bb1e07a16dc89ad63e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/dogpatch.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "307e5b5685bab82be5b107979b4a52e6f46fa60e29cd06cfafae51c42900ebe7",
+      "after_sha256": "d415c1c6fffb72aa7b62193428b600b58ed5a07520eebf6c39b7c54754a4fd31"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/dolmen.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f36c826ef6af668b1a3c8c4cb2ee01bdbd0504dcf225acfcc5fd8295c63f5589",
+      "after_sha256": "1ef348e4a2990bbee550dbef42c4459f1747eb1465e498818535c3b4ddd686ef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/dorachan.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1b3992cb4ed98ab42a7b5cfa3342b587c8f85b96850ab31122bfe7604768432d",
+      "after_sha256": "f21383bd09de942f80cb85e35f2c7a6c85780596a1a538177f9e91b0ea4d1e61"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/drtoppel.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c761510b876c4ea94417138db518a2858823c4fc471bf355913cd9b3ed19c7fc",
+      "after_sha256": "80f864a47c08a77c0614e1c7a08ef5d5487aea9ac8bcfc770bb641fe0569f1a5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/drivfrcp.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4718bf1328365276978f2b47d1b114dc312b914f969717fb30af4c43b151c9f8",
+      "after_sha256": "c8b27b1bce18f3fe1f881424a91ae83c3b31e0edea2beba76686f5519c5baf0e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/dyger.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5cf2a0f589da3668153dac8a17e7dcd3c3ba326ef1fd8ded73a3936774aea74a",
+      "after_sha256": "b42d86985b3454fdf42561d322e82a1e0c493967400c937e656fb0f123a58a99"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/dynashot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b71d017842218414a9e91dac2f0aa3b84f294fc2892e7be92f6a4dd0bbbd2b15",
+      "after_sha256": "e4fc584c2a6f449fd4edae8acd9a72d910067927857513fc5681c1076331d545"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/dynamski.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4565cbccf1ccc5d68561aed8d32584e9141f3dd0bea5833febce5dafe62055d1",
+      "after_sha256": "6886f88f9bcba900d95290941e987a341fe5c75cb388b4e9bd929c71d134e1e3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/dleague.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "94450617ef6ef85abd06a1f89c9be40edae0915573a741871a28d9051575ac3d",
+      "after_sha256": "3dc9424dc06d06716699722dec1fe240ba0a1cba8b4aaedd809d9b450366f92a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/eaglshot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8490673aac65ec8a96506cb87f6819826fc477b928c418cb863cef276a0c4292",
+      "after_sha256": "01a5ebc54ad49c5794f1428161611c585ae6435caea47ceffc39fb981272d8e1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/egghunt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "801d848f0f7872640c6f016f013353178cb5d08c35ddcfc3649874b8d0de7c94",
+      "after_sha256": "507507d4e61dd2d49ef101240a4e8a65d88d83929dfb3d7de180727fa30630d1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/8ballact.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "37e2db2a6640dd89e59f6ee69d623ba2d7443d7d2fe2f7ea768bcce8ee8991a7",
+      "after_sha256": "74bff4668717306327e0be1c9bd23e0b8a2e753581685a5b7eaa251d46cb8e0a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/evosocc.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "02aa3fc42639bc6d0437c5aa765027133813d3fb4826817738fbe9d490fb2114",
+      "after_sha256": "b9f67ee2e5bc0befc5f44c6d29d4350b000f89853290177f28e622de9674bfaf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/fncywld.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cdef3e91f6ff4a9b7c2b9d7fee02c89ed61742971b492b5b10c8d03e9d8dac69",
+      "after_sha256": "b97cf42bd01440c372b52a7074e5e04b2f7532c652cdd7734b5e85835cbb75d3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/fantland.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "db60a041716e937afde166b71e13bd9cdc786660e2202a6ff67af6b245dcc78a",
+      "after_sha256": "959c2fcbc1548e07816ae87ec0b1b84785eb7cf8ed2d9f0a40c1e588b8c0c4f6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/hippodrm.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "065f2bc03c446b3bc5f78ca49006bf28d20a46f8dda9fe373780a7f3b9dfb187",
+      "after_sha256": "963f2e10de633c686209aff7bbbc006501ad09f70b674421a0880b2152f03aaf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cfghtice.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e7dcd8bd2cf42fa5a05dfbc98ecb4b12abf473c893362dbb2ef112ffc2b6cf7b",
+      "after_sha256": "2e6d19bb56f4236a640676144edcf24ea4561ae05233a67ee5c9bef4839ce804"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/finalttr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "441060dfc51d577bfe5b95b38436fe4248a42af2a60f1922527f5b7c99227388",
+      "after_sha256": "8daf4c5652a693fa263ce7b9c0f65df705b5bfef4bf72742f41bc968be216c49"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/firebeas.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e8effb2f107053851e99771e7457742d8c300411c8128ff9a6aebf169d6b9428",
+      "after_sha256": "a0717d628bc303d80e5a4e05ed809614a54a59ccaa1bdaef197095fedf4b0bf8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/fitfight.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2e1d6eb3b3a246861b4d200a0c56f56475aa95def4df683db5c9326bd4e56eac",
+      "after_sha256": "18cceab496d7c51385a6a50be511bbedd6619dde3da7a5b5de5d9879769b3879"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/flamegun.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "04e79277387edb96e78358df405f0fd5cf7855fc4a220e43028eb7563834e077",
+      "after_sha256": "6653a4459a7acd687f3fbd82270755a9c332c23935a72463374cf8592c69c0b5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/flyboyb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a8fc68acb3748424468a813647433f58a0df6f2ca72098b9b0109fe71e70ffb6",
+      "after_sha256": "0dd137503b8b3e1a1032155bbdc261bd99eeadfb047ca2ac1ecd70fae63575e8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/cflyball.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6c614ee025d53d28bea9f7a201d73e3c7081549f6f0a5a7ecb97292c512e6355",
+      "after_sha256": "41fca595f5714b908944742efdaa9803859984fa9c84436a256b8450a562141f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/flytiger.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e6a04ad2b820674d6db9e8f481e52d2b053074eae428346a9330c2aae28f1796",
+      "after_sha256": "e2aa8735452f62c60ae5db9617a4535004c2df55fa560ec888c68f725c7ae946"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/40love.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4acd651a183d6f9d088bb1163ae6e2aecd13411c183a8c20a160d08c7e137a0d",
+      "after_sha256": "b494b343df0cb071fa398352589ff12bd7e4c85ef2af10d808fea3804d2aaeab"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/fredmem.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c3eeb4bdc991ec9489fbc6c360d67149a6ae4783ca5d13908739f0e330afa417",
+      "after_sha256": "98132d3decd6ffb406259555bcffc3bf2a5f984a1ae7478c351d22ffff999538"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/freekick.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "80fc6edf73e294757da74d066f5e5e68cfeb938d3a7f48c0512c6e9f517252e1",
+      "after_sha256": "84fc9871f630f27143dca2bd26c2ec5369a00e45fef22beb9ac73ba17f5ee04e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/freezeat.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4031889cc4c49ac331c900737b455d970ba08ecce970a12d19896b0effd8a04d",
+      "after_sha256": "fdcaa35ed829b8521ac13846c4a323abc8397c1481a84c7c2065a538d699ef92"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/fspiderb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f34f86b736edd14e5acbe1530901574a8a75e5e6c6e183fb9233479f44183417",
+      "after_sha256": "9306593c991ea7391024085a532554ec400752a6125c7afa4915c231e63ea166"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/suprslam.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "10bc69bf45068ea418a88465a1f3df8c3285aa216f6ee1449debad75c61d043b",
+      "after_sha256": "e206decfff853bb7e4fa380f990a3110c7737c1a790aef20940b7fcee857a302"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/gekisou.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2c8c1d1aba84f774cdd1ad4fc234bef6fe206c68646e445f0f20d69057106488",
+      "after_sha256": "1fe34871d3f32b86855c61911ebf760ff5a6a3fb799e4215957e7fa8ae11a91b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/genix.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3200b2f92f3f8ff4cda23a90ed1d6378d9635ad628f5f7ceacefc9fc2ba64c9b",
+      "after_sha256": "45226a1166124177cc5be417b31b85692df47324ea9f8cc7469d649fa6a32503"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/gigasb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "205ab85ff011aabbde30d4145472457be5bb7602bd003c4eef91aa910bf2cb4c",
+      "after_sha256": "fc1b4db80292adfe293fd8e3b7063e6fe12240ae6b7613b2f8a451770b325675"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/theglad.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "be1436b6cbf9732c300c65ca6d0c9042d8ee068de0c2546e4068344f5e22de83",
+      "after_sha256": "ce3482a256e510e1e1daedd20e176a0a938b1b7ec608c4297a4ea5d90ed6d9f3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/yamagchi.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "15fbbd7abc30dd51554183ee3490b95351c5019cbf91733135b908149c0b4dee",
+      "after_sha256": "660572e8bc157adfd168a7520bec65dab3e1df32cf714a3ce226607b3ae94856"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/gghost.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "714d1dee293716ae039fd78d5b051b4468f4b51d021455dbb9f4c6f019f9660c",
+      "after_sha256": "6352368b6fd278ddcad0805ee9f477ca5e7488dbdee6fad042cb1d38bbae1f30"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/plegends.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d19a2485ea69df7fd0475bd9b8ad622ddbb22b46f6dd015c5fb3c628b4ec70d9",
+      "after_sha256": "75045232d84e426cd92420246ec14af8f6b8a3393cf433ffa8fa6d42c317c431"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/goindol.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8365d82a37cac06cc5aac227d45c2f980a03849851894b7255a517131d1085f0",
+      "after_sha256": "0b2815709e5c4a1e7e519064b3ad9aa4b1acd5ce455c6d92a0650372d859c1ec"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/grchamp.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e0c62c7d15b6bb7b63207e70e5384f94a3adcd345b2170e92b5cd02ee35f4d8e",
+      "after_sha256": "0730cf6a143b974d9b4e335c34200ac9c6ad3ddb1601fc222f2ba59ab2d25f05"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/grasspin.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2a4ab1810043d8acd7ffcc79cd62647cc8a69ee41fad57cad066017bf191893d",
+      "after_sha256": "2b811cafce2ef9b22e7af9c78abcb1ae0102cda13be57aa3c47c06d2d32a83aa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/groundfx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e6a7815e5e2d419211a85ead5e407a61c854fe374097771cc4c2d00a5221a38b",
+      "after_sha256": "91deae2426807a8769bf3b58ffb575fedf0fd1686b7350daba21ea8f53d635f1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/grdnstrm.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "77efcd500d535cb1efe4d352a731ecf66aa1044036a4608c6bd4b3844c12c93d",
+      "after_sha256": "fba98be4b85bd1d05283a2fab3898c03b2fa01f996f474f226f28b7eb155274e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/gnbarich.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e50952553de28597dac1e2b1d1becd4c2b3c162b7e326c25877105950863cbf4",
+      "after_sha256": "3c9578c663e5673e40c78e73dfaf20f481c89a575c772a2f4610e8ffd8a27a83"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/gutsn.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2a0f7f97ea16773acf661ee38f8c84fad4d50dca2ebd29aa2b06ef0ac33e46c1",
+      "after_sha256": "123348f1dcd01d27c15c69160565ceb633b5900608c07dabfdaabfa098a65997"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/hamaway.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7321c8c4140d3f664483c58fd25c154206844d817c0ca276316afdce7d50a9e4",
+      "after_sha256": "7c80f05525781d6b9e68021e70402deab9353298b12a65f1e10ef5afa1ecf4f8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/hdrivair.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b3cb6e6a2d653274947836b551a75e98a066d2c24916cfd3f42ea99d6e5f5af5",
+      "after_sha256": "fd873e59d927e21aca77eed11f6e5f65808da9a29138012dfce7fa75989bf98d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/htchctch.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d0cc08c99da841c4161f4b41b7dbcbf1c9f26cb48f04e494f6d06885ab33f988",
+      "after_sha256": "841ccafbe58d0339cf216880a3b7be5a6274f6d96f40edddbce05c354ff969bb"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/hvymetal.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0e7ae66725fd570288a754d0ea2e48a1751b0218dc90c8752596f4974fd8ad0e",
+      "after_sha256": "bb095eeefee57ba65e46461158eb8da949ca0b4e0586e3b4fbf17a47e18dfcf6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/heuksun.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a90eb2d58c08dd2feaa10f1ad11a396f8000db1631c735d9eaa10d8e91f9c790",
+      "after_sha256": "8b3d9b1f6649be66abab8506070b7e6a6e818d63b26d0eef388bb8ff701eb07f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/hvoltage.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1a243232eaf604b6b7cc5a9c8d88777f4d4c015d817d53072dc4f44a08a271ca",
+      "after_sha256": "a5f1a9d40bd2f754315c610476b612701bf5afd9692647ae2114f2de2ab4421d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/hstennis.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "faf41705df7a0a3fe62cc264958aa5bb283d23f9c2522dd4e7483b914b54e900",
+      "after_sha256": "4dc4afd689441a08269d8b2f5fcd9c090cc439d84bf6833155114f0fd3e00663"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/igmo.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6fc52c86f779b6b3ac90d11c2f4ba519c93dfa187948c8243594a45872a2b3c5",
+      "after_sha256": "ba75b87dc46f832af30fe118859348aac468cd8c02f2a8f33f0d4a77f1d18f9c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/imago.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "790b1398b61c19fac8f16a87710f08915d1a21cc18ab3f503aac8ff3e8375d83",
+      "after_sha256": "ec15974c5247e8a9976eb61badfd26cfc4cb2e3d1934aaedfd712671059d898b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/insector.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dec2870bd27689e35b8c13a39121bf9e4f4546dce218cd590294f9d16d1dd751",
+      "after_sha256": "b0778972ae3799bf746ad33e9eb269dfbf472fae496d23564b8cb417c04a5ccc"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/intcup94.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "98baa436bb02b78cdf95313ef395b71f4e465141f9e8d1e48124b103dea412c9",
+      "after_sha256": "de8964e72f208ca9b0f31b37dab9ede119b639156e030d6df12986803612e31e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/ipminvad.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "269847d74168256e94669b38da4ad69a23154347ee866d66c24d9dc9639737fa",
+      "after_sha256": "4f04ccc4c31dc9cfa623140354d5b5a28c13f59a3ead5c273268c24ea22715c6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2000/offroad.cfg",
+      "existed": true,
+      "mode": 420,
+      "before_sha256": "1bb2757e45d7313b0e9444c32de86729eed152b679f1cd2a763f14c755b82dfa",
+      "after_sha256": "26f8920ab252680b43ba666d2e7348a4052536038ffa7a7136bdd4f74057253a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/offroadt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "20676930ee3266da60dd2258c3cb5fba6f21b8e3a170a57493be0dd679ceb534",
+      "after_sha256": "4179fa4b30fcd880cfeb3919c6a37708fe50021f049e9842e845904d76f96695"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/vshoot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dbc1ca6d4e9b8c6e23f4a104df9f1c21e8fb3865a214f8b9cd5b2080a8506363",
+      "after_sha256": "4a998eb52ab4ed9dbc1ddbb7e729a50924a2748ad232f6c606865309bd3ec2ad"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/jockeygp.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "04b59cf3fd10c532289c7e8f6d3f6158af92c4a0af74326aee9ffa6016127e48",
+      "after_sha256": "0da0e9e3b429a06ed9fc89f5949caf4022b6469c9c033cb8a41d52c5a43e50e3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/karianx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a466e8db235b4f4988f7ec5107fe60a4510c315d82f5ac8f7c2ab365ed65269c",
+      "after_sha256": "3ac4d7912531fe9e37aac1884077599b07baa6c2dc1c40e4fc6a7c3b5d1d826a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/kickgoal.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ee04356ad701d50949a48b8581a5a3ece012019b11ccebb66b4ca9ffc61b90d0",
+      "after_sha256": "dba81529c52be822a1caca0114ded35bbfbd6588d91321f7bb1f49ef99e0f528"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kickridr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "482023e435bf41922a90ad9482b284b07e01f95624c499a2bca1464f5948f0e1",
+      "after_sha256": "6aa789377de9dae65e301bf29102515bfdb4c142825aa86b2bee833fe9401138"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/konek.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c7f962c9381da42ad0646dc8dfa9b7ae2cd229eda23f02d811850b571852d066",
+      "after_sha256": "f796d5cd2c3f14ca33a99ff28cd0a3c6e378bb62036facdae5a5e39dc290addd"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kong.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2ea2fa3dce48c852d0b53430892f126850d04029b0fe6e554044d81b18ce22dc",
+      "after_sha256": "86cb51da94fa89003bd466a7a3eaf5988781a51dba68c7a61aca62621ff34528"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/bmcbowl.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dbc439b5d0018610eca38fb1bfe4cf0fae4ac278067267254939e44b8a7b4078",
+      "after_sha256": "4146da5a6de2344ba380ff57133febaec59a7e3755e8a46fc387ac21fca76a67"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/kouyakyu.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fa47192b834d7a1bcb703451403c28a74103c6f8b1755b15c9c2be9a8f5c2565",
+      "after_sha256": "4ca653588d14efc3717fa174b5cf7ed543d758c59d5d8ca3c0ebde6367eeb2b3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kungfut.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b1be1d9057fc11d4e7e4b64028cc1c42a87b16f8697daa6eceab8bfeaafb1232",
+      "after_sha256": "29a5f0217b48ee1bfa02058cab9cde0373470d881eaffdb3ec198044814b27f2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/ksayakyu.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c9e29e52090e138e19de0e3305d31c6e32b1cd66daaf2e610bcbc49f6cc24b39",
+      "after_sha256": "a93572c8cb6766bbc5decebc2127f2e667de39a2a5a089152f4d4bbb0a3a7564"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/ladymstr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e5375696e2eb4374091579dffbf8c931186adfa610b2d40f70a3a214743a11dc",
+      "after_sha256": "e842d57c1b6f66a2cae8f501192341433eb0c9a9e8eadd10bb6dd4a223a92ffe"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/lastday.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0a4a19add8342c5f93f4140875ec3a926ab0d39d7c542ab97060b5cc1eabb77a",
+      "after_sha256": "338eea0171036054b06d5ffc0a797a53c2e2e152ba4e1b5fadc8ec88d9a0d77c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/lastsurv.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4165c13a8065f6e6daeb7e6ad7b29f216ac05dde85848deb5e78c9e930ab14ad",
+      "after_sha256": "36b6d490b1f64a38e6b512a4ea2f372de535643b9280349c4bb331d7f05dec47"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/silkroad.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c9b513907c657dce02dbe2380d5ec521c9011a7a7f696d3db085d4937c24871b",
+      "after_sha256": "3d92639f30b2e7a3ff678e94152613cd8091f15fc8e5bdfa74667f0275911aad"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/logger.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "82032ea3202cee127a66fe4f185ecb4ac8d12678a4ce59c216a5e7307316ad3b",
+      "after_sha256": "5c31985699244625b4b7d9d3424d8e9f3643833de61b7b792f69c5e23e8d460d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/lpadv.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a186e4cbeadd53fe0586748f217ffc19d5b7e959daf4c567813b5dac2f47a251",
+      "after_sha256": "10c2e81a30214e5d6075aedfc8af75a512af1b8ef1f7e53ed71de1298082af2a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/darkmist.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c8cf5cd04376786990e6d56b16584a4fd29457a874d609a1fc0f60f54bcf7e06",
+      "after_sha256": "93e90a2d318067aac2a23a72651e1531f5c5e6307cdd69691bdc528f31feb621"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/m79amb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "76e1a7fbda4cbbe48a383773c500fce0d74475cf65562e03209d98d1b76df8d9",
+      "after_sha256": "1487404c41db1e67d1af729e503f63cd165e45c42212ea260bc173e1b4745d93"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/madmotor.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "26fce27c9f0966b3ec150085af1b4da8072cc42c7a924e1bc391ca0f36bd8f5f",
+      "after_sha256": "d645e88a27d71d290287b089e3d9cb9a54468cff08493bf8072cb63f062aafc4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mgcrystl.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b673b310bbe2c668b77554d1ed5889d69e2cee2194eacdfaca6bd851c170b6d4",
+      "after_sha256": "ddd7331336d137cb34ee3c28771068f09957cde60ab2e519909ba73485e4254d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mjleague.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a64b3ebc27f16c56361aa219db3a79938bad3a55402e6ccbe0ed936f09582f93",
+      "after_sha256": "00804e561990886dc3bb4ac922163289d278c331b34f5a2d5b52b06baa19da91"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mangchi.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "13ca298aaafbda925916c06754e6ae5b3d3888e240d391f129f343a7542d6365",
+      "after_sha256": "428d26bea091c16374ffa62df91e4b575a628902b8089287305245ff09fd5254"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mastkin.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5f596071ddb7c991de8389a776584b6cc5ee7ef0320cee0c3e2523d9377ce563",
+      "after_sha256": "ac52fc209b998fbb2d02c3e7fd131f76952a4e6bd96ace8dffe33c88c50b2d8e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/mausuke.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9b1a852063bce22e648301578d426c215881cbd3801d8f1763c544bc33d01ea5",
+      "after_sha256": "89fc12bf15b4f953467c3b5613a48f1c785e870ce38d88c32aa30c13d821ed6e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/mazeinv.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2536d37055e09bf53c5ce666808dabbbdef9954edc427f57a11f072f1565e460",
+      "after_sha256": "8a7b26d5db0b863e990647e47bcb2d1c8abcf4a46ea26bd90fdcd6dd21a8f418"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mofflott.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6dbb856570d402d55288ea5017eeee339c58ddd3f4576ec31eb58a37751bcc0e",
+      "after_sha256": "411b4672bfb21cba031e1f45f4dd5090701547d7cb2dcccb61aeedeec7b9fc08"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/megatack.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bfb4260acc14107f9a9f9b5234646111af7e19acb7af2014a64a4e770ff6ff64",
+      "after_sha256": "9f5a9fe7704c80c12f16b20ab62bc0586fe04da0fefcb4fdeffa4c0134e6b1cd"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/metlsavr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "78eb91c331e9b58f1c2f565904470891a19d99f8243af875eb89b55d4505910c",
+      "after_sha256": "7bef664659159717b9638811ba5f4d04574c1e070c35f23ed5109722c0b14d7a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/msisaac.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "beaa731524d2d9e73785d797283a8e49b0a666dc7358b42f812fe555e880358d",
+      "after_sha256": "624bcc010390a2fea3dc0518844d0dfb71ced58e177795d8f1180e3ccc6bbb44"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/mineswpr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dbb2bda70016adc8ebef1b7bcec4a43c8825fe5d6b1bb2655e6cc08015c4b283",
+      "after_sha256": "eb6407c1fbcbf68a674bfbb2fff09a48354ba791d98d37fec7057ddb6cbdce63"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/minivadr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fff36c7395b2705f29060183cef3ca063a0216e595dcdb3e30047d47ae8c32cd",
+      "after_sha256": "e5b7c9d81bd5439adac422730018c411bba92ab0a147fcfc02844338ee19d0c9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/cmissnx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9f6476afad4b6dec5f8e0df4a9e3fd1c61e1e258149b788d4d8225ea47593531",
+      "after_sha256": "d0051e25f21553b760521b96353ae7c43f06e3ea9dc8db0b6887750700762b15"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/gdfs.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e3598c575f425b38ec41e10a98eff6889354acf42d5bbdf8f83e4f1a20e0f4bd",
+      "after_sha256": "2c1c67c293309b9c5592137be38f5ed519c0bc0f3da3db343efe214cd9a0339f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/homerun.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "17463b5504315ea357975935d726a2565b93a011f623fbece9957a49ac078180",
+      "after_sha256": "126e5d0518aa8a4f8a80fe8d646c8cec19138b97c5296a7352aaba075776140d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/moguchan.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3aa8ce9f89059524277114062b16489816136c1c56cceba6d44ba79072f5d3f7",
+      "after_sha256": "7b726f03e9ac039ba1c8ab18f66d7f3c6f5d7ae6643151d054517cb6381a94cf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/mslider.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9ff8da1fb1c6d3da80ccd1fa0462091f497e451b674b8fd2546eccd5bae38c1e",
+      "after_sha256": "bb56177c6a47a15b67b3f00c8867916f915e7ab139b2e509713dc25c140ee409"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/montecar.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e8aa4239986b85350f61c2af8d4b1672ab60e4d10d00aa94f4d74e68987a6ea7",
+      "after_sha256": "190613e74fc3a3f3a62edea2f543557acb4d074dbcaf0d9d39b8a684f99499ca"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/msgogo.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a443ba4b979b4c48a418713cbe16be246d83ebe24d8a7ce2a031352a84e11548",
+      "after_sha256": "bc2a811d4468dcab419464405e0d250aca7d80b8ea1660b08bf36570262f0afe"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/mrdig.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c2de3d38c780994090c14f980cde877ee835e196cde9787571f074da451bcf36",
+      "after_sha256": "b905e1c0268d7283c1cf680c65ffe32717d6d546472bb2ca259eaada7b3b1384"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mrkougar.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cf50177cbd1e0a86fec84b638fbc8200854aa56b5a6d799263671a82bff10d2e",
+      "after_sha256": "ba68077bb1358d1d54549a35cd833275b9b959f2b2bd3f9d7c41f8f646606697"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mrtnt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d45572a36f652fb8b4850df019913ca74bdedb26684d061e2c06c754af82bcdb",
+      "after_sha256": "3c93230a6869f51f058c437bfb9fa6856b0b5eda517e947978894f43f553aed1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/20pacgal.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "899e2e34787de1e8d58ac747b39ae74d94b2fc172177f4106c0b1768f8bfa9ae",
+      "after_sha256": "1e00520a92f245106d8c73aec615b5a8ad3ad75de38ed1ba080c50fbcf3c90e5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mugsmash.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "70f47560f732ef5ea49a66422f079b428948c34cf161a8796c9dd7c1b4ca199f",
+      "after_sha256": "5cfbc0def521cd1c01bf0381547f712e77953c8316defc5534cc6312b6754c44"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/semibase.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bc089d6368e41707da14e9f373fd03f74e7b2f05bed9459ea31bb41f21c2becd",
+      "after_sha256": "33e8b7e6ac4d9d06016922ba69117a40da8e64369bfc38df20cdf6a41effefa6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mvp.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c8b6b879daf7c840840459e263b241ad27c1f97aa22f467a56f2ea61f03fc15e",
+      "after_sha256": "250903717ce2674c33b2f465a7aeac5c62611bc10644cf1e149424849a469d7b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/naname.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0d5dca937fb18653afe8f542c5298592757b26e6cf31628bfa06f33af666fd04",
+      "after_sha256": "ba6745f944f783b1cfcb0059da51428ca532e0ed680fe82496c94dec4c418ac7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/neonopon.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4c0dc800301d921b5fe9a85eadfe1c675f5ca6f80940ff8396d5545ff5b1a76b",
+      "after_sha256": "e5e766b68df20d95e5507139c147eff7e68e4afc83414073cc3cba667f69b615"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/neopong.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f5bc2dfe756be058e90faf60d282521361136e1ab509ffe5b836547d071bab17",
+      "after_sha256": "7f021da9c692ae16acc9051f9b470d39eedc0d324d9f76ac1549dbe28ea79ab0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/nratechu.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "11e38e511eefe7d50c58929beacd2029847032f23178453dab9d878953389671",
+      "after_sha256": "0c229c86fcaecdd414da20e2bcb12bce64ce67985700dc42ff4cc9e8176c2d99"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/news.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2ecc5e64413a78b38ea67b5dbf89b9a068c1d1f9722780e0c0e8ef919029875f",
+      "after_sha256": "6ba600951ca5ee69f4b9e6fb65e12172ba96d3332e90b267e8a327d27480f6ff"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cnightst.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9661c001c82daeb08de1aebb9997013674097afbe09cbeb8aa2f7a39e5319902",
+      "after_sha256": "638db65db35d3e446323a6debd345a9fe3b1ea4b471f376175389957ab5850b1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/nstocker.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9cef37d573a9c01e03137b6bd72c83a3495496c57afe21587ced9240be1212c5",
+      "after_sha256": "4d4f7530a76681fb11496c0c91c37290f4d7efaaff9ddf62c276c8c454fdd64b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/noahsark.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2ce468e171def3f2cdcb1646f5625fd2046f12be140b697846be0dbcfa85eaa4",
+      "after_sha256": "c1515246278ec31c8600ee7e8ae4fe56ba2ef57432746256d340e0314d18c97d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/olibochu.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1d08ce583fc97ce7ef41b2bdc8c37ce3a7a34163da98bd4857bf1c21aa9efb32",
+      "after_sha256": "6d2c466728a8e8835345f36febc881cee19ebbee07a84493a1670eff24ed6ce4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/orbit.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1968a0ebf459bf17508a76e60230559e603a35e0f7ce881afdcc5564f2f253bf",
+      "after_sha256": "e32be4918126dd9dc04feb775dcea5fa9ade5272f8afe9aec02afe838f2db8ab"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/othldrby.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fdd08fb63ef362bf6c41ebac1114b4e3ae6fecb321d7ae93697617dad0d95372",
+      "after_sha256": "99f081302eaf67b0bc353492ce45dc6a260b9d6cb117920d8ca30efd7e163fac"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/packbang.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1d3b836f41bad0c00b8891dd80f44c280a68505c97fe106421ce116703545029",
+      "after_sha256": "04b5ff1cff95a0fef397227d64bca955a026dbb40a62015261abc89139caa09b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/pasha2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6c87321b3580616242063d5da9b015d985d321a91a998d48602999fa76a9b516",
+      "after_sha256": "4b3b12e9a8b978a31998ab24b5037e20ae2bf72af160d420f84576566b65f8a4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/pass.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2f7b376757bbbbec9ede09eb8769c641bf05225d40f844e502b540bc87f86ffe",
+      "after_sha256": "7243424e6329ca7fba4022ac8d4dd46129d5cc4c6ee05fa373442ef6138c089b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/passshtb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a4f785ed64075fc65aea0225e5b62fd08cd529f26c3176115a9c30038d9c3ced",
+      "after_sha256": "cef4c587c12ff7ac6672030f60d847fcb4edb930419caa366117378d5a88b48e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/pblbeach.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8dc5015dd1b26c05433dfc1589ba86c2135a04f56a133bd165ca055c4d50d5d0",
+      "after_sha256": "63bfcba61afe0c365897f53388d23452243ed2fed67fcb04575dc39a89df8b71"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/percuss.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e4e5c9b139811c26ed98ca33e7c803c816cb374a8227add808515a081ef76b17",
+      "after_sha256": "32abe3d19f54056b3f342c8459472d4bb01ed000327cd342870d609e00e5f228"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/phantom2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7616a3a8750cb40e7807beab60c56029c9b418554c626729c0ac8ae7ed65f118",
+      "after_sha256": "37c45ef84427782297e93df230f177c09e0e0fd12beca3ddaa6a6c28fdb50607"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/pickin.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b5cb3900ad136725f350ca41b500534515c4fe089bb577d7e384bd1f6a164fb1",
+      "after_sha256": "437cb1168144b1ecadd85f24519ee25e55aa0a9be4088aeb7811e3ea152d713f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/pinbo.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4c7597dede9ab523d294fb66cb47dfa62d5c013f4188e646a6b2f158d1b56fec",
+      "after_sha256": "f6e08e20af2e6d826252d692026755d3c8dd98fbeaf0e6bef0cf8b8b743cd8d8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/pirates.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3f798677675d80bb496e145d6aa6338af417d54800e02ab4dfdc1c3b2b766782",
+      "after_sha256": "f9a5a6a01bad7a4bff3a4844db9d5d39d169cf103a63cf08271cef64e1d33f24"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/pitboss2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3ad875267c7e80060e80d6c497e2eb9795cb03ec60cf1cddcbfb349161a55e6b",
+      "after_sha256": "cea3b7a0f4b707f1a2b170536c937838a53ae5e7765309458447e0902968ba70"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/pprobe.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dfd46186d1dd510a4ffc79d7c6877fcb824e15c1ea3dfe4f06844f291c44e46e",
+      "after_sha256": "a5e87e9d6881a37e9ab14c3d34cdea444afe9379ed216772407906614fd9a85d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/playball.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "71f6f14e2df4374083e7807618afa81f6ffba160bcf543553f9b997305a5df0c",
+      "after_sha256": "714333b4264c30f8247fcb79e588c11ee9b6895258cd8e4ecbe04c24c3400ac4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/pnickj.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3106c3692d49ce526fce4d92a19814fda338f8a3e0e66833c6b99594221b3dc0",
+      "after_sha256": "d73ae1e23cfddb618ff5db134b700d34ff3a60cdff55b034fd3b8004bf2a347d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/poitto.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c0ebb6187a1496d92debff7268d35f6534b05273b9ef0ad012c3ff218b589c48",
+      "after_sha256": "96d18da30214c7e39353410189316f0fb989fed43b14b631c78bb638ab7cb9e0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/popspops.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "067c209386f183ad3553619c358cab17f60ff3267bf36e497e4fb338daeb65e1",
+      "after_sha256": "91e7811d9c61bfca14f1794320aed22f12515f0bcd06dbf82bfe945aff9a641c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/poundfor.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "597e9d1b4a971131e57fd9762f8225feb256d3bb68ca51577e2eed0a0d1c40ad",
+      "after_sha256": "a837bdfc190facb08a57b219df483b1b65f0805f34cdbdb82031577d6b1ceb86"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/powerbal.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f18abf698c1eff802153cbdb920e0c62c7633dd3def87f7de8aad4214f0459b5",
+      "after_sha256": "f9ea7dda9c9515d164e9b18aea28c9266ee5b41831e731c094c087fd627347bf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/psurge.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "de579ffff81c4817b1826070b8c0bf8c9e3ca6e6678578e42829346bb5484843",
+      "after_sha256": "aeeebb4c5137f19290325afdf61bebe672c22f6b7d92aa60c456dd98db12927b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/primglex.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "744429c50fcaefdadbd0088e39671c026459553174c55cb5cb03ca363ab5386b",
+      "after_sha256": "78f2dd34b39a6e369cdafdcaa8a7e28f204d2ddd2b69ec98093af24b217cfdc3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tryout.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ae5dd536c4af6dbe013d149b533a789e56d3ad73d1dd14d22a9fe349db259ebc",
+      "after_sha256": "fe1ad78cd536c6b0d8751f2377b43260f2d44568cf9b3d92b98a225db975fce5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cprobowl.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5a2036587b9385a9614b5fcfde0ff6979c6d772ea865ae4d5f01572bc1cebb19",
+      "after_sha256": "ce82d70f1b60846af9ac8a09f4c039e527ba60b3a108b67eaa6cbba826297c7e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cprosocc.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "596c4379372d91da24ed4dffe0ce7c7d99f6d0218740d5f5edfd96fb338cf3b0",
+      "after_sha256": "3d6b555b77140d3b43550fd4f7e498a8b682ea5bb81b72ca2698e21abd397e36"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/prosport.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7eab38567dba555b1f1399e73ea9ffa96ddc7acb1ddaafeaad404ad90fff7152",
+      "after_sha256": "b8cbfeead4333f84b05ffc9e3d8f0bf6274562a6714845942d5cef2fc65d3251"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cptennis.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9c0a63275da5f39918457597d69d119ef9f868e6866091519e97ca8c8404d525",
+      "after_sha256": "e7446b140e38e22329c79cec9e65da6e935f3d0a1f2fe855cc7ebae19677c889"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/progress.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "99536182ccc38d10e2862ea610c2d1bce080b106e17a71de0b097acda2ccf7a3",
+      "after_sha256": "f026950071fc04749cba9bf9f095a40f93b4aff35d1dd1dad6f6c5c00eba5b67"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/puckpkmn.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "71edd5e72ca024a0c0818a8516d51a202f9ae183caf67826e313c47ee5847fed",
+      "after_sha256": "838089081f6f67c357806dab91dec1e3de0626850ab987a7f1338bb7534b7df8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/pururun.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1d63bab0561301f9d6020e06e878dd60a519290cc91b1c3a29df7a0ef9e1654a",
+      "after_sha256": "27af865d79156230b072ce41f2497ce96f56dab6ebf5ab2870fd982eb98b6d14"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/4in1boot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "06784775a64508153f12ba75a51db4b3b4c52b1d894d06ff83e13616142ca9ac",
+      "after_sha256": "b1c7dd472b098db3c572764f6eb3051405c061f5df3f0bae3a4c39fe62b68980"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/phpython.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3a85df5eec7afc004e6939633f756c301f9265ad7d40a57625eb5a3502d7c5c0",
+      "after_sha256": "fce77f319cd7e2189837309a21d4c5de0e90c057cc894f3e01066d40aca4bb1d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/radarzon.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c7ad5b4fb87b5afedb5afb16fbee1eb7657500ba9eb050558786a68218c765e6",
+      "after_sha256": "444cae827f72f773300c79b115caa2cbe28ff8c10475804687a39761f88674f3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/raiders.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8cc86ade9d6b8bbf090b3ea76bb37a339c892f0f202b7960105661a836fdfee9",
+      "after_sha256": "c66cc6df91eb8b75a8b37379f1236bb1f57935a595ab69b8beda3cc267a2a9ae"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/razmataz.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a3056b330efb0b01a6fb20689011eb93a422fb1a0f747d0201908fcc9e3371e1",
+      "after_sha256": "20a80114efc028715483c7954d4cfa7e428cec5d878349978eef2bf3883b0b66"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/reaktor.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4b0261360540131e2338ea50dcf4be9785fccedbb7393d5c2e8befdcde8885a7",
+      "after_sha256": "cf119c0231b303ffe9d1ea69087be68bc9b5349eac22d95573dc7e8050c66b3f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/recalh.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a7662699d2f917769e25fd6163575a5bc603de9af62fe1600019ccc33c341620",
+      "after_sha256": "1e5af4fb3bc4723ab656c447a5f9b9da5060888d1519e44eb7ab2310eec724c2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/redrobin.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9a3227b54db26d0ad9491e8998ae6039c2b41a0142192943f331308ed65179d6",
+      "after_sha256": "3447173db1fa349fa2a26a1f232ff5682d1a2f5c6866ee7af0ceb293706d814a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/ripribit.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "737eb1c2fe429f92607db0dfb79270dd375b007493a632e36489d84b0d323545",
+      "after_sha256": "04730f2e159400575d0c926920c3ff8168bafc5e07fda60fe79647cfc0118964"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/rockduck.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ad42e4e5fbf5eb987ba678314ed8526ffeff07f606facf330ddbb6ab41a14c9b",
+      "after_sha256": "c1fef2449b21efbe80cfe0e439af9ca875ac7540c4652279914708d6c78dd349"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/clapapa.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5509c59491dc6b2c900b39952e851aa8d27a82626c12d3081cce26d09b4a0532",
+      "after_sha256": "239a223e13cdd00932df1b7c38344cbb119c09a02ec3a77e73427ffb7253ac6d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/rushhero.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0bcfaccc9a305d9f2020b4551bbbbebcecdcefab1165ccff800f67fae2814fa5",
+      "after_sha256": "bd5f5de10af512de2c0b982de4dd2bb5143cbe40c780c31063f13261df4bb1e5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/ryujin.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6415da6726bc7023ce4761e94040a538687160025f401e84ec21c78f0edf3555",
+      "after_sha256": "79c458eaddadfe3004a312ed3c5dcf753c29b0981caf19daf7804a0f5bbc9c4d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/svg.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8048a987181fc4570b2cf18f9a02cd7188c3eb3e8310ae6edd57dc5ef41a51a7",
+      "after_sha256": "81419fd9779477186b23e787cc8d2125455b5e679e59262f5b0849aa2b412a6f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/safari.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "68c52893be9cb1eb6b3ddff4b740851e7e691fb5898bb2d3ee85b2448fb703b0",
+      "after_sha256": "b57ace172dfdfa486d6f49baf6741ef3846ac5a007c091c0a5e99f0de53fd4e3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/tsamurai.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b773bac60263d5c0db33a922869334738b80ff2d92e469e0637095f89014f96d",
+      "after_sha256": "8b967fdba8ef7a2558fb4478cec733ec51b1bcbfed22d01b1aa2fe40edb39169"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/saturn.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6415b361789b436d3eea7fece6587e42fd9c4c0ef1cd4efd457ef56fae86ebde",
+      "after_sha256": "16a5406eeee709aa138d091ffca4db769ef97412b9abd85cd935b7461ad31da2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sauro.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d08c9eee207fa06885f878858988a7770a65155b60941cac8d427984f1cc77c2",
+      "after_sha256": "f45b38d8bdbe23454924c61cf442ad94e6106dec9b2d94ff690b34bdb3060600"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cscrtry.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bfb6a98d99732bbaed87b5735ae5ff78e60009bcd7c9f096e094ff26e771dc65",
+      "after_sha256": "6ae78dfc269ad665a01b9a264da655242317e8689d1544d958d6b880fbc3db49"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sdfight.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a3e3a4ef66e1a9586fb80bdc0424c2a62fb9761dd37c8d7215743a9276f43ead",
+      "after_sha256": "b4031a7a77d5dc671a455bcd30e1f563381646509c160f443a2f60e7d78f42dc"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/senknow.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "160740df6bbc7123a4b6e09fe921b221a902c7f6df65544ed1fccb41f341ca3e",
+      "after_sha256": "2142aa8b111a4edec0315fcef3b21abe69218216ba38d19c7d10f4291dd140ae"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sfx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "868c31efc69d0ace232aea8f81f1254dd9cc32b2df635d520e25c7b479819202",
+      "after_sha256": "22fb1e31545a04725ad8ff2425f5a9378049337d8645051b2d76d5f5352b6137"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/shrike.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d4c9101b5c3257843446a37e4d883234d433281705d23954edcd3a40ce6d5d15",
+      "after_sha256": "c9b65544763262f787b09778f83bdc5004d57f2069f3e42b97f5acda68085d24"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/shuuz.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0ee5102e82de0b628453be4b21ff9a96a93b1f4994d295697f4c3a297015c969",
+      "after_sha256": "167aadff4fcb8c8af845d0423907af2ad15ab956c8161c765480d84ce3afe6a8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/skimaxx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "013dae3397dde77b876044977b9d846eba7de09da3d702767024286fc0dc0971",
+      "after_sha256": "f1fc1d77dfd3514890fd0bfde787857eca1acdc0bca3653f2c57ff57eb3dc43c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/skyarmy.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "79370485518e597f8bbc344c7682873416a09acbd1810dca60e6915ebe0d9320",
+      "after_sha256": "37b9a09f02b5c0126a6fc08038a0d4a5629010c9474afd0bbca5836826c7f1d7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/skybase.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "acc7b1d0abdd2fd3f390d1acc3709446e3466b2aab4996e606481dd4d5eac0f9",
+      "after_sha256": "e12c77fc15360e9afe267e86aeb848b65ad0930e78d074f54b7b0d36748df799"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/slapshot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b5f75e3b2c5f9128c954512521e2a225ede3b2bfea95014d67b02d2fed854117",
+      "after_sha256": "c3a349b5ab7faac4871fc02a3adf51d91d6def4c8a62552ab61150a3bb5b3ef4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/slikshot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8385545cb6fcc4d3560a8788f72a4596499c2fd0c8b31f57afad81e9967b7ae4",
+      "after_sha256": "fe28ce3c0aef9ea71d5b33667f7470ca0eb6ca44736773deb595d48ae235e655"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/koroleva.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "06eac9fcb4eded02fd89c2957954e8cc108c21ff7888aa994b9647c5f703f8b4",
+      "after_sha256": "791d5e1af91be37de3b59dfce51a056543c2c3892a80a7e9d75b3078ab6a5163"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/snowboar.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e38e46b11315365d7583582d09cdb4019590a56fbb6e43246f1f311379aa558d",
+      "after_sha256": "449c8a7cbb35094e7986443754198f623b5a93d21b1a2d4957163b58d8077498"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sokonuke.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2209672e34b0b8192f1b58ea13d430442f656e0cf08bdf010bf7bc5fa80f3184",
+      "after_sha256": "95a4dcbc61b3ebe66534ae3f1825c739d5f111f78ea3e56789549d1c68800385"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sotsugyo.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4aec73662f16e602470937a6745e22d723f27f079e3891b7fd7328ac775e1475",
+      "after_sha256": "49bcbe54a13b1514abde845993aea40d8fa4c78c4f292a4eb803feea9c4d3191"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sstrngr2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fd6db7eb708751490c8358229ac29b0998e1f9e2c89553a146b97cf172563e10",
+      "after_sha256": "fb4fd2695290c7bbffcfb09d57a4acac73a95e83070db12f6e87ca177af5d790"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sparkman.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9c959b063b5ca8cb7ed974a3dc60d360c7dbf7c6199df4300feb38f8a7227420",
+      "after_sha256": "54bc817082b6be75813d3d0a3a749561dc0fb6c3442aedc0f469854750a68182"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sparkz.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "26419df32f11ea1b7e04f66257b8b5e1a8dcc648c1a44d4fee696aca12ed3fd2",
+      "after_sha256": "30bd82d0a104a5b18710ba9305aa45073401b75b732f94af0417d9cdf534d9c5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/spclforc.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0a41d4f0e3f6eef08b9aee72fe9fb7ffeafe2ac9f6474e70711820ff652de69c",
+      "after_sha256": "c13b4025fcf92d9c2041d36149ed94a27ffdddd74700542e4893893fe162b907"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/spcfrcii.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b553e1766fb36def7101cfa18924a2ee5df42242f769a8fcbb886c1c6a1a8637",
+      "after_sha256": "a4561ba403d7bbb6f2d9d358dbf37e6b124fad90a54e6721ffa251509f1144d9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/speedspn.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4876a1de0eaed028f8dfff644c0b07f98c3275169e9ee8b7c597d4e875c7cf21",
+      "after_sha256": "88b1898185974d088b55bac0f5b8dfbf05892b6fe2795a3dbd52eca51cce2eaf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/spiker.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bbd8e4f5c22bf18c06cde785ea0fc88f8f5fb54e3f57eda68487ba887bba1644",
+      "after_sha256": "06440ee5373adee7bcdd3498784be8e0366d6e8887237039fb3ef0c45f51af54"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/splndrbt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6827ef7ae825f775c438c699c41d1e16d0866c7d6d1136509abf61de705ebdb4",
+      "after_sha256": "1e5ee7fab8f3ffa7fd16fe5a2f2fa604f3de2145738c58a3cd583686efcefd19"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/squaitsa.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "902075ac63d466e59c9c62882fb6d6895ed0fb28a68d0ad055613d0b6c64a3da",
+      "after_sha256": "23e39cf75d897ebbf67e6df9f90610f6b117f5b393d09162741c603dfdd041c9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/starcrus.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8de07834b013543f1a055dd5ee3da2d4ab6e8da52907b7c6af2467e421f9000f",
+      "after_sha256": "e5c91f0a85a4251290bea77bd8a36944bcc15db4fc3511319b029e5e55b8786a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/starfigh.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "42d3f55153b672ef0f965389687e2536fe16d6c0693c3af3b885cc4e014f5629",
+      "after_sha256": "e92b71a5a040459bee7d45ff6ab0967319e893f580c4bfce4e82ecd859e9f04a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/stlforce.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3039785bc66bd4d8bc52aa7641ee88553f2e4c50dd2f055758193ef7789bc992",
+      "after_sha256": "3e267ddc1c88018d37805f369701ede810e25ef9f91284a28298563876da7f47"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/strtheat.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2b9613eba80a1a85c10a2e598520104638c1dae90f43d54f9f8bae14b028c977",
+      "after_sha256": "efa60066b3313949f6467e1289daa732471b260ebad925b85c922be31c2d2dfb"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/suprgolf.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "715bb375980cf00e0504ae75c6daf606031ac5df58cddb7138adaf8527459d7c",
+      "after_sha256": "b7d352a06c68f4665e892d11acd73f0b261af1cb329994c613988c6aaf7dc937"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/sfkick.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5588c73fc15b1a3072370a3775d4305f0be2136a08fab840ab8151b6a479550a",
+      "after_sha256": "b397ff50b35033d1da448c0893e535b5675786305b3d81800c32c24125df3970"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/sgmastc.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b88cfd9689bae4a065b74387998f0a0cc0d05842c6575c17ebeb71b4b8b3b848",
+      "after_sha256": "f7031d9ec2192a6b5b96755bbc94532fcb91463e873e9f42ee24b54f147b2c34"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/spitboss.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "71db6b039e4b8bbd4e8287238dbcf98166847bd88b302456b14149dab9911dfd",
+      "after_sha256": "0e24de9d8a0621b7bdf630b3455c274fa90ab77510b3ec9b9a344cb2b1102cd0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/ssrj.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "33a373c66551bb43f1d1da9ec2fef7c4bc4e3da4d7d899f88ec65774a54bd337",
+      "after_sha256": "32016c9df9ca4dd9e6448baa109472fde645bf1e6c8327c8c4602c81d49612fa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sstingry.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "13573fdbf489965d641c9a1af8dada2cca6989ea911fbb77f5e3edc215a30c31",
+      "after_sha256": "8a2e7a57e7369f0423bdd7e324f0bf116575b793d0b64a0e048652464ad34a08"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/suprtrio.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "01ba1af4bff7fe65dca3ea430098cb7c36fee44ef44c223baad10fedf85b0b90",
+      "after_sha256": "ee8818c7c5683436dfe1640702ece14de34b543a97ddbdf0de8ae16dae6445d5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/svf.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "280aa10fff5616c45c87923e080f9850dfb0aa2bb8895adabab071c2d073b916",
+      "after_sha256": "6bdcf3ef0129b0c4518a13104323e79cc24264c179fe2e2a0612d59dd787aeb8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/superx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b4d74fbcd30fa42f46bf4bf201547601fdb8bb252c553e30db32a8d94562c21d",
+      "after_sha256": "ef8ee994d7201c314668d8f4d957f8776412e4b6f8f4eb061e4d52854d24e1d9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/superbik.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f60230312bba6aeb8d80a7e433f8068af5359f067b481b443b98844f4105920e",
+      "after_sha256": "c90e2c3295c2c35f870a844ca1bc0acf899b1acd571a22cc68f4ee67d39facb7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/cupfinal.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7e0e554aa9008e9ca9422f1dd3db375492524284adc886483d50acc0a8f90766",
+      "after_sha256": "030bd0c042fd76a1ef807859c86df6f83dad00b97275e861452e25ab58135666"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/talbot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6d2d072070c56eb5778a0c026ddf82c2c8a684c163c551737e39e7023accbbc2",
+      "after_sha256": "17806c96c1d38bb9a6ee226de67aed7bc71c6adcb92ac6b79174658ae2ca4a79"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2015/tankbatl.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "db3a5a78bf38b49839dbdca838832e2f9dd97b8b3da282a303e6a039de3b9b73"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tgtpanic.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c41da48c3ec8ad1923fb7d88be639bc8af002c8fadb3737b814d3de40ba1c93e",
+      "after_sha256": "201c170bd72994107aa5d65deb2541b8ef73fba58fb7f822d7e8d4e80680a0a9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/taxidrvr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "955b35235bcd9b439955d69ce182313513c5eb39326733b9f9d9f07f87fd9385",
+      "after_sha256": "789d69e464d2dc83cb1fc0c075a252b52b3c3c6c91f6ae47f710c0627d774519"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/3stooges.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e1a631d79617c2716c6a217ba147814e7947c23960017ee9f6ded2ae190ad12b",
+      "after_sha256": "071fe3078dd17a584ec3751d4ffae20a05e8fb9c20addf939b923c49c33e259f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/toffy.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "22f42a5a6711b275cdbe4f20895362d46e4d9f1fb2c8577b7378c5257f9c681a",
+      "after_sha256": "23b40d69d478d066a421c55c431dcddc278009e97356d2a10aa0840588c931e4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/tokisens.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0a66703ea84dde9a6bc1a29032b97a529dbc0a8632ddad5d16cbc31c3146bd8c",
+      "after_sha256": "455bb25ddd9abf340e8982146abbe490c867efce795e37bcf05358a43267d836"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tomcat.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4bcde73db8f492a732f52700042feec85bd59e7ef20d69a2816173d00a2fcb92",
+      "after_sha256": "00832fc5559d845aa8257b0480c4b77424e16c09b7d01851df4adf9024269478"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/topshoot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "881ddcf4669649374c104438b3337dc81f78e1f7bcd3294b79bd7b37e3054adf",
+      "after_sha256": "eb4af1eec4969da4ecc30a8003cc5f1388ea190c7d1ec45a86cf17e6e236ccfa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/toppyrap.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "86fd7603d8f2738c7f61b6250e3f976807be91073408d090752ea9158bcdef7d",
+      "after_sha256": "7c6eda79ef43df087adcc1e9be4df1115c8a3c0d412305675948ce51ef10c948"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cprogolf.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1b2db633416c407e6bdb2efcdc072d84f13960f5202c22b1c219167aebaf80fe",
+      "after_sha256": "f652abdefa240c17f614524d26aa1ecddbf85e7eda4b80ec744625d1b51c1f26"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/transfrm.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c1c9a9111c89865948ffa49f9e9f660b169127036edb60890179b3017a27e2f3",
+      "after_sha256": "afbc4ef6e5b55d204957920740036a09f81e6ba2682833f785dbe1f5113ac17b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/totc.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6d62ce7cdf2a33f44af5c6d164061496ada1f20cc8f2b014341acb9f1adb21b0",
+      "after_sha256": "cf45379b7cc9dd4fe286594874064a398d82215d94d3e30412c43b777054612e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/tripool.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "82b4afa4d471e3e278fc20900dbeb0742c13c9340679caab7811633e49ef87e2",
+      "after_sha256": "97deeca5cf78a2a1a32d4062b6a883001ba2d9247c93fb0f6425cc83b645ff12"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/trisport.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d55c2e4a7cfc915febe0394a473660ce0a3b266a27765bfb8c403522cedd0d1d",
+      "after_sha256": "670bc5c45614ff37c1d6a42b26bc56a460aca186761be1787d2a581e607de9ef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tutstomb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3e255c9525be5402f5ad45295786b27db7a3a7d622a2de05f7e6c887ee9c0f0c",
+      "after_sha256": "2285c1201d7b77d2760f4da1cfa6b5f6b2e64a52111315f032f8a9f42734514c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/twinadv.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9848710b2587fdabf0894e74b46905ce05310dc493ecfc7e25aaf620456b234a",
+      "after_sha256": "78c0ebbcf8a8db58df2d12a1c8a4d59821458cac39239809b5c835981d0308b5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/twinqix.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "76db46c0e83a51c4204bfd655172196cf3a49e57111f5deb064daf2f4612b71f",
+      "after_sha256": "c5e639fecc61f7f7f33eeace17541523593dfdb973d4ffdf71322d77a59dcc1c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/usclssic.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2c77da2e6b2eb89d419e2c9e940ddce0b6d9404d9839c2231d259d5688c06674",
+      "after_sha256": "e0eebace46f7d58b4b6e1809bf37af5f4c80420ea8cb8b9a73dbc400caea8f14"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/uballoon.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "208765960530d60a429fa762356c71e3f03b2dbb55fa389d88b4a6d2bf98d764",
+      "after_sha256": "37089446ec6c451b7e029b17ace8391b5124c6fdc2125fd1632f4ba0ce35070e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/upscope.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3c75a6552af1175d873de28db74581a8bc2e109e5be6473d34a2c5d83de82ff2",
+      "after_sha256": "61d80419291bc78e9dd4d811a956dd4ac2ff16df285cd59fb627b5600e849657"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/upyoural.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "573673b4a4c7c6c83e1db9e46b236122d43cf32c762455688f291f60e0a4591e",
+      "after_sha256": "ee1979a4012aa182ba791f69d98fd9265f817f50fbba7b9edcbca430596976e8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/vamphalf.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "87b5eddffd22ac13983aa544236c4f071c04984b0b30085f3ca11af4b2c38890",
+      "after_sha256": "6943aca6e97b29f363ca591d3900d8d039a849e017f11b7af460855ce71bfe37"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/victnine.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "80593b87d8a0635e661defcf04bb8ad9b25726c125c4d9526a3c9adaa017728e",
+      "after_sha256": "507c5a4f17e84a55182565be7c1541e2d40043ee804c0fe79ac4bb93f8f78bac"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/8ball.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c2a95719e6e690bae208135815384851d63cf6ca9455afad5a3f0c4e0445fe83",
+      "after_sha256": "0448560c60847a8df9e872aab531dcf88d8a1f3ee5a1fcc06c7480a67c6b4f87"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/vidvince.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a23c0187c74d663a42be0654984f24965fffe8c6c54eb66de7ce6bb19accc588",
+      "after_sha256": "e7051f39c7080f85a6abaaf2c8f26839c49c90aae7d453962c7072208e6ef621"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/vsskykid.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7478cdbfb793626748034eace03db8fcacde956136a8270160c29e64731e88c4",
+      "after_sha256": "555adfa804abba9b1b9e8811dab3da9c28dbbccbea58926a2b91538e704f6222"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/tkoboxng.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6bf5eb116dfd7cca4827b6d79299979fd2e24a8f4e0852fbddd956e312922c3c",
+      "after_sha256": "04ab17a855a56482b45e5fcae6b0342a5f340a70208adfb749e6f422baff1e7f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/wwjgtin.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "20e899a8022c9f31892be6e589f54ac079607fabe1063b36f97e8cd64690d859",
+      "after_sha256": "3ca710f24eb2c8c2be9b8efffef9bde129878974f089210a9edcc24cca4f937b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/wwallyj.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6518c2a82da6aad60976be408b3f98f0753a100c72e7a1ab3f13b3e87d338675",
+      "after_sha256": "a96d73cdc44305ebec88dda10394b34118532ea8316e30ad59ee9b61ebb4cbff"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/warofbug.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0deabadcca61235ebe129c53e0aa9769847afe7abb1907a338b404d10feb0c5b",
+      "after_sha256": "425548d1fe8267e10e6065e83382d6d558e30c36c0ff3ca1657671378c5c2bf1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/wotw.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "89d055635f5776fc42fea941c4bbfe5f4c98e3e458a1a241d5018c7cff01802a",
+      "after_sha256": "ac5572db0e3ebdd0937b3428c483a367a1405ba7d5d82292f27f94544e8663cb"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/watrball.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "81ca327c1f4e23129c155e88f9a49cfb2910e3e943693bb72faaad0d08137bef",
+      "after_sha256": "67a2c751ed1fe775711d65d8f7416f536c93276a89e86887b22a8f53473efbe4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/wheelrun.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "98ce378b053260fedbe67c86ace03ee2b6aa881600c15dce7e91afd104448a0a",
+      "after_sha256": "ea0d6db763dbfb7274ce161dbfe3144b6814c699d514cd85aaeb5859afaed88d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/wilytowr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b6016bf639f8010c6e2d126317bc719e1df000c7fd9e406f51c2a4faf0bc448c",
+      "after_sha256": "c82331437eabdb22446e497a24179a996e690ad3bedcf2bc36387c9e1338a58a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/wits.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a97677094f826e6e8f9c0fe1304b595ca9d4c081b6829f7826c68b3a83435618",
+      "after_sha256": "1632ad7e907328881ba1f194458f8d7e3e0abfe12ef9e26e30fca2c198165ac4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/wizwarz.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5fac654deda8c97f5ea5ad3f1c3740cd91c9e4ce5923e960b72f706f02944edb",
+      "after_sha256": "730bc089f2bcee253965c5d4140b75c0faff94e26619c8a541c8456944076eeb"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/wlstar.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2e4f21dd97a13a48da1695c72b9c5d902dac11add9499ecd43ec2a7575594590",
+      "after_sha256": "98e4cc66feba4701e9799fde41d9004a5e3abc65977b05e56f86f729dac00093"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/wbeachvl.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4639172e2b6eb303df17f182f7a542d34130ad15118643c067fb0ed20f7286c1",
+      "after_sha256": "5d76a35e85ae485ea2e193f7e2ea7348ec180b6555d46c15a819dba61b3891ee"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/wpksocv2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f3ee41d200e218bae7f05428d533313a499dd3f4eaea89d1c42207f7d3ecfcaf",
+      "after_sha256": "7dc132326a20793b828f0679750e7737b933fb7a96165dbb2d6e1db708554e22"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/xtheball.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2be620c8d6c9996653bc4a294dbf7aadc6373d9c02f5bb444f1731840d7bca56",
+      "after_sha256": "12f724cf3c1658c4c3c02f59c24ecb3a097085b414a2355f9dab198179958e42"
+    }
+  ],
+  "runtime_test": "pending"
+}

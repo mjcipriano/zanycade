@@ -2,7 +2,7 @@
 
 **[Coverage of the whole library](COVERAGE.md)** · [How the library-wide guides are made](METHOD.md)
 
-Releases [v9](releases/v9/README.md), [v10](releases/v10/README.md), [v11](releases/v11/README.md), [v12](releases/v12/README.md), [v13](releases/v13/README.md), [v14](releases/v14/README.md) and [v15](releases/v15/README.md) cover the library from most to least popular. [v16](releases/v16/README.md) and [v17](releases/v17/README.md) add the last games and correct earlier guides. A later release replaces an earlier guide for the same game.
+Releases [v9](releases/v9/README.md), [v10](releases/v10/README.md), [v11](releases/v11/README.md), [v12](releases/v12/README.md), [v13](releases/v13/README.md), [v14](releases/v14/README.md) and [v15](releases/v15/README.md) cover the library from most to least popular. [v16](releases/v16/README.md) and [v17](releases/v17/README.md) add the last games and correct earlier guides. [v18](releases/v18/README.md) covers games moved to an [emulator that can start them](../docs/EMULATOR_CHOICES.md). A later release replaces an earlier guide for the same game.
 
 Games that run outside RetroArch show a [launch card](LAUNCH-CARDS.md) instead.
 

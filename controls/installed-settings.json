@@ -178,7 +178,7 @@
       "command_available": true
     },
     "arcade/sonicwi2.zip": {
-      "configured_emulator": "lr-mame2003",
+      "configured_emulator": "lr-fbneo",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -458,9 +458,9 @@
       "command_available": true
     },
     "arcade/archrivl.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/unsquad.zip": {
       "configured_emulator": "lr-fbneo",
@@ -1273,8 +1273,8 @@
       "command_available": true
     },
     "arcade/sboblbobla.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/bublbobl.zip": {
@@ -1783,8 +1783,8 @@
       "command_available": true
     },
     "arcade/combatsct.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-mame2010",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/toto.zip": {
@@ -1973,8 +1973,8 @@
       "command_available": true
     },
     "arcade/vendetta2pu.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/critcrsh.zip": {
@@ -5818,8 +5818,8 @@
       "command_available": true
     },
     "arcade/mspacmnf.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/20pacgal.zip": {
@@ -6183,9 +6183,9 @@
       "command_available": true
     },
     "arcade/omegrace.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/onna34ro.zip": {
       "configured_emulator": "lr-fbneo",
@@ -7388,8 +7388,8 @@
       "command_available": true
     },
     "arcade/robocop2j.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/robotron.zip": {
@@ -7783,9 +7783,9 @@
       "command_available": true
     },
     "arcade/sonic.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-fbneo",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/goal92.zip": {
       "configured_emulator": "lr-mame2003",
@@ -8303,9 +8303,9 @@
       "command_available": true
     },
     "arcade/spacduel.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/sdungeon.zip": {
       "configured_emulator": "lr-mame2003",
@@ -8583,9 +8583,9 @@
       "command_available": true
     },
     "arcade/spyhunt2.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/squaitsa.zip": {
       "configured_emulator": "lr-mame2010",
@@ -8683,9 +8683,9 @@
       "command_available": true
     },
     "arcade/starwars.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/starblad.zip": {
       "configured_emulator": "lr-mame2003",
@@ -8933,8 +8933,8 @@
       "command_available": true
     },
     "arcade/ssridersubc.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/ssriders.zip": {
@@ -9333,8 +9333,8 @@
       "command_available": true
     },
     "arcade/svcsplus.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/swat.zip": {
@@ -9493,7 +9493,7 @@
       "command_available": true
     },
     "arcade/wc90.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -9693,9 +9693,9 @@
       "command_available": true
     },
     "arcade/esb.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/theend.zip": {
       "configured_emulator": "lr-fbneo",
@@ -9813,8 +9813,8 @@
       "command_available": true
     },
     "arcade/kf2k5uni.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/kof2003.zip": {
@@ -10098,9 +10098,9 @@
       "command_available": true
     },
     "arcade/titlef.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/toffy.zip": {
       "configured_emulator": "lr-mame2003",
@@ -10513,8 +10513,8 @@
       "command_available": true
     },
     "arcade/uccopsar.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbneo",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/uccops.zip": {
@@ -10703,14 +10703,14 @@
       "command_available": true
     },
     "arcade/vindictr.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/vindctr2.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/viofight.zip": {
       "configured_emulator": "lr-fbneo",
@@ -11348,9 +11348,9 @@
       "command_available": true
     },
     "arcade/zektor.zip": {
-      "configured_emulator": "advmame-0.94",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
-      "command_available": false
+      "command_available": true
     },
     "arcade/zerohour.zip": {
       "configured_emulator": "lr-mame2003",
@@ -14570,5 +14570,6 @@
   },
   "remap_files": {
     "/opt/retropie/configs/snes/Snes9x 2010/Super Bomber Man 3 (Japan).rmp": "input_libretro_device_p1 = \"1\"\ninput_libretro_device_p2 = \"257\"\ninput_libretro_device_p3 = \"1\"\ninput_libretro_device_p4 = \"1\"\ninput_libretro_device_p5 = \"1\"\ninput_player1_analog_dpad_mode = \"1\"\ninput_player2_analog_dpad_mode = \"1\"\ninput_player3_analog_dpad_mode = \"1\"\ninput_player4_analog_dpad_mode = \"1\"\ninput_player5_analog_dpad_mode = \"0\"\n"
-  }
+  },
+  "updated": "2026-12-24"
 }

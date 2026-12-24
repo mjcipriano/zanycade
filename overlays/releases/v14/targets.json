@@ -1,0 +1,2444 @@
+{
+  "release": "v14",
+  "games": [
+    {
+      "slug": "lastmisn",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "598aef9a6f05ebd5f08c12fcedb2d457199867992bbde74f4cdd8a771b46e626"
+    },
+    {
+      "slug": "twotiger",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "a66309c240937fc461c3114c446711dad69a707e4a9e9060ff7d769d80e97b55"
+    },
+    {
+      "slug": "fieldday",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8bd9b7d3eb39dc70194de5f52ada76616e55a2c1c1ffd44b31a996fc04e5c462"
+    },
+    {
+      "slug": "scotrsht",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f4956cb853f553aaf622a393d4763354b7d74704bf66043d5f96bd6c29534f88"
+    },
+    {
+      "slug": "tail2nos",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ac7567cd0b5c2f64f62f01c3d7f3631de65632687ef48efc3361d6ea73d8e69b"
+    },
+    {
+      "slug": "vastar",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e3e5a23e10ea35658b51c60f85c3ee3fa79c19a463269d96872c3127d42dbe8c"
+    },
+    {
+      "slug": "zingzip",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "94f0e58bad66f6adbed981beb3207e48556f0d9fe35d153c9910b7ff83fc8aea"
+    },
+    {
+      "slug": "nost",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "38feaaf977cba09ca4d142690d12e23c2986f53681c4cc11daf33312e61abf35"
+    },
+    {
+      "slug": "markham",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f87f8d43e880dfc038ad7683d5300bd0bec1092862c353a39d177aae40d3c62a"
+    },
+    {
+      "slug": "apache3",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "05aa23c3700da1062b9959b56c5ec5ef6dce487f0973648451fe5d6db1204ef4"
+    },
+    {
+      "slug": "rjammer",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c78d9d851e95b6e001bbf0abbb26a97c31c68be4d30de7581f7fb89038182242"
+    },
+    {
+      "slug": "roundup",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "fad1549118d904ad7e30c0656f71f5c482a3b6730dc7530f0eff517962700fec"
+    },
+    {
+      "slug": "roundup5",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "b909e591d083147de035254c6a6909640e531e66cc1be22813dc004675051904"
+    },
+    {
+      "slug": "stocker",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "90e3218cf4d7e7d053eb5d33e7b193ce031a6ea71048516eae4c73564ec9f55d"
+    },
+    {
+      "slug": "barricad",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c243f27bcbc462d486601d712c0062252eaaaafc6addc8e9fd642e2570170f57"
+    },
+    {
+      "slug": "hotchase",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "1ac0e8725fe4b0b5348dc1e7834010cc4993e7a20a9a7851a1f0c82bb458b7a9"
+    },
+    {
+      "slug": "mysticm",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "13660df6590e27d57c1388b04ac8b62ef3d91db8f928a4dcbb0229136f3ae325"
+    },
+    {
+      "slug": "raiders5",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "32b582c64640160beb896a753020a4df901beeb0ac27d54914ae667917f536ba"
+    },
+    {
+      "slug": "sarge",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "6b28b6066c61f8c45666d5fbe8a406379494064947c7838007b18d230e9fe048"
+    },
+    {
+      "slug": "funnymou",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "b672198b1b1cc402a5c7ac2aa2bf11c47426042e23af96587fc6e8c61ef580a0"
+    },
+    {
+      "slug": "hcrash",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "df4054f4cacfffd1e65c9a2dee85ba341e04b611b2dc6924640dda0143c8a87e"
+    },
+    {
+      "slug": "minefld",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c5eb23f2d254dd9a45093fe5ff8cc1f90e3baf38867c74ce1b8875bba07849a9"
+    },
+    {
+      "slug": "battroad",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a8f4eb0676c3a96765416c11729cfc2c7ef24d939c4c11aa15b7b65681dec13a"
+    },
+    {
+      "slug": "wiping",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4b2533534fe4001a63510b74ba9578b4fc446b9ab43fce3e186875c18c5b15df"
+    },
+    {
+      "slug": "darkplnt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1baf7dbbffe9c61baa6ddfd0e47e07e5d1dae0e204cf839e27a0992bcff180fe"
+    },
+    {
+      "slug": "aafb",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4a4b9ca1874353bb56ae5480e678a799bf9f5a0d73b913d8cb10595431d35f02"
+    },
+    {
+      "slug": "cop01",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "95f8fba9b96ca5ad8a378fba700ad4504bde8dd1b2330e9b34018b05163e9f33"
+    },
+    {
+      "slug": "nova2001",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a2bfb0c656bccaebc9dbea73adb39ef03011140d0c75f32784f7a1bdffb7111d"
+    },
+    {
+      "slug": "pettanp",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "b3817c0c6f59b7072ab11dc60eb7aca8e87bc77c7342cbf3d9ae016ca24811f6"
+    },
+    {
+      "slug": "samurai",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "5e1860f1b13aba893a44cabbc86789852a1abe290fa03bc3ae3cbe05962aff3e"
+    },
+    {
+      "slug": "gondo",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "9455cebcc47638d0b756c545fd896bef6a21be5eebd64a9655a5c7580bd1a679"
+    },
+    {
+      "slug": "quasar",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "71f53892f6d56d0678b71f2fa3879fea2d45a19baba77fa5045a8509d0cf5f18"
+    },
+    {
+      "slug": "tenkomor",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "d1263ccf8ca37a834f231907fab6a4fabc7c8da80d7ca07004dbeeb8581a0479"
+    },
+    {
+      "slug": "bullfgt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "36bc8c4fe061c8ee2c341086fbf1ad125fea47d461a8910798f3b84e9b96325b"
+    },
+    {
+      "slug": "gigandes",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bf916e5ce2224cc4372ea2887b29cd61720d9fc7ed7fb66aac27e3dac8fe6f78"
+    },
+    {
+      "slug": "mutantf",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6ac296966962b3eecddceb30f085856d0cde8455926e993de08eed62c62308f5"
+    },
+    {
+      "slug": "leprechn",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "da2d4a623f7e6509490040e378886c74f7e5de70024c905a43d87aab0d8ea651"
+    },
+    {
+      "slug": "moonwar",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e42f49750d0a0c5b2f9975234d3fe13cdcb9b39621de86271b6b530816909787"
+    },
+    {
+      "slug": "suprridr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ba0891119a54d514842936fe59e038088688fca17b2770ee762fdbde0784bc14"
+    },
+    {
+      "slug": "pollux",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d66e2665b9fe24f018c360aed8318d8add82126c2f7780baf89eb8182f7793de"
+    },
+    {
+      "slug": "borench",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "873d8523d4f91fce68fa0eea302c616cd720278be44640cc44e619d797c5f756"
+    },
+    {
+      "slug": "dogfight",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ecc1631c3c527b59ec2314a78412e18b2a20b03510a7480474d1d704924c6fed"
+    },
+    {
+      "slug": "holeland",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "7c760440487d5a2c5174278d6a6e1188d8eb38c371e8e231be707d89327bbf28"
+    },
+    {
+      "slug": "battlex",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "99bd47a060fc281f02fdb5743cb3db7918a857efc2e6bdf84c878bcc91393356"
+    },
+    {
+      "slug": "sdtennis",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "d3cd3e2fd9f71ed8e63ce7c7a2c1359162217f84f69e4ae4ac6d9373d293383f"
+    },
+    {
+      "slug": "calorie",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1b0b525ccd8e8ae3be59a1b72c07549bc545276759518a4d83ce842d95738b26"
+    },
+    {
+      "slug": "blkhole",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5b7162a75c8cf9df0b24e7c2588e9c6a9be94b4bcf02947b8f000d92e8bcc0e0"
+    },
+    {
+      "slug": "hoccer",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "286a07419358a5bd0989ffbaa5e056b08759924a396140d49deb27ffb0126c83"
+    },
+    {
+      "slug": "survival",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "108f2aaf6d3ade2a25e75567e8a8e004a50cf731e0c12e6e3ebd2f8311f2075b"
+    },
+    {
+      "slug": "ctomaday",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f5386c8b1b171b7f0f8f7c33fee223aa0636fa5a3f9313879dde43e53d04cc4b"
+    },
+    {
+      "slug": "exprraid",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "cd45b4f702eb6e3cab6bfd69ac57a028e5019b8b244e0064481288906ce5541b"
+    },
+    {
+      "slug": "gaia",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "17c61ebaf4a130e927b4e372d4bacfd614bda8360b03e7c5540e0e7fad604a5f"
+    },
+    {
+      "slug": "psychic5",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "270e022852d755290acb4d670ecdc5b6aeb84b2cd68593d068b2571ab47723c6"
+    },
+    {
+      "slug": "bloxeed",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1ebecf8e6390380ba0b83e0c4357061c6f2bd220961ce8c8f32bf9f5e3bae154"
+    },
+    {
+      "slug": "brkthru",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "edc57c14ad426d1dc10c4942fd0555405dd83fd5ef50561c4b7a830b057ba537"
+    },
+    {
+      "slug": "fsoccerb",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0a7ccf75283ab5cab528bea884b8327cda269304a1009d87e2c201dd5be8e173"
+    },
+    {
+      "slug": "zintrckb",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b951f36052ac262680208550ac4bce68bcc25915a98f629197f11bed82f94d15"
+    },
+    {
+      "slug": "neobattl",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f09edea2ee5f2ffe194fed1db017b2c3f88970d5c15986922688f2f12f6d7d70"
+    },
+    {
+      "slug": "gtmr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f439a2dc01e799502222c0df5e1cc3eea0d9fc8cb4a2ae14a6e299e38d31cb9e"
+    },
+    {
+      "slug": "horshoes",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c677ee740da215d3b68c958616ddc00ff905c751097fb0727f39c15a9598db56"
+    },
+    {
+      "slug": "aquarush",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e7f658377c97356438d0b5832d9780b65edf564d3ee73df5b03c5d319e06d6e1"
+    },
+    {
+      "slug": "asurabld",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4ebca806cac2a24adccd142b7d98d0bc03f951799e703034294328b11a7c03ad"
+    },
+    {
+      "slug": "asylum",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "67801bdcd00225749597595389a7f69f3e7338b0c10f6c6f8f727a789c7bfd34"
+    },
+    {
+      "slug": "bayroute",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "620233b1c75f077b838ded6e04a80986fde7e767a116c01a23f9d63042f4eb57"
+    },
+    {
+      "slug": "bigstrik",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6d3cf98e94f4ba717603d9727b911e85e67834bdcf1b21a062b0d11659ed8466"
+    },
+    {
+      "slug": "boomrang",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c4c56c1b1f364549f23825287f00110546b3751556f9b2a3962f4f01a5e010ef"
+    },
+    {
+      "slug": "canvas",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b501f18c89738d0768dc614f97b46f5c8d849f17a79b758fafb3f2612758fb9d"
+    },
+    {
+      "slug": "csclub",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5be7f25190880f0619e81726838aa6140dd1457320b89ab6819c5b0925c21a22"
+    },
+    {
+      "slug": "chameleo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5eed4769b2796d17a6f310334e536e7a68d50c9e14a29bdae30df8b84a70fb76"
+    },
+    {
+      "slug": "cbombers",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "e1ed186133278d39f86998759cdf52ec3922f9c268ff6c1ee5241aad763fa622"
+    },
+    {
+      "slug": "cheekyms",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bc8ed235329df846dbe7d9231084d4d271f9e8658de8822934924fea1cafa40f"
+    },
+    {
+      "slug": "ad2083",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4508ae05bc2a78f76fc1e0925b1af33fdeda40dd99011ce2fd67e0dcfcde00e8"
+    },
+    {
+      "slug": "dbzvrvs",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "2f0f526a44abda437c38716f53d2a7bafa91524899b162df735faff00c8eaa3b"
+    },
+    {
+      "slug": "drgnmst",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "165da190c092017fe77c9be81d06ae7490036c4a0d4b6eee26b77e83df8f29e0"
+    },
+    {
+      "slug": "firetrap",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "120e1964d824b420ab34cf3b5272e509eeb671216e37050c10fe659891fc7b9c"
+    },
+    {
+      "slug": "galastrm",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "b01c8bdc5f144b76201c28d17fe3673cec346b4c7b92cb1e01706b9d84b534c6"
+    },
+    {
+      "slug": "hal21",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bf1af29ff7d24a16d374cdc192c2188cb7a79cad597c6592fde1fe5b9dd2ef0c"
+    },
+    {
+      "slug": "hattrick",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "309bfde205451a82829bcd73c78ad658eec88c0158c92fce50c2bb839be9d258"
+    },
+    {
+      "slug": "msgundam",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "561fee0863aecfe7c20b3fc8477cbb2df154b65d657a99901605e564ff4effad"
+    },
+    {
+      "slug": "lasso",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "029d9bd2f001a5bb42bb873b3403c6f9717ba0a3eefbc88eb96571d29b88f9f0"
+    },
+    {
+      "slug": "levers",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "310245aaa4990e48fc8f7b85629c19c5e5df3ae8d18ca25f922ce651af65ad96"
+    },
+    {
+      "slug": "madgear",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "83d51c666958a54bb68b94f95715fb1a55e8bb19ff4c6234419dcff7259d22d8"
+    },
+    {
+      "slug": "mainsnk",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9921ae84553cbf27247d602864fb77e55622597700ce6ee7dcc8960de24b4e57"
+    },
+    {
+      "slug": "marineb",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bbe6f23b124fde56d317a98a4eb4941aaebe0efe0084bae47b7581f9d3648d3b"
+    },
+    {
+      "slug": "mariner",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "31c0c07def23079e7639ce7fb0be2bdeb28e55e117cd64940464e8a3a61ad718"
+    },
+    {
+      "slug": "mars",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f882189da629fbb4c237b8fa6f22fe0b61d6841b067d5c2201b3aea2c204388b"
+    },
+    {
+      "slug": "monymony",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "62a1a270ad2e7bbc8d0faf791c9973dfc36c6c04a69c5e2d2afece0d6666855a"
+    },
+    {
+      "slug": "mustache",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "99c46e32d328cfeff6191318cfcb24a1eae583ec16833130041365c77b4c2c20"
+    },
+    {
+      "slug": "pballoon",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "614105e3e7eff09e450436ae16ce3245400e5f24bef6726bfd423553dd7518ea"
+    },
+    {
+      "slug": "rungun",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "12f853146ce4a6b0c698d2a8d8cca06fa942e68043960a64a229fdfcd9117c2f"
+    },
+    {
+      "slug": "safarir",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1970623f264bd92af98ca906ceb0fd9d85dbb3f80c5c1778effb4f415815d368"
+    },
+    {
+      "slug": "stkclmns",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "01314900b9c8ecaa0b5b168214ba438f235ee68df72d87fa5444f1d4a22143c1"
+    },
+    {
+      "slug": "toprollr",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "bbbcc74ce5f13435fc13797e11418456367bb783f1a389096f97d46a78e856d4"
+    },
+    {
+      "slug": "twinsqua",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "62db2c08d457be6da9e737bfa5bba8120c21384809551dfaa702f59ac21c9174"
+    },
+    {
+      "slug": "moo",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "eb2e8c4e276af8fa97de4ef12a78c100fc1386f1c8c72e294277a492e223f524"
+    },
+    {
+      "slug": "wyvernf0",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "74b0dad76470eff440f0442be06cd7fb45234c72c882137e14640147008525da"
+    },
+    {
+      "slug": "yamato",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bf28bd879d3c9620873eaa6ed2d2b0db13a47f02e50daa777efc58202db10325"
+    },
+    {
+      "slug": "superbon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f8bd4efaf9ae2f97e583cb41187ec9963bb2694b51f08b716bb625363dbb1d9b"
+    },
+    {
+      "slug": "asurabus",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "44990418cd71d407dc2871b378cbb6967d1043d32cfec3424c532fd6e60c74ab"
+    },
+    {
+      "slug": "bssoccer",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5aa29607c573dd469366a0fda7a6b0446ca02a9eab2ce55269ceeb5e642f71fb"
+    },
+    {
+      "slug": "beathead",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "5cb72db00704993fa9fc34bd052b78e2ff8c422503f99578af65b01ec998462d"
+    },
+    {
+      "slug": "birdtry",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "cc887a94cbffd127fbf20145165e0ef05d6306847a6819fc9fd544fdf7ea4bb8"
+    },
+    {
+      "slug": "brain",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "58ded4d721c3c152445c5d2763dd122013d4fd6864fbc3e5ad74353691de6d9d"
+    },
+    {
+      "slug": "cairblad",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ed7676bb7e53cbe9f358efdce006d1f22a42c3394a0ad604521672651918b104"
+    },
+    {
+      "slug": "cybertnk",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d09ca9e2341fe70cd1cf0031c3d7745bb57d4f2057b6959622eb509154fbd40e"
+    },
+    {
+      "slug": "cyvern",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "f3ed554bb498a9768e8128763175b7fc89bcc4244518cd471459a6f62ade741c"
+    },
+    {
+      "slug": "thedeep",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a426b228f4496beb5f52c818abfd73a780cd24e63907c71cacaee2a9f0721852"
+    },
+    {
+      "slug": "demon",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ed9868580d508ba69ec70341c995a24fb8ac226af215c9935983854e5cbdd0ef"
+    },
+    {
+      "slug": "devilfsh",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "08fcd83d22fe8ce3a1e28b2cd1a82c5abf1cef5cc460e07968fc5d9953d2fffa"
+    },
+    {
+      "slug": "fpoint",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9f514ac996c76fb21d3aff8ad966404f4a3e934349e91c3369ab231c580de42a"
+    },
+    {
+      "slug": "pce-formation-soccer-human-cup-90",
+      "core_name": "Beetle PCE Fast",
+      "core_library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+      "core_sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e",
+      "override_name": "Formation Soccer - Human Cup '90 (Japan)",
+      "original_relative_path": "GameBezels/PCEngine/Formation Soccer - Human Cup '90 (Japan).png",
+      "original_sha256": "a634a697170d172c5e06a6e9953e00ff85ea8d7213a9c90bbde2a2e41a74ba55"
+    },
+    {
+      "slug": "funkyjet",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "94c337a258f4b03ce13ab2c6fd4da08dbc342d843177ba76cf9c7104e84ac2d0"
+    },
+    {
+      "slug": "gmissile",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "0385a7479b657955b5961251d9ecf5c68a0acf0d4e2eda388e03473a1438be47"
+    },
+    {
+      "slug": "jjsquawk",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "64f3cd5d32659224628da5c012c210f4efaac749bc3550feef1538df7cc7e826"
+    },
+    {
+      "slug": "kyros",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f93082bba56ed946a06582b3f95d5f67e1a4c48b241a449f3d4886bfe032185c"
+    },
+    {
+      "slug": "pandoras",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0a60ea4f22e3e003e7db498d0a312d9d8797bfc278eaaa1914b24efdb4534945"
+    },
+    {
+      "slug": "spy",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9534cc05cdc77b41ac1a86ff59bf7dfa43303ada1373aeef5aabd7d94469ddb1"
+    },
+    {
+      "slug": "schmeisr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c93534f07cc379382853e322f63eb574085709f099467b31c2ab8f89b0b1ea9d"
+    },
+    {
+      "slug": "scorpion",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e5aa74471c82f74623d97a1af560104e28386bc751a7266f364847ec82624ef7"
+    },
+    {
+      "slug": "silentd",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "fa3cd5a4cac2f47a94a2c673349461a82f31a12925499b779a3efb1b980ccee0"
+    },
+    {
+      "slug": "soccerss",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "12d284eb5983b49cc8d709f517750ef5965fd8c440ccf033d5cffa058ce346e9"
+    },
+    {
+      "slug": "stactics",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "94e932de710c6101bbc55cadce023e66caf569ecf8685812f0f59281f00a9283"
+    },
+    {
+      "slug": "srumbler",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "77b19834ce05fb0062e57b41e928503e24221fd520591875c8caa0819d0361c6"
+    },
+    {
+      "slug": "scessjoe",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "162cd188aa9de0addc4cb411bd0051ab6d9d6f9cd852b55153488970468ad777"
+    },
+    {
+      "slug": "suprglob",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a0437ff2e04597d58dfd1a4237608675573da69382eaa7343d3e6575a97d359b"
+    },
+    {
+      "slug": "sranger",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "503cbd9597c74ca5fe58cef5814c239779f740ec8498a7c268b54257e9265252"
+    },
+    {
+      "slug": "supertnk",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "dcc1302934307901a718909726c5d880725f2fa5bc5979741e3c839e7281b543"
+    },
+    {
+      "slug": "taotaido",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d06f525ccb465b1fa1acb7c2e3ba4b2cbb4e0b7d1a257f9700bf03e32321dcee"
+    },
+    {
+      "slug": "timefgtr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "ultennis",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8ac888edb32e36e8d3fe5d635ad1ede738d16f74ce88e61815a2a1dbc01a433e"
+    },
+    {
+      "slug": "viper",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "d08b3fb7166e09de62b8e32d0922f5accb698468cbd4dc6d10517daff4e1a3ce"
+    },
+    {
+      "slug": "progolf",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "f8d4f61013d884dfeffabd2ee96317cdad849e4ce2a84cc205d0ae78fcc691da"
+    },
+    {
+      "slug": "ace",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "a775ebccbb23fa7341c6e2dce5acfda9337de51dff3b4f10f11551faa9c2a44e"
+    },
+    {
+      "slug": "aceattaca",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "393d1183eb3335c25f5d930128806dbb2ba2f1777ee1585dce5c268ac7bc9883"
+    },
+    {
+      "slug": "airass",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d1ab966e2d42299e940103c98685c71fcbe9f12cb7adce75ea60992649268476"
+    },
+    {
+      "slug": "airattck",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3a5ebf325659560ca20708556ee5fc468908333a6f7b3d594fe5989b2228c6eb"
+    },
+    {
+      "slug": "alienar",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "93fd5fd05e47d225de64b9aa939793d851db016ea3148a4e6d2fb84d9d7d968b"
+    },
+    {
+      "slug": "aliencha",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "38bc0ec287e312a7d9114dc702f1f40a65fa491897dd727b739226c9c3669dfb"
+    },
+    {
+      "slug": "alleymas",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "810db3fde7023f7ecf9f911225a4823b85f5a9219af6dd59c6c5cbf974b1af5b"
+    },
+    {
+      "slug": "amspdwy",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ca24f829b5f9a215efae7e6e8b34582538179a5c15ace163beffac1e4dbc5319"
+    },
+    {
+      "slug": "angelkds",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "57a74a6a674a19e59579972bd2027deba085545a011ff0efcc2527eebb2f50fd"
+    },
+    {
+      "slug": "appoooh",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d763029e918fefef58e7c98f60059e451fc3c96cc477a36dd9b10d6869af998d"
+    },
+    {
+      "slug": "aquarium",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5fdcd94e02d526adf3ee7322b97f0565800dcf8ca2b0419165eefc40f70fc1ca"
+    },
+    {
+      "slug": "arcadian",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a6e4b94ee52fcf890e262a099d6a87b86d6b2b8fcc34cb2f759146cff4c0ed07"
+    },
+    {
+      "slug": "asuka",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "be3c90db83b30f2a88fbb74d1cfb13551647057af4fb3a8bb5415437163721b6"
+    },
+    {
+      "slug": "atomicp",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f043ce15a0f2a60396d441a4436c931714536009dea884a7c8617d56add0be37"
+    },
+    {
+      "slug": "azurian",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4ed2221db257cd7c8c5ba085ac0c29fdf3f1da85ad789fea164d6362d1e10422"
+    },
+    {
+      "slug": "ballbros",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "dd1f5fc48320e9b09f7ce32fd4ea69d58765105da1b2d1b4f3859c4f094ef799"
+    },
+    {
+      "slug": "bangball",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e9794f708706060e3b7396a88d214b1b8d2897434cde3cf5fe02342ddfdbcbf6"
+    },
+    {
+      "slug": "b2b",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6458fbbb61d98159a413c7131ef304d523e228e8acefcb9bd97a735aa37486db"
+    },
+    {
+      "slug": "bangbead",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a09d672d38e14410a8359dc5998b7fd6d64f2f756e9b8b8e88265ded09ea018d"
+    },
+    {
+      "slug": "basebal2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "17a5af44092efad704a4e4fcd7cdeb5e1809acc87961db26a5dbeb0b451fca4f"
+    },
+    {
+      "slug": "bcruzm12",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a1aca84cc72a3f94697a422164bb8feac443ce0c37683ed2a28f813951cb5b39"
+    },
+    {
+      "slug": "flipshot",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "cbb9ccfad24301b3f87e76a53600c9c024cedb3cb97c1d9770d26bdd91b13a91"
+    },
+    {
+      "slug": "battlane",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e31207d5fd76741387415901d920db245721ef68cc40e82f9b39b3d177d132e9"
+    },
+    {
+      "slug": "atlantis",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "75961793dee194dbc6105c734a5c21c8af28f133fa708b7aa0576e0bc69d4288"
+    },
+    {
+      "slug": "battlcry",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c56965798cbe64c35911c3685d110c994f73595aad9c13176d87b186afe7f215"
+    },
+    {
+      "slug": "beaminv",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c10c49c42ee46150c25ea470b7b6b2855aec6839a56425fce8123073758710ae"
+    },
+    {
+      "slug": "beezer",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "3f35a3d3db15b37c79d1686884af94d6c2aaeb647b1e3c75e25a46080ca1d95b"
+    },
+    {
+      "slug": "berenstn",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "a26a54a93e70a02a35b2a618ada5c30312e9966671f229b71e5e2198c48813b6"
+    },
+    {
+      "slug": "psx-big-strike-bowling",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Big Strike Bowling (USA)",
+      "original_relative_path": "GameBezels/PSX/Big Strike Bowling (USA).png",
+      "original_sha256": "b5e645abc38feba9e0d5f21fc4c671d67a68a635e03268aa0b5a808dc2651dd0"
+    },
+    {
+      "slug": "bbonk",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e0344c905cae568df96dfa7af8ea85ccb18d28e9a90afb936f8ebcbbb6ceb316"
+    },
+    {
+      "slug": "birdiy",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ff40e4b47f995033c0a6554d68d492c449458477c34f9e24aed21fa17b9cf4cd"
+    },
+    {
+      "slug": "blzntrnd",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8785e80c8214f753a08b2204c102a7c36755d39205b498e38e4cb6e34abe1afc"
+    },
+    {
+      "slug": "blmbycar",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3532b9ec2d205dd00ff413a0541b1c67e13b77742835d9b46f40e7166cad5183"
+    },
+    {
+      "slug": "blueshrk",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "5fc188a6f029129e25efd27148f856fc9578e3363e1f4becb04d5cf0cb825a2b"
+    },
+    {
+      "slug": "bodyslam",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "89ecce9efcd58ee90f9fc428e2af414149e704dc3d8e610e68386442281c0a3f"
+    },
+    {
+      "slug": "bogeyman",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "3c50593865dad79a9e9b2e9124381443c958a20046810bcb597f03480e7261f7"
+    },
+    {
+      "slug": "bongo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "55ed046f5a84065de22e6cb88e4cfeff6acf2566dada7f0319cab6fb6d1c6dc3"
+    },
+    {
+      "slug": "bounty",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0caf6a4e91d1ca810028d533ac80ea27a3255c141a305b4d6023cf98e66f76d0"
+    },
+    {
+      "slug": "bowlrama",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "baec25dbfc2c6223b9a0ac9600cd146c53913e318a681b1344adbdfdb612a7bf"
+    },
+    {
+      "slug": "bowler",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "46b78d4072d83298473397defe3f49c42c65b43b4871eb7e9fd78de3b30a8727"
+    },
+    {
+      "slug": "boxingb",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8dfcb10a42ed1a1381be58860e2077aacd2259c05374bc2545d835eaf30be087"
+    },
+    {
+      "slug": "shackled",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6751f9df5a66606b0b576743069f90dc136267dcce436e9631cc8848cf72b514"
+    },
+    {
+      "slug": "brutforc",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "36f53e8f3754244c9235b930b255604d1791ccdea583bcdc3a878e6037ea4f9a"
+    },
+    {
+      "slug": "psx-bubble-bobble-also-featuring-rainbow-isl",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Bubble Bobble Also Featuring Rainbow Islands (USA)",
+      "original_relative_path": "Sony-PlayStation.png",
+      "original_sha256": "999f1a799a38021c1feb3db4c3c7d2e0a7bff893aed61fc387b5a13dbb153b75"
+    },
+    {
+      "slug": "buccanrs",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "de4204759c6cfa563fec6e4305757fc16b95eeb44af3cf3281c631dddd46504c"
+    },
+    {
+      "slug": "buggyboy",
+      "core_name": "MAME 2015",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2015/mame2015_libretro.so",
+      "core_sha256": "021ebaf6746ee5ade8ad8abc9a42781e48406a00c870b63b2725f052ffb28f17",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "buggychl",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "d3b23fbe5c11d2a53ba93659ad522404fe7a56e273cf5e48ed03dc6d53ea47b3"
+    },
+    {
+      "slug": "bullfgtr",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4428b45f06eacffad0f971a199d1379ee114b6e33b9443f29ca414aeffa7e146"
+    },
+    {
+      "slug": "bullet",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5c4b33ed39a0a4b9f49a07057e6a1494469cb0da5a639595b9d7a9fe769161d8"
+    },
+    {
+      "slug": "burglarx",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d509d65c6853f99adb54c491b07b4fe86c39127ef113a430d182d334d517f60e"
+    },
+    {
+      "slug": "cachat",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "9ae4dbe1bb71c772a59b30b2523152ef532c737a9e0ff30d20c7ec921a42717b"
+    },
+    {
+      "slug": "calipso",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ab1d18e3556f8ce560d08b20e55c0a44ec70d521f2d09bf91ccca35ffffa5a2e"
+    },
+    {
+      "slug": "carpolo",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "472ba27abd0d7a98417e21efdcb6836a1a82bbd76aaa12f17d32c70afc4c0380"
+    },
+    {
+      "slug": "carrera",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "e487d94d189f9245f0816e22e4be4338c226262913f3696f6caf811e43bee1c2"
+    },
+    {
+      "slug": "catacomb",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "7ef5b1489dee924285e8629166828ba381b802c581a8e11adf568c61896a98ad"
+    },
+    {
+      "slug": "cavelon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5441b947f46338ef64ca5c0cec955740cb1cc2879970e91fb9cab7b8a9111dde"
+    },
+    {
+      "slug": "challeng",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "5f9e6e173edd0629e17ade63df1262558149a2bbe67b3643f1cc929d3f0a3881"
+    },
+    {
+      "slug": "champbb2",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "da8e5c5411d010839b3b9ee10ff5c27d8c422b44df4b3a06066ab711b687f655"
+    },
+    {
+      "slug": "sg1000-champion-golf",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Champion Golf (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Champion Golf (Japan).png",
+      "original_sha256": "fa4cfcee2062905919070a4d244438d5ece45885d69515cd2543299b244bc7fb"
+    },
+    {
+      "slug": "sg1000-champion-ice-hockey",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Champion Ice Hockey (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Champion Ice Hockey (Japan).png",
+      "original_sha256": "1a927be4fba3fbae1b248435760c028d24710a94d7bd91a13f1d7ba19e11ac08"
+    },
+    {
+      "slug": "chwrestl",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "5b72e02093bfae7ff60c1a908c396e8ca89f77e4e9d582ec4cb517b97723ab1d"
+    },
+    {
+      "slug": "sg1000-champion-soccer",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Champion Soccer (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Champion Soccer (Japan).png",
+      "original_sha256": "babb634a3c591ce800b71d9a5d4d99c4f963e84386074586f1e23d5bfb19c79b"
+    },
+    {
+      "slug": "sg1000-champion-tennis",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Champion Tennis (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Champion Tennis (Japan).png",
+      "original_sha256": "46dc95ec9178840093559b93d360f3009c18a729f625dfe7ce6a85ab68f4b8f0"
+    },
+    {
+      "slug": "champbwl",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "8ad7b2ee7434fc48cf4a14b48ce823056d413118dc2b863ed9898f2c1400fbc3"
+    },
+    {
+      "slug": "chanbara",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0d788dbba3dc09f6e584fdea5c4ab80e1fce9aa04776b7d5cb2e94f80bb4fd60"
+    },
+    {
+      "slug": "changes",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bde969e43fe5ce58fb17f97495bdfdb7c3cfe3710c457214353d9b05cbab61b8"
+    },
+    {
+      "slug": "checkmat",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4391476a7f8d0bccdde565e250c5f0937735aff8cf4f328e8bb7639b7403f0b5"
+    },
+    {
+      "slug": "chqflag",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "26d5fe86447773464191c7e9dbfb5a27dfba6355c0c2f68688bc7e0664004c49"
+    },
+    {
+      "slug": "cshift",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "677c5491740e77fd22474f8815de59186031ad6e2c28b71fbb075570f84e9bc8"
+    },
+    {
+      "slug": "chimerab",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "719900d1d7f5638ce2065a248f533630723fe742dd1bcc5b6f6f4586fcd39a4b"
+    },
+    {
+      "slug": "claypign",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "5137f4dcfd285cf9905b83c3017b3eb838258d827601a8fe823cc0c988ae9b1d"
+    },
+    {
+      "slug": "cloud9",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "268724b69dbf71a5b557bedc08141383defa15fc81f18c0c59e4c911873673df"
+    },
+    {
+      "slug": "cgraplop",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "591754023e4bd4994417874cc0d55db05d2628283f1859317c3dbc73f5ebf8b2"
+    },
+    {
+      "slug": "combat",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4a8b4fb96532b57bd8c24eb91074f32883b20da07e310ebe2bad0d407cfc03ac"
+    },
+    {
+      "slug": "combh",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ab3418a56bf9c0c5f8d01ec126c62d86e2d4a42c0c57f352694e937ef7c5307a"
+    },
+    {
+      "slug": "cosmica",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "a5c4dc033be88339ceaf014704b9d8c04cb698bd2a0a2714ff003dbf7935e372"
+    },
+    {
+      "slug": "cosmo",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "00862fd780b7a477d6858865c558ad93a1b5cf6c0c8fba2b80b123c52faab02f"
+    },
+    {
+      "slug": "cosmos",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c3017d5f0c0faf90d48ae8d3e0adc5a5c4811e60840f97d8e79c9d0fe1930d11"
+    },
+    {
+      "slug": "countrunb",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3c79ee649be14f55ecb8765a751a2fb3347c33085fb37639319252c0a236de9c"
+    },
+    {
+      "slug": "countryc",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "3ca1175ee6101e27bde91cac774d6664692c22a092b813ba788f0bf81184f01b"
+    },
+    {
+      "slug": "crazyfgt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3457dcc6d4858f3d7ab8ae50a469775c0b65511e4b6f05edc03c96e15f8b9749"
+    },
+    {
+      "slug": "crzrally",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "9d7282df8793612f010956945884578113de3f59c9f53faacbaefd4a651aadb1"
+    },
+    {
+      "slug": "critcrsh",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "5a2b9f42969e3ef68b281b0fd3771a9b0ab9dc29c7c5daa686d99f9960499bec"
+    },
+    {
+      "slug": "crospang",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "476e38e22324b400ac32fa5e68a3fe33b26f45ccf2f6fe8e5a8d528119bda603"
+    },
+    {
+      "slug": "crgolf",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "bdb9840544e7a715acdbde0b1647c1062092c927b5b74273a2bbc918f12ac07e"
+    },
+    {
+      "slug": "crgolfhi",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "9ce4a428c7d89965f0c5ef361fa5861ac4d0f7d70d336d5d9d1ccec77540bb8d"
+    },
+    {
+      "slug": "crusherm",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8df27e78b328af5324466b015344b4d1aeb648d3af01738aef9e703b70cb5ffe"
+    },
+    {
+      "slug": "crysking",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "148ca01d77ee52024dc7aba7a767d6bdd838063f95394f1568b9dcc341928229"
+    },
+    {
+      "slug": "curvebal",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "5d6ff583d8171a087380f5c665d6e6a46ab962ec5fc8a3fa0c24892fd5501227"
+    },
+    {
+      "slug": "cyclwarr",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "29d3f5516cb7fb4f61d7a6ebdf9b08e323bf5bfbd8f777dba31a9bdc3dd11756"
+    },
+    {
+      "slug": "dcon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "7c01bff9a66ef3e64f5a4e4d5d39b40abd86856bde7df90d1c0ca9a705d206f9"
+    },
+    {
+      "slug": "dangerz",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "16acaefacc333c392a276a5dd27a6be19e9a571dbaa845f7d76d2550618f3eb2"
+    },
+    {
+      "slug": "ddungeon",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "3e8cfcd715e02a65ab196142ac967f09647ebce86c84a41133f8eb078caca732"
+    },
+    {
+      "slug": "darkedge",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "e3a67c0e33d88e78883ac341631be9fdc7be20cb5bedb710d2f60108fcd80795"
+    },
+    {
+      "slug": "darktowr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "45fcb833df3d3a19a9d8c82e6f090bbd5ecf58b2291e60515779f75b63c6dbf7"
+    },
+    {
+      "slug": "dazzler",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e937cb149753acdd63eb6ab1b12789551c0b28485ceb6ff2adbc8d021e65cd7f"
+    },
+    {
+      "slug": "redufo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "12331847e24acd0ebceab2f15082c72949abc22965c6a98cdb3e6d691d7912a5"
+    },
+    {
+      "slug": "desertbr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d96bd58efe489a17a61c5dddcb97000b59add5fd0169f6dc9bae30271d4b3058"
+    },
+    {
+      "slug": "desertwr",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8e5adb27ea7cc1aae7611e6647a619e6e12fd2f5f32045e6a220e404f028a479"
+    },
+    {
+      "slug": "devzone",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ec07ba693f31ea400b07950ae2a91de01b7929c2f8aab34423399ac7366f4deb"
+    },
+    {
+      "slug": "dharma",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e8686c3582c2ece0dc185bd4e736e8038d5d26d72697c6b0df3ed45887ef0b99"
+    },
+    {
+      "slug": "diggerma",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a6a8d982ac439d4c2ec4d8f3f2e4f4ef036e0d0ed03651a324c00aa7496bdd51"
+    },
+    {
+      "slug": "dingo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3a8ddc4f8f2fcc6136403b7d8c4e0fbb218056aeccfed29ed67ac365f143429c"
+    },
+    {
+      "slug": "diverboy",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5cf948ac337450df5c1166e675f320da357082cfaeddd585c2011c2a1a9735e6"
+    },
+    {
+      "slug": "dockman",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c229c85f7d4d9dc8bf1d737d46a99cae963c4bf69c5d56e394896c5c9a4d11bb"
+    },
+    {
+      "slug": "porter",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b767527f9751fde3d95ad09ec83c9487f2e68c74b51f0237c284ea83f3658365"
+    },
+    {
+      "slug": "dodgem",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "32b43057d5b4d182442fc0e61b98a736def0f0622cae95601d27e547f6443c42"
+    },
+    {
+      "slug": "dommy",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0d130a04507185d0ff50986b66f3b75118fbdf8d5d60256fb3e3c915719510eb"
+    },
+    {
+      "slug": "dorodon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "41069f6a41d686876d2fbf92a71b8ee85a5cba9dce992601c7cf037a91711f59"
+    },
+    {
+      "slug": "dplay",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "49a67bf370ac30fb8f5b8780ca2917d114f2374b7f4abac15dbd3be5f434478c"
+    },
+    {
+      "slug": "downtownj",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "514951b91ad81c5faef2f5e6481671a5fa0819b9ff2701fcd79edf62ab59d060"
+    },
+    {
+      "slug": "drmicro",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1e41d7e6b55e27ec4ffe864e5ec5ec86b0bc62a81783298eba896c6ab26fd308"
+    },
+    {
+      "slug": "draco",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "c9eff8a9a010b6e99048978f1144d079fbee03c9f79ed937e2eb8612d1634919"
+    },
+    {
+      "slug": "dragrace",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "a01be44c036c24ebef0452a6c64fcab38461e30c595af8fbbd4a67fbbe3f67bb"
+    },
+    {
+      "slug": "drgnbowl",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "49372e02b49436fd33ced2e4ad409d91b30eaf69cfcdd7f02b06ac6e27d7c7a6"
+    },
+    {
+      "slug": "dragngun",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "eaa6d16658e937772eb5a78049494962713239c9239f1443fac3a605352e61a1"
+    },
+    {
+      "slug": "dbz",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bbcc03202cffb20cab12541c9c23cc858511d7f565941d22614ff945040b99a4"
+    },
+    {
+      "slug": "drakton",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "7812558b47ef6063b7cd1e9fe96ff5e3777f4167a874fd8398c495700c7d3b83"
+    },
+    {
+      "slug": "dremshpr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a040920f2cef5dcee2fc30449144f2976d1adcc76af6d60d81f802849f46cf08"
+    },
+    {
+      "slug": "dreamwld",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "daea08cfab9ce77dbbc6a628543acad81dde777ffc22216d78cd7e2cf003964c"
+    },
+    {
+      "slug": "dribling",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "734fa6510d19108c406cfc33d5bca16d51509a2573df54e89663bba30ee5c652"
+    },
+    {
+      "slug": "driftout",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "046b6bcb95840940a1fb5c9bf595d3683461e9fda6f40209c5375a9461616714"
+    },
+    {
+      "slug": "drifto94",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "1dffa33fd5669cfeaba27d53995e882aaf84587a919705982c03bbab1a87d438"
+    },
+    {
+      "slug": "drivedge",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "616496d57db8a683da4d858e1e07587ae0b21f625c416ee973e831d37009cc99"
+    },
+    {
+      "slug": "drivfrcp",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8f65d3f0e21788f3a390dbf7d9d81de002c423c26d9c33865f0567fb2c9658c1"
+    },
+    {
+      "slug": "dunkshot",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "df0cdef95a695cf4d53dd6e7bfced6c8318248524a7c1312da58e7d74cf50782"
+    },
+    {
+      "slug": "dynagear",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "e4acd8e65ad1d9a055225595640dd3fbc411c9b2a140faaf010e2fa55d7646f8"
+    },
+    {
+      "slug": "dcclub",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "7006e238f29885cfcd8cca06fd85298a61010267b51acc081bc6eff337ca97d2"
+    },
+    {
+      "slug": "dynashot",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "bd56064356c774d1baa8fa4abc763ebab5a9e154f4a2375df3336620242f3327"
+    },
+    {
+      "slug": "dleague",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "cf1951689bc8b075b2a05cce057739bf1d5d1c1948794534347b44743544cd00"
+    },
+    {
+      "slug": "eggor",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9efadaa61667b0f495644429f9b8a1d17429c5ac4e289f9845c6228dd98e5736"
+    },
+    {
+      "slug": "eightfrc",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e0d2e3f61df800cb9b2f014aecc7db4f20ecafbbe6fae4712793b9b53408cb2b"
+    },
+    {
+      "slug": "einning",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "6fba6c3a30b6e9854b4bd448c399ce87c7f0d8bf5a4e489368cabf358c19dc05"
+    },
+    {
+      "slug": "elecyoyo",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "9e8e85e0462dca281c8ade9754d4eef3b1aeed69e445e3a93569c7101ca93ae1"
+    },
+    {
+      "slug": "embargo",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "144bd0f5fd3b2c3adc78f72f52bf1e039a13101e38d426dd19b6aa00cc76072d"
+    },
+    {
+      "slug": "enforce",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6503ee4ece755fc9c006819a40445630688e279477fbd121d6d8cb654b77ca2d"
+    },
+    {
+      "slug": "enigma2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "969f7266aa81273f7d223362fe9b793a8e1c23d38ba31da686eb2c1f044d079c"
+    },
+    {
+      "slug": "equites",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "917ed30f597c53810180df084b94eda5d43871bcce18947946355c614e229351"
+    },
+    {
+      "slug": "espial",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "da46e43bae75c071a3507f6e0346d28313b1330b417ba5075ea46aecf43003a4"
+    },
+    {
+      "slug": "evilston",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "67c525c010219a484343e5eb7f0b65b46e50ba58dacb383773b2555310ab76ba"
+    },
+    {
+      "slug": "evosocc",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "4a4afc466f74143a0d4d193fcb0751033429f032f44a70fffd0bf6ec5d91e0ba"
+    },
+    {
+      "slug": "exctleag",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4f5281801855239aeff0416aed5976dbfdad9b1016a8b20865acf7a8c05cc7f1"
+    },
+    {
+      "slug": "explbrkr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "805b70547d4bf0dc8ffdc5f61ad911d505b8a440adf2f7d5f4bfa3ff512f95b8"
+    },
+    {
+      "slug": "exterm",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "f4efca29fd6a3a6dae1ee75aac6dec70a6aa05965539cd2b867b1f8f4b7b19bc"
+    },
+    {
+      "slug": "ebases",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "fb63cb9c54a09a8e6feca77ce121d93b0328d9a16322b9c252c378ee6a26f975"
+    },
+    {
+      "slug": "extdwnhl",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "413a21fa688e96451bed56c58d6dc2a8696534083005b3b1551832f83a954cf1"
+    },
+    {
+      "slug": "a7800-f-18-hornet",
+      "core_name": "ProSystem",
+      "core_library": "/opt/retropie/libretrocores/lr-prosystem/prosystem_libretro.so",
+      "core_sha256": "9344caaa4db693f42a030fa9e2964e4d90c335112e16c3ffcb34565836d39e22",
+      "override_name": "F-18 Hornet (USA)",
+      "original_relative_path": "GameBezels/Atari7800/F-18 Hornet (USA).png",
+      "original_sha256": "8f4b1cb2d145bc39264229e92b7b41ada113f3a44a1c7e705f69ef94a1f6c9b6"
+    },
+    {
+      "slug": "fghtbskt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "cb88285596eb48f0cb04a896569568f6c3e7b1e665608dcfd0e40a01078c7e26"
+    },
+    {
+      "slug": "hippodrm",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4a0942e55c53cad0d726996c4db1b162368168bbc9bf39fa80e505bc1650594c"
+    },
+    {
+      "slug": "fightrol",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "65b24517c348d8d07c1502e151bb9a45a55069e82d4f6785270bbb98118ef63c"
+    },
+    {
+      "slug": "firebatl",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e21d17b8748356aa85006430a79d1f1c2e2075329940fb235af03930049cf027"
+    },
+    {
+      "slug": "firehawk",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "7c77c1f4c02920daf0dfb6e487499b1a3f40994856a181b3978934c3ff89a35e"
+    },
+    {
+      "slug": "spec2k",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4eea6d9ec2abb558e77ee8c005f8f3ad0b02e9a7df09995923eb52488dc9b2b4"
+    },
+    {
+      "slug": "pce-fire-pro-wrestling-combination-tag",
+      "core_name": "Beetle PCE Fast",
+      "core_library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+      "core_sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e",
+      "override_name": "Fire Pro Wrestling - Combination Tag (Japan)",
+      "original_relative_path": "GameBezels/PCEngine/Fire Pro Wrestling - Combination Tag (Japan).png",
+      "original_sha256": "bccff441936982b65ad3bef6d4c8044cdf7de4c6dca421c0a876cf60908625fe"
+    },
+    {
+      "slug": "funkyfig",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "9e5838711ca3b43f180028cfa32a835dfc7a93b7aacbefb24c844893e7a582a0"
+    },
+    {
+      "slug": "flower",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ed89320db0b8c61aca08fb6a766cb00356d3e5a2b9417990d1743393b9041fcc"
+    },
+    {
+      "slug": "flyboyb",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "f14694ba70e525a47a153ba4fd7036e64462078aca86ca4713b0c253f11bfaec"
+    },
+    {
+      "slug": "40love",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "38f2dc1a91e51237f4ea3b854542d78770765dcd2bcd34cf4ecaba98e19a2e4b"
+    },
+    {
+      "slug": "fredmem",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "cd75a677fa909b4551a1f74be6b0b1a338015b84a936ae496ff678c8e6140534"
+    },
+    {
+      "slug": "freeze",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "64dd07bcaafeef6962a8455e2ed5d316a73ee560d82bc1214d0b3879c32ffe84"
+    },
+    {
+      "slug": "funkybee",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b2c27ce33bca01c250b3495e35e612e084362c32838cdf41d9bcc98857a34df0"
+    },
+    {
+      "slug": "fnkyfish",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "26901ca0b007615552db6e4f14ffa69575344822201705e17954c223fb812dba"
+    },
+    {
+      "slug": "futspy",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5b5cd58dcc98508ae4fa0ebf7c9fe0d315cc5b78dc6679165ffaec89dd0ff3d6"
+    },
+    {
+      "slug": "gstream",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "b8cbd62ef5cb7a88806b61f4fda36e494b6e12d994026f2bd53598ea2f305b4b"
+    },
+    {
+      "slug": "galaxygn",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "f509032ee93e1f2d72674a4c666c91928c9127ea3eca2f1fa1576273b007d5ed"
+    },
+    {
+      "slug": "galmedes",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f9ce75cd23d954fe7ae8af4d3ee3cdbf0c55b5d771e3cbb8e62a63abba8095b3"
+    },
+    {
+      "slug": "ganbare",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d2127f5abbaa30b0dd59dd9762db22cc29dcdbd24b9a9eed2d9da8cfd6120b56"
+    },
+    {
+      "slug": "gardia",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "02beb1188d379103aa19ca0d592fc9f47d0151e2ae6f0a7537235f430418ae27"
+    },
+    {
+      "slug": "garyoret",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "458b7aee10abbf83007797d78f3856741391bff9b7ff2484f56959efb551af36"
+    },
+    {
+      "slug": "gmgalax",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b698669daed1def296fcb11f9dd4eb3ce735061bce0017815d839eba32e7ba46"
+    },
+    {
+      "slug": "gimeabrk",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "1bb82dc2fbfca3292ea62ff2c7901c45a1b8ead404541d8b15dd737fb8d81556"
+    },
+    {
+      "slug": "ginganin",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "99e316dc596f23a24b1ad777289d2f1e97ef25f022b67d3159246d6b28f202c3"
+    },
+    {
+      "slug": "theglad",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "2c0902752223689fee6fe2baa8d027dbb5847eecf2dfbf2525d9320e567a9709"
+    },
+    {
+      "slug": "gogomile",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "6aafaf7e870f77f4c615386d996a9ab08bb3a8dc6469de8e5a795d623eab2541"
+    },
+    {
+      "slug": "plegends",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d00f496e1cce487445a95c63ef719bda2985907702802616416c4ffbaf23f573"
+    },
+    {
+      "slug": "goldbug",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "59699a7295402085baa1fcac8a56552fbcb562031937f4c95d0d253b00db7efa"
+    },
+    {
+      "slug": "goldmedl",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "bdc18e6ba8326da9f81e2e50f67a8d668b30558336bb8391c921829833ba6ff6"
+    },
+    {
+      "slug": "gpgolf",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "059e417ad6818251d4d74bee9d738bcd2b9b73828b976cbd4998bfdd87c57304"
+    },
+    {
+      "slug": "gtclassc",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702"
+    },
+    {
+      "slug": "glfgreat",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ef437b81e9417655e1dd2b0511f237834ec27c75f729750066b3529504d85af1"
+    },
+    {
+      "slug": "pce-gomola-speed",
+      "core_name": "Beetle PCE Fast",
+      "core_library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+      "core_sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e",
+      "override_name": "Gomola Speed (Japan)",
+      "original_relative_path": "GameBezels/PCEngine/Gomola Speed (Japan).png",
+      "original_sha256": "2a05135cc8fa8d3cdcc49cdf1ec9a8678ce04e71f2ffeb65f1bc5b4299830fa6"
+    },
+    {
+      "slug": "gotcha",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8ae0fec07151b0b5ab2b100282bf7714c209f5e47ca54fc59509b34b37b1a9dd"
+    },
+    {
+      "slug": "grchamp",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ce795fb3189022fc1f2a9a231106294a7d32adc0b9d044f039fe509a43dcfccd"
+    },
+    {
+      "slug": "gcpinbal",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "fdfd345fd10765f5b4e25c88692a47d74584e4ed0c118641a69c51a21bdd4724"
+    },
+    {
+      "slug": "f1gpstar",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ff9214d8b222750e2e22946c995c4c60ab514e1d5024419eb48355bf39c25167"
+    },
+    {
+      "slug": "gstrik2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "a8792c0a1e0ddb2b090ed31320ea3e757dae420c3cfdab20134beb496b9ca285"
+    },
+    {
+      "slug": "gstriker",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "35b817787e1ce8e39f34ecbfea5cd68d02d3c38f32791e5a80b1f3b2ee7b31ab"
+    },
+    {
+      "slug": "gratia",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "1cb3693a35a54442fcd26d56ca2705bc34e8ed05c8427ff4617957b80593cc1d"
+    },
+    {
+      "slug": "gridlee",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "09fccdb932d8a229544e76b51e864120acb7c8eb5a4529705d549680933f65eb"
+    },
+    {
+      "slug": "groundfx",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4f68a4b31b31e0258ffa7990f6473c4ec37e2814d9f7b47bd918fc40f9de26ea"
+    },
+    {
+      "slug": "grmatch",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "8cc417128484f67c92bb73080a71d23686524cc7677e8703ee34ad8614ea2646"
+    },
+    {
+      "slug": "grudge",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "666bdc8a82ed168d9cfd16367b4be6642ef54ca2c4ea5a85417c3cca3309521d"
+    },
+    {
+      "slug": "gulfstrm",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "01bbe27f60b1e460a886bc676c51797c970ca27cee9d93a03ad05465d2976cf0"
+    },
+    {
+      "slug": "gulfwar2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "09d533df2fa5ba014668832da286d4115ec33fc6eebe7f501230a62aedc2ca86"
+    },
+    {
+      "slug": "sg1000-gulkave",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Gulkave (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Gulkave (Japan).png",
+      "original_sha256": "5d08c665a6b4099b1c6f18da3a060a6834dc0bb91fc722dccc87a614caa773da"
+    },
+    {
+      "slug": "gunmast",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "ee4cd0c85f6cc9e89825bfa8869f0efe1616a9facdff48171e28f59a3c726178"
+    },
+    {
+      "slug": "gundhara",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "447494918c2f65f2cecc3535fcdc9ee85d72ba483663a2b4ff7895c136021d25"
+    },
+    {
+      "slug": "pbancho",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "83cc771cd8eefc7c118344b37d39d3ea606d4d7128379514e0423ccb7d5b8d59"
+    },
+    {
+      "slug": "hachoo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f9dcc10c718a5ec6cc16e0c5d0cd0508ebf38ceaa6089890831249632c59fb95"
+    },
+    {
+      "slug": "thehand",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c476ee2be0035499082fa66d11df79b02a6e86229249f94af2544989c605c075"
+    },
+    {
+      "slug": "hardhat",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "075c473724e33563059505c835b3ecc286a31d45e2dda6b770840ba3d9c85fa1"
+    },
+    {
+      "slug": "hardyard",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e985f84413b8a99305fa8a43298aa9f0fdbe6caf4901b4539765bdcffb5ded1a"
+    },
+    {
+      "slug": "hedpanic",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c8593fd58ff7a7b99aa311113cb0ab64a12b71f46f8e095cce1d28339e23bd83"
+    },
+    {
+      "slug": "heartatk",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8cb32e88783b35e09b87febb6feeb30e9754ca3b33dbdbca6cf208224d4fb277"
+    },
+    {
+      "slug": "hexion",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0a2a2b0d0bb5f68708ee325563f9690dee1f8c857d0ce1e23fc6b7f7f354cfcb"
+    },
+    {
+      "slug": "hiimpact",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "03371d076cb311813b8d61e4a58f58d8ef7dc82ccc5b5247c0424f96750b4696"
+    },
+    {
+      "slug": "histryma",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "2810cf40dfa0f5dc62d0a195fb5ba8b8b41fadbeb4cd63cd9e569fd8a9156e9e"
+    },
+    {
+      "slug": "hopprobo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4b179e2dd35a024435b96141a1a41ba668c4038a8e60b39014a746080878c365"
+    },
+    {
+      "slug": "horizon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0180708656f04463f9a7861ff06bb2d3651ea21ae6f372375f11bc27367cd939"
+    },
+    {
+      "slug": "hotshock",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8235ec985c73ef3c7d6b46f3f86cfcb4063d18008f689a99ff8b7f0676eba72e"
+    },
+    {
+      "slug": "hstennis",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "caf14ed8851f6252e07b6aa8008b489988fb47c5ba71fd4532fd1f402a2ee137"
+    },
+    {
+      "slug": "hotdogst",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "98cab6db147af408425316a6a0304927f40cc6ab36a723e07ccc18c8f3e34346"
+    },
+    {
+      "slug": "huncholy",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "9a4d14b497ab9344f2abf79951d6345c54caef0d0b79ec240cd670a3f600ad13"
+    }
+  ]
+}
