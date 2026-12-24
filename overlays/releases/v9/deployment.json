@@ -1,0 +1,2559 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v9",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v9-84s37b4s",
+  "assets": {
+    "avsp.cfg": "a9270282153c831d5cdf4afce000e060d470fd59eaf69dec95e802fff2c67e6a",
+    "avsp-play.png": "ef2b8b070165c4fe0ad6484e65f67cd632eec455e8550acaa23848141b970c46",
+    "avsp-help.png": "163681a20a880d1a75d5aa19d396bea914773dbb24b3dd99f41eb5858e0514ca",
+    "ssf2t.cfg": "3eae1ddc8107c1e337ccc2eab3c393d3675daecfe8e863cfc2820c0c6c0e565a",
+    "ssf2t-play.png": "ed0c41a2db16ddd29447be26a6a7615afe3643b3140bb2dca39b43fc8852bb68",
+    "ssf2t-help.png": "702f76eb86170e334f9ece981d442eaebbb37b132292064f04e49700744fdff7",
+    "sbrkout.cfg": "38fb910d73d8de456184c31bfcad5d205b6cffa4d115a22f211e601c883579dc",
+    "sbrkout-play.png": "8a132b9270eac9fa34babf241d0b89cd076178d92d0f97381bffd0d2f9a9f629",
+    "sbrkout-help.png": "2ea87decc9614e68e6a5bd26ec08b175c9e022f034d46fc784908e8bedbaf241",
+    "tbowl.cfg": "6a4fc21700d92a2af285a3a71f0704abd06ee92986eed7616354f271b776e9f2",
+    "tbowl-play.png": "9336bdd86946bfe7abdfdeb78adadad15f2465661e0ff430ef9cc508792157bf",
+    "tbowl-help.png": "6e4cd1e7a5136d2d15be40d59f7b6b8b05a7f6d4f4a94bfc358acb7d9f4c4808",
+    "shufshot.cfg": "b30e45ef5732eb7ffe5d87f76e243f5a0f101a664b97e72233cbc4531d35ba4c",
+    "shufshot-play.png": "0400f68fbcc0d548ab9b1e35cf64c575d21c0232c2cdb3224bafba9fe8e15fba",
+    "shufshot-help.png": "7845387fbb08a4d4ee5eb28b2c0a4952562ed8b404daa514b524f73f496ef4fc",
+    "nes-super-mario-bros.cfg": "9aac8f2522d563c97b68432100e2d6aadab51a0ebce85c93dfd9737cbd1fa949",
+    "nes-super-mario-bros-play.png": "706e82d82502de7081d775a858e0e0d7d04a985bd0ee533b9fbeb546bf5a36ea",
+    "nes-super-mario-bros-help.png": "635b151b72fcc0cec713a54007247a579a93f30116628d7d9d3a3691d82e663c",
+    "puckman.cfg": "fa0fa4bf93f69aecf51eed5ed1c8129629b49207d844b0d641d184cb713ebdb8",
+    "puckman-play.png": "1cb1af5c2283590c743c73287e56a26672bb5eb4842a502f50254de209c4ce90",
+    "puckman-help.png": "6de91707a4558f1e38226bedfd906fcaaed11c2b664308eaeec9b96b0894f2ad",
+    "nes-legend-of-zelda-the.cfg": "b2807c2773ceb56a0b0d97abc0b99607b3993c28bbd12428bbaee3aeed9d8d5a",
+    "nes-legend-of-zelda-the-play.png": "427f43c2d07ec2da6728f7e776e953d1bd294e1254e51ecddeec412919b67a32",
+    "nes-legend-of-zelda-the-help.png": "beb6753530b7e8862400c07f667359b78347547a06c25cbdc84eb92cca812569",
+    "psx-tekken-3.cfg": "842a0e9fa41df9fd3ef227fd24fea07fc94147020d2456cc04d976041c9710b4",
+    "psx-tekken-3-play.png": "2bc791960f7c71bd87423b62a9aaa74940bc11344263bf693c60054b378874ac",
+    "psx-tekken-3-help.png": "f2f778c3292c021916b184d2b352609160b8635067e0890bc6b6ecbb1b704a7f",
+    "snes-legend-of-zelda-the-a-link-to-the-past.cfg": "0f7d9832f09b37ccb2950d642513e0bb1e7aa0721609389e0915b458c30c232a",
+    "snes-legend-of-zelda-the-a-link-to-the-past-play.png": "124ee88b70f7b2c1f5815f73fa70c56a325cdaef98fcf92ed155eb809e6fd107",
+    "snes-legend-of-zelda-the-a-link-to-the-past-help.png": "e2e5c6144989bedb96b8bf540997dc484e1c68cc976bff18ef4ad32358be43bd",
+    "32x-doom.cfg": "5fdd795993429f7b60e4aa750a3e452381f3477bbb16d0f0ed032eb79a8401b0",
+    "32x-doom-play.png": "df830c907b6e2bb9db3b2fddcdf341e72b62840fd7c251083f43f1e467a2a533",
+    "32x-doom-help.png": "b3f26815191a5523bb8a25eebf70de4f5aa98b8e91cf876b89eb20cce194b06f",
+    "gbc-metal-gear-solid.cfg": "5c1cc0f8915236d4f8612328282f9118668611ad8125762642f2c588071a100a",
+    "gbc-metal-gear-solid-play.png": "e9dce7b147cb1a90ecd0e84bfc717bc11bbb87d16ada447052d229eee02608c8",
+    "gbc-metal-gear-solid-help.png": "7cba3c2e39b6f201b4d5efc49c504f44762f635c249aba1f15bd090abd1e7cad",
+    "snes-chrono-trigger.cfg": "5b0829b80910b218256d28851acf4e7c4afd8751c35be258e44cd8ae8de42b3d",
+    "snes-chrono-trigger-play.png": "aa437656f21e2da2f9d20cb3c199b6a1ed2ac9d2ca7bb872eaa0e81b93b6d211",
+    "snes-chrono-trigger-help.png": "72606009669f401e8e1ad1a8320e5e772cf1f7e72fddc394eb8f3e3977eeb8bc",
+    "gb-pokemon-blue-version.cfg": "f762cf42506fc71150354c3e863bb861d732bbcfc9965475be6f2fc6b53e6888",
+    "gb-pokemon-blue-version-play.png": "b8cfe346b7e478b64c50469627ff8d1a90f8b833826beab09e581bb3d5368eb1",
+    "gb-pokemon-blue-version-help.png": "737295b1f3de0fb87d153b76bc59e4a66d8239671c86371b897714736183f251",
+    "gb-pokemon-red-version.cfg": "2034370d900e58e3875b8f2b0e225f3acd06e0a342c97300e6b3f0afe1993f1a",
+    "gb-pokemon-red-version-play.png": "43fd962b4f080303de5e2b179906a44fd2653973ccb6aea025424cf6ac300902",
+    "gb-pokemon-red-version-help.png": "d67f713a0409dcd6d73234b089fce17b349ac6a03f9632794fcaad2f11113902",
+    "gb-legend-of-zelda-the-link-s-awakening.cfg": "3119fd737c063871293bf6a80354032abff01c166507e3aac45e8eb1b8962dcb",
+    "gb-legend-of-zelda-the-link-s-awakening-play.png": "72017c561b66ed17b18a38a47d301f591dfef69e7c49c85b1740fe3282509cb3",
+    "gb-legend-of-zelda-the-link-s-awakening-help.png": "831ce72be2f9f04081a56010d0123515700cad58134480647674169603426a92",
+    "snes-earthbound.cfg": "f4e706a8212f8716a60dc74e3c80f8358e92475ef121eb7bea2bb5182e89c936",
+    "snes-earthbound-play.png": "8b6cd5f8ff28fefc8d13a6a8c1083a23c19f57257e739f8c25f5b1c62ca072a4",
+    "snes-earthbound-help.png": "c656fd7439fd607f2ec87ab91415755becd2596680113b0d8aa31f8f579d14e9",
+    "snes-final-fantasy-iii.cfg": "34e45027395ad8bd6864324047682842d153c793e7378121586fb82af7f01213",
+    "snes-final-fantasy-iii-play.png": "e3900b06a2dce9948ee429541d98ab38f921f36c5655bcf376303048d28a6d05",
+    "snes-final-fantasy-iii-help.png": "f72fcbfeffd12687b2d30a990481e0d8d5fe44a73c69e8993f4eb953698af34e",
+    "psx-street-fighter-alpha-3.cfg": "6b441378a0a035e16fe3a0a5df204fde3a002d5c2190c73caf255ef24aec7d65",
+    "psx-street-fighter-alpha-3-play.png": "73120768eb525e6dcdd37d146dab3dfd0a00bb5c76bc889734d5404030432f0d",
+    "psx-street-fighter-alpha-3-help.png": "1c969e683a9c3e0ece847a626ace6005e17e13fdf3cce60a6846f49ab0ae83cc",
+    "nes-final-fantasy.cfg": "5e57a54e82951c4f7ff54b6a00c293e71ef61140f962a6063a19ffae4be18930",
+    "nes-final-fantasy-play.png": "4730aca4300ae4b829b4fd83a86afa484668c19ca4ed9fd0a2a5d34a400ea6c3",
+    "nes-final-fantasy-help.png": "0f6cf2000b1a3963ed3947763239f17895bf3c0338ee825de34b3b9d9fff7367",
+    "lemmings.cfg": "9af22cabdde70e9cd13249ee7f527532002d2ad57ee3847c266743dca81752d0",
+    "lemmings-play.png": "a6bd81648c675513608ad32d17b277f6945522ae893755f5021d00add3d07bad",
+    "lemmings-help.png": "288f0a364dcd0ce5131b02e3c1794d1582dd6acd4cd367e1ad722a666b3e8f33",
+    "snes-super-mario-world.cfg": "277fd0452c50866ff2d43df57f7a326f6a513d49e286043d777bfeec00d70765",
+    "snes-super-mario-world-play.png": "bfe66e682966a78a339d1a076682e46cb69898a671732e09e61d8c1b95350132",
+    "snes-super-mario-world-help.png": "eb592be060e35d07d609ee85cd45646fc97ab47afd8c9f6f5d69f712bca572b8",
+    "gba-super-mario-advance-2-super-mario-world.cfg": "8deb99152693dab6c4d6a317f5895bedbf8194c1d2d4db783beb510f99c231e4",
+    "gba-super-mario-advance-2-super-mario-world-play.png": "1464eea664ba9573cc11cccf5e3e539c9b455b7e4441988041d2883d117ae804",
+    "gba-super-mario-advance-2-super-mario-world-help.png": "1d5103e25a73afd8feaa1f48f4280106a461e0c5698192c3a0786e2c4f932d53",
+    "nes-metal-gear.cfg": "05df0ff4f0486f4fa1d75248715e99d1cb5bf8efade44a54a491135cc15b7538",
+    "nes-metal-gear-play.png": "ced5e6bd6276ea9743baf78fda370be3bf8b9b6972858dc9e18d01c066675b5e",
+    "nes-metal-gear-help.png": "4a0fe741cb8498f407d55bdd2222a9ec9cce218430378c3d6957a0c9cc7a3533",
+    "gba-legend-of-zelda-the-a-link-to-the-past-f.cfg": "274d78654aa7e3b3cd33b838e0bbaa878cb3dcc8587a79190b1b40d4766604db",
+    "gba-legend-of-zelda-the-a-link-to-the-past-f-play.png": "0dc8444ad5a67a634a6bf160165cca8485aa84665e5191f5fb13a7a701ce7cef",
+    "gba-legend-of-zelda-the-a-link-to-the-past-f-help.png": "fa2ecab80a0724fc7a2314826b03f8684b01272530584228b384d48f10a1863e",
+    "gbc-legend-of-zelda-the-oracle-of-ages.cfg": "bfcb238ffff520510b7173392e81b1b346f29d57c9236ed99931ce602e9a1f8a",
+    "gbc-legend-of-zelda-the-oracle-of-ages-play.png": "f26502695528d70ed64063604173fc045f1dbf763b8915f5ec70bfe8db0fd287",
+    "gbc-legend-of-zelda-the-oracle-of-ages-help.png": "d02b775a23a132228705c7aaa61b78fcdf3cbf9e54acbb1162b57602482b1e47",
+    "gbc-legend-of-zelda-the-oracle-of-seasons.cfg": "228f8ccb46fa01aadf371ca969145df20b9b25c0fad2e9caf390009d15724f4d",
+    "gbc-legend-of-zelda-the-oracle-of-seasons-play.png": "52bbd8fc9e78254a3ed4212919b40ebc70f1da8a30d66f2471d3b6431612cd58",
+    "gbc-legend-of-zelda-the-oracle-of-seasons-help.png": "987a442ae6859809f93ccfac5a87cba035b995378326378a103fd72ae21ce816",
+    "snes-final-fantasy-ii.cfg": "9a2430f18ecb7fe35b303fbab6dd473a4df1b6edcc950823044ec3e72c90582e",
+    "snes-final-fantasy-ii-play.png": "c0100ad2d051ebf94c95f658ea32280ff9d163175f5923181e005b9b0f384a57",
+    "snes-final-fantasy-ii-help.png": "74d302e6ba084dc09b31f0d1509147bbb07faed099688eed10e4f4617e9bf95c",
+    "gba-final-fantasy-iv-advance.cfg": "06aa85218ed2d3d830e9794940ce6e704d4f7e753f1a43a5d25911848816a8a2",
+    "gba-final-fantasy-iv-advance-play.png": "6374399c9191c216f829f5fc239cd55ac26e260df95eca656551803e1b399091",
+    "gba-final-fantasy-iv-advance-help.png": "1920b6f2015928987812f05a4471786975cb47e0a84dba0d2581491a0b7dcef3",
+    "mario.cfg": "f5879f3234f927f719e3800123c7e1cbdf483b17ab034bbfe028debcf97a2e33",
+    "mario-play.png": "db7fae27951f2392f40884c4ccc7c6b3910b3268a1317e2f2736b804c5f11045",
+    "mario-help.png": "66f9d715dd5c605f61f9f9278446815bd51ab973bf34120a4f5110930b981972",
+    "a7800-mario-bros.cfg": "7e8749519283275636bc2ad317ae1d9509be1920f70e81cc264f8956ccf8ffaa",
+    "a7800-mario-bros-play.png": "68633ac20fbf1d0f7cf2f411882eb65965bb79a11f5adb02c138cd56996febff",
+    "a7800-mario-bros-help.png": "4ac296b878e1ddf19fd065e9e0f9e7de1836cbc0a9607e94188249c432da400b",
+    "nes-super-mario-bros-3.cfg": "a4861a905bfb7e74bda22ef8010006b23b74a03a153bb3d2a8a98020bcfb6b6f",
+    "nes-super-mario-bros-3-play.png": "706e82d82502de7081d775a858e0e0d7d04a985bd0ee533b9fbeb546bf5a36ea",
+    "nes-super-mario-bros-3-help.png": "a78ad6a6a929eb081d8eb322c58a4e925ea3118dc1b92f2c4b0c49dfdd14de27",
+    "a7800-donkey-kong.cfg": "769417124f9b9dd17647a5703707e7ae4d4209b42312d83c91ed30e756aeeb9f",
+    "a7800-donkey-kong-play.png": "589e5f3b679c0fe763fd307cd83ae4f75daaa7b188339a3da72e11f527ba40f2",
+    "a7800-donkey-kong-help.png": "47ba428f865c2c38354dc396dcb4ea106ea14c5e0bfb5f2c01ec9ca2b5ebfd98",
+    "gbc-donkey-kong-country.cfg": "11326e067a78d44285308f11567f43e57f301933071f4efe395ea2c655f9188c",
+    "gbc-donkey-kong-country-play.png": "d39e9a8bcc870d36a30ffbf9ce9c2d42365afa5e564f281409a564f8e5153481",
+    "gbc-donkey-kong-country-help.png": "a81692b387fa0fd3e0d74824985fb419d7c6f25e520b616e184ba2937790107b",
+    "snes-donkey-kong-country.cfg": "2d2bf8255c0b65f0d8b1a9f7d8b0692450fc288206ae48de457cf58e27259417",
+    "snes-donkey-kong-country-play.png": "2159f84034335fb2ba5d74ffa8305d003b1864ca92f7cd326cb6d89f89c185ed",
+    "snes-donkey-kong-country-help.png": "6c4d105afa3df763ee82a6118da1565ecd40314132e77b108245955ae21a81b3",
+    "gba-pokemon-ruby-version.cfg": "a59857f0ad39127d9b869dfeef9d0ef6abcae01334200d21e995a586138a49fc",
+    "gba-pokemon-ruby-version-play.png": "75bb51f37f4bfb2a2a61f3caf3fc2c3d90f8532983719457462117fe15de4e5a",
+    "gba-pokemon-ruby-version-help.png": "4b580750d38a81a5edc494a70bfe71366f055dabbc8e2ded11be25e147e72a1b",
+    "gba-pokemon-sapphire-version.cfg": "68c525556121292ffd0698eadaa4abd0ec2b6b961ffe1a2e2a27be221684e16e",
+    "gba-pokemon-sapphire-version-play.png": "75bb51f37f4bfb2a2a61f3caf3fc2c3d90f8532983719457462117fe15de4e5a",
+    "gba-pokemon-sapphire-version-help.png": "d069ba3b67a6077088ac01ea733e52d7fc5b44926ef5163e0220bd8ac89422d1",
+    "gba-legend-of-zelda-the-the-minish-cap.cfg": "a2bfb6dfee15b81ea0569dfa378fb0cf3182dd3bdbbf3df3f870311e46da45c7",
+    "gba-legend-of-zelda-the-the-minish-cap-play.png": "35b0e5611914dc049dab58c8437d97fbab2018ed51142b8988c28506d4f26450",
+    "gba-legend-of-zelda-the-the-minish-cap-help.png": "1ca0e749d96b6045365eaa2f55ad81cac721e823462588f40a802a140c18b6b2",
+    "contra.cfg": "ba5de9c2af6067af1832f089be80f81bf61dff1773a38398a42a24c91f8bfc75",
+    "contra-play.png": "a676764d8e94a4508bf0d776a2af3b4f6ef207aecfde27c020f8e93c8524dde4",
+    "contra-help.png": "96a22f5ac9d85a829a424387ed11b3a304fdfc16063c2ef029f3cac8558a24c4",
+    "nes-contra.cfg": "157042e4b24eb16ac0ae11ecad82fff89f22c4964cc538b2ce02c82ff8193e11",
+    "nes-contra-play.png": "807c1690c79ef7dc2d754a87890db4057f102db941cd32d70791c184061c8f2f",
+    "nes-contra-help.png": "483e868b4c95eeba2fa919eafb19c3afac932ba1761506ac046d0d3a15e96a1c",
+    "a2600-ms-pac-man.cfg": "8a17184ec25f8175311cb47d6ba49ffbc30d7c012670301b115fa2c4e6767318",
+    "a2600-ms-pac-man-play.png": "e22118a4d8c609a4e2551f29905f07ff9ab45b138e229e9d5b5f505ff85b5887",
+    "a2600-ms-pac-man-help.png": "0481410fdb257e076737e2c71dcda439d43ed0bd886676276fcbcedcfb3ee354",
+    "a7800-ms-pac-man.cfg": "189acdafe8597fa753be0bef9c8117f59a85faa5e6bf464b63e735e46c3e497a",
+    "a7800-ms-pac-man-play.png": "023439ea15cc8be911eb3c359f65d10de619c5239d0d859dbaf70dec4e8e2d09",
+    "a7800-ms-pac-man-help.png": "0a34c7b6c89f0dc62f42ec74696cc5ac0a1fba6387494bf832861f6e10b66148",
+    "nes-castlevania.cfg": "a0a7c6562df73c6cac74d23290b58119d256fbbdc9dd2f74912650165e096e7b",
+    "nes-castlevania-play.png": "6cccb6785f825c0f3a74dc2c688cdd6eed7d6e3ac15815a9ce5c209d95237e30",
+    "nes-castlevania-help.png": "939e5c3ec96a661d0726e5c694142fd4c73807d95f10ff32699082d93d0afd16",
+    "nes-dragon-warrior.cfg": "cdd9edebb6535e6b467267b04f65c84fe95f38a943644f979c4c019a2a93ed48",
+    "nes-dragon-warrior-play.png": "b10f20b7e144ff09983ec71ba105ffe5e9045f46ee9637a0270676a89b4f473b",
+    "nes-dragon-warrior-help.png": "4a4a025257fb501e60d5d49396f49f37355ddde5b05117e48fdd5665a35d500a",
+    "gbc-dragon-warrior-i-ii.cfg": "31b1cc9f4717baa7de86086ab4ab315472b4dc6318d381c895b06449f9a282a8",
+    "gbc-dragon-warrior-i-ii-play.png": "fe1a165d94084376c2e8815c8e78246921de25000b2f340fcd94d54b68ec886f",
+    "gbc-dragon-warrior-i-ii-help.png": "c4d9f6b042421af0aa7287b2539a575f984c3e7db0b8d36bbd0b6323ca20e7d8",
+    "boxyboy.cfg": "f47c231107d522c4a4b3e22ad5233db2c53a7a4a347454776083654621c9d6a9",
+    "boxyboy-play.png": "3b4c49a520e62fe2bcd5fc900b13e95dcbd5eaef546388c629405d466d77b42b",
+    "boxyboy-help.png": "d881582ce52f8d20666abc0c77b3c39ccbe5384254f174257db5870a9b782eb7",
+    "snes-secret-of-mana.cfg": "87121bac1cf8900243c7579bd92acdbe66be52ff3296e6092552be0b37a8f330",
+    "snes-secret-of-mana-play.png": "732ff400160e172e916b79dc25f921b6f8f8f7a39d0e15cbc45cc756f09846be",
+    "snes-secret-of-mana-help.png": "766715e7f5421cb0a2d0edf233ea46c20e2351750e1da67773cdb554bc7038dc",
+    "snes-super-metroid.cfg": "1bb32e2bda823ae1911e1c2ae511b757744d2e85a64aa97bf90ad8ac7b783c1e",
+    "snes-super-metroid-play.png": "bb6959fe08421913358fea4a68c65e14cdbc1b51d1e40cbd969ee759c578deaf",
+    "snes-super-metroid-help.png": "e5e9b085cc85cf59fb9d9ba42e2b5d4a39e1a60ad35d182983c157541428003d",
+    "nes-metroid.cfg": "596b4b4f761fb87490335d7e319fac19c17843b3bb42aaaea714fbbdfc8cfe2b",
+    "nes-metroid-play.png": "1e18f94ca2af8764743bcce22575cc026c918790fda955f4931e54c4fbd90ea4",
+    "nes-metroid-help.png": "c25f52a9b1c4d47d512174426c007fdc75721c0373c42da5d5dd886a8bbe3ca6",
+    "gg-prince-of-persia.cfg": "eb65ee624b9aa88970801ef152165e42f89b63bc0b6fbaae36add31ee7e5e0b6",
+    "gg-prince-of-persia-play.png": "69cf8f21664982bd2cc714f5cc2e8afd149eeb1ffec12a6e29c8882ea00e7ac8",
+    "gg-prince-of-persia-help.png": "9cbf8eb0ed7b4cc1fa40caf548f21fe61ca60c44b4d6c3bdd810a13493a4d0c7",
+    "sms-prince-of-persia.cfg": "ec2e5c7ac31c6ea6dc8e87ff7bc35d71daa98ced8d4fb4a98a50adb56c6a1785",
+    "sms-prince-of-persia-play.png": "2fff4979fc516947d0b02a2995b018b1f56ca97c366910d5c2c610ed78182b2b",
+    "sms-prince-of-persia-help.png": "3c15b983ea89ba54e27ff9cefe3a8e4cde7234ae07a8c48c267b2ef964b7525d",
+    "snes-super-mario-rpg-legend-of-the-seven-star.cfg": "d74d475e42c2347961604d2ddb47f2b0ad18161c4dac0f6f7af6e749182bef23",
+    "snes-super-mario-rpg-legend-of-the-seven-star-play.png": "3b0dc4b1a60878f0f86a87b2e66bb887cc4588504bfde11290d2f5891eb2a4fc",
+    "snes-super-mario-rpg-legend-of-the-seven-star-help.png": "c6d53dae985b9835c54a5b2c21c342955f01c23f65ce11acd1416b9a3fc0bf9d",
+    "a2600-frogger.cfg": "b88b727477d06eb7d5fedc427c37bf2c3ebfe95273042d016442750bbc842fc7",
+    "a2600-frogger-play.png": "8d190b7f826c1eb62d736ab59fae134b1d3bac079a9cc0d070c539bd966fdae2",
+    "a2600-frogger-help.png": "cc4f675cee3b5d80688a6413208360438f033694b2315c04765822d1b8192dc3",
+    "gbc-pokemon-crystal-version.cfg": "51b4213ffd5d6724412ccd814f27e528e5576133982fdad64fe7f76c21df2cd7",
+    "gbc-pokemon-crystal-version-play.png": "bc9cd76691c812aa086c012827d9de5b13f85b1ab36331760779bf43f33bd797",
+    "gbc-pokemon-crystal-version-help.png": "5a1889da3a17987c275952f3a0efc2f82fd9511ed60bdabd1ee2c6a5ccfc4032",
+    "md-mortal-kombat-ii.cfg": "b2dcd775b4d610ddb575070f3aa8374ee19bd36617082cd46699a7782fbb4e5e",
+    "md-mortal-kombat-ii-play.png": "cef05c6287e530b228b2bdf4062750b4831a5a567631c86758df8bf54274f14a",
+    "md-mortal-kombat-ii-help.png": "8e8b88c02d23f1221e471bb92fafa4028d065962d09b8d3129918868310c6f91",
+    "32x-mortal-kombat-ii.cfg": "c78a92a8e929092cb5d18f93466aa43147bb2c4f568dcf922754d50cb96cbdf5",
+    "32x-mortal-kombat-ii-play.png": "796d996abb65376e2160eac15356cf3f24435c42e0667fb541f93d1fed5bb17a",
+    "32x-mortal-kombat-ii-help.png": "b779317785ab16b52af0919f654f11a60935beafa63d8839dae8046062c7c72e",
+    "snes-mortal-kombat-ii.cfg": "528bcd685399c377e5544383b6072ec9a6f1aa647cf4eb5cb3fd2d2ab7a0e262",
+    "snes-mortal-kombat-ii-play.png": "fb9fb5bfd5d4fe2feb33e0fbf11762043b42fdd5fa5997cc2b8f1c146368c668",
+    "snes-mortal-kombat-ii-help.png": "5ae1547976c6b55198e9f203195b0a49ec6b6eb6b06fa8294d7557dbb00a0e9a",
+    "gba-castlevania-aria-of-sorrow.cfg": "c6a04f89bd6618cf7654773e00713d3a84c27936d61c097476de59c8a924fef3",
+    "gba-castlevania-aria-of-sorrow-play.png": "01cbf0ba220d4190c6bc4fe5e1e1921251ff7c1cc73bd0c45d48da0bfa46c1b1",
+    "gba-castlevania-aria-of-sorrow-help.png": "8002bb9de2445fe6c025644981e36c6ea398356c8acf66e5a0b60854b8624c11",
+    "gba-fire-emblem.cfg": "47d45b90777565f3b8c3a55ba6bbe217171a69195b4004b66a40f553f9c7a3ca",
+    "gba-fire-emblem-play.png": "58e88dc65db6e71e71ab69c499ee29c96d1125c1e16f80014a768c9f5e8d7485",
+    "gba-fire-emblem-help.png": "2d785f2a16643e0de796fb7b36ad27f815e24b3bdcd2cefc4dcacb2b88077d1c",
+    "nes-castlevania-iii-dracula-s-curse.cfg": "e261f4d3909abb56294db08065e52c0ce2697e22b20e9b7651c7507c8f12d8e0",
+    "nes-castlevania-iii-dracula-s-curse-play.png": "61dc008c3507e58d025ab352d41f97b744502c302d55631f8cd2b257894ff997",
+    "nes-castlevania-iii-dracula-s-curse-help.png": "659d44baf74a8dfe1fa53a0b71198b08091ee9581dfc9d2dac75d55a30925098",
+    "galaga.cfg": "aaf2285f994c6b87b3142bdd37e4f726198c6ed0be791830accd09c9fefc184c",
+    "galaga-play.png": "1bcbdcbcded23bc8d8c571208780e23fdc9cea490929c633c1dcdba0cc67224b",
+    "galaga-help.png": "0b69b0f51bd06d1099bd7241038792235ff8565177005bea5aa9d1f7ccdc3b47",
+    "a7800-galaga.cfg": "e5615e5ffb3c39c3b674dfcaef4ede69f80986847352c1133c8051625472cd38",
+    "a7800-galaga-play.png": "f2857ed1e1d87dcaa3e0ad8cd4dda9f2dcbbe519aff30fd04abcedf8151099a9",
+    "a7800-galaga-help.png": "f7c3dc71b05327c9930b25e71824a2bc172e0b1ad30042b5b3b9d7dae9083880",
+    "gba-metroid-fusion.cfg": "0a01627abcdbab232553839d9740ff4022df5cbb788041e72fe5695675ae3318",
+    "gba-metroid-fusion-play.png": "153fc63b8c10b5899d5ebbaf64683cbcc4eece87d94ee5578c9ab13fc7ec34e9",
+    "gba-metroid-fusion-help.png": "aa1c7232b88d22e2897b27e6ca0ed447fc5fec799da391c860742c4b1ab6d534",
+    "a2600-e-t-the-extra-terrestrial.cfg": "b1b5b0b82c34f190e3113b78b7ab8db74246cd376d93957bb23c02aace4db6f1",
+    "a2600-e-t-the-extra-terrestrial-play.png": "867462f3e42b50d8b057392622361ddc5f98c0ca8c2bf7255c5775da0d8d2e95",
+    "a2600-e-t-the-extra-terrestrial-help.png": "fc03393afac8b2950076cbb52914c6870648653622d3b5f3c51867c7cc00fd3a",
+    "a2600-q-bert.cfg": "ec9d75caa816e582cbec2cdff7dacf8f3c3349833e8cd6f814195ab6f9e02dde",
+    "a2600-q-bert-play.png": "7ca387932f0e5944d8e1876bba5798dd5c7c857f0414487afe5b00a0cd13ecb6",
+    "a2600-q-bert-help.png": "291216f3de3c8fb400b7298d3bb9d573b097960653fa78118d5cff0ecbc7a31d",
+    "sg1000-q-bert.cfg": "1111d2ebdf283d58740ae49a0b7fa2480f78df81ba42d99fc9fb96cc48f52b68",
+    "sg1000-q-bert-play.png": "6e776df59a577420c6c43ba06d7a015ece6eb246e1a5011a979f4040feee0f39",
+    "sg1000-q-bert-help.png": "97cb2ced7cc61f306f9f091f744814c0f91293f15eabc6e5fff4c4db90262eb3",
+    "sqbert.cfg": "83f5e7c674a6e56fb2379a419584969dd863e0b997d76a8c8e13014b5b448a01",
+    "sqbert-play.png": "ba82240e6fda3372425b6c1c07e40876d7e3efdd77b9005cba8a9b84d53d7116",
+    "sqbert-help.png": "32eed8100a71bcc976c9f9ec323b2c7d9346ba1eb17744f90a4428e285301121",
+    "qbertqub.cfg": "1e3e40386f4ff461756af16d5064180d0537b1961a98081b110170d37ea3892e",
+    "qbertqub-play.png": "327da6d41798a9246fa7db0f0ac38b1ead89fe7664e97b56de4688eb80ae759f",
+    "qbertqub-help.png": "4048c86711a6b6d66acb096a9629f0b0ef988e68922bafa4a8093fcf980f539e",
+    "gbc-dragon-warrior-iii.cfg": "33af0cb3cdf359c1e00681aa985c160df3b9d776165790060c45eafeae4898cf",
+    "gbc-dragon-warrior-iii-play.png": "81c3e16e986f0e1e208b430ffd22c8ba0edc9dea5599eaa9a4d34887539cdcbd",
+    "gbc-dragon-warrior-iii-help.png": "280c37e9aa305f2d6460686ef4091c12fd0be82b3068434ecb85fc1928fa7375",
+    "gb-kirby-s-dream-land.cfg": "4bfa06dd5798a235c6f32258479b642bd88cab4f9e2b9b3fc436362bd297aa60",
+    "gb-kirby-s-dream-land-play.png": "203b34d55f8b079ec7bb5ca58869b6db338af7fa6e8d67e8ab8046b96fedaa4b",
+    "gb-kirby-s-dream-land-help.png": "16279adb53486ff4b065894a416ddcbfe0a7c7ea87f415068bdd513fdc3d6435",
+    "snes-star-fox.cfg": "023ed10c4d7f2635984a1cfe226b22465a9b4a1e343efe661dfea9e104a0fda8",
+    "snes-star-fox-play.png": "3c1c5fc9123199c6e9ac66795f1a4595712ae019547be737eec81aecce98263a",
+    "snes-star-fox-help.png": "bd662f6aba09d8eef6e1db27b6ba7350a24554ea0b3ebaccb70e6a6b1e45d3a0",
+    "hcastle.cfg": "b77a0256282387a22a457db551a605bce4c1a1b38bc08fa52b3779d2b2bec26f",
+    "hcastle-play.png": "5c22373aac94c98ec9e493b0afe7f4606d5692ae47c30fb35e055bbf901675e3",
+    "hcastle-help.png": "d23db49569e3cddd91648fb1230274cce14a5f8cfe55d52e44038cf97414d9cb",
+    "gb-super-mario-land.cfg": "7ddb6ccc3c47747395b23ea69dd4dd4f723af3a3daf5ec147cc2a27b8e7904ba",
+    "gb-super-mario-land-play.png": "a6f68b9a3a79c21a0f9bbbaf5f9e7fdbba0a412fdb3ee281f066a699b0500457",
+    "gb-super-mario-land-help.png": "6cacee1e92d159c2bf7d5077f04a4a73e8e55304b78e97151b49329c4ecae015",
+    "asteroid.cfg": "91a4f2d25cd0c553fd57dc8e98b18e1b203c0a3fb315a6339f2afb38422ed79f",
+    "asteroid-play.png": "4009d42d00352e5d2c90db50a391b919db9dbe8ce0d921ed6879fbb38f72aa53",
+    "asteroid-help.png": "7c75468b12844d82e1d37586384bda0b0544ef3c404f4b7d2ca207bc003a829e",
+    "a2600-asteroids.cfg": "1e3a70cc563da24efe7ee098b4fbdcd918e29325c80518d2ff69f064409a73fa",
+    "a2600-asteroids-play.png": "02df76b06de65c02fd481ef7ad5b5d5b257c970f125983cbed79cc2b70d57b6a",
+    "a2600-asteroids-help.png": "b7a46152b0d51b5ccf6a57bbbed3523f6600f39e5f2086e9d667c1aff9fdc8c6",
+    "a7800-asteroids.cfg": "24aa16cdea2d43d0ed1e3c4a25e0a2970eae7986fa50da0206e923b399e778d8",
+    "a7800-asteroids-play.png": "7d8c4dc4cc8570fedc56ebc9980f21deda45fd1850ebdafaea4ef7e83f61793e",
+    "a7800-asteroids-help.png": "f67b6c0de1695cf54fca4e6223666af80ded356fed8733c8f9a9ce496e9958a8",
+    "psx-asteroids.cfg": "d0de57e46b91c8f2d5ba659fed31363197313993082e1555a9b3f91559707d05",
+    "psx-asteroids-play.png": "dc9ddcc817aa9db44cef2e9c5aa6d61d04e33cf229b5b1024dc42bd24e05872d",
+    "psx-asteroids-help.png": "3688cfe2566d8836c6eda7d3f66c496adb614dc3e2b566da13e90f1a050fa26b",
+    "ssf2xj.cfg": "42e8065c102e42d9cb09d9c9122df596d42bd9453941ccc8e8468fe87d418c81",
+    "ssf2xj-play.png": "3efd53435670133a51854cd3096109580ea71b4cd1720e08fe8e7ca7a1e7fab3",
+    "ssf2xj-help.png": "7159c1bb5f33d13e6d68fa3b30f9d6d435bd3c28cb7a826ed45f52bc7ee1477a",
+    "psx-ctr-crash-team-racing.cfg": "12868ea772a34051b1abc02124d2ccb8376ec98f939dd347e3752435702be333",
+    "psx-ctr-crash-team-racing-play.png": "b9530433690d4b0550facf24f1c4a499294d83c9edc244dd97245da1922f1e01",
+    "psx-ctr-crash-team-racing-help.png": "6cfab8916a1faf441497e1cac0057fd75e9bce9a161b5961dd14b481e675c975",
+    "snes-super-mario-all-stars.cfg": "ef9b4353f7c468073ff633b45d77b5d7f405ff1f92ed618bfc75fa5307a90714",
+    "snes-super-mario-all-stars-play.png": "fcc8e755b1a4e87999e87d58b319e885e2460753a4bed3296fbd7b4f378b76e8",
+    "snes-super-mario-all-stars-help.png": "49651ffe43141599c95f177d41920caef010b69242d0f3a74591a40bfa12e3bf",
+    "gauntlet2p.cfg": "f17addcb35c759623efe37ba50fa099f429eaa66f0ee394d463d8df2f0ba49fc",
+    "gauntlet2p-play.png": "9797226670059341c7ef539d3b780c832684e33ce652c25d0c5f7ad6c9cf9752",
+    "gauntlet2p-help.png": "a9e8ff00dddaa00ab7f22d912319e2ac0e3ca8c1b659977a86de344a2d484513",
+    "nes-castlevania-ii-simon-s-quest.cfg": "fc39ce12e3f6c6d0d37ebb36090d73f6f20965942b50f069f0af71cf4ed414f6",
+    "nes-castlevania-ii-simon-s-quest-play.png": "eff88dbf441fb61189c487b6e546b4e723614a553db087ff685ec963c54f5caf",
+    "nes-castlevania-ii-simon-s-quest-help.png": "42e1dafaac91cd7aff6df7e3c3e5d4ba16ff4108caa89e3036ef487379aec152",
+    "psx-mortal-kombat-3.cfg": "d3ac4d7de06d2e47be1f80c38cdc601294f370cfa4cef585df5aa2af39e20cbf",
+    "psx-mortal-kombat-3-play.png": "095ec220e6456de94082797818d72742545a23461249fd4b494498f26e6a3ea1",
+    "psx-mortal-kombat-3-help.png": "1bd9c31939058686f06dc2f4ddae880adc134e60894aa105a79f5133ed8a5db2",
+    "gba-advance-wars.cfg": "4759f6121cac40cbedeec4a7e4e36b0bd5f2c1dc24844968db6cabe266a99ba5",
+    "gba-advance-wars-play.png": "afa88edcb53ec0d72b01f4b158b1b2bc108d01a1d1c502e0661f9600c499ca45",
+    "gba-advance-wars-help.png": "aa25936ab1e6055c1cd1cc61c2675b4449e76f9c4853ad1f54aaf2ae35737502",
+    "sms-outrun.cfg": "28f4c249879ccc979638d775e8ce286808bbcc399d7f652f7770a914ff58d365",
+    "sms-outrun-play.png": "27d0b144badd43cc951c4dca0acc2d5fc7590ddc0003ebe03bc208d6c1909768",
+    "sms-outrun-help.png": "1ddf8ba0b32f88e60e6f2e6980f58fde8b238aba85444f8efc6d02febef9c2c1",
+    "gba-metroid-zero-mission.cfg": "96763b0591d2dd6150d4c1ee75adb32a93bb96c168c32d7bf6950e029a1b2cf4",
+    "gba-metroid-zero-mission-play.png": "45e58311b20e5b3631968f691ed23edae23980a148015a8684e0e448d5027bb1",
+    "gba-metroid-zero-mission-help.png": "cb09931939ada9d98cf32a91a097c97cece91f967217382a2b03fac25f21766b",
+    "md-super-street-fighter-ii-the-new-challeng.cfg": "f3165db5195c47ca18db1e45e9b852051104a962c0656bf96cdbca4154e54c8c",
+    "md-super-street-fighter-ii-the-new-challeng-play.png": "719cc46e0cf1b59b9f53117323aaa2f9201a34639359dbab65c31551b44bf6ce",
+    "md-super-street-fighter-ii-the-new-challeng-help.png": "f3f8c451592c462db2b3607e76dd5d17f200a942360f8d566d31a22680d7c93a",
+    "gba-mario-luigi-superstar-saga.cfg": "b7914d3a39b06b40ba6f949e32a0fd381054ce6ddae06f5ed8526c2d08687baa",
+    "gba-mario-luigi-superstar-saga-play.png": "2dd26703fa92fbda9d41273f46f42675688f8579a9103dd990fff9b82277ba9e",
+    "gba-mario-luigi-superstar-saga-help.png": "cc93a21c9602312fde2394717be4dca8d638a6aba141a4b179a196f85f01e8cd",
+    "psx-soul-blade.cfg": "3061264c1fcd618534d139e883d821c6604a6cfc98ea63a9843b112520d473fd",
+    "psx-soul-blade-play.png": "f356981a8340acf390c4d892c3e4c594b1a83c79f9a62e40385c3412dcce59fe",
+    "psx-soul-blade-help.png": "c72184ee367498784e16ed5ba9ed648464d9636a20f478341d6e1ca0033df99e",
+    "md-castlevania-bloodlines.cfg": "1b2479f16a3639a63a753037a1de52408ee7f2d5517169ca09680738ddd5011a",
+    "md-castlevania-bloodlines-play.png": "47db038d472724822b9b70d982f20d99df6f5fcc0d0159eaf4774b0d4feba240",
+    "md-castlevania-bloodlines-help.png": "3171050b8bea5096ef2e6e2ed5ddaeb70bd081ced83edc4a4914dc9437f41b8d",
+    "a2600-pitfall-pitfall-harry-s-jungle-adventure.cfg": "398455d06ae4ea05ce9355b980fb554a95b0df522761ff489a20fc37e53081ef",
+    "a2600-pitfall-pitfall-harry-s-jungle-adventure-play.png": "8fffb74b1cf892885acdcd78706ca6d6aba5e487a63c6b6b0bfe10e73692481c",
+    "a2600-pitfall-pitfall-harry-s-jungle-adventure-help.png": "3dc44989b5a992f00520be8f0b81e99cbf6da41cb85e88cfd241370bbf2d9f67",
+    "digdug.cfg": "f76d4700c71359b12ead79d0fc1f5339ff7d6d8624333283838324a8faaf4609",
+    "digdug-play.png": "624321f55707faf8b602a4a37e7e22700f320108a2268dd6955e054f389a39b2",
+    "digdug-help.png": "5559e741249e39f9fc1fe1dd0a2a54f7f8d05ff2f1e3ee7d312739f036c2c431",
+    "a2600-dig-dug.cfg": "e099042f337422886aa45f1aa3cdfd476aff70cb4b678bd9a4af9bc044416c4f",
+    "a2600-dig-dug-play.png": "d92ef940ae22caa8ae7eda900ccb482bd724696777b2b72de64309c1aca219de",
+    "a2600-dig-dug-help.png": "0df6242864345588e0d09c7930f08d4b4774f36b2a8797c01d24b664b153f49b",
+    "a7800-dig-dug.cfg": "dc502ebf8a5f31b7aac2d93485c0d2cd03ef68837a6baa67fce04cbe88e6f25d",
+    "a7800-dig-dug-play.png": "2c2bb034dfea84eb3ac52f8098886cf660958f3641ddcd11a37fdf6b4f13394e",
+    "a7800-dig-dug-help.png": "657b1e4318c3b92da79526b9b1597a57fe8b964a941d1fab12bd8e6fe962ff70",
+    "a2600-adventure.cfg": "e344d2fcb1cc7cce0b31c52ab2a8759c1f80b1081a6eb684946e178849b35d8b",
+    "a2600-adventure-play.png": "07a0d8c3b43051f5b4f66e5b9357f0800043a331ab9563c590a15984df36922c",
+    "a2600-adventure-help.png": "9e967d7ca43b73121e1cb2e25fed38df550b4a43598cd4e8156aaa86a2bceed4",
+    "md-altered-beast.cfg": "a6f54002cc4c2defe83ce424a481ebf579a8ebd1d55ba00cf0f999d180406d00",
+    "md-altered-beast-play.png": "27942c55b4e19da4c3ca6e5212a84fe0536ac1dce2f8c8b58f47a6f85ef30c5d",
+    "md-altered-beast-help.png": "ae1f6fbd2d679586333fb3fc28e41bb3b47fa462e20eaf693a773046eeb07e10",
+    "snes-super-castlevania-iv.cfg": "c68766040f57ef669e15db32f2e4ca79ab1104b42213e58e857458b87f09b827",
+    "snes-super-castlevania-iv-play.png": "17135b56c01d740c1828fbdee4965b82d88c906b69fe8b60cbffe4c34ffdf771",
+    "snes-super-castlevania-iv-help.png": "bf227acb06d92aacade5f74e466a5d11268a88a8c3f53bb5986342b0ac5dab76",
+    "gb-final-fantasy-adventure.cfg": "dcc945ba223c8057719a6560d8af57af685b00a03f7105357b0b989110204ddd",
+    "gb-final-fantasy-adventure-play.png": "d5e732c8e09bde0187e499626d72dad38304b675442a58a7bc87c694936cba49",
+    "gb-final-fantasy-adventure-help.png": "a6441e9e78db7117393c1ded5cf9021e4376f00f34e011cdc02c8743859954ec",
+    "md-earthworm-jim.cfg": "559489b645dcc305f27c66b44d310e66111ad53531c6dd41f4e236bfa1320613",
+    "md-earthworm-jim-play.png": "9f94f6b0b0e2387c2cfc77e65d04750db3e47de3d455cd3cfa38c5a1a3864dfb",
+    "md-earthworm-jim-help.png": "faec83a1c9cc4100798bcfafbd6c9d06c775da73408e9409284618215e4cc4b4",
+    "gng.cfg": "4b7e86afb2e6b809526f86713643e30872e78a9cff21b7c4c2b460889b8d018c",
+    "gng-play.png": "659e35963e37194c7b52204a9e81cf1a0da4f5864dd89701f702b57ed157103f",
+    "gng-help.png": "5be0f8095294f7a6dd6311fad66152dee0a59fc71d8b1f89fd4fa34ccef0d2ac",
+    "ddragon.cfg": "a4fb0620ff8526e7256328d46810dba5611a2c2f627bc84f36a89de51a47ba13",
+    "ddragon-play.png": "eb6ded00ddc3a86e55d2c6f11f2e2bc3fcbbf229a207de3e43536007d8a80dfd",
+    "ddragon-help.png": "016f59ec71f722dff6631df322bc328d8918db7533c921cbcd1a123a7a9d73d7",
+    "a7800-double-dragon.cfg": "88821f9b3dab72f71eba6526c4319ed7b91fe43d81a5f608b9c08f1df4c90480",
+    "a7800-double-dragon-play.png": "135962a5f061e55eed02ea3dceea2ce40763b6b0ffdebdb86e76ee010b5b6b2f",
+    "a7800-double-dragon-help.png": "8a56203819dcf9b555141c1fc696e0d1c22561508aaef216c34f0b42afe08290",
+    "nes-kid-icarus.cfg": "e6987ef4ff71c9db042ad42c436154ea9b9572752dc1c116a561a7c146da57c9",
+    "nes-kid-icarus-play.png": "b891deddbef1a2abb601982e45e9c60881064885a85d7dc24cf4261b91f7879a",
+    "nes-kid-icarus-help.png": "02d27d3afcb15dd065a4f314abbc371eac96b9603d1090e9b38959054e0af1ca",
+    "nes-mike-tyson-s-punch-out.cfg": "837c29e8e46ed3e8bfcfff1242e6de1c35439882c25df82b6d45cc5c43eded26",
+    "nes-mike-tyson-s-punch-out-play.png": "a7edae055af3e07867ec12747a8158aa5b79a5085959804d19f483bab9a77eee",
+    "nes-mike-tyson-s-punch-out-help.png": "60adbdd8b14d83d2603985dfb2f369ef65fec2d42bbb9ed869f7676614f8c64e",
+    "goldnaxe.cfg": "d5b4fd32de4f295db97d785b89f50cb94c99cb083d27e58655c13af48e3854c8",
+    "goldnaxe-play.png": "6394465a72d534b0953c334005e59e7cf577b159563af86a70c8710e59b19d58",
+    "goldnaxe-help.png": "ce8755e30165bb7f8a65738d543d4fad4b138278f8393cd9aefba3821612ae5f",
+    "md-golden-axe.cfg": "d43c7da906749a29d4183d6635e19145e73830f79a6c7e3a907a2e8605d7c199",
+    "md-golden-axe-play.png": "c8a38bbcdbd22ceaf966dd6583a6ad5e8e17779372890c24819f604e70414359",
+    "md-golden-axe-help.png": "5d809e6c3cf001ad8c145738f743c3c41668723e52edf67d192999ef7a5f648b",
+    "gb-super-mario-land-2-6-golden-coins.cfg": "f49fd5476de92aaa30595ee763b7fdb0db71aa0cff41b87520c55fd8b522f072",
+    "gb-super-mario-land-2-6-golden-coins-play.png": "ebcfb1b449e9872de0e22a84c4f5785d0e3f635f855fa351d7f1dcb3e13e5f71",
+    "gb-super-mario-land-2-6-golden-coins-help.png": "abc877d4699072236fb59cfad263ec8460477183efa0534841a9f9d9ac71f37a",
+    "gb-metroid-ii-return-of-samus.cfg": "511d11a0b0f6404f369963a2d0e58b64dd9ab9aa6df813003d559a2d6715b10a",
+    "gb-metroid-ii-return-of-samus-play.png": "68f52eecb0d1d8e0a1b0fbd8d475e79e11e8ce72f6ab5c4d38ba00319faf73bd",
+    "gb-metroid-ii-return-of-samus-help.png": "f4cce82bf8fc92c0e293fa556440b559f3f8f231837a7733b21d16fe24b873dc",
+    "psx-mortal-kombat-4.cfg": "02edb3d3f6b1065d03c3e7f56dc01b88a48baaa94a52734e3eaaddba942791f9",
+    "psx-mortal-kombat-4-play.png": "9abb992b3b25ba1dce6e857ea521fd35f34b7e4c61ccb353ad0ba269f7a92723",
+    "psx-mortal-kombat-4-help.png": "f09620d231ae06c28db6197533754d17418476d530b7724f6ac79e8635331894",
+    "psx-marvel-vs-capcom-clash-of-super-heroes.cfg": "4b71da36aa9e54accb0ead3ddf08d829503ab88cc8d67ccb7440687791f9756a",
+    "psx-marvel-vs-capcom-clash-of-super-heroes-play.png": "397cda7d82291115afe80ea2da7ab28c126f74df8504129505cc905f381ad71b",
+    "psx-marvel-vs-capcom-clash-of-super-heroes-help.png": "e8daf7e58635ec6181d5edd4742f217c420e0632fd72573833aabcb456b0202b",
+    "arkanoid.cfg": "bfbb487c20cc5640b0dc82554b9302aed65af95498b7cee00771bd53dacc3dfd",
+    "arkanoid-play.png": "3557573c65ae600f212e3e2d40f2651f2abcd6bcfc5f8f327030639a2ebdd998",
+    "arkanoid-help.png": "cce2b5898b1b8d05a0c941fe45568557a1cf7c8635cd6fefaa9675ade59bd7ae",
+    "arkatour.cfg": "2fca73fb4067befc3b5d8e7ac864e4dfc9e9aa7634d806aa979e57258504829c",
+    "arkatour-play.png": "840cf29cdbd6305641221cd73a4a6dbc6b0ffeb796abbd417eca94631ecc128d",
+    "arkatour-help.png": "b66e3b90062d9dd610411239a5986039df883ba287d2c86b50e5b5fa4765f4ad",
+    "a7800-kung-fu-master.cfg": "d4a5798c4d011f3dbd9bab301350919fb50807b9eae4c8ad04f4723367fb182f",
+    "a7800-kung-fu-master-play.png": "9e77b79479e9e379508cfb0cc80717adfa0d102aee21e16453946c4e39cc82ac",
+    "a7800-kung-fu-master-help.png": "e176cf6707cce336a798ffe344fd39d5bc25bcaa24c56d68702fa4124d947a2f",
+    "a2600-centipede.cfg": "b34f6cbec4de20f084529f84a4eeb763067afb1868021ac74e6beacca330e6ef",
+    "a2600-centipede-play.png": "072a910baf587def1c235b10fc2074a3684a1e6cd63cf5fec9e5975384324f45",
+    "a2600-centipede-help.png": "f0cf1d6ea45cfb1428c45df22c7fc70de67dee467005952bd1d9e37748dc5a5a",
+    "a7800-centipede.cfg": "68905b08747b8e9bb298cf8584fa909f8fac5086d4b5f9ba3e072c0e80cfac66",
+    "a7800-centipede-play.png": "fae1c412cfcd4c5a038bd60e2080ed1414de9b6c3459159958e0c7b8d033ab24",
+    "a7800-centipede-help.png": "7ef68dc5be99ef15bd3904762b493d1badfac96350afe96366ac19f09182a258",
+    "berzerk.cfg": "50dc2c852c7e21bd131a0530d2a4323196adf2eec36f9dc70913151746edbecb",
+    "berzerk-play.png": "3ef16701d8cf4a847453645cdccd513b87fd0e03ea040eaa86ebd7258bfdfaaf",
+    "berzerk-help.png": "8ad8d857cf14bbf3d89f59cb521c10ef59be1ff73b153f3a6902c1686a15b1c1",
+    "a2600-berzerk.cfg": "1d3c632c4f2f8b6438ba251c922635d64aa039c0d138d3362309bd845906d94b",
+    "a2600-berzerk-play.png": "e15c48e4b3e0610c51248e43a85ec82793bded56212a49caa42338a2b0aa366a",
+    "a2600-berzerk-help.png": "6184a34f55cdfbb38d701bf2a252f3820400d33e355962027a5396e47caef891",
+    "gba-golden-sun.cfg": "805d5104129ede8e66ad2afdbc6035dae43e21d4c422260dba7a25f59db00437",
+    "gba-golden-sun-play.png": "ab0a944103fbcdbf685b6f031f6f44244cee74186d5978d44b8abcadd763e998",
+    "gba-golden-sun-help.png": "59f7f938e39564e2cbc4d75e7faed2284fe6bc42274b0b385365d0d4f6958c36",
+    "pce-street-fighter-ii-champion-edition.cfg": "87dcc33516499d0623f163d5f96d1376aae7687adc6d1456c44d2256e8247bae",
+    "pce-street-fighter-ii-champion-edition-play.png": "44af546e89d0c74cd0f017417e6e77e0ae8ab2018a74577d8048c9780c06d293",
+    "pce-street-fighter-ii-champion-edition-help.png": "bb11f2561b5180404451ba260da7aa2cd9603311d9823a1d7b166e2ee3c3a83c",
+    "md-toejam-earl.cfg": "061933460841460dcecb1d2ebee67b7ec963eeaa69bac495c0a715ee621c2d14",
+    "md-toejam-earl-play.png": "76ac8310e5c3f349a26232fee4cf0922bae6b0ed3437678c550baefc50435178",
+    "md-toejam-earl-help.png": "bff6a295e830981838471223fbb82f0a5162a6ed16e94904ee26d809851ca409",
+    "psx-mortal-kombat-trilogy.cfg": "6998b07c2766b61eaf9d090f4a3dc3680985bf53f5e6dce9db866b66d62cad6a",
+    "psx-mortal-kombat-trilogy-play.png": "009207eba6f7aec0f521a710207638c0ce4fd520cf16efc9abdf28af386f1d10",
+    "psx-mortal-kombat-trilogy-help.png": "62caf027168aa546c300262730d0b94414bd65b4c10254342c8ae1a1523d583c",
+    "snes-street-fighter-ii-turbo.cfg": "56375aaf8bc0c28b43b495209fa6369f675a7a410eb5cd915bb3e8943dddb787",
+    "snes-street-fighter-ii-turbo-play.png": "25e8fa505d6f2c2e9257180a684dc338ef36388012a659a6952e502102870055",
+    "snes-street-fighter-ii-turbo-help.png": "c9852ea22468d1ecd8c7da5b6fd844acf14080c459fb178d9ce9ef032f00b2a7",
+    "pce-splatterhouse.cfg": "774ff23f1de6e5779b024e7bbd852fc49d9436b8e6e89177f718eaba908e9302",
+    "pce-splatterhouse-play.png": "1dc3ce81c9e2c6ba879fbefd1e6c965cd524f5e28ea433ac4a02b299ddb3dbc1",
+    "pce-splatterhouse-help.png": "42ff9c21d44daff5703f2567539a6dc3234fb37a30487c20c1a19d17eefb4fe6",
+    "sms-castle-of-illusion-starring-mickey-mouse.cfg": "8f5fcc3f42f2ee9dc874e54c8f3056c79643080d728a1534094258296c1cfedd",
+    "sms-castle-of-illusion-starring-mickey-mouse-play.png": "642fd56a2f6a2c528fe7f091b6e9d3e9d49a5c7ff3e0daade90e982c90db6e89",
+    "sms-castle-of-illusion-starring-mickey-mouse-help.png": "a2a904cbfec3ddf5c65181eb2fce2e67f5bc0adbbb34e0917e1503ad680c2c0f",
+    "paperboy.cfg": "e475a8a7d75073c0bf102a9a0ab5b3d0bd6eae592dae2a75db3f8a04ea961d82",
+    "paperboy-play.png": "1c2ff0e057975fc754ffeb6c46f06dc00108cc8a5fdfb845bb1031ea0a725734",
+    "paperboy-help.png": "62e82882f8f42035bb87d6932b5df4540e3ff5c0cc654f47de9d0d6302ef70fa",
+    "gba-final-fantasy-tactics-advance.cfg": "cf7ad06e754728d1dfc00eb30766a2742ecc7cc01e0188dbed2ff33553bc0069",
+    "gba-final-fantasy-tactics-advance-play.png": "89ef2826e4aa277ef47ca58bf0ef55559b9d11b2a18be45cecd349407e9d9961",
+    "gba-final-fantasy-tactics-advance-help.png": "7d15219657c253eb5a4bd3a81fcdebb3cb6c05f3bea4c9df87f421982520293f",
+    "psx-gran-turismo-2.cfg": "57cb08ac99e70f087babd4ecb822574cefaa3db58e7214a25259a942ac44f6a8",
+    "psx-gran-turismo-2-play.png": "142bb0f526522949cc167bc87cd12248032fe22185af8579703b6da320fc2ffd",
+    "psx-gran-turismo-2-help.png": "20da0d00721daadb6a4a631abea3d17da151f58ba035df87a0ba359f4fcf3d26",
+    "missile.cfg": "da5af5392207421ee8bd79a2e384b2186b12f756abe2e10a5d8be70724aec130",
+    "missile-play.png": "0ce184ea12070d7f6775dd43c42bd82b26736dca04ebd845920e869750f01660",
+    "missile-help.png": "616b19734f5c6d6b753b70c11cc938548f9f4db6b71c4df0fc28869a96f3717e",
+    "a2600-missile-command.cfg": "61cbff6fa4bed442e588c0160ca4c423b1c2fc29b4f86f93d204ba4fef349cda",
+    "a2600-missile-command-play.png": "7cdb73785ac9c815c07328dfb2f4f66713a562ed5488b053b29a5e1f0e9ba533",
+    "a2600-missile-command-help.png": "7a6ac6b625a8fffd7092d6f2d9ddddd84b342aca35c9395ec7b3ea043c387f23",
+    "ghouls.cfg": "3a601e27885e06a58d20da98e2fc482dfc914c3f3e5c27c575f59230fae629e4",
+    "ghouls-play.png": "b338adf4939c639dbc7611e63eb006bbf9e06b82e07a6a35e5f6b6cb43733c77",
+    "ghouls-help.png": "967a2263bd968616e16373addd41065e4acb45360d0f0a1f64a31a1f0ea3637b",
+    "sms-ghouls-n-ghosts.cfg": "636995ec8868f83d547fee880ebad94f88dbec48dbe33a5a9efb334c420eb583",
+    "sms-ghouls-n-ghosts-play.png": "eb68d69e8f7dd4469015e9fd1f88efc8034ca94f822d4732b74600f37d006305",
+    "sms-ghouls-n-ghosts-help.png": "e9f0d58af750d667dd33ecfcf606e5b90e9d463d38c401ff7a1aeaf35136cf68",
+    "md-ghouls-n-ghosts.cfg": "ad415479ae8b6f6f2f2fe2736064df2f25b2de173523408dc29c5cb45a73ddb2",
+    "md-ghouls-n-ghosts-play.png": "4309abb5823dd643b854dbb9398333b9f4e7af447ea7945fc0e5d7b3427370aa",
+    "md-ghouls-n-ghosts-help.png": "f3c83c8a2cb72da6e623ca60368a5ec9b0ae6b782fc9079ce724334ddf05c59b",
+    "snes-killer-instinct.cfg": "fb3e4f93a010696e9f3a0d0980adc6852d32a3a72bb8ddc80633349fc43f4bd1",
+    "snes-killer-instinct-play.png": "e9ad67862fd96c07e7945a351bbb182f325880eb9ad166f2ae4eef91e0b06fe6",
+    "snes-killer-instinct-help.png": "2fc8c4e7646f132237b1009b735f6e8137ea45961f0085fbe16a0ada1868b996",
+    "bzone.cfg": "6dbb92948028a00fef5f05c35878d2dbcff91a3f873933131f23f208d8ab6b6a",
+    "bzone-play.png": "acba931ad8f2be022e0e87bd119816c210e1ef5362640c335a69d24b97130fcf",
+    "bzone-help.png": "835439a71e06278e46cd812f174e3f4882f1427e2e63a2ca194ebc7f1b37776a",
+    "a2600-battlezone.cfg": "e6991b70ff2499a974d56a9a18ab83de9c6fec677a117a4a66b5b558e8135d10",
+    "a2600-battlezone-play.png": "fec58c5b6e87093e11a887d85656483a33beefa276ac41f39215ae39135aa68c",
+    "a2600-battlezone-help.png": "9ce63e992dbf0c18a928efc81a0ffc4d0d137ffaec54ba8daf034594df376929",
+    "bradley.cfg": "47783e6280b2ffe61e2ce98a9b5ff1c6e33a9a6187826d05d1b56982167ab1d6",
+    "bradley-play.png": "1c56d064626b45eeed8080af1885b369465a2e54a0a1dd4aef2d41f4fa0d4c2b",
+    "bradley-help.png": "3b4283a41ee77b17b8efdad2be7b97275e6ad62236d5ac87232d846162bc3fca",
+    "md-battletoads.cfg": "70cd36ce7ce9e824d192caac48cb550eef47ae26a0509afbbc283eb975bcfd39",
+    "md-battletoads-play.png": "a8760fdd86cd2eb33440ae016c1acf24cc7bd086463ebbc169ab59baef7e5acc",
+    "md-battletoads-help.png": "117f23bcae21671198f00ff6b9799fb790809a60e03ef4fcb5b77257ec282c09",
+    "psx-marvel-super-heroes-vs-street-fighter.cfg": "18830dcbb527e84fd78269abba774ebfd1acf73adc2cbde838c777c6fa92540b",
+    "psx-marvel-super-heroes-vs-street-fighter-play.png": "6da3a3b1f184556ece52aa950c74b90a599cead24dc7fc14112b56304791b0cb",
+    "psx-marvel-super-heroes-vs-street-fighter-help.png": "37868e76ce28c9a1ce20d1e14b8aa8b8cfb329e08a533a2592dd5e7ccb1f75ad",
+    "gb-castlevania-the-adventure.cfg": "63db8f614476db9298e92edf27bfb14d2e05d3bdb868c3d915971b1ee4cb0658",
+    "gb-castlevania-the-adventure-play.png": "39ff22e135495f843c0a33367387ce65b8b4f042c94127527772f070e9d74afd",
+    "gb-castlevania-the-adventure-help.png": "d2197441d0bb330ba148bf0c632388cb4eea815f3b7cafe69205259b2e9ff796",
+    "bublbobl.cfg": "457214c188c14a0b3fba7403aa41ec08c87c24d08d683a768fb3816901bfe34f",
+    "bublbobl-play.png": "f916f1b2d981cd4e54deb63042c8a1c7c5becf3c7a5176e34079c85ade95563c",
+    "bublbobl-help.png": "998f8385d1ba68afa2503b327bcb85262ec67edd67c5fa32cdcf7a03dfa455f8",
+    "nes-bubble-bobble.cfg": "31509c169b7d1f1ee5b3f09eb02c9e4023d7da9f42b2565c4ab554e096b20222",
+    "nes-bubble-bobble-play.png": "f7b2333fa105eadc3df938a0b2ffeed2ef5236a957e3336bc50b260d391ce1bc",
+    "nes-bubble-bobble-help.png": "e3ee45410ead62b16a6b41e863860461cfb0897a50889a4cd3c6eb3b0f7cd632",
+    "gbc-classic-bubble-bobble.cfg": "77cec4a118b9f46092bc3fd17effadbd1c1f8464db11ed201ffad3a2cfe6059b",
+    "gbc-classic-bubble-bobble-play.png": "c8491707fe90f63243db6d3cf1e42a3b0199d382c0a12095901c8434a25d6c32",
+    "gbc-classic-bubble-bobble-help.png": "36ffb720dfff0c2478cc0980dcc8e4e8627091b55a35e513deca5c2d3c3407c0",
+    "psx-pac-man-world.cfg": "1741ee06d54a8c25726b0541ae95ae1fdd22737bec5d3ef834767f92f9ce2e3a",
+    "psx-pac-man-world-play.png": "5a9e117ba5661a272d56124878f022eefcaebd87a0fc7c058e074fa5b8e63bb0",
+    "psx-pac-man-world-help.png": "8692ffa647ccd07f285e8312dd0e0a8a7cffa7d6a1ac41bec3a7d921beedec44",
+    "gbc-legend-of-zelda-the-link-s-awakening-dx.cfg": "577cbf9daa79d449b881cc4c90015e5041e2fcfc8c22b09b99e68cd0e56aed09",
+    "gbc-legend-of-zelda-the-link-s-awakening-dx-play.png": "24ddd4aac7d6db32c17c613f21a07d10a17f7bbe098ccc96ac4e2a0684a0ad5c",
+    "gbc-legend-of-zelda-the-link-s-awakening-dx-help.png": "44f11772b706e9fc981d1217ab1ca834efa40d94c2a3c9a023a359867f33322b",
+    "gg-sonic-the-hedgehog.cfg": "1968cc6003eaccc92b5a2f1633cb6d8f2d0b067dce789d455d1daeed667610d4",
+    "gg-sonic-the-hedgehog-play.png": "21a166ec5dc0267d7364905d1142e73ddb12ef6316f98d9367c1af862bb63c72",
+    "gg-sonic-the-hedgehog-help.png": "ff2792141775321d3310e4dd99adf6c21b0ae17ba257f06e0deff8ffc472a8da",
+    "32x-knuckles-chaotix.cfg": "bd4f04b25461be950574be39b85ab9a94b5dafca8550fed2f92494b20f4f17cb",
+    "32x-knuckles-chaotix-play.png": "42466f87953f2ef1c9da4b97edf2cca9d62b5f16bbbd6bdc304a8a8d714977b0",
+    "32x-knuckles-chaotix-help.png": "9141341912aed2d750922d512464d5ad7111956fafbe78942b7009db635bb290",
+    "psx-r4-ridge-racer-type-4.cfg": "56a825b2f3f529288593cf41b16ad04421321cbfd42871f92627ecc027ff4e2e",
+    "psx-r4-ridge-racer-type-4-play.png": "4a28bf118806f5be17ae9436e07264c7170771932692433a34dd2b5c8d0f8e54",
+    "psx-r4-ridge-racer-type-4-help.png": "d5f5e6afe6b1c9c0febde4be447d1cc2e0c6426b7b421fd49fb6fc2db8f4eab3",
+    "psx-r4-ridge-racer-type-4x.cfg": "1fec947b15009b5b277ecd0a1fa10659b1e71b9fc8124610118d6b0cd82f02ca",
+    "psx-r4-ridge-racer-type-4x-play.png": "9bba6ff537eb5c25387f444fd68f6792089a2e6202e26a33e56540bb0705c614",
+    "psx-r4-ridge-racer-type-4x-help.png": "6adb69a17c1ce6c6488eb38f54388b454591630d74a1d1a1c6f4bad40e8b7af0",
+    "fatfury1.cfg": "ad0b0c1bc26c40c6f84801e58a9c73cf8f8d6355aee606a6abe27a01a87911d9",
+    "fatfury1-play.png": "1a6eaaa1a2a7085d1994239fd2c5e3612a9b8f42a82677ae68e6bfaab0dc5524",
+    "fatfury1-help.png": "e9b6893553841536b129e5a5536a2ee44ad5bbb98161ef38dc85ceb9a19efd13",
+    "gbc-mario-tennis.cfg": "6b4381b7a08c249bef11ba64b8e5c79bb23d295f193df3df0d0fb10a9e2737a9",
+    "gbc-mario-tennis-play.png": "16c9b5f5644d4d55fe5963679cab5b527fb0f006d298372bc18fe76fcbc5e31e",
+    "gbc-mario-tennis-help.png": "60e485bc4eda5d58bb917796dd93f11b75cbf36a73a4ba4a3f090d63ce08b947",
+    "gbc-shantae.cfg": "b57df6f6bee3ec0d3d031f8790856b46bf068dd8e692f8767b92e9acdc8cf332",
+    "gbc-shantae-play.png": "9681c5b5725ed89859d8d7f107862c4052c4ac4ad2b61bf95eff46573dea1088",
+    "gbc-shantae-help.png": "09e8780379c10f899c36ef5761ab481fb63b50c868312a01b74d7b13ecbe3d64",
+    "pce-r-type-part-1.cfg": "96ef76bb486db795bbd0b70bf48d872078c2064a2624d3a781c25bfa76bae815",
+    "pce-r-type-part-1-play.png": "9f40c86ece3a6053507d68ff2c6d7cfdfbe28be68e02fdb3e53d8446738fdc54",
+    "pce-r-type-part-1-help.png": "48602c951966a381f918809356d122afb8f1a3c72b2a79fded67579c22609f1d",
+    "tmnt22pu.cfg": "fb8cede74c21f42d2f26294f836bd02aa2417a1ec62db0b0108d783c0ad17cb2",
+    "tmnt22pu-play.png": "945d1775000fcc5f7da2a33a9700ebeda4bdee40652e2b00cf1a2831aaa88444",
+    "tmnt22pu-help.png": "65d5425f021bb441fd0423a8e8ff371610f40e34c57083ef50ad529ce10dd4de",
+    "snes-teenage-mutant-ninja-turtles-iv-turtles.cfg": "f5d2f413c6c4cb79b3f662fe0292918dd8dc845bc2ab97b1b6c5d0627ff5c974",
+    "snes-teenage-mutant-ninja-turtles-iv-turtles-play.png": "456daf985da7a5a92c83333c5f7bd18e19ff9bc3f9bb24feabfbc4de7a9f332d",
+    "snes-teenage-mutant-ninja-turtles-iv-turtles-help.png": "ef420d215d8735bc0290b20cd037b479f28c088b225bf95a8b0019c55f8b107e",
+    "nes-excitebike.cfg": "1bbc357d42584a8561b4d617d825ab8c2a57e7e5a855767bc4904046b6f2d88a",
+    "nes-excitebike-play.png": "281bbf9af5dbba78152fb34c5802bfc3898dc34bf2f1ccc65db4856ba92d8226",
+    "nes-excitebike-help.png": "d869bb903fc1243bfd1e63bba26689ee2f41ff506eb8430074a079c38ccdf7b7",
+    "md-phantasy-star-iv.cfg": "b5cc9945d95e5d77cca745ea24636be1cb416b28cccbf52cafb2b9d9addf9317",
+    "md-phantasy-star-iv-play.png": "72a135ab4201c440396befa9d074f549c8d9a179a484a70e0f37e284bb57ed9c",
+    "md-phantasy-star-iv-help.png": "429f27334eee88c0ed5b48fd6730081d2cb4b6395c30fe8371c717fe7f0fff5a",
+    "psx-primal-rage.cfg": "111f49f3f1f9080e5bc916cc6cf04117df0cc44a1e20e2f25bb1b61a4cf30158",
+    "psx-primal-rage-play.png": "6b0e5d4738ceacd8c8dd6a07a8379b4df5540ad83edb05621111c0bb8ba27872",
+    "psx-primal-rage-help.png": "14c6ae2da4148c625ea13ed881b2037932fb5342c881f07e5677aa9844105cc9",
+    "32x-primal-rage.cfg": "526de8a65f9f77e091fd0d843d92a8e010108d48fb17770ba28c5c4daa7e4171",
+    "32x-primal-rage-play.png": "b74de06fe5a8b08f064b415545f0cd302dcc47b5c3e2cf398b30684191ca97e1",
+    "32x-primal-rage-help.png": "7ed23e37a190ba6f0e70f64b79ab5f2ff342d4347c57fa1e9ef52b15173dd0ba",
+    "gg-streets-of-rage-ii.cfg": "490b11a2411a62f1cdb8df00a2445353ca2702a4fe6d34d4c0aa15f1f0c6d4fe",
+    "gg-streets-of-rage-ii-play.png": "8d50543a89ca5c020be1e5d6f8ee156d2b2fc6384632bc37ee13942a9aeb56f6",
+    "gg-streets-of-rage-ii-help.png": "42f46f6207ab23bebba6817ee3a9c198454cc333069d4d734bfb29dfac274e2b",
+    "sms-streets-of-rage-ii.cfg": "fbeb1f0bbb13d985997072e37e1b7a511d180021efed38d2186307b127fc5ed1",
+    "sms-streets-of-rage-ii-play.png": "c2353519594d2de81eb5bb85895bb1143be16935a134c058694155479813bbb5",
+    "sms-streets-of-rage-ii-help.png": "8e709697c499de08a1d4d3323763b513232207e13363428dfc6f3740c19fca51",
+    "md-streets-of-rage-2.cfg": "98d7e15c625742212dc3151f01ca796d25eafdcfbc33a5562251af1a5728e25c",
+    "md-streets-of-rage-2-play.png": "ddfec1b75f81f5690371458175b2953e2e02baefca7315263ba6b5e6c748fcce",
+    "md-streets-of-rage-2-help.png": "c991df2ff6ee956706528b657fdad35cd6b638ce284e523bc642bb3b73eef52f",
+    "a2600-spy-hunter.cfg": "229960af1c353a84cfb5359011d131ca6b52f39cb3a001d4558ea0e781be6f86",
+    "a2600-spy-hunter-play.png": "f06456ba2d9da75c8d2de4de6b8bc5c3e199e91eddd559784ccead1ed28479e4",
+    "a2600-spy-hunter-help.png": "485d21c624a3c4346f13274cef4cc2d8180a50f7ac43f6e63edccf700a8c3233",
+    "robotron.cfg": "765eb93313284a3f67d706ab475412d6e1fa7f499c7df844cceac48f860d745d",
+    "robotron-play.png": "108316e232db53e79ff9c53ec683d1fa0471bb3863fc93e78de431353e6a30f4",
+    "robotron-help.png": "a03f7bdc853006045f761fb5ef0250ec97fa9c8ae5b98d1b419442f33c015c90",
+    "a7800-robotron-2084.cfg": "c4611cd43c0395e03cecca7255b3b1f9c635f3e9b7defc0ccad7a2b0a8d3e27b",
+    "a7800-robotron-2084-play.png": "481901e6c62d295fad0a14469e9cb1a3e0d86f5b30942a6c29f1ed1770502c59",
+    "a7800-robotron-2084-help.png": "d8220e2a068107d9cb4ffd093449360168f7937b8ffc0c0e2e2b89787efd13b0",
+    "gba-mario-vs-donkey-kong.cfg": "cca6d1b13f0a4d787395b337d1dc21164770ef3a0b99ccd089e088b5a3dfa084",
+    "gba-mario-vs-donkey-kong-play.png": "9f8099e6fa5492fa0197ee372bc4920a9193dcf4074059ccd39f8627b7faefcc",
+    "gba-mario-vs-donkey-kong-help.png": "b600d7998367c914a8ab3e6b87270534da815c85fa6fe7adbb9db1d160f6c9cb",
+    "snes-f-zero.cfg": "e1f92924024e0cbadf8e8712893824a7e828caeb02618a879dd8f863f9759f1a",
+    "snes-f-zero-play.png": "5a0b6fc5cfc1c823ff42d786f59699d969d537f29ac5d7617f35297f2e2c919c",
+    "snes-f-zero-help.png": "d93ea17205e015bcea9f9b105360963dbb894425eb9afeb9427c5e82767f89ac",
+    "mwalk.cfg": "80adc21ecc935b23fe5b50b04c09d1e93a3acdc9da2eb1507203fc29fcb92191",
+    "mwalk-play.png": "24fb548b18b08db74390136f848f71e2859f244d22fed53d3db5a2d4ac9fbbca",
+    "mwalk-help.png": "1a36e6581744cdf362da5ac9a39422908fdec3ff4cd352103792dccc250704b0",
+    "dstlk.cfg": "2dedf4452d6c4914a39ea7092b2ac0295c4dfb14d7a18fcd1f211959adf62c63",
+    "dstlk-play.png": "ea67545d03f4ef4f09f534b38322e5d52dc01b2f56205b68ac1e2bc4709747ef",
+    "dstlk-help.png": "ed8006c2d91df93cde6cccfa5c0426d580cfde501e743d4e7bf630c31df93aa2",
+    "md-lion-king-the.cfg": "aeb3f201160b57a81d8b6f42a3f44202feeba6c5846d5570522dfa4b59c0945f",
+    "md-lion-king-the-play.png": "f917e507b9bc4995bc72107cc5c570d91b1d2aa96df6a4f6621733d468e55446",
+    "md-lion-king-the-help.png": "d473c007daf73a3e6f3ef51fc02d3e287ceb023ed189245bc2e8aeae367818bf",
+    "btime.cfg": "f1500b96c646ae3e478f385ac495735484b2f1063b34d54a642e2b7fbb960dd3",
+    "btime-play.png": "af85d473c9ae8528c4f54ad18cf5356fdc5df470d6ffb03eae01aebf319a25b8",
+    "btime-help.png": "2f29d9d28832e69b95059cc28516643b74a77af53d68d849abc01a58f34820c9",
+    "cppicf.cfg": "08b1b7655536e90e988229494aa0a0a55325d4d5ade5e99cc589e8a93ecbfdda",
+    "cppicf-play.png": "e37310f3cf0e4ae8d1faec5baccd48d5ede951f44d3a1a814f2c290a740d4122",
+    "cppicf-help.png": "0385aacd30c49b7b57aac3d3a4e65c6582ac2b9d9f683a9d1c5584f917b1caa5",
+    "supbtime.cfg": "97bd690ee6b5c9447157f52eed10806336a13817cf0f208aee23d5b4bdeb7559",
+    "supbtime-play.png": "8c77216ae6eb76b361349ebabdb172c42e055664b9da6d41a892df91c34ad193",
+    "supbtime-help.png": "d98d960c764090786ee1bafcd01ba48e5331d0d5c2a021d9adea7a8c69405dfe",
+    "tmnt2po.cfg": "4acd5f43815bddab4956a00e4d574b0e1a37513589fee5ee16df92c31fd17972",
+    "tmnt2po-play.png": "c3465beaae3b2a180dc3494c011006757c5f46a8108f31155f3d36dfbea1b920",
+    "tmnt2po-help.png": "b049b1a944fe31f8a0b65e0fccd3798c669dc3bf59c320b663ce82362932505f",
+    "gba-mario-kart-super-circuit.cfg": "279cf68012c7d6f64f65d2dec5d49d8060484c9c1823e7d10836b8d4b747e675",
+    "gba-mario-kart-super-circuit-play.png": "95d8c609d775adc1532613faf4af7916052dc50f2efbb4765ee5d20f5e88dfe1",
+    "gba-mario-kart-super-circuit-help.png": "aff9b2d5e66de8c71a28dbbb36698e5be7de9bc459ba5fc9f7d6fc36fde26347",
+    "psx-twisted-metal-2.cfg": "e1484b6448ab4f566053c06aed7b58b4394222cded93a8382383fe31fc3b7126",
+    "psx-twisted-metal-2-play.png": "9daea10927ed726f64af5db90253b7616b89e8b42fc7a8b4e747a85bfbcec19d",
+    "psx-twisted-metal-2-help.png": "f41509c5ce2d2c818df91893ae53fc53aaf24e75082b20688bd834bbfd3b6dbd",
+    "a7800-donkey-kong-junior.cfg": "6229097ff4caaadf84666022504b45feb45438f390c67658fe20e6b24790587f",
+    "a7800-donkey-kong-junior-play.png": "2bac36b94910427090d0a1c6e7d8f2b1793c0994f92f3076a894c62f12633d25",
+    "a7800-donkey-kong-junior-help.png": "671356a5d944be4e9e555c2930785f68ec0d62f432f1670d9fdf7b81be492d34",
+    "garou.cfg": "b235bbbe528e81bcd2020305abc2d5fd861d644d89b92c4c0d2923f607875f60",
+    "garou-play.png": "0d496ec3fcfaf6d36b0d2f4e0850a6cac134e7f6a6a337c8ade81dbd53445bba",
+    "garou-help.png": "d4d5bbd6dd46aa2a02435dbe0572366d739390e312049efe3751b6935bb3ba0a",
+    "a2600-joust.cfg": "7271881f38c48ce495f2bad07a151edd444378ed63cd0d315d6f2c7cb2539c0d",
+    "a2600-joust-play.png": "486a7ed14e0533eaa92ff8e70f45b332427173fe51ff2416be041f5435ae0e8e",
+    "a2600-joust-help.png": "5e3c93f7e14af56fb2fcd5bb03a7f5d877d1b1def8e66f808227c95ba626ad24",
+    "defender.cfg": "009b927b3d3edf519d69bd60672433ad7f62aa5ff78e654bc570d93666d17e15",
+    "defender-play.png": "e4647371d7e036be0d698ca2424257df9599be0d3d7dc00580cd0e6f86267f9b",
+    "defender-help.png": "7e2ef9ea7d1aff8605eab6173f1f9d2f9585b0c7c2cc4440ae4f1227aa0dc845",
+    "a2600-defender.cfg": "ed80be9fc870fc7bda57a1106cd414448c6e18a6d07625c8855044a0d42fbf4f",
+    "a2600-defender-play.png": "ef2c8cc36689cb971c7423e15cc9580bbb6c5ef0d56cd8bf08d1306c46a90548",
+    "a2600-defender-help.png": "3fa77dcfcc4eeabee6dbb597d87d049d6b5f3998ca86735df8805dee7182fcc8",
+    "psx-gauntlet-legends.cfg": "cf7060b7e844c4f8d6db8a846f14329acf1403932e5abf9f39649febb0eb0d75",
+    "psx-gauntlet-legends-play.png": "03b8e16cae4b240b82f3fb12cba182cf48b7e7c16b1d091de4860450ce065b9a",
+    "psx-gauntlet-legends-help.png": "ca8557583994acec6840d894ef3b7f9c13a274cf4efd05c021e90ae7c33c20f0",
+    "gg-gunstar-heroes.cfg": "3d13666eb3b1517781f4a758385acd6065ac9e2fbb2639d2466056f371e798ab",
+    "gg-gunstar-heroes-play.png": "4a4c5124717beb9f3486a9cf734fa78f9fa99d7ad561a056b67428373e746c07",
+    "gg-gunstar-heroes-help.png": "cc4c6b036729effc2d8af85295bd30069b35c19d98c6b82b55a68bb966b72cea",
+    "md-gunstar-heroes.cfg": "78592ba6e8f5a2094ee19e47a97ef45831754185a03e9e88840dee23c5846315",
+    "md-gunstar-heroes-play.png": "153806ffab037875fad786a59c5a45ad53fba2daf0efc5d28035385fb48c166f",
+    "md-gunstar-heroes-help.png": "48934a5498cc5ba90c9a61be0e877733a033b8e47d5533dc11572b64b0c221c5",
+    "todruaga.cfg": "d78207e82e53bfa7dfabf4cad5a53ae3ac2b81c2209c9fbe801ef2b393e05ae6",
+    "todruaga-play.png": "6ccf2e3699e14ab5bf11012613d6a5bce452c5410b64f8389dfb1549955d2ee6",
+    "todruaga-help.png": "5adbd94e1e7a97260ad798ad5b75fc194088d3aa63bccfb775fb53f2f38bcb21",
+    "pce-tower-of-druaga-the.cfg": "77be7e8b69aad523769f7ed790b6af8aa2ee5c068fc8bf0f210f87fee8c9c9b8",
+    "pce-tower-of-druaga-the-play.png": "57b91f760cc52a8597178337c0ef186cbda1578b621baa8fb2c981ba7cfb9372",
+    "pce-tower-of-druaga-the-help.png": "e7aaee93d879ac7b64deee060ea9b9ef7ab9c48c8cca50c2b8c1b880af1c20c9",
+    "md-nba-jam-tournament-edition.cfg": "723374968beaad0cf2f0245455888fd7aa72e0f55c1ef2deefdf94b9bcf11be7",
+    "md-nba-jam-tournament-edition-play.png": "bc9c1b6f11b0124183b300dbf7fe35bce45518bf4c1518f6164ecd2fe73727aa",
+    "md-nba-jam-tournament-edition-help.png": "2de49349698b9dc938db9d21a34b04bc67fff61ad416f88bc779605df32e6c22",
+    "psx-nba-jam-tournament-edition.cfg": "89b88e3aa5cc1e55aa3a1fd4fc392891df5ff2ea538eedb09a89cfb5788f3ee1",
+    "psx-nba-jam-tournament-edition-play.png": "6e988f129e2de296b404c0d3de318344e335f70b25786085794de4b76e84b927",
+    "psx-nba-jam-tournament-edition-help.png": "aa54d88a7749f7eed04fe20dcad5cca5e60ed4c39c2f550c8ef0752939c9549a",
+    "32x-nba-jam-tournament-edition.cfg": "930284e814b65ae5d85c7b5eb7e25e052bfac1935d274628d31024c2f382e362",
+    "32x-nba-jam-tournament-edition-play.png": "bc9c1b6f11b0124183b300dbf7fe35bce45518bf4c1518f6164ecd2fe73727aa",
+    "32x-nba-jam-tournament-edition-help.png": "4a34acd6da78729314441659b1429980032a7facac4db99ecb4731b196859a5a",
+    "snes-nba-jam-tournament-edition.cfg": "14e6b4b12765ca327f8ccdeedf51a7c43777e81e469a768d690b07e5fc9c97e3",
+    "snes-nba-jam-tournament-edition-play.png": "f71c178ff1e4702f911a1bf0d511f09e33604804c1a225d729e50654239dfd2e",
+    "snes-nba-jam-tournament-edition-help.png": "bea524eab1bee661fc382a9e4ea624bff92a8418e3103742b1e2dcc5a09775e9",
+    "psx-mega-man-x4.cfg": "5089fa5c288b992f7dfc288296bff04764a724e20742eaf27a9a4ec09df992ad",
+    "psx-mega-man-x4-play.png": "b88557d6c447928432f8fcf781380e09963bafc3dbdf491c757c4cd764f7736c",
+    "psx-mega-man-x4-help.png": "2a54ebc27e07ed72c07995b576edeae1635e8f8a31e90780b90551ce6aeca21d",
+    "mslug.cfg": "eba714e83b5c16bf16d5915150d2108b332983b57ad5700ad14870a08671b675",
+    "mslug-play.png": "1f3ee18382205980c53d23c81e7bf91539261e31e769c21a91220ae9bb8e52e1",
+    "mslug-help.png": "3ad465cb4597a11f5eaa8951edca647feab4cc7b1cc3160debe3ec7dbf344ecf",
+    "snes-contra-iii-the-alien-wars.cfg": "6596045827120766e9117b01412618595e07a8b8c131799171a10b939f13d194",
+    "snes-contra-iii-the-alien-wars-play.png": "f98647900c610f7ef10d67d2d506bf26dc4e5bbfd580cbc0acf8076e047b87af",
+    "snes-contra-iii-the-alien-wars-help.png": "c9936aa25adfc5b0b607010cd3d68e3b653792ab0f97787dc49b3685767cb03e",
+    "iceclimb.cfg": "5a53dc2cd88c221cff49e353617ca9826f2af543191cfafb63d1b3b3a1b2319a",
+    "iceclimb-play.png": "ae9ca4a5920c968255f3ed087a6d97181a26451b8c3d071e4723fc76a4d375fd",
+    "iceclimb-help.png": "09dc127573ab41ffb1903d23d56b8764a87457284aff329680ea21a2b67a48e9",
+    "gb-ducktales.cfg": "1cf172044de89f2a3901941aebc157ebcbd4c78c32123a22f71fd7aab7a0ce45",
+    "gb-ducktales-play.png": "530ebeacd4a9882abe6c2b8e0f4d82b50e2cbe8e7051811587213916359be813",
+    "gb-ducktales-help.png": "dd2d23ef4e17c726130fcfa2574c085fe3ede65a2a95c0c0d24ae20dcda4a2c3",
+    "nes-ducktales.cfg": "ea5ad02bd35617d72d53757df6d7d000581f64627d03b297fb2a7b045c4f3bdb",
+    "nes-ducktales-play.png": "e432b4e3c613af027643981032b111da4389eb4a2725283bde99344b2aa9eb72",
+    "nes-ducktales-help.png": "11af8ad74d78773ccafccf90af420e86bfcfcddb5a6c6776c782a016b18ca231",
+    "psx-marvel-super-heroes.cfg": "154cd2ef69bceb23b1dee915f9aeffdffa6a026cafe01dafdb731a7d74b3604c",
+    "psx-marvel-super-heroes-play.png": "eaefc0c8f97161b3fc861694ac0ce21ce58721f8f429db849d914a9c22178bbf",
+    "psx-marvel-super-heroes-help.png": "88fd024222ccbf19dde5493a1db5f959e1e4b2167f97cce5220f6d4a45fc3417",
+    "gbc-dragon-warrior-monsters.cfg": "c3b586370a21560f23dad4218248901bdc31be13b821b3d7efd01ebc8a757cfa",
+    "gbc-dragon-warrior-monsters-play.png": "1b8d7c07ece37ed3df8477cfb50944680ffdc3abc755731b3726ba2459ca6f89",
+    "gbc-dragon-warrior-monsters-help.png": "06e6e45b103cbc0399fe9ff099459859149376944c13d4df95e5330eefc64b85",
+    "gg-desert-strike-return-to-the-gulf.cfg": "10578e670b59cd55ff920531c30866613cb824dfebdbccf203bfdb2935a0c3c4",
+    "gg-desert-strike-return-to-the-gulf-play.png": "cd7b3f715aff8857c9faba209b9342fb6327329b2067c0dfb8e9a9920ac73cbd",
+    "gg-desert-strike-return-to-the-gulf-help.png": "b9fbf925b84d937e3cd222677801fa1c78dd0ae52bfc243aea47881eced97f5e",
+    "sms-desert-strike.cfg": "a23946c301db2d2ab08aa4d05b2696cf11c24c8d061eeb7ff663c0a26f9295d9",
+    "sms-desert-strike-play.png": "adb77d282e3a10b0b46778e1eb6512119bac135c26f984b4aa40d9ea6b1e29a4",
+    "sms-desert-strike-help.png": "e495f613868e2d0d2b97371627b835646c41a11749ceebb00f8c46e55c576def",
+    "32x-space-harrier.cfg": "27eece794fa1ce31809befb70194ee6d98882b4d1f35b9ffb8fe75b0d5847281",
+    "32x-space-harrier-play.png": "cce1d3f7b02cafc8d46a3643bd752f057874c3e0eae8f56a17d214cc303e19f9",
+    "32x-space-harrier-help.png": "5be6fcec08b26ec9cfa5a7852b2252b47c3d7288fe96b7cab6f2912cd578193e",
+    "md-comix-zone.cfg": "e0f83b1c02286c915fd71ec4f637b3a8e5db613c23bb1d97d0ac8c5e1b416b31",
+    "md-comix-zone-play.png": "4558943c732c8e5daef027a8e06048d94756e8fada2d159dda291c25b4011c7b",
+    "md-comix-zone-help.png": "04dc6983dd957f7c5594e5acf791a2144ed849d20826b901f43edb9f30b585b6",
+    "md-aladdin.cfg": "48feb84106e65d700bd45593bf48bb234a3f52e5bb686d00dbf9867563f391b0",
+    "md-aladdin-play.png": "f088936118d818f10926295c407af87b9ad450b971b8a804256afe4e3e11d71c",
+    "md-aladdin-help.png": "127942ff8b3e23ac3690beffd0a98c0fc1aab26423ba1331d17b984f24bae936",
+    "simpsons2pj.cfg": "b1228f3794cb34661f7c702b16b8911c6c5468e1f4f3be02d612a036b2611cb1",
+    "simpsons2pj-play.png": "707d66ce341dc30115f2fa179324a0ec5098e90165b67e7e7ea9fe1bacb70716",
+    "simpsons2pj-help.png": "22bab8a26b73ff06a0b7f41b39916896b80749b550ad1bb062b227f70a5fff51",
+    "mappy.cfg": "9233eb191731db9f5af92b4fe0adfded180d65ea4a27ea6c8800f7e68f7072d8",
+    "mappy-play.png": "9459c874a0e15c7df1adcb622ecf85fcd94488da7585f10b05824f359d5e813d",
+    "mappy-help.png": "86f2959809f60a99b2afab00bb4187451079e8b5050b3a1b2aaaf7e96ca17009",
+    "psx-alien-trilogy.cfg": "b3692618289b23ac0706113d6912b98983f52bab86ba4521fc5b237d5605dff6",
+    "psx-alien-trilogy-play.png": "30079b296c88e6416d6b1d2f36aaee21cd6f3aa81366b5eb4e8fb16d86723149",
+    "psx-alien-trilogy-help.png": "6d8391f391ffd0310a4035b8155b75990ee2a446cb05f9644c4f69205853bd26",
+    "a7800-karateka.cfg": "c6923fc648306e9f6c4de5388b98df77d8f08b2c4f805ca309a862399c38fe07",
+    "a7800-karateka-play.png": "2f23386bb48938fab4781d1f93b9bc714b7c083fe6902c5dfb0f444c83ff79d0",
+    "a7800-karateka-help.png": "1c48f1a8bc823d5a5c609612a2616e49d30e9cb2442fba919eedbb429417219f",
+    "polepos.cfg": "9f30f912234bc2b6a44b27b5fb07f558ecb0d46f0db9045f72238a750f3a6bbc",
+    "polepos-play.png": "00c4bf139fa3d5ea66fea78b3d2993448073072605393ddaa531e954505fbf22",
+    "polepos-help.png": "6775b453e666aecae760ed18814e585b0ac0237dbe3d485e71005e2c6c9043d5",
+    "a2600-pole-position.cfg": "b7ccf9fa068587ae7b63e24b1bd5c4cc13becfb3af62724956fed4e4dd5cb3ec",
+    "a2600-pole-position-play.png": "472f5e3063622c174d19d5d66fa72a7a4ae41e55890a0ccdb6c49d762fe68f0e",
+    "a2600-pole-position-help.png": "312c4a99dd1dc07334fc0e3c719db5ddec53038903878c7626a4fb63e8a61a55",
+    "aburner2.cfg": "045ada600264ddde32c9e3758d82c8294ccb405a492c7f40014c557cf15e6826",
+    "aburner2-play.png": "a50a79f8da09eb27a5737c02135607675401dbb13e41737b49554e28948fb832",
+    "aburner2-help.png": "4fc0335b2146195a523ccbf4fa6e2bc5c5f849e556799852ff2c62fd9eac117f",
+    "32x-after-burner.cfg": "db53019e5793aca00d95588a95b0c41129528ef7cea5c88ce550b8bec6cedb46",
+    "32x-after-burner-play.png": "f72c993fd7a1fb7bbaf63e1d2283038e9d61805fc6e72f9e181390b799c8c259",
+    "32x-after-burner-help.png": "c57a07307b2b18b6f3e9958d1d1c7cb202bfce9cc4908149d1d4816a2990d8b3",
+    "pce-after-burner-ii.cfg": "fd93210022541e989e452b35a8eb5147d36f45772ee195c082939c1b68109336",
+    "pce-after-burner-ii-play.png": "ee4efeea8be85e7030babd4da41f5f553ebb329666790b227e61d626a615491d",
+    "pce-after-burner-ii-help.png": "d64a0021a845f2c563a3a64bf8407ceedefe19992f70fd24a072a101780ba73c",
+    "gg-dr-robotnik-s-mean-bean-machine.cfg": "f532bcbdf108376274d6b13fc34da32263a656b82824a9a1ce330d144c27dd79",
+    "gg-dr-robotnik-s-mean-bean-machine-play.png": "aeda7c9f9735479edad43a32871e6d197a868935521a1da9401d6df8e2015e82",
+    "gg-dr-robotnik-s-mean-bean-machine-help.png": "bfbca20aaeb576a4a03a1f7fbe2d01155ef9e6e4d1c7e29a480be80493338cda",
+    "sms-dr-robotnik-s-mean-bean-machine.cfg": "c7b9ba186735a26c8b6e40f16be740f01caf738ae20a91502b3150324632c1d6",
+    "sms-dr-robotnik-s-mean-bean-machine-play.png": "ae5c429a8831983ed3ac41fd0210cdbc92ea3fa870a3405ad8b99aff55d3079c",
+    "sms-dr-robotnik-s-mean-bean-machine-help.png": "ba85ab587017e3a1cbd83da5ebc45511e2df861b9a7e7ffa3f8949e03b6e46c4",
+    "nes-mega-man-3.cfg": "18776fcddd245205bcd5f14003efdbb1de336a3a5fbb6e38bf93e3d3ee128868",
+    "nes-mega-man-3-play.png": "35141c4af6292bf41f82fb9098139cfe1832ec96b8a19fb3183990a4546acf5b",
+    "nes-mega-man-3-help.png": "86b218824a4250f4951860ae99db17ae8cde6428be9fc80811cbdf4d9517872d",
+    "nes-river-city-ransom.cfg": "c46c20cf03f9fbad6b83b05baf4020fa7a4834c3cbc2e0480f574220a113d262",
+    "nes-river-city-ransom-play.png": "6886753a7eaca093747626aa3c8c266b54c764da6ede4e86b5c0f91cf6f84143",
+    "nes-river-city-ransom-help.png": "8c6ecec1c2357a2538b15c842b28bafd9d239d86bf29975ef3bd3b6aa7085098",
+    "gg-sonic-chaos.cfg": "bbc0df47b55294ff130558a83e0cfb73bb7f0a079a15550a984579c0cf048e10",
+    "gg-sonic-chaos-play.png": "21a166ec5dc0267d7364905d1142e73ddb12ef6316f98d9367c1af862bb63c72",
+    "gg-sonic-chaos-help.png": "839d7553eea607d5fa23ab0be88a5bd36fd4fa0fc795b71d225e31106d2229f4",
+    "sms-sonic-chaos.cfg": "6c7a4f97685ae864da4650db45f338f2344632b0d13f288f2dd7ccac6cec1c54",
+    "sms-sonic-chaos-play.png": "b20ae117863fecf66b2a4511672c956e56a8a956b21fb3864d6e17bc1cad0ecd",
+    "sms-sonic-chaos-help.png": "e8861548644b90dec86b4c993bebd20bede6f55295f5e990a1165a6e791723ba",
+    "pce-gradius.cfg": "9cbf47fefccc09476c3bffc66c0e5df1f01ed9ef7ab92a1a4e8612b9edda3d6e",
+    "pce-gradius-play.png": "d72c1264cbcb5f8a5f8f40d39085322714e17d2cb83dbb2b5d2ce8ac538bd2e5",
+    "pce-gradius-help.png": "deee10ef4053d87026e36003764469e4e02e716ea52d167bc1b1dd2a0d11a3f3",
+    "commando.cfg": "a236840cceaa5994daf4678484718143217e9557dfba7a67ea01e89d4e871efe",
+    "commando-play.png": "c2804d24c34ea0590ae807259afcb863028fc697a8174ed92e3ecdc8fa3e69ee",
+    "commando-help.png": "074c462691d6554ffb8984cb6989cf3041872816d1b10938aaaf5eeb2e3f5a4d",
+    "a7800-commando.cfg": "35ee7c4c88430b79ef42fc8579753a63ed0721050ce706f4a0c1fa15f9d827cc",
+    "a7800-commando-play.png": "4a85563243d16eb26a9ebbd5fae2a29e8a21f485ab298a2bd029fc166c9af280",
+    "a7800-commando-help.png": "011126bf8edd22bcb7982ef2ba8d22eeea73f01de5d971a93e4357ba16f21933",
+    "gunsmoke.cfg": "e94e7402ba58babcebc21d7ca810e7cea8ba1541269fbd419263659f7234f200",
+    "gunsmoke-play.png": "74c0ac2734959a17b8b68f899f441b2e74a238e7eebe818e02020d7d6f1c4e9b",
+    "gunsmoke-help.png": "6bdef6224deb8084cb3b7d2d35cf39d16ed06ff243e1ef890da1d23ede9ca044",
+    "snes-super-ghouls-n-ghosts.cfg": "e7d12fca76bfcd4c6bb023fcc6e4f9896446a9fd6b652969830393729a20f92d",
+    "snes-super-ghouls-n-ghosts-play.png": "67f709d3f8b2cb93479722dc0a9b172edf6f26849fa7232a6d241230b7ba0ecc",
+    "snes-super-ghouls-n-ghosts-help.png": "d3b8ce43f324b36243ec2185056850428df62c1e312738fcf0527c7c42746b38",
+    "sms-strider.cfg": "024d65e141e7cfecf965344afefcf7a0c8b39af169d5dde6dab774f6e760c042",
+    "sms-strider-play.png": "577f92eef8820384f8f13bda888294e73b6abb69526a3dd9d8336c933c1136de",
+    "sms-strider-help.png": "b1b1939a103e17eed0073b7ede04ff33d7101dffdbfd3ed29519fbd0951cf744",
+    "sms-cool-spot.cfg": "94e935a3633725eadd87bd3cd71b9158cd2abed206c11e2b984a66463c650b34",
+    "sms-cool-spot-play.png": "72abf2869315b3941e5ac694e19f90346cc267f7bc4dcb39e26880ac49bf94e6",
+    "sms-cool-spot-help.png": "029f50910a623ffd82357fb1f0d6e042cc934d13fe3fbcdb56cab0b678767fb7",
+    "tapper.cfg": "bb4b53206554565262892fae840435e923a9c2f853825631c61b1943221cbad3",
+    "tapper-play.png": "27ee10367d7a2ed5df4d5999e2ac38dab347163bbc8b95a25aa7e39c5d95b6e6",
+    "tapper-help.png": "bc4abeab0ab1e7ab879149130cf1ef7ed18f01dce32f0ac81f4b37fcb98be82c",
+    "a2600-combat.cfg": "3e33d83533b8e2f68d4fd92bfc1535424272c5eef66dcda8f1a80b403f95368b",
+    "a2600-combat-play.png": "f39ce929e7172bc81f83aa3c0a2194e475f5d9ac6933caca51eca78708ad869a",
+    "a2600-combat-help.png": "5aa863375d45260d39687f8fe445ed14a56268859f96e8de7778897b60031236",
+    "kof94.cfg": "f1ba0b275f2f4159eccad00902e49f712da0ee8c472ec69b46c70661cf7bfaae",
+    "kof94-play.png": "82b42ae298de2bb91ba7ac0c73fe04f55f1204a6c360bde5c923559f34e593f1",
+    "kof94-help.png": "d77e3f92a8ce2981e84ee701d71a9e7c4c856bc5df5b80a1e57603bb189f8869",
+    "hsf2.cfg": "9a5d081b7af6fb1f128459aea07d56eceaf162fc9ae014a76d704220d14fcc1f",
+    "hsf2-play.png": "ea67545d03f4ef4f09f534b38322e5d52dc01b2f56205b68ac1e2bc4709747ef",
+    "hsf2-help.png": "6ccc2cbc7a3abf8d08052bb60677132ccf2cb37194e7eddc82962a6bb0533a1f",
+    "gbc-super-mario-bros-deluxe.cfg": "e220338819c0e4836427a820dc94525a0c0038d700502c65467de67734ab5ca9",
+    "gbc-super-mario-bros-deluxe-play.png": "b83f510eafe2102b12b3eafa59044f92b6b19dd279b035aa1a5d932278120c4d",
+    "gbc-super-mario-bros-deluxe-help.png": "0f54c7b674026a5cae7e9eabd90f9eeccea352067350788a9d0e8b0492e2c5df",
+    "gbc-tomb-raider-curse-of-the-sword.cfg": "f70197754354c0b659db51ee33bbf693a6fe7251ad669954a4f8e27799fa39e9",
+    "gbc-tomb-raider-curse-of-the-sword-play.png": "7584bb9a31c2a347df5b2be1910d425b1a5d0b31b0e50fe274c499c39faee154",
+    "gbc-tomb-raider-curse-of-the-sword-help.png": "22b19e47456718ec81d91aa77b7c39d93f0fe05b32786839535e7e315b360558",
+    "md-revenge-of-shinobi-the.cfg": "de1b857a9f73671984ace50182529d1b549c8041e330b5b028da03a38b1c921d",
+    "md-revenge-of-shinobi-the-play.png": "92f487a054c9b7d44f9efb2454fedfb298218b45a6ed7184d3bcea6a813fabb0",
+    "md-revenge-of-shinobi-the-help.png": "388af9fa50dd76729c8468fd57cc1f41fed861dbb89937b950b13b44541bbec6",
+    "gba-harvest-moon-friends-of-mineral-town.cfg": "0ac8519200fdcf1787417aa7c0dbc892cf31f9070d6716609852e0c1e979de82",
+    "gba-harvest-moon-friends-of-mineral-town-play.png": "8b51ba191b8a7100c21b54280015ac71c199d066014f1db8f339c72fe2993672",
+    "gba-harvest-moon-friends-of-mineral-town-help.png": "0dd8c077c367c0beb7a6e2325b67eeef9d8aed192c191e360f4e2e482a976576",
+    "samsho.cfg": "ccb035897f110ec89322cad1e22c106cacb0fe1f252869e53de89142c96426e6",
+    "samsho-play.png": "5d661b753defc81658a9496f8662070291cf0d593cdc7c3102f316061a1f2e2a",
+    "samsho-help.png": "ba02209080dc95f3a0cbd32f4d22f4ca9902e521553df5a32014ecb66c5f40a7",
+    "gg-shinobi.cfg": "ee7057b5e5566f005f838fe31867d4e304f3a27e01541bdd9286bdbf7a0d0f09",
+    "gg-shinobi-play.png": "75dca5eebfc2dedeab0f085801db319483dbcc4fb34dd22eeb6cff326db1ff7b",
+    "gg-shinobi-help.png": "e08c9153b73d4542794d51205a53d9ba63a2efd95500c027957836fef2f43eed",
+    "psx-rampage-world-tour.cfg": "a3e7ab1dc400f8f2cb4ee072f9c1d58af53d8317a70d92ebb67c938f73d4ecf0",
+    "psx-rampage-world-tour-play.png": "7fc539e2278a63f9e0f24f4bfa86efc5a29b878b61694d42ba7a24b15b58c605",
+    "psx-rampage-world-tour-help.png": "3306f9fa70ae3f8e8ebb7ecd754e5ad037c31cc1ce035dd2504b7ce7d8d8981c",
+    "ikarijpb.cfg": "6827f6607409c8d83034159e561e5331d40a6a044ba1216d7ec3986aaa54d42b",
+    "ikarijpb-play.png": "383e7dc0f13ded76e6bb75ce25e246b5abc9d537a4f39805d41044fadb5c7cca",
+    "ikarijpb-help.png": "b21e85e2ed6511dd3f14f54463bbcde50d0d0434cf62232f2a93216d7dae4fef",
+    "spf2t.cfg": "b80a2aac09f42d330209a6d32af872cc6a2f5547b4140087771771422efcd60b",
+    "spf2t-play.png": "2931c90dab6133a0b569e6d2a6f16e414d2e5fead467dae212e8632a15053b6a",
+    "spf2t-help.png": "8a72fd541ddce679a0b3d36df64bbf19f5badfa96ccaebccec7d78b02eb69956",
+    "sftm.cfg": "4c14300ac7dc5827676c70362eb7f6c294f83a4ac9cbc211bda9651a1b7f8dd7",
+    "sftm-play.png": "8159c42ba4b1549523295c662237e090d67ce578672ef19f6659eeba15ece9ab",
+    "sftm-help.png": "cc357619181e285fe5747c5a0aa59bc3fcb1ce90e707c3bf6976ad9a1fc5d572",
+    "gg-sonic-the-hedgehog-triple-trouble.cfg": "3b43f4c4980a160bdaa06f19d9c3c910426dffeadf91d18318b1e906987a25c1",
+    "gg-sonic-the-hedgehog-triple-trouble-play.png": "e30c566626ec5c016824557286e74b2abb7eab9a0d873ecfb06028158f77caf9",
+    "gg-sonic-the-hedgehog-triple-trouble-help.png": "3508f69d9efc53e5131542dbcf8a82619aba02e97587e82cae550c6b8a6b76be",
+    "powerins.cfg": "66ba5406df4cec7c2179a2caea8c5b79910a397407b8a57512b064113c9b04c4",
+    "powerins-play.png": "39c475dd0c2c3f01c2850b6be251eb13f3c3dd43b9cd5aa7a31672fb001e45a5",
+    "powerins-help.png": "f5d8ded37b96a21451fbfa500467026e95d60977c6631579d5832cb2eb8466f1",
+    "pwrinst2.cfg": "b355d5ee4fee30c72d065bbb7b39a53ad5ec4fe8f272c9135ac4d91f4216c5c1",
+    "pwrinst2-play.png": "9eb42f3a01e00b3a4bb0c09a1c235482f2325eb2d4d98c6f88836ac20497ec4b",
+    "pwrinst2-help.png": "e507ccd0111812da00de3a5ca376fd19ca957c95fe40430d4d587c8107162c15",
+    "dkong3.cfg": "8bdcbb1112bc8a7ab27821ad64e7bd29f410ecb61ed2f90a9cc0a35d98d735e7",
+    "dkong3-play.png": "2cce7138e379dd00fd663fb9715d57386aac9af26e499f402b967ba1c3ef276e",
+    "dkong3-help.png": "33a8f616356b92f3e4962f62dc539a5c99d09e2b37a7179a4d1240501682a8d7",
+    "neomrdo.cfg": "dfab436a5e6668af9aad3801c2b1e58c63be89fe060285762b1acb07de6d482e",
+    "neomrdo-play.png": "eb37eb1748d6cdb8628db0e2b4652f09e47e772616fdbca7c3423c2be88d0d1a",
+    "neomrdo-help.png": "c51ec81aedb0a27ef9826af180826dcf59216b79e3a26ec3dc081eecaf76ccbb",
+    "psx-frogger.cfg": "a3ca578aac2e191ab3d806147851d0d58a21f6b7bba54bdb539523401ae90951",
+    "psx-frogger-play.png": "d1049d7cd5874f71c68fd9d0bb773b009ad8c9a066eea9ae5ad30647aace56a9",
+    "psx-frogger-help.png": "8c9d9cc4273c3602ec2e33fa735bfbf172c43b02951a739ab0a765b409f4c332",
+    "sg1000-flicky.cfg": "032e4c501aea3f4de8599edeaee9931ada78c07c59634372aac9176882e98083",
+    "sg1000-flicky-play.png": "5e9d71ade4f0624bca6216c80575d2aa09c7f410eb03611a7fc550241ab96a55",
+    "sg1000-flicky-help.png": "8092359249562a7a0ce468f12499bac89d009a1de5aa375c031f4d1655f29e88",
+    "gba-super-mario-advance-4-super-mario-bros-3.cfg": "868c5e43cc8fc2db1457ffbba778574ba29e17e77ab248232935c7b57c0ccbb5",
+    "gba-super-mario-advance-4-super-mario-bros-3-play.png": "4039b6c00c364bd8dd1966e8046a6691d1f8170bc56460d7c4e9d6ef4e119360",
+    "gba-super-mario-advance-4-super-mario-bros-3-help.png": "285868ddff01b1533701b8e3555d1b8283b2708421019cf0f0a3f0e4c73ebb72",
+    "md-contra-hard-corps.cfg": "0b3528de380dab4ef871513786c4bbed4ca66a449b756f769bca69ef55f4944c",
+    "md-contra-hard-corps-play.png": "d9aafa4660738c3e09c91bcb9b8d2292f9c4c2f7b1e638344476d0cd4032b43c",
+    "md-contra-hard-corps-help.png": "f2ce9c79546a95321166d57b2bacfac41b0c686d910fdb2e2902802fa565a6c4",
+    "popeye.cfg": "2c8e25241643d2ae9b863feaa4174bf9b06ab5265a15f70fa9aeebf34b572f8c",
+    "popeye-play.png": "43e09a0c5fa1c8ce30683bf3546fb7877ad44e1254f8fafe059ddb7f7d4675bf",
+    "popeye-help.png": "c10a4e7e3fd6347bfa3405234644bc64b3725fb7e019f825f847c803089baee7",
+    "mslug3.cfg": "962f5200f5edfc41f10451c292ab817b4b355210509429d70479649ed7a7e32a",
+    "mslug3-play.png": "d83bf6028685193f735ddb615fcf4dabe4a38ccaa9e76e77bf4bf4305ab29837",
+    "mslug3-help.png": "7bcbd72345f1fe2d83f3d1668bba33003f3bcac3c41a7ce2a043360cee49ea81",
+    "mslug3b6.cfg": "b7d0966f44466e893bcb21d7d3f8d62f52a332eb8edaa05a5b4ab509a4837592",
+    "mslug3b6-play.png": "10ab70b4f61d109fe1a02af0b8ed9e66d9883fb0bbf1780787ad675e57786be3",
+    "mslug3b6-help.png": "7de70b4407eb0b633c9d4f79382559c7de61a325e905b59b6acdf9324fca737a",
+    "tron.cfg": "1d614f8616f8de8a08a1ff12f8c3d8aaf878a4c225a7ad877d2b78f681f2a842",
+    "tron-play.png": "6ba2602d55d86ae5760a7821ccf3956a51690e0ce6106672b3432d822ab86f83",
+    "tron-help.png": "a646ca12c2e79bc5eed25825270adbfe5fd5fbcfd613653afe1999ad016eb907",
+    "sms-micro-machines.cfg": "551202aae7f57149f496d095f3b54a2605af57e20fd2d40fba051407949b55b3",
+    "sms-micro-machines-play.png": "7bd5eca228286a9673d6e501ea69cffed34b5573b63e666719f73745d4d4819d",
+    "sms-micro-machines-help.png": "daa071696f2148b5cb65164b9dd947b4aa739ac1b5e4928358c802a5424c5173",
+    "kof97.cfg": "875d0a6de50686680eb6b10916e041508482cd1fdefde56fe1b711755d73b218",
+    "kof97-play.png": "02afc83a57ceda7687c66c0e1806cb54fc1a86d7f23c77d1dd80e3ab8ab79d3b",
+    "kof97-help.png": "3a070dd2fd06195523c1c29928611c7496fb2e365d0c998ba5495c642346d2d7",
+    "narc.cfg": "0e236b37c7b180ca431faecb4112a266c38506a91cb007b8f954571f8c285d50",
+    "narc-play.png": "5b415e9fcf6db9d3378ead9c2d73c88e5e7dbf4fa72088e82a3e3fa7e4a255d4",
+    "narc-help.png": "bad3f9b94f029ecb577bff1de73be4b756c35b3b4c26ccda88f535dff77efd62",
+    "sms-sonic-the-hedgehog-2.cfg": "0393cdc87fde99f88a354e5002c263e0cc7eb7a64b213e04df619142b9540bb7",
+    "sms-sonic-the-hedgehog-2-play.png": "3a43d3c2939a12c8f6077d5ca50ecfda6e461e6fd74115ab4035c8276e2632f3",
+    "sms-sonic-the-hedgehog-2-help.png": "0ad278a036e7f60e478940167fbed009dbc4c6647a1dabd98aee6e922e09e81d"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FB Alpha 2012/avsp.cfg",
+      "existed": true,
+      "mode": 420,
+      "before_sha256": "386da5845b7cc1960873a406f7dbdf253a043feb1ebbfb324028f26215dd3f64",
+      "after_sha256": "46268f3e6a95ce0933e8a858e19c68519af1a421039ea8b858655f27bafc5276"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/ssf2t.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f059ef0ded8ca53344b953d4130bdebdbce59e7050ebace0513767cc50abe0a4",
+      "after_sha256": "7435c7ece107a10a2be5175607036e92303ee85f1c75375dede95cda994b90a2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/sbrkout.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c081e368bb4559effeb568b21a2af87bd8553f27ee82cacaf2bcea547e988959",
+      "after_sha256": "ce23c55f3107dfa473b1906ff76b3e347c5a6f0d3b9810e1c94b9e896bc9b077"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/tbowl.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6c46ebb632460c97004acb35e540bc67ec76cf47d71f2696d8df98cb0535f7df",
+      "after_sha256": "7354c674e42bdc30e2e5971bd74f598cbc10fc146b5ba027e3c1755efd203c10"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/shufshot.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6a761250012649c63e413b78a8fa2b8900a387ca399ab8708491b32a891eaca0",
+      "after_sha256": "2ae8ccbc67c1040d24766f8c06b01f3e5e80d10ab7a1a9e0e0c0ef60823e8aca"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Super Mario Bros. (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0a9fe380d272c520c803f9b7c384cf0b365f6c76a29d9a4f20d2ddcec7d281b7",
+      "after_sha256": "d7d15bb850326d9ff35ee5bb4cba84375a443d429dc965da3e0c3974cd7e5488"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/puckman.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9dc762984348b96b404d1f9550258828e13b6456029e9d38cbaad070514d00fa",
+      "after_sha256": "8d23702ac9da718768f3ab6120c3e5e8883b84abb3fc9ef5431901c83e491e86"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Legend of Zelda, The (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fe83afc83937de378b41d9435876a405f463a56da1ba81b50132855b4768dc56",
+      "after_sha256": "9980062ec49dde3583ed743d7d5af3af83e68cbbee44e98b9c24f9ee6c729ee5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Tekken 3 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "038774d6cf93ff5083ea2049396fee109bb816ecfea6377a70a855c51e5e1256",
+      "after_sha256": "2f166c3b8cc09914fabf25f66851595d6d8585d15d8185792619b049003e93b7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Legend of Zelda, The - A Link to the Past (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9a1830c4dc710f01e29c47d0df5ba370951ad43c33f5fd110e1c7104e18cf0f6",
+      "after_sha256": "14b041a237e8dd8b2d411d233db202c594da7b7f95beb3489e0c3a6a37db6053"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PicoDrive/Doom (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "12e3707a8c55a96a0e48c7026264a9944d0b29a6d0afaca50b802aa33a49546f",
+      "after_sha256": "8c00b037196f8f37fce3353f2fe853ac3db9976d54d10bfa961e53568226a9e1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Metal Gear Solid (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3ef4bdc0cb432b9cc3d080188205ea3ad54cb5791859a3c308c589388a971c8a",
+      "after_sha256": "a6ba97b0f2e4372aa4e062d27b839d57ab9dc06fc47a6270ca58a402c1eb7df6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Chrono Trigger (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c64d64eec981f22776c44acc61f9cd3ea8abfd9669fe63794cdb173ed75d2b3e",
+      "after_sha256": "7cf9395344355631fdd36957d2fd6a2de1e116a2e86e94054ce33ddc2578f62a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Pokemon - Blue Version (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b242cf7424aba62150db06acce72e3161f0c90647a2d3995d285f9e347ecab40",
+      "after_sha256": "d2d05663112f618dc5866dfcebb480f56e225ffcee896700e13dd029173e5ed7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Pokemon - Red Version (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "14af2449b781bb05d288aa69885be43c1a3a46f922b1827032986735c402cace",
+      "after_sha256": "b9556f8c78fa1a427bf41b7a6f2186e12ae680fc0e725954dc98a62b794d986f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Legend of Zelda, The - Link's Awakening (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f173c45e8488734663da33a7ff287b5fc43e98187428fbd0094a66b9c7fada71",
+      "after_sha256": "ec92ddcd64c4f83c6e32be609ff7dc05a96f29d91675109bada1f108d420c988"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/EarthBound (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9009d29bb42a15ea53a12c1b2d7ce23669358f6f877a14c2640f364f1b19c072",
+      "after_sha256": "b1e8a512dc8b6f46775768a79039fb59e1456d60f73d7bb3b6175b39d9825d87"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Final Fantasy III (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7a6748cabd2abbc471e7fcef3c5214e26085d6f3b9760d8217665c79e1f7cf1c",
+      "after_sha256": "69dbcbe55ef5e6607d2125adf059d77a36fd2b69c53e4465b45cbea49422f6dc"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Street Fighter Alpha 3 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d5a8278034f386a292f08b917c3f454c75c051c0f69411b96974bdb182145de2",
+      "after_sha256": "51795a4d42c59c55a4faf4405fc9729ebb83cab645cccde4257cbd5ee28bd911"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Final Fantasy (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4ce9b1601efdc32cabb2909e36a25b1f8af91c9442178cc223d2da7b50637cb3",
+      "after_sha256": "9dc2220072168880f0565c8fdbc865559fe3bf79df58b7bba1f174d276abaecf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/lemmings.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "09d9c5c64c4685120866248154df1e9e61c4407b524c9116b1e7e8ce91c4b093",
+      "after_sha256": "f16ac38b979e608e2baf17e5bbb53b8c487f71a7d958052cafdff25a49f70bc6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Super Mario World (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "384fef14956b1cb8ff013403ff840d4d4f028f8b5d6bd9ad3f2c2db48590f1b6",
+      "after_sha256": "0b29b3f69c7bfaffe4adb6aedabeddd3226379eddbb0e00a7bd139ec5a48fb70"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Super Mario Advance 2 - Super Mario World (USA, Australia).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "aa9032afde9771ec6c64cbf5f732481e6dd22db0d7a0f8065abfc04d66205e70"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Metal Gear (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "03c8f1516edae1e3c2373eae680837d85b17e9c0a6251200fde0acd545eb7c1d",
+      "after_sha256": "290672b64909b341e4af76af02397cc94fbea483dbc04b480213c6bb3d2e0f84"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Legend of Zelda, The - A Link to the Past & Four Swords (USA, Australia).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "203465c0a5f09c4bcb20d6d8e7ce73429bfa63ae5e820d1b1737afafc5a18ec0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Legend of Zelda, The - Oracle of Ages (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c1166f69ca10683e477e27aaca57a11352a1b40ecafff5f1947c282f6acfb919",
+      "after_sha256": "ccd0eb3fc6c5bdaa7d807abef42b3972d0b11c7720732cf0e753276db68fe715"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Legend of Zelda, The - Oracle of Seasons (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ad8bf4880549c7f7704bf6fe0894c5cd0f6b71d7ba1dc642ac2afd7323bc1839",
+      "after_sha256": "8e763991045a102123c5c9433c7c21931ff21ed51212713eb503527454336a2b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Final Fantasy II (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3058c07e176e495e3ddb3879a6327d4901baa5ad3b21ab7916f25c1a118fbcee",
+      "after_sha256": "e29b6cecd4f71bdd7306c3a7c96a36da73ab1370febd4b1d63b2baf48e4bb740"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Final Fantasy IV Advance (USA, Australia).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c47d5dbaddf854f2b641b62b4f905d595d7a9df60fe94c41bc57ec3a5d9c29c1",
+      "after_sha256": "6dfbe158a3ab0174ad2c17d72dd9ddde230a42baab899e7072d3620ba1e6cfa8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/mario.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0791e74acc98ae4777b07cb52e4b00738d58707e7dd1c576e415f53417bc38dd",
+      "after_sha256": "59438da54aa4a7a275e6b5448e166e86b491a17fcd3624fda71fb5dd68895855"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Mario Bros. (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0f2a5c0fc0c6a3c5a7da785f5b36f272549b6f87d63b437c6010132e0cb1fdd9",
+      "after_sha256": "eb5cd5fb157620118a029ff9a5c92ad302d7fae16aa7758117d6ce7ecff98537"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Super Mario Bros. 3 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ce3433034111edaa6c7a618a4633cd6c99cf0352c07c7f5c3593c7df1333ccce",
+      "after_sha256": "49b5b8160717452c3b17099d41ffab5a5149b7c91393bd19aa8b85eb1f526af7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Donkey Kong (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a37d892b72e1ef69d725b0737b76b8d7edb7237d4b16e00cab01e9a0d37349fd",
+      "after_sha256": "719808da85cf2b06182aefc193c948eeccf0306e7b8f2073b4b613cd237b1203"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Donkey Kong Country (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f78f34fb65e515d8d0702d4ea70a97d4deacbfe3d0c2dabc5304c4eb765a79c9",
+      "after_sha256": "a0d28da800f7a607e77492763b21293e2ad00cac1e35abec78eb94b5b4c02873"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Donkey Kong Country (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5fe1cfc8be40d2bbae6d57b05f9d4eecd80a6fcd5a101cb01691f7b72fa1bf96",
+      "after_sha256": "091ce7c04946fa3e6a03011c142c9565f62ccffa6f5b9d4b779a868a75223ab5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Pokemon - Ruby Version (USA, Europe) (Rev 2).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "ae0bb7b3f9c31a84a21915475e5ffb159310b3f1a3aa7e939ccc2c692b426eae"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Pokemon - Sapphire Version (USA, Europe) (Rev 2).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "586da25528f0a3fdda8e6c05f4de70f4b96c70b23bee471cc567b07ab8d2e77a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Legend of Zelda, The - The Minish Cap (USA).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "fc703bc96aa772cab5d66ea3661a7a2ea08857816d989c0b740e493cae60bc19"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/contra.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6eac48ddd34fab9258ef32dc7dbef3867bc16aa50306646f7f5ab7ee61209df4",
+      "after_sha256": "c1148082c2bd74beee87b0302f1e2e86f206069412f324b86b0ede1471b2a601"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Contra (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b0112329356fafd6aad8da075c4949c5161dcd4cb2f72b4c429d6e2f3bdf703a",
+      "after_sha256": "7a6e8e26e73ab063bd804208c7fd178d679c74183418a43b7241742eac442c6d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Ms. Pac-Man (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dd2db842268917a76319f1fc964373582a651ceebf2341d4be2d011ba5ec37cc",
+      "after_sha256": "43476b4b54d23e6bd77dce6435b3a15cbb79b010736e69d62fd63da29d9a5ce9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Ms. Pac-Man (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7f28c88d9a01510cdea7a82fe51e633da077a84f16bb0eec5956ff81d1d2a0f9",
+      "after_sha256": "177288df5a3b19cb5de7d04fc3a254fd7046d83b6a706c2922032b03d501c46e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Castlevania (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "82006219f8f2b4be0b2f739951897eb3d1ca9eb9c4b828c555402bff92db5eaf",
+      "after_sha256": "79ecc2e25922c03cc792ac247c222bbed382bdb8151ed531d82404cc44746df1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Dragon Warrior (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cfc7f3a619e32a9faff914b9dff1a00f7108fd9ab6940b99895eff9bbebdad9f",
+      "after_sha256": "2d595ecc462c54dd6ae256c64c10026e5d9d226099174abd5e093e496da0d204"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Dragon Warrior I & II (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3709e5d64911e02ae5eac28c052a425a183138b9642bd9afcfa7b2e9dc05ed6a",
+      "after_sha256": "0cd7ec2f86e705edc72bad5820d73a8ed83e8a04e1d0dd21e1b2207473055672"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/boxyboy.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fbcf8422f7d77511fd70bc5525f5f5958c775cff28cd389982acdccebecbe464",
+      "after_sha256": "ff7be3b181146a8d20b9e0f95e3e269d6ed3e6aa70d546f7dd7ff5ba3b187b43"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Secret of Mana (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "602b7170bd37c6848236a93d5f2563e905aca2b9f687f6fd4afd8229a1b5f055",
+      "after_sha256": "193dea6612d367f1465f7d7680843e7158397f2a1086de13e3c0f64269ebf4ce"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Super Metroid (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "df85b86312895cfa7f56af13dc1c96b23a917919d8bbeaae11e66c8033571343",
+      "after_sha256": "589948c2edf52e746318388541f01267cade833d64a07264f1158952dec65f02"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Metroid (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "579c05454816534bbab5689b41c58255160d417bc87d444365a296928896d0c3",
+      "after_sha256": "005b9a2e8d23de923c2c267536cb8d6746e9b67c7bf4337eb418044ec4115c54"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Prince of Persia (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bb9c70a5e48aa8ab4bf4a2cd245d0857ac2aa03fd9592caade95366ea8d82826",
+      "after_sha256": "7b977498573dc28136d54dac3850160b5fd43c2d541c77e35b88975dd520a5a2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Prince of Persia (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "26c9299f53e1b61a9de6dc299e52b72287cba58dbbb926a0ef09150a960fb102",
+      "after_sha256": "4a4490316b996cffc0e7379105968c516e60e2164e1a699136f196333cfb52f3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Super Mario RPG - Legend of the Seven Stars (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b02f1ac028de991fcc0ff80b6e3c794a04488fa503ad4ee2127133ff0642fa69",
+      "after_sha256": "b51bb4f377f0a09c2548eaf42b7bc200769aee987cd1ab6c8c69b1b81811c7ca"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Frogger (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "25c4a7d3a9fc3cd89f4459cfe54bb4778236846cdb1f32bdda0d9d4097b535d3",
+      "after_sha256": "6a4e88390d11d093a12586494fe7417a514488fcaee5cfa59375f2e399f517a1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Pokemon - Crystal Version (USA, Europe) (Rev A).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d0efdce7d1e61bb78252197d9732225c4ed56945417d941915c90cac54066189",
+      "after_sha256": "6eed7bff348ec908cb8d6c417b5bdbb1e0cb7ace8a0ac7893feb64e514a1bedf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Mortal Kombat II (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "42538eca4bf62092139ec0415c8cf1443f345e09ee172a11c4ac6fd98bd94415",
+      "after_sha256": "db611645c4688d16cdca7be3fdc19b0a3a99f99bc7f11c4478b36775bd39ba9d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PicoDrive/Mortal Kombat II (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ac0e933344471620db95e399698b66581bb773ef59e5842baeb367a3bd778da7",
+      "after_sha256": "b5987699bdb8e19dce89b931b7bd1a66eec7d083ee2728e886f5b9f90bccf392"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Mortal Kombat II (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d458ddd5b313b6552164d943b8c8f64a6e2fa6e1c67bc425a4d4b63f7a600c2a",
+      "after_sha256": "c19aed28c4aea3810233367ecae37a9ecb973ebaeaac8f512c96f1aeb90519e4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Castlevania - Aria of Sorrow (USA).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "81909edc2c389d56c6a2b3b0f73466237de7801e5bd6160faeb56c1db029eaa6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Fire Emblem (USA, Australia).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9956a48725a61abf77414905edf15834a04874ca5b35f608b01262bd6f87b26d",
+      "after_sha256": "98b7e9e594b5b766f1ed83dd2f9e4fdf4c069b593eb88df2a190311903704905"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Castlevania III - Dracula's Curse (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5cdcfeb7b92b4d413f08db72e4681f2caf7800abc1f5a80f9f4349d39b8942c9",
+      "after_sha256": "e1a3e56d7082cf3b9bb4b6e8abd8c86450d17a4a77feb1acddbd92765d0aef71"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/galaga.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "aa831270dcacb9895909ea4dd2bd5fcf57216c3460d53efd00a6f46f1c01be95",
+      "after_sha256": "a5e5f7d613bfe53f8bd02eeb4b0c9e412d0822e9c87127b59023aec4fe70de6c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Galaga (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3a03feed99721a0aef1c7233112bb27dac88644bc160ab1e66380e89da705c33",
+      "after_sha256": "9dd66f98e8e0f0f9f665382ebd3e0d5ad16bb78aa752f381b712c7b6a2c5a94c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Metroid Fusion (USA, Australia).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "0fd9dbf3ef4d70ba47ab9fbb296459d389411f745c3b1405857b750b548e331c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/E.T. - The Extra-Terrestrial (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2ccd4ed0ca6dcf47568f020800651157b2c230f87ae620b8decfc4a7100f53fb",
+      "after_sha256": "b4468a021ab4d9bbbe13660f4c6877aa487d19686f7e1f381baa4e76c9f48550"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Q-bert (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "09b208dc51f0e5bf1d9218d39f1cae04206d1c0627848bb3ac218bd868f72d2d",
+      "after_sha256": "91cb5d1d542b658ffd2e27a51d03264f40c27d7163f120b81d889a59994987c1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Q-bert (Japan).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "784a7217ea5826955fa19be4f49bba7b98bcdaeb3930b4a791d53c942ab544d5",
+      "after_sha256": "2218ff77b5e03cc1cbb02c92ed58d101ca60ec3ee03158330e1a2ff19817ff8d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/sqbert.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ba7355e1b2cc23bc251e1e461a656be319d1f9d7ae40a5f44229cf21662f5641",
+      "after_sha256": "d4cdd9063272fb7fc983924d0aa0b6f5922c2536d85885bda6b2ef5e92fc7849"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/qbertqub.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bb31b94ddd3b86c94fad4e91d07b1e22e3a09ff5db01814cd4aaaee288d066b1",
+      "after_sha256": "384d7076a28ecb476231e270dcace06a78d26cc1afec840b54e0c8827ad492ef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Dragon Warrior III (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f1bbba9de1afe0c8c4e216799e14e08b917c1c86eb0ebcb75c1e1a26179a6014",
+      "after_sha256": "e1d387840e699004b248e10cbc5ec48f9b4c87c25e1d56c36afcd7f49e602ebc"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Kirby's Dream Land (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "87e04f14fbcb614660a01d5619719a05477a7cd1b8dc5de60f5fbf8e507306f1",
+      "after_sha256": "39d77d3de5fb91e13b096f3dc2a437dc053ed0847b634cadc178c4954d5fa76a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Star Fox (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cacb053718d88a413a2c3bb89c1d27cb3099eaab2eb5c34ee1d987e56327cd55",
+      "after_sha256": "655886cbc4c7aff71df00d69850be2cc3ab26a72e8ff6f8925b4752dc4fda061"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/hcastle.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8159cf78c9336b43cf621dfb9f6c07e223c92d8291862c0f8d82c81015ba01c6",
+      "after_sha256": "3eca3135265bd2d1c89a677f2ffb7d61cf6edbfb8e4cf48973f91c1541b6e96e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Super Mario Land (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b20c615a91517379ccfc62e31b156e7950b5cfa641d639c8b0da1993be173b98",
+      "after_sha256": "350676d10d35b5008852d7c3957b965505a3853c7b16baa6da79543dacdd8a0f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/asteroid.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c1d2db3ec30cd99399d0de0cff046ef214a0e5fa388d3be75b01bc738110485c",
+      "after_sha256": "8841591c2078b610d981605125904278b1f9c442547307f118e362ea779eb738"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Asteroids (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c3f21789f31509605c5c5aa91d97f768624e009889aea0ea45caffc8fcf8521c",
+      "after_sha256": "5d5194af8dc8f93d476d2316881b9b0e4ab45c10834d916e51eadf9d62a24706"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Asteroids (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "29e7cddc60a94edf44a61d3bb72b8b0840de28be7fbfc8713a31d6a8859dbadb",
+      "after_sha256": "8782005c209443d669ba505de8d3e115dd9ff47a3b100ad6c59152b95fb39827"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Asteroids (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7a8986a4cfc393eda014f382041d0b83cbe42d40ce67c97e6c9e3c8cf742970c",
+      "after_sha256": "ee8b7379845637c53f2cfb667a03a2c4102d515e2c975da158c25d3c29b36881"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/ssf2xj.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0f5cc215ed6eae39946a1e6e02253d8d34f2840e6d2673d916602233d795ad1a",
+      "after_sha256": "d923f116c54266bd571ce22ef247ccf30206c60657a0dbe5fd9353b3487dd9bb"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/CTR - Crash Team Racing (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bc8913bf6ad787c26a46c5c63fe6943a536d49900cd714062de4ed83cf83de76",
+      "after_sha256": "d82804b4596670c852f13968bb3e448232bcf237bdf9f3cda2ab3b3aaf848d30"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Super Mario All-Stars (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dece669ba45e329ac27e732a819a9cab5ac51e60e477c8535060610e0b5aff4e",
+      "after_sha256": "414f7d849f00b711362d85350f1fe146ff7cfdfd9bc778f50a6b56a156d43be2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/gauntlet2p.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ab387a4ff2e888614811d535b347ab6b0bdad718a69a221b4a23e00102a7dcb9",
+      "after_sha256": "aa580732b7c5982e05d4ae5bbe0a1a81c944e42719d83fc12bb71ee7896263b0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Castlevania II - Simon's Quest (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "444c1b2410d995017a7a4bca2cdb228c3dff1377b92a34f3cd192f886330dd55",
+      "after_sha256": "cbdaf7c6c94e7038f9c2319ced9c67268d823177ec4731f981c1df75882ec48b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Mortal Kombat 3 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "587fdb011085a5449cf50014a30a2601d6965a2d3c5b1dd4d0dc66fd1dff1441",
+      "after_sha256": "9dda5c91910aff1840566a1ca968f131ea966ee2ad9c98df8d51235a1b5a4169"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Advance Wars (USA) (Rev 1).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "a9501a82fe085eda9de306bfb5af70e91642484ec6882018bf1740a131b4acf5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/OutRun (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3e68b1c09bd6688c748e5b627ac75bc4a15dc372217505efb27b0e2f549777d6",
+      "after_sha256": "2228e38dcc97c37b88f14b63405e42e51349284ee9623ebe0b02c3c4b7c4f3ef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Metroid - Zero Mission (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fad38eadee4167aff2e4b9db4b7268482a1c4117620a1a2e683d41e7b17486ba",
+      "after_sha256": "7d897ebca2aaa3e6fe65ac18d67762ac54189f59d4bd7ed8f61eec6365390f79"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Super Street Fighter II - The New Challengers (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fac7aef784abbef6d19a08fcff242a0c3e065de522de1522dddf473e0da47a17",
+      "after_sha256": "729bea51821aab1d4b479b94ca92174ca6aa14e55814ce1b50d549ce3f69ff78"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Mario & Luigi - Superstar Saga (USA, Australia).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "cb4e008afbb82887579fc7034c4438020932a175c7279fcb32eb0918ec154cf1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Soul Blade (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4e976a0f69047e767ff8efa958c5f15e9d06fee7eb9b151942ce7a10f705f7ce",
+      "after_sha256": "9a9b918562428af69adf946fe1799153756d9c0a361767aae273d2423bfc6cf6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Castlevania - Bloodlines (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7200a4d3041e621bc05f98bfc5685f48fc6fa1d12b61c312d5938d9bb3019bfc",
+      "after_sha256": "e39ef55d28ec2b45a25c4e87cb03fd174d62a4909b3f2469b33850ca58dc18da"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Pitfall! - Pitfall Harry's Jungle Adventure (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0a41399147fcd79a506ba52f212536ed1ed4a2aaa62800b7494a2cc67dbac32f",
+      "after_sha256": "06e4ec9e8ecd88f15adccc4011bcd4a39d1ee1e823c0f0bec46f2b624c0f356d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/digdug.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "73f06457b5b439a1aaf7af68790b0481f9db9c478d7b352ac18d3aff9e612524",
+      "after_sha256": "15b149a97f6265f7fce74a9d167324093d66dab0ad867557e42ef88430b85c1a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Dig Dug (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e750489056acb71a73177454955ea238ef4728586e243b4c533dfcc90f507c8f",
+      "after_sha256": "dcf4e03ab170308b4da9a5d3a876dc8f532d0a33d98033723fe398a76c2bbcc0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Dig Dug (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3ddd3e8d5193fd345c4957080e3557bd2141fff8362e0abf0f1b1a88952741c3",
+      "after_sha256": "5bb0f67b9d0899fad112cea325a6948b0d0b24fef444e76e153af9f971e89454"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Adventure (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "91a67f5ee17150311b3c78fedcbe0a52022e90a9c03254d11352f0c2b83db941",
+      "after_sha256": "2c9786ecf53786b3de5b0f8a373b94476f0c2356b5d822d3ed749045420685ca"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Altered Beast (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "eb822b1547c281cd2fcaeb4b2afdabd26ef81693861560bd63b054e5095707b6",
+      "after_sha256": "15b9b5acd326a32916f7fbe1f13325bb2ab9cd381573a9a8d593ebd057c9466b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Super Castlevania IV (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b0b337e2c7eafc79d2ac7405281ac60d096264face471d2e9292772e2ef89a75",
+      "after_sha256": "50cbbf6e9a981d400fda0f4a054d80303f6d29b8b70e0b48132ec84cdb7cba0c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Final Fantasy Adventure (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0f7497a3491ab6101444adc5f5e3e76c890e58719e66607d326018522b02ed71",
+      "after_sha256": "5bfe7f8fa7bb6f418c5377879e9ef3b5c29e2cab2d4fbeb81af81bf111fec5fa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Earthworm Jim (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0a459f75d3770a7815461564c4f9911753a7d199cc4dbff9621df1940cb9609f",
+      "after_sha256": "d5dceb8f990947b48feb676099534f806353bc6b93697ee37b431daefdc92868"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/gng.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cf802688b75b8129bf1c47aa2702d8e2726bff3f42e0fe2ff6b967e70298f060",
+      "after_sha256": "03357ff760654ee1f60fc7aa250f826b8d4e939bfddfb48c86a195c4fe2b2819"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/ddragon.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2e47188edce76a83e79cd299121ca9445aaead7babeb75220259a34f9a216976",
+      "after_sha256": "26f8d5466fc719f46e6e4a6bc495850f34d3726d52a5ab2f41e7275a90fb8926"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Double Dragon (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f99defa33aee1a23e57b64271972fc0c4abc09003a485988c5e94609700fd3d6",
+      "after_sha256": "c4ef20a639a1740f10a874fdb36dd592d2de33e3513273af4a133787a942cf54"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Kid Icarus (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "74b683b1ac45083980849ccff212190678673efae9ee22885f4c002cee4009a8",
+      "after_sha256": "8e109fb3b6a3e867917f93720e6a280cfc0cbc9752a205f7656d80ae22f4fa72"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Mike Tyson's Punch-Out!! (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "21e80871826d8cbf0156964aa4170efd6aeacc98f8e4b63b1a2031f0ee2dbf2e",
+      "after_sha256": "839ae6d8859df53e48c7cb0c141080bea7398ab38ba3cf932b556e948485ca82"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/goldnaxe.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fdf0445ee91c2e3c51410b23af8567c768e806de6be1aad858b986a5a62dbf86",
+      "after_sha256": "54575b0cc3b12ed61a12df7049417a6561dc09c2c661de97ad3c4ea13dfd6942"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Golden Axe (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3bf38c4315abb148ac271e6dc9d5a8dc0ff062782ec53eedc76815b6fd466532",
+      "after_sha256": "ac2de660edf5ec88d7c2d6608b11bc1efe0fc6471323920dab5d28c671c515a6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Super Mario Land 2 - 6 Golden Coins (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e52cf5bb894108634f541f93f2017a99ef05b5d8f4aff1d12c48cd0103240ad4",
+      "after_sha256": "7bf22287bcd8d725379b421c46886ba274fe558d4b9aa1e97f9d75d10df61c9d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Metroid II - Return of Samus (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e6b009a3299b8f56b715d1a00f15fd1a2e21dc268d8561750419176df2feb3a9",
+      "after_sha256": "227e9435e3d41f7277918c98b7543385b70e667defefe9571297710514354f0a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Mortal Kombat 4 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c320755423cb645dadaaaf30a7b2935226cdade52ac33c51a3b79b2f0613a1b9",
+      "after_sha256": "2327f2409bb45a3a201e635fca226cfcac3ee28091890bc92f9b2581f763e196"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Marvel vs. Capcom - Clash of Super Heroes (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9f2cc2bc2df2674dd907e9d0e3af0b8e8323239d9e8d37234619bd1bc1d5d0ce",
+      "after_sha256": "b165c004351f9f946ceeb4b703f51bedd1e055da28bde0bd061796f05b7bab6a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/arkanoid.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cb5a8522755152c8c0f781b95504246c32ae33e66e1da52a9b936a666a88bbda",
+      "after_sha256": "59cbd07f3292303102006bf3c48769ce702d8feb42137007240b790350709547"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/arkatour.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "49ef3d357d85f02ee08a6bcfafeccbd0e3004c7cc1765811f4ae456695fbb408",
+      "after_sha256": "05d7e17b23ee6e7746459e9b8de30a07a71ff4a86dcf0fe4bf0ba09151e79758"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Kung-Fu Master (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "11f38b26e16bf1671434f4a781e9838fa6e672f056eb69a2e59c3ac20237d31d",
+      "after_sha256": "194ed05fec39f8daff7e0b025974acb3cec243d52eb475591c8bdea3b70b017f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Centipede (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "388c328c878457f1371f629675a8daaae5ce942b59cde8bc0ee5cb0f290bc0c6",
+      "after_sha256": "99301bd04b5db71d5d5d63ab4602a652b4c30f0c370097108d70e195395a913f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Centipede (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "abe55cf61c828af413c1d77b8bd8690b4cf53b7c272aae95761b3a88b8939fd0",
+      "after_sha256": "7dc68de610acbd31604f59b2ee9e3358abadcac5d6c168d18fb1d9163164dc62"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/berzerk.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6b017b973a55c1c1a6064eaf0cd5f68aa5c7c5d8e3915bacdd9a0700b2aa1494",
+      "after_sha256": "d970c794022c2528ce401cc44efa0ae914ea0f27bb7faf47aea1021d0408a535"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Berzerk (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1e0d75758e3b0ea847608b21241b43d48493796a8a18a8ac9fe769fc5f869a27",
+      "after_sha256": "1f746bdfad2c84e2b714005f36b76bd200add5c77e68a2f25781c6208d8cdc50"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Golden Sun (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e35b115a878d3aae4f62e265f091021fa453a2f8ec10408eb2860304e3863e8a",
+      "after_sha256": "0b9c72c9ffdeddb9c0f562f7b5cf15bd471fb68880e9b89a62236b4bdaea3ae5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Beetle PCE Fast/Street Fighter II' - Champion Edition (Japan).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b8d83d3cecf0c122012369b76b3ddc96620bdeb9a9ec89eca4cd33f5cb114500",
+      "after_sha256": "132f995370ac5526ce01146d65010437d434115a32cbb970d94f687f49cc53b1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/ToeJam & Earl (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e94001c647b5f0f3083decd97199db4c01ed91360bc3e4bac8781ffae0606ddc",
+      "after_sha256": "41bf7979e19bd7db9fc9c443795f4cb07f9372416c6485f1a87bd0a6c8a43012"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Mortal Kombat Trilogy (USA) (v1.1).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "0a76f4671f8d5d7c26015d909309d944152bb56d2193394ac2f9d0932c1216c3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Street Fighter II Turbo (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4a2145b987a8dc35b92f356e9f9b219322ce3285fac028488101c82d8211b189",
+      "after_sha256": "333ecf4d947e4d2e5616e7f06de842b027fa6e69e8796a5fda16544ac3909a42"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Beetle PCE Fast/Splatterhouse (Japan).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "c48b5a50f1fe27e6c8421bf9419d2805726cb1c998250b1e5db0987c83b69a10"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Castle of Illusion Starring Mickey Mouse (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b9b8587813cbc474c021afec94f84f7c4eb4b4cc1284750a4a84ece34b2ccd3c",
+      "after_sha256": "31b98489ccc3fea1b7705cf5f0f34c2db578de0c1744919fd773aabf70c03487"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/paperboy.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9faa807786891fbd573d34fb1f586004136b95281fc23be648e527e509d45d1b",
+      "after_sha256": "48c958d786c272bffa153c2a81fb6d7c1b69f60532325850030cab33b525b32b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Final Fantasy Tactics Advance (USA, Australia).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b5dded45113a07f5a8484c63e317d2871b1aaccc70390a6288ce72da37b9061b",
+      "after_sha256": "9622e1ec77251ad9157a3229e2d7485664429fcd2aa4a18407cd0fe222a13b65"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Gran Turismo 2 (USA) (Arcade Mode).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "32fb62142cc528bcca1c67bd30a0dbed3fe44896f756ab8038fa8946e627b318",
+      "after_sha256": "43fb0984d76b75098f9863d35065b5e2b851e3b56df427c854672c5a7e4715ed"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/missile.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3905fa36381908d4030e40c7201df67c684b5a57a389ae357a1e1d13882739c2",
+      "after_sha256": "e521196b7e39ce50f6597d3f44624d1ea444653c4cafcec88f11ca7de7287232"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Missile Command (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "944a078ed9c4ad183e5176382232335024ecbe9231b0940c6ceed080ed6e4fa1",
+      "after_sha256": "25ebb0afb6c9125290c383f665f54080db036804955d1f33ea2bff6059c4cb17"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/ghouls.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1634834ba0f9e7716f67398adde097807ecf41950ad69a5e81d5563538f5e748",
+      "after_sha256": "dab94de3261f24a7206af2662c880052a9971ee308c4d33d6faedc8a86e442e4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Ghouls'n Ghosts (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "53e49b751aa773f419c51f7f781aa6aa78fa9e9dd6145bb8407c8feb9f593d58",
+      "after_sha256": "ecc59ff735794d1438ea1b2c399cc0c43294811e4d4bf399571777a19a66ab90"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Ghouls 'n Ghosts (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "29fdef4ad773cbe5df7088cfdf4798dcc1112c61ad3db307eebd54ccc75ec8c3",
+      "after_sha256": "1ac436d37b463a92de04a62560b4ac3f2a22b7102d4f6ef2d1edc079b971d634"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Killer Instinct (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f54472a79e7cbfc3fbe7f0dee0212f53378fac84e3066d20a8561d8421e15950",
+      "after_sha256": "80179ad2130a1db9cf8fa3778ffd00665d6dfd896e93b02d716a8407f3760ee3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2015/bzone.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e299c1681c1964a6b1d44db4957c19818b75eff68bee03a885125e7a00500028"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Battlezone (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7071e1d2efee9e05481ea87ebbfb7c5f60878157b96bf490df5ec8856a99c37c",
+      "after_sha256": "49e889ce52e07db4cc52be5bb0c823ece496da97221aa5c8d1f6dcbe06e73970"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2015/bradley.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "59e13c69bd21262d0f0748a85371d26866fb5ed37183a364f01942fc60e471e2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Battletoads (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "22dbd06374cc4fb38f7259bb377f0086f61c10493b2dd22cb7585925808984ce",
+      "after_sha256": "65681ea3f0a1882d786da50b4face90d6bd9e8e5b36575f37f48098a4ebdb6d9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Marvel Super Heroes vs. Street Fighter (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a9e998b7d6a006ecf38fdd681656710c4020cf287bd793eec49b46271e29e392",
+      "after_sha256": "a43a251fa58eb4fb6546bb5c11a8d4be000ffe510e3699abaef66620cb1da02c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Castlevania - The Adventure (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d258fa43bd4f7592d731020320280133f2f76e381982ca13ee60a210aba0fa0c",
+      "after_sha256": "528d2ba0f3a1ba059f4891b3a98ac9828e73d0d809149a49c40e291f4c5fc8f1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/bublbobl.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "34987b2ae7ad36468771d5d126b866f1e2043a0983e2f0afa9605f7a52622ae4",
+      "after_sha256": "a5a8161330a349600b4d29a35500c2b1b10686ecd08aae6abde4abef3b289594"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Bubble Bobble (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1091f39cff97641befa5b9844450649471279aeb21348b158b57ad0d93c7e9c4",
+      "after_sha256": "123afe8db7d853a7001aa7e28d4bf4f577b10cd7e06e753f1ca7548f3e054706"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Classic Bubble Bobble (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a831d7a460cc3354ddfb088460a629ffd9bd88506c13bffc253ccf1006fa920e",
+      "after_sha256": "0e7f69572d9724c07ee06bb7b26c8cf6480c8c0f9848eefb61a1d21dd8aa8e7e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Pac-Man World (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d989bbd082f020f277bcdee9cd22a196aa7dce836739756250ecfbe6955c825f",
+      "after_sha256": "68498cd17131bc33a3e641d907dd11366a8ca22d17cdd46adfd5e2d12c6150f8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev B).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b3ebf1c75e62f6b7df07d4c9bf619f48edb5f355e2f18216a9e944ae311410bb",
+      "after_sha256": "d733ea39d0723236a8ca03abf327b115737c0b5b4b221567c3b61eb3c9151087"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Sonic The Hedgehog (World).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "c6ee2770adff45146ab8d9599e26afe099d4aa7edd3839bd10892c9a76a3cb53"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PicoDrive/Knuckles' Chaotix (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "572465c116ea978ca517cf005bb6d80a9e696724e3db247f5f9ada5a99e78014",
+      "after_sha256": "a39ead67a101450e2aea3f9535a6ac0ee030b6236efcf14adb3682adcdf4be40"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/R4 - Ridge Racer Type 4 (USA) (Disc 1).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b8e4db47c041ce638cc68d739cf52230dfbc64c2e5a0ea005adba2bd98dab3bd",
+      "after_sha256": "f6ecc5467220a37d80a2a36d8687e4be7b96e2d01b76bf70600344bbde2cc1a3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/R4 - Ridge Racer Type 4 (USA) (Disc 2).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c4ebf66c2d76d277b1eec7fe2973376d9f18c4b3fcca8aa4e221bdbe041aafba",
+      "after_sha256": "4850b4c7a8b4e4adda89e6895ac968dd64046ee2847e7f1bad20870eae196695"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/fatfury1.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3c2c6efd816d0d67a07201b2b81c3726b93f4c82772c1a427f4333a3a077bef9",
+      "after_sha256": "b3df29a840b39ce7c487dfe6a6262db901a63f092d82248185e941a6ad4ee63c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Mario Tennis (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ee627a71c0f12add3d347040ab5632c2f5ed7454183703cc83120fbe9e8242fb",
+      "after_sha256": "75979e675da1c66c8eaddb49d957d9eb5ae4a584510af823b594a0acb77a9713"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Shantae (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a1b575cf5aa59838c25da86098c9362000f5f2913c6968ebabe50ccd301b53e7",
+      "after_sha256": "565a9398748e460b60b36d08ef0433f547c0b710000fe31f2b9ddb43bdb8c832"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Beetle PCE Fast/R-Type Part-1 (Japan).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "f16d0780ffdc29c4acecfdb6a6a59e2155460ffd12f902a2e68ad62beeabce4d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tmnt22pu.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ab8601c85cfbe38055d0349bda1391ae2f382c3d8b5c296cf7766f8c90b577ff",
+      "after_sha256": "605b43fe1684d6d2f5157f7592422940a522e2adcc38b3e24025c42ab04b8525"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Teenage Mutant Ninja Turtles IV - Turtles in Time (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c9bd4c447999fecc1a4ab2332a589bb5b23006e4c06822ab3abf73dcfc4c3761",
+      "after_sha256": "6eb6da39a1b41882ac1faf7cb5eb006fcf16c6cb634c4d78adf86ae6b697d097"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Excitebike (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1306bd24fefd05b836bffb6f88bd93513354b7d442751a923a35523f09698c50",
+      "after_sha256": "57021219a448ec13904651ac1f4ff94e18197d1c04a7c4ae603b7a7b938b9e2d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Phantasy Star IV (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e1059940cc5a84893fe2dfe41396453413a393203653d3b3d98ee3cea9087b82",
+      "after_sha256": "cee7a9bef366a77dac7fe6c84aa39979725df58c4166243221ff8deda97302b8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Primal Rage (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "53c96843a01074d6f03dd3872a753f0276a67031f3c9037d08f6c77e94adeedf",
+      "after_sha256": "331ab3bdbdfc82f27da05ddd51a6471ce456e98e4da9ed1368466aef3ad04986"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PicoDrive/Primal Rage (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "df809135e6352f72d9b4c8396274616250b48debc70016e8cf1ba13b729b85d9",
+      "after_sha256": "14f8f63b800bbaf9e427a5baf0833ec5c305fc7023e074c7f45e3414aeb2cf1f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Streets of Rage II (World).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "1b2d600a733f48f52e73482dbebe068d72cd4dc4f65a4fdf187442227a87e512"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Streets of Rage II (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4c79e563d1f3bc594d74c1b20294c7b8e67ff4fcc1639bcf395d3b4f2b78f771",
+      "after_sha256": "85cc4ad8df1f5d592cc349b672d8178cf02b0c70dfeff0447bfcb5ddeee74812"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Streets of Rage 2 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "91380c97dd2164ec10183911432faf7ace70451213e5d3c2e3b513c5591451d4",
+      "after_sha256": "271e14a3aa9e09b02b725be23092e3f359b8ef3556113be888baa2d8d062ba0d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Spy Hunter (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5e34aa626702ee1809427e580cc58ec33c1e1876112ca57ab51e00743c0a3c46",
+      "after_sha256": "f7e53ff64ce42486bef8ed0411232158002ed2af310168b0726f521c08036dd5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/robotron.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "35962935707891e62bcf562ca100a27284f3a765803c03075f0bc81969890795",
+      "after_sha256": "deaabfd5a1dc47fb2cca97463ad8a445e7b0f4ee08051d210ce63ad2a050d7ab"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Robotron - 2084 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "70a989d3f9faf2871b40d073c86dba11e7f3fba65a28be93ac7e12b0d9600978",
+      "after_sha256": "f5fcb2f491abbdb092ba5854ea01da96191fa8f5fc2ee4eb3e38fd53e12977ee"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Mario vs. Donkey Kong (USA, Australia).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "30548f6062422af54435c8ebda85df58652e55ec14454ffa57532c77a3e24ed0",
+      "after_sha256": "9b4f420d2de930b64b9600f7f8536a8e6414dfa811f80aff73eacc1548abc37d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/F-Zero (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "846c88e4180f412134b66bae887c5c679d2e2fc867e709943a8a93aa7c476199",
+      "after_sha256": "9b81be19c200995e97aec55d985b5041063df3d87cefe2918293f87abb832eee"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/mwalk.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2c2e2975a49a93ca907ad19d3428d40096ad5d8f20793da996c51b1ab1d2b6cd",
+      "after_sha256": "f7c3e7a141ef406a8d5af85bb9db90407199c609c323ae5edcc58b3b7d24ab9a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FB Alpha 2012/dstlk.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "fa26947b5acdadead2eca067da87222e89d6e767497e00c6d6d80b6a4ac2d351"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Lion King, The (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7bf745b7ebe1a913b4719faf6f4e6f5733d4f0ce05a220c0ec8665a751574ade",
+      "after_sha256": "fe7174fc0db92f6de87e227e39ac98cb5f17aa1906e5ce57ca951287cc11a5ef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/btime.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a866261f7341862ec74b878e82639aaf3d7cabee0b3d13c07fcca8eba1ebf645",
+      "after_sha256": "0e10fcf04fb3cf168b8824222efccf8a83140aad64856b8914a1a274ac748e7f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/cppicf.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "824103635c3a21a3feeaa9da354bd6e3358c854273c5f068c02e7266317d5a51",
+      "after_sha256": "0a35cedffa9997d98ea513225c032b196f07945c48bab0689f6f71cd7c398c54"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/supbtime.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8a52c1f999fcaaf1e329fc52e77bcd026f66d1e60b9ac23c21b5de666af48635",
+      "after_sha256": "8000dca8eb528153fbdfcc6bb0286bd4d6ee5c3e45b38b3e4a473d6707574f38"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/tmnt2po.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "caa6f68064367609ec76bf514395068109973962cdbce87b15a28acb91938d6b",
+      "after_sha256": "a303c29acc115308e6835c3a381da3e14e7ad0744e05427c3502b9c701873a4d"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Mario Kart - Super Circuit (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "70ad1b41e20cbbf4e02600866766ea272c8681d4ba2261d34519238f9473351b",
+      "after_sha256": "1217b0b9ce624eaab2727f6ed275d4f5f6c7080caaebbf1e60efdbd8cb577d10"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Twisted Metal 2 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "32f83f878baa5b2845f67e834ac60c80e859236d5780e186004546edce89f06a",
+      "after_sha256": "27d0c96ee698f9cc88b32f7cc35990ab7589895511ec206beb656155768e7a61"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Donkey Kong Junior (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6d536ff5845b1eca8c7f692ec30f2d7f0411634aef16b5ba2bb8c17f48ba5222",
+      "after_sha256": "b23bc9bf56f31d5e7ab8ff0e0bfb16fc2020d52783845f0b37fcfae1b1edeac0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/garou.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "799884cb7dbf64f05e5ba6586420ad1530fc6a29e2e8fa814c1a9636e527ab26",
+      "after_sha256": "6b258d772cfc8e197eeaeafae6912bcf9b07b2f662719bbb70b2c8682a6c2445"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Joust (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "af0abfb4ddbd08a2082edc84f73b09bbd7c8bc43390fb2d78f8dc18a2ba5e33f",
+      "after_sha256": "63fe3d7b89866ffe42b351fe1ce530e5a2b2e7e53c91dc8a7bd53d9cba526832"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/defender.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0ebeb232b13679850058376c7c1751d93f02f5ab5550c9f284d36ebaf6e4346e",
+      "after_sha256": "4e5a85241a7a17841bf8ff2c6a2459c06170e1f05e777435a8aa5a4ff6b1c19e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Defender (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "03bd29927dc40dc095fef1ec4a663a74d9dee53e946ed7dedec90145ef72cf0f",
+      "after_sha256": "55ed695dc8c9efe03b4bfa5b5a769bf0a10b933e395a5ad5623a7235caa1436a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Gauntlet Legends (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d9a452ef0e332708536e86b2439c2c7849d8b9d4cb6f1c422b1bddf75c433c03",
+      "after_sha256": "04d617bdbd9f552d45e80ea429a08000747782d8d13470c41b5229cba9859841"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Gunstar Heroes (Japan).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "663b5e9ea42cdf146d8cefa0a6548b45b5da61ce83ecf6a5d75e12ebc36a899a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Gunstar Heroes (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7a30b1cdd67761d9e67b4cf97fb5510d11aee28dfe5e0d6444b4a9422bfe82d4",
+      "after_sha256": "e561d0d3546eda5ddc103e7ab6fffacb5f8d0856a6a30aaed300ffa150062439"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/todruaga.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4dcb9f0ed4c56dd84fcd9f49bb3fd412520b77b12a5981474a2a8b02d5898d06",
+      "after_sha256": "a5237586b17bd18391891ceb7b664cab8305d4292d38ec6b5b336c635967cea6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Beetle PCE Fast/Tower of Druaga, The (Japan).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a743f353c27d233561ccfdab00261cbdcef32c4028999789cccab368894fdbd6",
+      "after_sha256": "54f17aa22cb6a423d9aef87398dd233f3fab70b91aa670b8f5a99f62189feeaf"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/NBA Jam Tournament Edition (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c01fb22df17d97943d26b1453aee1e11b8215365ddf61cee769ab36b5aa8cd1c",
+      "after_sha256": "3ceb4ac7ba698b25bc6cbab6e8fb156b7259a37af9537c2d65a0c9437dfd2907"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/NBA Jam - Tournament Edition (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4f23b78789adb52b10def0ed47ce2a5710ab4e2c7a820b292e3a1c4ca3633529",
+      "after_sha256": "c15ce659134e572bcec4d5fdebb6806aea7d75b04a5aa372d69c961732d6c14b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PicoDrive/NBA Jam Tournament Edition (World).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c01fb22df17d97943d26b1453aee1e11b8215365ddf61cee769ab36b5aa8cd1c",
+      "after_sha256": "a8b5c7b9cd997eb1f46242669c1ec3ba95b7801ec64567fe8ce8443f087385f6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/NBA Jam - Tournament Edition (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b818daa9ae9b266f020189bdb1820023c9af75be6d47c6b8d483e42e613d68de",
+      "after_sha256": "f1160371517537f9cf9b586923df9aadd8cdcab098c0a4ceb880d5e8b774492c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Mega Man X4 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "39a6858aafbaa24d5b2d619d167a564f09e8d31f011a00465d6b421aaada595d",
+      "after_sha256": "e0a01ecba4d52fc0033c017cd3d27fccf09002827769e6c8e01fdf34ba28ad83"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mslug.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "195ebe5197bd336b85717fe80e56943b634d79f0d42432934d02428047ed0818",
+      "after_sha256": "4a03840ef1258f7fb66c7a9501c72d364cbbec2b2af8d89e557bbd1ac0c922e7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Contra III - The Alien Wars (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bba28fd837e76c2cfbd8b71f565dde48c7c43e6df4ab49e96e83a3367630ee00",
+      "after_sha256": "b2c29e9a2f8c32c29cf3a99adb9f035d3c5ec3567efe617af65707b00d8b6271"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/iceclimb.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "ca5086f1efa720bae3fc0063452a0f1cd00ffcb7d0a4cebe1bdc911d6dea79de"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/DuckTales (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c66cd2e03bdd272aef0405ffc5a0053ecba4f2a7982d13f019230466907cbb91",
+      "after_sha256": "892624997550c1457f69cdd33bccb3f0a33e392dd5fa9f54b3b48805a2b95f26"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/DuckTales (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "51ca277fb3c04b02399e4e7c078ed59c466c3d1eb95c6efc8bdde44d3e82fc2a",
+      "after_sha256": "aa520bbac19bb208224cdc4d80cc60d554895c366d69e5c567c8ae25e79486eb"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Marvel Super Heroes (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "287673db69130a9c15d0498d7472ef0d3c8a60c0ec5e968b59bb147d29e6175e",
+      "after_sha256": "607e3db51a3759dc7f56d52dd065fe2154d6330d4ee39d0d8c1c340689d0913f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Dragon Warrior Monsters (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "08d265046f956bb7547036765c83b4ef25b0662d0127371c5cf100f066976300",
+      "after_sha256": "671c2c75a26b785b072d38bf4b52b7c0c222af5d360f613cbc96fbfa4f6e80af"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Desert Strike - Return to the Gulf (USA, Europe).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "56a62f4e8a6ee029ccf8b2bc60254429bfd2e6037598c5d91fca63866ad198aa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Desert Strike (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7c08ab92817d3c401545c2c6cff081a7ba1235048a92104a61688914fd676586",
+      "after_sha256": "11702bce586160e6a38ca1a98d8e0e619f4b18fd437d04d841c2c007ce1f6358"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PicoDrive/Space Harrier (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a7596eba9ceef0145fb0425cd63122270cd1d0e5cfadbf385f349ba47a0e3e88",
+      "after_sha256": "5db273b2697734ab82f6c7dfb83b9ca4c5c590b4fe82e849a5911fa270f4ef44"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Comix Zone (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "cac09726788fca1eda975f87fff7c980c3ba0533d7a59c19025ddd89c0415c1a",
+      "after_sha256": "f8e3a3fb18980fd4470096eb89f61d5b5dc2d3c9dbf91e4d73ff58f1988fcd98"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Aladdin (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e341629f9f85154bd472af449efc77e068c2324fdb010e07b39e796463d9b2ec",
+      "after_sha256": "1fbfe12671c940a784726218da84e162db3d84245921c2006c5a74c2b7af3b5f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/simpsons2pj.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3f2e9274bec81eb5c1242fba3b46884bcdec34df80d044b7d552c00bb391a09e",
+      "after_sha256": "a28b4bb486761e8a3c6c7b17e173d8406fd70ece40c94eb77024214b99c1318b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/mappy.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "301e428bc46b23a578db8dd6ce7d1ae834129cd57676244149e88ab66ad6c89e",
+      "after_sha256": "37fe7a27ec57e08af2479186b8794fd201e363e40d4addc8a46b1e9d036ca868"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Alien Trilogy (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "51bee16cbfa0baf9868960db0a92e2472428a1ff41fd2c446bb31e9f2f33eaf2",
+      "after_sha256": "e51da3c640ce2cd668cb09ce549a973f2921fbdf7bae615e92531360a2f33836"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Karateka (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b8051d1803690b76f0545e1053d172b0a2d5807ebfe86295ec32957624fa3b13",
+      "after_sha256": "09f5c57d66eb6d59ca6002eb078e1427283cb83eac7371bb0419128b1ad37ba1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/polepos.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f3403ba666682d12c1bd0538e667edee46bb760762ed83daaf7f4f8349afff62",
+      "after_sha256": "31a7561caf44bdef5447d77adfe42308ae8e560442ef47e3d7f379153e58d6b7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Pole Position (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bcdac3dc3f73e21dbfef5c65baf98ef5f48185358f4e3515c7b95e17d3f7a719",
+      "after_sha256": "2b22c8b19a04f51efa3e88db926e3e5d3977d7a58d01bebf9f8bfe5c7cbc87c1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/aburner2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d26bcffc2299be91998bb196d2fdf440a6f7b40c9d85b6b1dacf199ba0b2cc38",
+      "after_sha256": "68adf7609daa6f67c9d978bb1a12895d441196c2efaeeaccc227502f3fd924c9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PicoDrive/After Burner (Japan, USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3e93677befd21b5746070a9a6885aa92d8d6725cb8dbd6960bed81d30a4d5a62",
+      "after_sha256": "e6ac4e69d9be48c639d985c8e27266a16149b02acf6a2a6b7cb9c66a64199f1e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Beetle PCE Fast/After Burner II (Japan).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "5f71aa43ad36d8a1945a8054a1855c74fca5d4c7f02b93358653021f8f5c30ae",
+      "after_sha256": "6c54de19d7fdc28371fc35238c958c237cf443cdcdffdcefda10f394720bada5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Dr. Robotnik's Mean Bean Machine (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c9f85548a0c9436cc39876ac9b1707e2fee2d36de1527c03bad6c6e1b442b093",
+      "after_sha256": "52574b12241ae259e5827f53e077607e61d4ad2d5ff403f569d28aa4cb32f3cc"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Dr. Robotnik's Mean Bean Machine (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0a5eabfd07069de353b5bc304165014ddc1d86f41e643008a76582d53db7a68a",
+      "after_sha256": "5cc46a031445cfa8d70ceb10e56115bdde070a2121102cea948e1b3213ae3bd4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/Mega Man 3 (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e55bda8b64da9cb02c90f98a3dcf2dae45496bdaddd23b53a572ae5ba17a6b69",
+      "after_sha256": "f8f428cbfbd194838b4e1e17fbc1efe7f478fe0743cf015e7535548436dfa09b"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FCEUmm/River City Ransom (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "163e97af7a91832e04046ef38f800ffef27aee4f0f6c8a386b9ca042527d4598",
+      "after_sha256": "3b3b9d110656a5351a6e2bc69485dd3cd98d872f3bb6ee7651d5623586974a46"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Sonic Chaos (USA, Europe).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "ca79bc7dd67588a0dbde84da80fa40b50e1acdd3c1a2d88f4017a927d8dc2534"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Sonic Chaos (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9a2b9999082e77783d2d1812e6c9e6de6f2581b2a7a2cf1e020dcc6aacbe75dc",
+      "after_sha256": "de993b5cfc8e021e445bc4d14a58a9078f37cdfad05eed1db01959e2df3f21d8"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Beetle PCE Fast/Gradius (Japan).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9b4bedb02fc4cb2dd68cf1c89ec02dfd0d5bae47e0cb2bca534c0f79e00db013",
+      "after_sha256": "69065700ad28bd6aee41e8c5da6eac21694d2bf3efac390847a4e662774853fa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/commando.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "0b6a0566b4ae8dd1438b7385680cc5d7f775228b189b010e7f724b6251a35fb9",
+      "after_sha256": "7613c940042a1dc6730777fa1787767d5f85d4b3e139d937a6ff03f4ace70675"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/ProSystem/Commando (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c7144c79b3df29ef783786f5cdf2578226c5659bdbfcc4c397e1ab8c260fcb11",
+      "after_sha256": "86d1b3a71c0e9efe2f7defbfe6a943e9886c9ea93fb5da8bfd1258b1685e1a2a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/gunsmoke.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c82039d8ae64dbb9e1190cff2757220803418b1bc34434992ca00414239c02a9",
+      "after_sha256": "3542d5561dc9655e22d650a32fefbdb21a9b2a4d32ac3682416a40bc151b8b0c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Snes9x 2010/Super Ghouls'n Ghosts (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a7038bd736dedd3ca876d6f4917075d46af8a84b630c3a100fc327b429553db6",
+      "after_sha256": "9a4bdb5eb87d5825ac045296c913c308da4f16a337c7b0a8002ae46d890629ea"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Strider (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "bdc7d6dcb3942c301246da4509033db7c0d0b6534374377d84505a11fa907502",
+      "after_sha256": "b7d4bad209e8429ecbe1067689a814604f692f5ab29907139622c349b8197d34"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Cool Spot (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2fbbec30691ab3677e32d543b47d6c974bd053b7ff63ec0667a2c62cbf17ce32",
+      "after_sha256": "f6be29086f68b1c6f601d9d91f3e1abc7f7df1e89341af5c646f4a674aeb1947"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tapper.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "067f3e78f50f6d091e6f6a3747773f1041ce2d76553c2cd835897806579f644d",
+      "after_sha256": "e5822fb6fe1c323e53f44a9a2618b38fd1092ee4b59f661da6ae476e32c2e0c5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Stella 2014/Combat (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "927c9b0f23a3ef578d717eb760336acce29fffade0b98e4a8b9b7576c0472610",
+      "after_sha256": "046daeac78729682b7d85599bc4e3a6cc4f882e259c812f95d9447ccd8ca54b5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kof94.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "58e11eceff316e00eeafcc81a9889c7f8d35d41eb45432281990b6f1ac45b59f",
+      "after_sha256": "209f6fdc801cd1cea5323c9513921345976efc942226c17f9e95b069f8121b04"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FB Alpha 2012/hsf2.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "f4d1029abaa6645c28be1176887a8249f36c10eeea903bf3ef56d3e43eb3c5f7"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Super Mario Bros. Deluxe (USA, Europe) (Rev B).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "df2e62174e5ebc3f0af735fbf17e1c0328a32c041f28a1ab7d510cddd7ae6f95",
+      "after_sha256": "d261bac7fb5f52857705340f50bd49ea7beaa748409107e8635a47e579ef6939"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Gambatte/Tomb Raider - Curse of the Sword (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ddbf48aaadbab54b4ae12eda0e1c5356bcf8355fa33db482d7163724b287d092",
+      "after_sha256": "402c93c2730d5713cc7a5fc7b00916b341f7cd5ee7645c9a3e5350cf4a1839f2"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Revenge of Shinobi, The (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "aa467471d63bcc45bf3b1d9ef93a8f41daad18321f29b0efa459548f64b3b289",
+      "after_sha256": "6f1d3152184450f29cd6303ab5d03933e877788e9e156bb2999d93f9b3c7e18a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Harvest Moon - Friends of Mineral Town (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "34ad48be583f69c74e3b210e878493d08184ed03f4f8957d2e38723aba0458c7",
+      "after_sha256": "d99a13251074f52e1a4df94d778792b81309b28b74c078a99fb4dfae444ecc1c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/samsho.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "61395f68f8a85b71b3339ddc9a698ef9b5afd55c7597a4eec4055dae74ddd41e",
+      "after_sha256": "d948dfc27c4b278941a317338379e8607e52ebee336b1e7e13939774122c875c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Shinobi (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4c2ce17be0f558d9bb3e3a10dbb60bccbfe7e45514c3ef987341e660dcf5227e",
+      "after_sha256": "f7f79ee3ad03a3eed64606135f8aa472ab41a94d44bcf7b3e9c0dd062ef56f4c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Rampage - World Tour (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d6e4586343bb60c665916082b7e1bbe57c8f6d5e24d6449d0354c76ea200224d",
+      "after_sha256": "e8941b630c212db5463e0174180783ad9e79eb34dffab303a23f111086d95581"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/ikarijpb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "69ae1724e4fd78c07a9675688501b5ed5da6f524dccc6d0eb1d411d91d509d78",
+      "after_sha256": "f3cdf2fa05bca93b088e70fcb687e1f568e01e792670f1adb66240c2e4370fb6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/spf2t.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9e29aad97444f35b80d0bc05d5cb9da06ce19e4ef3d0e563ba8406103b2f1f4f",
+      "after_sha256": "aa38d284b46ebe0f2df91c17d5d79ad9beaa7616c950c95fdac1b25433ec5197"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/sftm.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "960195ee74bcb134c653cd4c7045030e33733f762d6b099380e601c168a7f127",
+      "after_sha256": "2d7f848fcc373d2aa224a7d503938f6429085545e51149796258bd166fde5ede"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Sonic The Hedgehog - Triple Trouble (USA, Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1fff7df5c7e7bfe0dcfa6ad3126f5919bf10730c7b2fb8027dc5ed7426d8a417",
+      "after_sha256": "092dcdde919bcdee8b91d19fc2657369a19248109fb2ae32c748b671fca59de4"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/powerins.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "57adaef1854823165f350285d1c5e88da6b58ecd500e5a45a0891da213f8de7e",
+      "after_sha256": "abd769056d40e6d3abdadd92d458c49fdc338bb31e46dac6c42052b948db4ba6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/pwrinst2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c062f4e96680d48d202eda93254bba31994dfbbeeadef40dad15c2e1d096788d",
+      "after_sha256": "224f9ba2dd0f157858564135b46e734f38c143c51273e1588f7e6c715c0ed84f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/dkong3.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1573f034b5eefbe553ba82d4fc522c478332ca848afee1a626d720bf23844f11",
+      "after_sha256": "93515c58028e715edfd5cedd2cdc869de3d92d5fd9b88da0c40e0e5286783f0c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/neomrdo.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d1066ff7b5a6a0d2bbd7e59f3683d72c153888d5cc7f25aea278abfa0ad6bda1",
+      "after_sha256": "c3800e641c281dd921a3210ab964ce379e90be582d213f610c89f73c180c10fe"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/PCSX-ReARMed/Frogger (USA).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "3e9c8263644844d0523ccebadf71caadcfa1292e5e2d44312027a835254bc2e2",
+      "after_sha256": "2acfc2083a09c99517b65d9334c4cbbf3656608dd8c2c40db2146cdc51a1dc76"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Flicky (Japan).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6d0d801833c3b4766dee6f8fa167a3665a59038c115241a0ff797bfe2441f009",
+      "after_sha256": "5343a11ebfc087ec3620ef1fe6d03bef995338657d2f7f8493930705a9691b1e"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/mGBA/Super Mario Advance 4 - Super Mario Bros. 3 (USA, Australia) (Rev 1).cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "361d240f081ad7d73f50e5c8f24ffdfbc23885cee1002a11923278e2c87d76f0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Contra - Hard Corps (USA, Korea).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9fc127e50ce8726b11e7ad76abd7904336e2a541ef5d12a4a3656922dd31bf68",
+      "after_sha256": "c6c5094a94ed2f6e85c18c0430b5e62c5335a8c2896d014103dc5996dceb3243"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/popeye.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "6b992777e5543aa40236a5d31ec7673e7f375abbd155f332f6fd0fd312d87ab9",
+      "after_sha256": "b76f3f98b675ce299c3b4fb20d2f2e74f984af002d842d0fd6e931d2c0a1bfd1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mslug3.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "dbd18e73d5ac658f523afd90b7e9dfc031ba7ee159102c76a5e862f9d8e86a61",
+      "after_sha256": "55a98f7ba26c143ec9f72069ea42101adb1714f8469e635da3a29e785b10cbb1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/mslug3b6.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "7d6ea7e79c702397623d6e4b66f5a1e516da026d5b328ab208ceeb0fc61af305",
+      "after_sha256": "05daaf90a329a98ec3308f2f77bcf8cc456fcd4c87bb4e335c984bd614b1e1aa"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2000/tron.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "2453caa1231149c93b6a0bcf62741a56f8a10c9543c66d4ff5442506e0765c48"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Micro Machines (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2a0b43a5d1db0925d7466d88f5e8b4543a6d02c643397a39d9030e1e406d4c89",
+      "after_sha256": "44d8ff8b6d0daa74f8aeeee8680cabf41bf8d53df38908bd7d1e5aa3c8af58b0"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/kof97.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d02c70b357cdcb5b98192506bdcce9d84565daac8eecd763c3051631ae521901",
+      "after_sha256": "b0a30a9d7ab1d868363318a8f207f486d4a10e32ee5945075318777304bb9245"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/narc.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "51015693e56a408debdfd3ff599375539b109472f1c6639f85bf1a9e4e96de97",
+      "after_sha256": "477e7633a7584d28214631bcb4f84e9f6be9e9d591ee5774700ec84c71917f5a"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/Genesis Plus GX/Sonic The Hedgehog 2 (Europe).cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "2ef91bdaca96e552e3a6fbc7a3fe9c5b297ea6d6a45b45b039367a742da8fe3c",
+      "after_sha256": "46ca6f8750cff0e68308a763ce6893ab5cf230abefad5501a296bcfa94ec5521"
+    }
+  ],
+  "runtime_test": "pending"
+}

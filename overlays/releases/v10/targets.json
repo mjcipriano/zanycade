@@ -1,0 +1,1995 @@
+{
+  "release": "v10",
+  "games": [
+    {
+      "slug": "md-sonic-the-hedgehog-2",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Sonic the Hedgehog 2 (World)",
+      "original_relative_path": "GameBezels/Megadrive/Sonic the Hedgehog 2 (World).png",
+      "original_sha256": "3ed2e81313e0d4c8c5624e16f23b46ac192be67e35ade97b37448277d336be4f"
+    },
+    {
+      "slug": "bonkadv",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "16652bfbf5cfce5177020714944ccbdbdbf3df75c16f34b441e6e3445c666c52"
+    },
+    {
+      "slug": "snes-shadowrun",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Shadowrun (USA)",
+      "original_relative_path": "GameBezels/SNES/Shadowrun (USA).png",
+      "original_sha256": "ccb1c55a3d66f3de0484642a0e79e8dd1c7f981c3f42dd53761ca182165155e6"
+    },
+    {
+      "slug": "captcomm",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "7a7246c0a124938427badf557fe54b102ec73b270cc5223fee2551ce783bc1a4"
+    },
+    {
+      "slug": "mslug2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "afbe6b1120169ea66ebff33944b2083dacc6a57f56ae075f5411308f0ef9e655"
+    },
+    {
+      "slug": "sfiii2",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "pacland",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6792817a70b518e934d1a8eb91663af67466c67f5b7c6f85e738091b0062a0f9"
+    },
+    {
+      "slug": "psx-twisted-metal-4",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Twisted Metal 4 (USA)",
+      "original_relative_path": "GameBezels/PSX/Twisted Metal 4 (USA).png",
+      "original_sha256": "cbf8c79420fe54a18dd2c39cb84494f4c56b2efec49df5f16de1eef61191139b"
+    },
+    {
+      "slug": "trackfld",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "90b5c35e950470f28310143f027124125c9358de43d6ef3a6d1f1b05646242d5"
+    },
+    {
+      "slug": "psx-star-wars-episode-i-jedi-power-battles",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Star Wars - Episode I - Jedi Power Battles (USA)",
+      "original_relative_path": "GameBezels/PSX/Star Wars - Episode I - Jedi Power Battles (USA).png",
+      "original_sha256": "5b949861d8a2865b5ba29dbe6e01ab487ffe44d6f5fa363100f888574653a18b"
+    },
+    {
+      "slug": "gg-ristar-the-shooting-star",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Ristar - The Shooting Star (World)",
+      "original_relative_path": "Sega-Game-Gear.png",
+      "original_sha256": "05f1a94275bcbf2312547e0921f95d00bce4e23b0ee69e11b5430a58cbb17606"
+    },
+    {
+      "slug": "psx-capcom-vs-snk-pro",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Capcom vs. SNK Pro (USA)",
+      "original_relative_path": "GameBezels/PSX/Capcom vs. SNK Pro (USA).png",
+      "original_sha256": "be9253f75d0563569f994520f301bf7b47f5611e4ee7e31047dd0323e6634941"
+    },
+    {
+      "slug": "ddonpach",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "7fb648a747489aeec9a35f4f8abbbd09c9a358b7b615c1ff4d5a8fe06ecff375"
+    },
+    {
+      "slug": "psx-dodonpachi",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "DoDonPachi (Japan) (v1.1)",
+      "original_relative_path": "Sony-PlayStation.png",
+      "original_sha256": "999f1a799a38021c1feb3db4c3c7d2e0a7bff893aed61fc387b5a13dbb153b75"
+    },
+    {
+      "slug": "gbc-mario-golf",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Mario Golf (USA)",
+      "original_relative_path": "GameBezels/GBC/Mario Golf (USA).png",
+      "original_sha256": "d94579c2ef4f1a8f27c1003219a6705c39f65b6289592352da39fbecec133969"
+    },
+    {
+      "slug": "snes-kirby-s-dream-course",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Kirby's Dream Course (USA)",
+      "original_relative_path": "GameBezels/SNES/Kirby's Dream Course (USA).png",
+      "original_sha256": "9f906aada5d6ce2b34dde8b5212b7f3dc27911b8cdfaf6623ef59732e4d97e0c"
+    },
+    {
+      "slug": "gb-gargoyle-s-quest",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Gargoyle's Quest (USA, Europe)",
+      "original_relative_path": "GameBezels/GB/Gargoyle's Quest (USA, Europe).png",
+      "original_sha256": "f15dfb9449a0595d2012d9728a96e696e2ae8e8ac99c44a2489812182d354bfd"
+    },
+    {
+      "slug": "lifefrce",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "40b776340cbee235c53ef6056c33524bf321dc986401801a710f48d96d25c16c"
+    },
+    {
+      "slug": "salamand",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "919bc6added2dce39a5fabacac2edf61370bf755d8ce8f44343fd963b89d9047"
+    },
+    {
+      "slug": "cninja",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "794e7f804fb6593d8bb1e92184210f59e60f6d2307542fcecb18e7eaf8034f9f"
+    },
+    {
+      "slug": "radarscp",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "b2ed5aaf060c68d9ac321bf7c9ef982eef15497d07af00a79f30f22f3a3df220"
+    },
+    {
+      "slug": "nwarr",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "columns",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "6f4d5a25eb09d61ebf8df7c573ebf20a6e0aa8e86870f750390f0e5a9af71718"
+    },
+    {
+      "slug": "gg-columns",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Columns (USA, Europe)",
+      "original_relative_path": "GameBezels/MasterSystem/Columns (USA, Europe).png",
+      "original_sha256": "33b05d231ef9a9ff9edc84475325a9c76aa594eab3ec8e66cc5ba1debd740db0"
+    },
+    {
+      "slug": "pacmania",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "7e814f00568123419f71d5d41d87ded195d469138c151fc92bfa9ceefba18374"
+    },
+    {
+      "slug": "1943",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "38233baae04885374495d6bc297153358684f2eba96f86deecfe50e633775ddf"
+    },
+    {
+      "slug": "1943kai",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d9531ba647881debfc89995f43276dbeb98cfd6f8672900779330c3714802963"
+    },
+    {
+      "slug": "sgemf",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "fatfury2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "70c4fc8fcc62e0855ab9f83409d19669f60b0b3c92df3c68b6e3d5f653f370ce"
+    },
+    {
+      "slug": "snes-super-bomberman",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Super Bomberman (USA)",
+      "original_relative_path": "GameBezels/SNES/Super Bomberman (USA).png",
+      "original_sha256": "7154a0241225c60ee79ed754d86588ac2a416dd13b5a63bfd5ad90f36c6663d4"
+    },
+    {
+      "slug": "md-shining-force-ii",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Shining Force II (USA)",
+      "original_relative_path": "GameBezels/Megadrive/Shining Force II (USA).png",
+      "original_sha256": "9c859a8e3b716d632197dff58a88e7b088ab251ff84f22e8bf46ccf9ab1502b5"
+    },
+    {
+      "slug": "gb-donkey-kong-land",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Donkey Kong Land (USA, Europe)",
+      "original_relative_path": "GameBezels/GB/Donkey Kong Land (USA, Europe).png",
+      "original_sha256": "e5279acabf179ae6fd23f7785b15d741ff115400d0f57b4be8002ddf00101d13"
+    },
+    {
+      "slug": "snowbros",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f64700f5be091a8ee9e1169125bae4e8e58da4c3ad9defafdc110382e85b5cee"
+    },
+    {
+      "slug": "renegade",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9afe0f282db302790b4d74c71ab032576a62be1dff40b7ab7c68fcd6a2302c2c"
+    },
+    {
+      "slug": "a2600-river-raid",
+      "core_name": "Stella 2014",
+      "core_library": "/opt/retropie/libretrocores/lr-stella2014/stella2014_libretro.so",
+      "core_sha256": "89825145a07ee98ec1446bdb5c82e0810ff08913cd745d1ef25b63e8146b23d3",
+      "override_name": "River Raid (USA)",
+      "original_relative_path": "GameBezels/Atari2600/River Raid (USA).png",
+      "original_sha256": "7707f23983ecc379b57aa073681fd6b4f8a3446ae622cd329527fb6aa6494cd1"
+    },
+    {
+      "slug": "nes-blaster-master",
+      "core_name": "FCEUmm",
+      "core_library": "/opt/retropie/libretrocores/lr-fceumm/fceumm_libretro.so",
+      "core_sha256": "33426c06c3a69b3664d63f6bda5dbd6b7c6eb67c3e3b8a0c1958a65229485730",
+      "override_name": "Blaster Master (USA)",
+      "original_relative_path": "GameBezels/NES/Blaster Master (USA).png",
+      "original_sha256": "ed8e65e59dfc259369fb82a501c7adb9780f9f58816ff9b18334eda66ce283bf"
+    },
+    {
+      "slug": "sheriff",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "0f016cea79c5a7e86545148983b95c754b42cde334418e434b588888af686f2e"
+    },
+    {
+      "slug": "gaiden",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "108a2df05a341620f212325fec51ef173ee6f7c7849d6c265df7cec827697a41"
+    },
+    {
+      "slug": "shadoww",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8b78346996eea5f9a4aed32d0bf8ff8cbef3c00fcfc5de2845fad2c31bdad2f2"
+    },
+    {
+      "slug": "rygar",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1efc9cd0feaa041c047d40cbd9197db224e6c97978b3412b15b3c31d636cb00b"
+    },
+    {
+      "slug": "scramble",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "549600a04e86cc70f58cfd9b8f37913c1ef62847229225fd713027b15f092501"
+    },
+    {
+      "slug": "sinistar",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "110e8067eaa87db93621c1dbdae69d561d04bf2570b9cb8a5203ad5fbbc3794b"
+    },
+    {
+      "slug": "psx-battle-arena-toshinden",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Battle Arena Toshinden (USA)",
+      "original_relative_path": "GameBezels/PSX/Battle Arena Toshinden (USA).png",
+      "original_sha256": "c222753efe8049a16319750095a9e81aaa51c78d5e5f234251ea184ae151e71f"
+    },
+    {
+      "slug": "punchout",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1f114eb63080e2ddccd5c383a615f659b379949ae1504dcb3200adc5e6475240"
+    },
+    {
+      "slug": "psx-simpsons-the-wrestling",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Simpsons, The - Wrestling (USA)",
+      "original_relative_path": "GameBezels/PSX/Simpsons, The - Wrestling (USA).png",
+      "original_sha256": "f9a27aeb6116c5ca698e185dafc649060a2a1beaf229df0ce795db1459216eba"
+    },
+    {
+      "slug": "sg1000-choplifter",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Choplifter (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Choplifter (Japan).png",
+      "original_sha256": "bbca0d8ad31eab018460b8ecaaa4c3389ba66982afc0017cacb0ad9290626bad"
+    },
+    {
+      "slug": "sg1000-elevator-action",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Elevator Action (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Elevator Action (Japan).png",
+      "original_sha256": "827974c1171ea6bcb4459f1114847f3d878e262fd33cd75a8d1fbab78b314ce6"
+    },
+    {
+      "slug": "gbc-pokemon-pinball",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Pokemon Pinball (USA)",
+      "original_relative_path": "GameBezels/GBC/Pokemon Pinball (USA).png",
+      "original_sha256": "9b68d8d1ade18742fcc1536f0acb10d5e3f949ce973892af6115122857cc3327"
+    },
+    {
+      "slug": "snes-mega-man-x2",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Mega Man X2 (USA)",
+      "original_relative_path": "GameBezels/SNES/Mega Man X2 (USA).png",
+      "original_sha256": "e927560b4772a4443d719de15ffe000a7e54a90f67f20027f31946a8efcfee10"
+    },
+    {
+      "slug": "gg-super-off-road",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Super Off Road (USA, Europe)",
+      "original_relative_path": "GameBezels/Megadrive/Super Off Road (USA, Europe).png",
+      "original_sha256": "22c10b681344818dd77e3055331a69d38011faed91e34d914ca797779c85b388"
+    },
+    {
+      "slug": "lastblad",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "572df5cd56980b7fb4b63c9227fe5e9d705f7e9b784f16a2b54221273d4a8b32"
+    },
+    {
+      "slug": "hangonjr",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4195d3416e888d0cb0a0287633398e22a9dad4ca7a20f8ab202ea2bdc6b39704"
+    },
+    {
+      "slug": "sg1000-hang-on-ii",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Hang-On II (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Hang-On II (Japan).png",
+      "original_sha256": "f25e907a40e579ec1e3bdbabdd3fd9fd19c3c93c10ec10ca7763e6baf69d85b1"
+    },
+    {
+      "slug": "gg-tails-adventures",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Tails Adventures (World)",
+      "original_relative_path": "Sega-Game-Gear.png",
+      "original_sha256": "05f1a94275bcbf2312547e0921f95d00bce4e23b0ee69e11b5430a58cbb17606"
+    },
+    {
+      "slug": "pce-die-hard",
+      "core_name": "Beetle PCE Fast",
+      "core_library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+      "core_sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e",
+      "override_name": "Die Hard (Japan)",
+      "original_relative_path": "GameBezels/PCEngine/Die Hard (Japan).png",
+      "original_sha256": "d0230b7808a2bb03a9c8b5237c178636d3f320067f1a078d0d2d1d717e418e1f"
+    },
+    {
+      "slug": "donpachi",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "1c922392fd98bf71d7ccdc315a076b4b375f7846b94a9b416cfa236f4950838a"
+    },
+    {
+      "slug": "md-battletoads-double-dragon",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Battletoads & Double Dragon (USA)",
+      "original_relative_path": "GameBezels/Megadrive/Battletoads & Double Dragon (USA).png",
+      "original_sha256": "90929334cb2a3b2c4ed7cff0f9419b21936624dbbaad18df41b4a0dc69710d3e"
+    },
+    {
+      "slug": "sms-impossible-mission",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Impossible Mission (Europe)",
+      "original_relative_path": "GameBezels/MasterSystem/Impossible Mission (Europe).png",
+      "original_sha256": "f2754a054acaad8873af6a9633a60de9ccd2f9d42d918ffc1917bbb5bc4c7c43"
+    },
+    {
+      "slug": "hook",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e6b4326be8aae697a6fee74c2cd53fc93831931b7961d4fda1fa92d87f2990ef"
+    },
+    {
+      "slug": "kchamp",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "90f5100da94b9a1119d2b26af157566ac96a5be3ce6368524fa6458bca9eb947"
+    },
+    {
+      "slug": "ddragon2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f4284fc8cc1cf6abaab4476f4d00dc6fd04da68a64b12fa1249b2357a85dd88d"
+    },
+    {
+      "slug": "superpac",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "b58231eafcf591e50027dac615c50698a7a18d70931841621f42a2a9639d46cd"
+    },
+    {
+      "slug": "bnzabros",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "10f70052b3bc361850b0c5360bc8d18bb3b6ae25abf7f18b70f2bc7ddf09de5c"
+    },
+    {
+      "slug": "opwolf",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4a45f8785319a1754fe5185ca8ab016b6cbcb752dab616138e67080db685047d"
+    },
+    {
+      "slug": "gbc-mickey-s-speedway-usa",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Mickey's Speedway USA (USA)",
+      "original_relative_path": "GameBezels/GBC/Mickey's Speedway USA (USA).png",
+      "original_sha256": "90edb8c918db31dc2a8118d1513b19a9592adf8cc677d10259b01500ac0860e8"
+    },
+    {
+      "slug": "kof99",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c76ff41d7d3cde3952099dd552f8028960dea6aad22f3979357523513433df47"
+    },
+    {
+      "slug": "psx-king-of-fighters-99-the",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "King of Fighters '99, The (USA)",
+      "original_relative_path": "GameBezels/PSX/King of Fighters '99, The (USA).png",
+      "original_sha256": "964790365799dfb3358ba5fd6b9e836f3d2066bbca4fddb032bc9c51a7e6072b"
+    },
+    {
+      "slug": "redearth",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "05f93ac34dea48c43b1d818746c0cd86d523c329e561a4e3c6580bbc9c0252dd"
+    },
+    {
+      "slug": "aerofgt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8c6f4fef32bfb0a4da0281a51ee85af965a7f38a1833c1d86c886c4902432491"
+    },
+    {
+      "slug": "pce-bomberman-94",
+      "core_name": "Beetle PCE Fast",
+      "core_library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+      "core_sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e",
+      "override_name": "Bomberman '94 (Japan)",
+      "original_relative_path": "GameBezels/PCEngine/Bomberman '94 (Japan).png",
+      "original_sha256": "fcdee10e4e6556b9541e677fb6ac43bdfca08366c49381c974965921f886fb8c"
+    },
+    {
+      "slug": "gb-tennis",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Tennis (World)",
+      "original_relative_path": "GameBezels/GB/Tennis (World).png",
+      "original_sha256": "4d168367fc019784cf2304d00fcc5c3f27a518be28ef623dc0ebb3378172e9a3"
+    },
+    {
+      "slug": "gb-mario-s-picross",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Mario's Picross (USA, Europe)",
+      "original_relative_path": "GameBezels/GB/Mario's Picross (USA, Europe).png",
+      "original_sha256": "34045da6ba2d754a4e83a8a2bcb39d90bbb0aefc41524e5013caf5120c3490c9"
+    },
+    {
+      "slug": "blktiger",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c0e4109c60c9b69c8a7173c594e2614ddbfb7e4945ebf737ef69dcaa12e4c49b"
+    },
+    {
+      "slug": "rallyx",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "facb87aec3414db915280de111dae999a749169a11d7fd3083a4f01e1124b3b7"
+    },
+    {
+      "slug": "slammast",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "cdb4a530717e1cbd2fe3147e781fad8ddf29e46a719c7675b165d69ad770ca92"
+    },
+    {
+      "slug": "snes-saturday-night-slam-masters",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Saturday Night Slam Masters (Europe)",
+      "original_relative_path": "Super-Nintendo-Entertainment-System.png",
+      "original_sha256": "bc57d68f2372e243a6940d7c6bdbb337e4c79b01f2d0ad6ef97be806b64557b7"
+    },
+    {
+      "slug": "mbombrd",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ea3db838f7519c6a32a93f3b130247be17a0d76134acf532283da1475b837cc9"
+    },
+    {
+      "slug": "spelunkr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8b44d7cde1789ebb9fe6a7dd97e5e14a3dce5886a70ecf163576ccb9213dcd9f"
+    },
+    {
+      "slug": "gg-dynamite-headdy",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Dynamite Headdy (USA, Europe)",
+      "original_relative_path": "GameBezels/Megadrive/Dynamite Headdy (USA, Europe).png",
+      "original_sha256": "dd45bb5b770b1e8e043c19f9614faf0104efe840fcc6c2cc45ac56e3f717f10a"
+    },
+    {
+      "slug": "sms-dynamite-headdy",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Dynamite Headdy (Brazil)",
+      "original_relative_path": "GameBezels/MasterSystem/Dynamite Headdy (Brazil).png",
+      "original_sha256": "070e2fd55f3ee624960be6fdc4d61d7dbfbee8a082206f5457f5d04cb1e19391"
+    },
+    {
+      "slug": "gunfight",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "20da317d3ea1ad8c3c3cca1ab226aa3e7c7aa5cf18ea2e67799fb178bef564f8"
+    },
+    {
+      "slug": "kof95",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "30f047dac821e3cd53995ee3374523a8c0c38ed59fb00844633552cc325f455a"
+    },
+    {
+      "slug": "chiller",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "de476a676ec515476458b66ee5fb91a8c65323f9fc6dcbd8b30e9fda8634a6b0"
+    },
+    {
+      "slug": "twinbee",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "05a93ff0eebfe24a2100ce803e58ff43955a916bcd1a89fd125c43755b31c685"
+    },
+    {
+      "slug": "gb-mega-man-dr-wily-s-revenge",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Mega Man - Dr. Wily's Revenge (USA)",
+      "original_relative_path": "GameBezels/GB/Mega Man - Dr. Wily's Revenge (USA).png",
+      "original_sha256": "81dee3477af4b59bf9629152650f14398f04c5322b1ead56b533798e234bbc27"
+    },
+    {
+      "slug": "revx",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "4d38dedd76b349469a7f8ed2597a3a9b93c1c08fd401930e10e43fd98ed96177"
+    },
+    {
+      "slug": "psx-star-wars-masters-of-teras-kasi",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Star Wars - Masters of Teras Kasi (USA)",
+      "original_relative_path": "GameBezels/PSX/Star Wars - Masters of Teras Kasi (USA).png",
+      "original_sha256": "ddc7c1422cd796215e6ba46d29e406703ab60be10d6b96e8c40cacf8d392e34d"
+    },
+    {
+      "slug": "klax",
+      "core_name": "MAME 2000",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2000/mame2000_libretro.so",
+      "core_sha256": "44fe5089842c60305a886a23cdb8a9354bd0726cc4e697db976017388bfff9f7",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "pce-klax",
+      "core_name": "Beetle PCE Fast",
+      "core_library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+      "core_sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e",
+      "override_name": "Klax (Japan)",
+      "original_relative_path": "GameBezels/PCEngine/Klax (Japan).png",
+      "original_sha256": "9f1b2688dc944821d61bc7698d1995d8e51e34ae89593292119ca3af03fb41f4"
+    },
+    {
+      "slug": "nes-r-c-pro-am",
+      "core_name": "FCEUmm",
+      "core_library": "/opt/retropie/libretrocores/lr-fceumm/fceumm_libretro.so",
+      "core_sha256": "33426c06c3a69b3664d63f6bda5dbd6b7c6eb67c3e3b8a0c1958a65229485730",
+      "override_name": "R.C. Pro-Am (USA)",
+      "original_relative_path": "GameBezels/NES/R.C. Pro-Am (USA).png",
+      "original_sha256": "ceff2584303fe1a3c9fca54e8f2956e0c9bb35148bac81c350b9e74dd6a1503e"
+    },
+    {
+      "slug": "athena",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "83e7f780a99cdc6c3a77eefe211147f71db664a09bf25ab9c5834d379a7ecfff"
+    },
+    {
+      "slug": "aliensyn",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ab007fa84e38f8e4cb4d7e1f50ced0decf19533fe16dda99b3f0420488f26bf8"
+    },
+    {
+      "slug": "psx-rampage-2-universal-tour",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Rampage 2 - Universal Tour (USA)",
+      "original_relative_path": "GameBezels/PSX/Rampage 2 - Universal Tour (USA).png",
+      "original_sha256": "4d67dfc14573b6d20e54ef80c908e5e82d8601193f08fcd25670f2107626006b"
+    },
+    {
+      "slug": "tnzs",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6c2e2b7bc11365744f96e06c383aaae07b1e6cf085c6a291f72a2fe67f9486c9"
+    },
+    {
+      "slug": "kotm",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "7e9a93f96b33c763b81754faaf5acb718182107175aed98b711384ea6b229f12"
+    },
+    {
+      "slug": "pitfight",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "224e23963a3f9883efa51b0d962f74938aacf207031e644f2f1b3a28cb2df2da"
+    },
+    {
+      "slug": "kof2003",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "838a4376ca9d9b7909d5972b55961ae723dfdae36df2a305887db46ef6601716"
+    },
+    {
+      "slug": "md-teenage-mutant-ninja-turtles-the-hyperst",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA)",
+      "original_relative_path": "GameBezels/Megadrive/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA).png",
+      "original_sha256": "5cfd1b0121ba0876355793598dd7e0ea7a98605ed0fef47bb270cf73ba9d27a7"
+    },
+    {
+      "slug": "mpatrol",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "3da4299245160bf08e107bd9ef1f838207a8caea164991cd0ac27eed807ae334"
+    },
+    {
+      "slug": "panic",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "1c040550b707271415c5748b337c4e30990c27a9ca3b7b00a6ba4b9c50110569"
+    },
+    {
+      "slug": "solomon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "30637ebb64905bf167a2eebb0c9bde31755dfc68150a46b27f9f5146981be59c"
+    },
+    {
+      "slug": "kof2000",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "68cb8dfc4070f2c2014d57d3c2aead7651f0ea3716de0afed712bed69c1fe594"
+    },
+    {
+      "slug": "pengo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c2fd8bd3d671893e9e42e217cf92931ece0415a49342fabc35eeffc0face50b3"
+    },
+    {
+      "slug": "karnov",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8a2dcfa2f4d6284cfa64a9b8c2b45693cad894f9bf2bd85373aa22843526ad86"
+    },
+    {
+      "slug": "irobot",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "de1fdb769d20ac1d75410e21f3fa3db30590f36a347791722e32a95daff96421"
+    },
+    {
+      "slug": "term2",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "50fff47187b6f180d8b4bce601456ec3da30e98e7f19e6216857b33f077bfcb3"
+    },
+    {
+      "slug": "cluclu",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "96dd4673e16f3a68565e7fdc6239921f872dc907f375ff5af6d49ee5bfe870e8"
+    },
+    {
+      "slug": "rampart",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8a598d377d314a7bb2ee240f0a7b419b40983ebdfe3fcb2e09e605c9b49a8bf4"
+    },
+    {
+      "slug": "roadblst",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "18a6efa96772dc49dbc61824818c42d6858e3ba23b4cce185c4130c035356066"
+    },
+    {
+      "slug": "gbc-kirby-tilt-n-tumble",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Kirby - Tilt 'n' Tumble (USA)",
+      "original_relative_path": "GameBezels/GBC/Kirby - Tilt 'n' Tumble (USA).png",
+      "original_sha256": "7bcdd88306b7f2ea91d9d15d2e0671ce80f5edcc338f59ce1a2e2102fcebf9df"
+    },
+    {
+      "slug": "bosco",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "62b3089b5ff3e9b40c13cc82ba4e073eb8361fc82d87f86e3f1c7cb4f5c9955b"
+    },
+    {
+      "slug": "pang",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "75ea51bc19f257b2269feffaaf74e06676ca03ee9abb1ad989cdb60733d02a94"
+    },
+    {
+      "slug": "pang3",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9e9ca8fb56b326db444eccde88a1f09a697239dfe17bdde08545c2c9c2bf56b2"
+    },
+    {
+      "slug": "mpang",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "308eafe204a0ac2c14a277da975a8af6ebcaa70a27168668cada3debced3b356"
+    },
+    {
+      "slug": "pce-darius-plus",
+      "core_name": "Beetle PCE Fast",
+      "core_library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+      "core_sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e",
+      "override_name": "Darius Plus (Japan)",
+      "original_relative_path": "NEC-PC-Engine.png",
+      "original_sha256": "93280d8d4dc25cfece17b00d9e5ae78a5f98bf4a7ec2ceeab27e7801e773c1d4"
+    },
+    {
+      "slug": "forgottn",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "375e5e0fe6d7b4327c032126125418c387df41174dc178ca2191333f8442a686"
+    },
+    {
+      "slug": "drgninja",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "75ccf5d92ca2b1e5dd80f6ea26890ff28c2661c0f633f6b5bb9cfaccb7f6a73b"
+    },
+    {
+      "slug": "gaplus",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "720843a53f0876644439a2ff139b54b1cbf7ac8654fec11e20f60f40936d0f9b"
+    },
+    {
+      "slug": "harddriv",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "b196a84fb1c3408c44c35fef59c82404c146bf317238c243f1f843118865be5b"
+    },
+    {
+      "slug": "rainbow",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "gbc-rainbow-islands",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Rainbow Islands (Europe)",
+      "original_relative_path": "GameBezels/GBC/Rainbow Islands (Europe).png",
+      "original_sha256": "2fd75d5e4cc4988995cc9aa57fd013fd3821c77f5aae4a557b819a077dcdcb50"
+    },
+    {
+      "slug": "pitfall2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f638bc42942618c06310e6c9f949c8d117f505139f4c4d24bf95f33ecddd5015"
+    },
+    {
+      "slug": "sg1000-pitfall-ii-the-lost-caverns",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Pitfall II - The Lost Caverns (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Pitfall II - The Lost Caverns (Japan).png",
+      "original_sha256": "3d6e03503a037b1a0b87fa72ba6dc7f3cf72b277d317fc76e3d3cff270f1e1dd"
+    },
+    {
+      "slug": "lkage",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b046f995ded5d4d25d95184c85010817381b01775a2dda6dd2a8c9b0a26070f8"
+    },
+    {
+      "slug": "drgnbstr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9a09f0f6195d5d292d5c597690455b3b6b02482cb002151d592e071f1c3d996d"
+    },
+    {
+      "slug": "kof96",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "7518d6dc41ea28a368d7b608fb27c834433497434db4d570821b9598a8146d52"
+    },
+    {
+      "slug": "gyruss",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9525ec2db84abb87f731bd6f8a8b5d2b112d1813c7bc7ad2bdac88af8c9e8c50"
+    },
+    {
+      "slug": "mrdrillr",
+      "core_name": "MAME 2003-Plus",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+      "core_sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8",
+      "original_sha256": "f882646f7ebf9fbf6d7696904e43a08fe53f8c09754d9033abe95dfdfa7a7fa1"
+    },
+    {
+      "slug": "gb-kirby-s-pinball-land",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Kirby's Pinball Land (USA, Europe)",
+      "original_relative_path": "GameBezels/GB/Kirby's Pinball Land (USA, Europe).png",
+      "original_sha256": "739a376ea8aadfb81b4839fa7034ccdd4fd6e888156f376833a7d03bcbf64a25"
+    },
+    {
+      "slug": "ccastles",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "0615cc3ac4a4fabee3a208f71b5d55fbab970a275fbf59076098d0f496f32e3a"
+    },
+    {
+      "slug": "astorm",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "78d64db7b36be9a5815761bbc9204405c88894eac157f106137b8f99af8c4863"
+    },
+    {
+      "slug": "gorf",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "36fea296506ee08368685fbdf6c5ce1243d8da7b86bc160498476cfbb4e7108b"
+    },
+    {
+      "slug": "shdancer",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d41eca1accd415e9421796fe92dccb67238845a35d1958b5f2c212a87df8134f"
+    },
+    {
+      "slug": "nes-bomberman-ii",
+      "core_name": "FCEUmm",
+      "core_library": "/opt/retropie/libretrocores/lr-fceumm/fceumm_libretro.so",
+      "core_sha256": "33426c06c3a69b3664d63f6bda5dbd6b7c6eb67c3e3b8a0c1958a65229485730",
+      "override_name": "Bomberman II (USA)",
+      "original_relative_path": "GameBezels/NES/Bomberman II (USA).png",
+      "original_sha256": "d7f7f2cfd05aa3b2f4858b8da86286a27c28c6310fc8d507e3523c805b544d1b"
+    },
+    {
+      "slug": "starglad",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "2ff69003dae28ca9596f220e04513e03d321d28429d256d01644ed514b4f562a"
+    },
+    {
+      "slug": "mslug4",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "68c227efc2527304e8a68df8e413d8b748ada961a9a1128918c6aac8827e535c"
+    },
+    {
+      "slug": "gberet",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b96897d6933dc076f49bd6421f039b8fb4a64364cbc93e2f17eadd5996a95782"
+    },
+    {
+      "slug": "battleg",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c52233f15fc3fee5829b6c68b6b92b3ca0a066ab6115d5048e38eef0176fdd29"
+    },
+    {
+      "slug": "gg-spider-man-vs-the-kingpin",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Spider-Man vs. The Kingpin (USA, Europe)",
+      "original_relative_path": "GameBezels/MasterSystem/Spider-Man vs. The Kingpin (USA, Europe).png",
+      "original_sha256": "32eaa597fbc54771e8f538022fb267da08ef33999d5b486f48a25b0849d25b4f"
+    },
+    {
+      "slug": "cybots",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "gg-star-wars",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Star Wars (USA)",
+      "original_relative_path": "Sega-Game-Gear.png",
+      "original_sha256": "05f1a94275bcbf2312547e0921f95d00bce4e23b0ee69e11b5430a58cbb17606"
+    },
+    {
+      "slug": "gbc-r-type-dx",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "R-Type DX (USA, Europe)",
+      "original_relative_path": "GameBezels/GBC/R-Type DX (USA, Europe).png",
+      "original_sha256": "3ac2ebfaebf3a902f1d44a9df0f469ec0eb562163dc8c0d7ee4cec29061c7046"
+    },
+    {
+      "slug": "totcarn",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "25b5c4e82a6f91a5ff988e93352dc017cbbb6d881b0b0a04251fedd45dd888cf"
+    },
+    {
+      "slug": "bladestl",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0ef9291b1c1c3ab565705e3cf116242ead3a4cae1ece2b04da4a7b9f7d803c05"
+    },
+    {
+      "slug": "nes-blades-of-steel",
+      "core_name": "FCEUmm",
+      "core_library": "/opt/retropie/libretrocores/lr-fceumm/fceumm_libretro.so",
+      "core_sha256": "33426c06c3a69b3664d63f6bda5dbd6b7c6eb67c3e3b8a0c1958a65229485730",
+      "override_name": "Blades of Steel (USA)",
+      "original_relative_path": "GameBezels/NES/Blades of Steel (USA).png",
+      "original_sha256": "45f68410ab7716d886d92f5bfa62016a50bfe68b75a0746054b8c50a07fd56f5"
+    },
+    {
+      "slug": "gb-blades-of-steel",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Blades of Steel (USA)",
+      "original_relative_path": "GameBezels/GB/Blades of Steel (USA).png",
+      "original_sha256": "166f0ebde3c22e77ec04bd5645fe6ebc510a2e96767bdee45e24f42ddf7fd158"
+    },
+    {
+      "slug": "gba-mario-tennis-power-tour",
+      "core_name": "mGBA",
+      "core_library": "/opt/retropie/libretrocores/lr-mgba/mgba_libretro.so",
+      "core_sha256": "4edd5f0c3318bb763f1d69f2ded0c09f64b4751b15152ed22b5d6911509dd408",
+      "override_name": "Mario Tennis - Power Tour (USA, Australia) (En,Fr,De,Es,It)",
+      "original_relative_path": "GameBezels/GBA/Mario Tennis - Power Tour (USA, Australia) (En,Fr,De,Es,It).png",
+      "original_sha256": "2a0c29ebd8d5d13acd90a6f0e5190661a31e97e8db16e0e64ca801a4d4db9fbe"
+    },
+    {
+      "slug": "congo",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "21c1387620defcc2ae0247bba36ca783c0f0e2f8f142fba3955aa6f7a2aef4a1"
+    },
+    {
+      "slug": "psychos",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "ed000567918ab3f96d25c1fd2e45c0dce2fb1b2ed51c3142962e0339da0f6ca6"
+    },
+    {
+      "slug": "psx-nba-hangtime",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "NBA Hangtime (USA)",
+      "original_relative_path": "GameBezels/PSX/NBA Hangtime (USA).png",
+      "original_sha256": "f69203803d55eaec11366e7027b3d5f9ec2e63b28fc69cce164ea25cfbbbdd5f"
+    },
+    {
+      "slug": "psx-contra-legacy-of-war",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Contra - Legacy of War (USA)",
+      "original_relative_path": "GameBezels/PSX/Contra - Legacy of War (USA).png",
+      "original_sha256": "18627753e51d36ac2f9f0e5ad113f422ee6691e1d996a02b6cadc07a80289c6f"
+    },
+    {
+      "slug": "bombjack",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "246abd4483024de6700fb3bf69d3df2acc462e9793f91441ae7384f4f3114332"
+    },
+    {
+      "slug": "sg1000-bomb-jack",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Bomb Jack (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Bomb Jack (Japan).png",
+      "original_sha256": "fa0e93cab95556713e7edcf91650626f317d260201b9691b96a7785799086669"
+    },
+    {
+      "slug": "citycon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c27cd53d594ea06b560f9d04e70ba92d79e630152f0f30779fd523b0704128c7"
+    },
+    {
+      "slug": "kof2001",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8644b8553f6accc455ad3369903aedb71b88e9b753593a3b21e97df4478b03f9"
+    },
+    {
+      "slug": "toki",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "9d2fce7a49c1c7d528dd9d344636f9d65251a50f72ca72c83943c697a0b03f89"
+    },
+    {
+      "slug": "rbffspec",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "78b60eb685c085d35551d8f24bb8e659963cc11d7e31452cd4c4598a62663e7b"
+    },
+    {
+      "slug": "avspirit",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6b98c2a23d461c642e67fcc346dc7ca1a38d26d2d94f2037b4e3fb1a8602bf9d"
+    },
+    {
+      "slug": "psx-chocobo-racing",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Chocobo Racing (USA)",
+      "original_relative_path": "GameBezels/PSX/Chocobo Racing (USA).png",
+      "original_sha256": "72bc8eef37006634ec0bd1cb2ebe928f0a68d600465909033f0fa0726dc99e31"
+    },
+    {
+      "slug": "a2600-raiders-of-the-lost-ark",
+      "core_name": "Stella 2014",
+      "core_library": "/opt/retropie/libretrocores/lr-stella2014/stella2014_libretro.so",
+      "core_sha256": "89825145a07ee98ec1446bdb5c82e0810ff08913cd745d1ef25b63e8146b23d3",
+      "override_name": "Raiders of the Lost Ark (USA)",
+      "original_relative_path": "GameBezels/Atari2600/Raiders of the Lost Ark (USA).png",
+      "original_sha256": "f5a9a7981367d493b99c24559d2c3ab168abb977f1623def2054845b88847920"
+    },
+    {
+      "slug": "twinspri",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8faf276425fb567d5e26979a50d8c51f6eb330989682fd09597f84d2bb112d0d"
+    },
+    {
+      "slug": "lastbld2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6f7dcae10055ae478fa5f6cb519e26f21d9579f2c26eda8daaee56e0f88591f9"
+    },
+    {
+      "slug": "rbff1",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f9406e28b05ff1179b41989c6cce1c648c751aed2ca7e470aba1230eb88f8b01"
+    },
+    {
+      "slug": "inthunt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "183c396bc5ef001874a369def29d08b64b05ca1ce7eeee36eb582e3a0c3f0f87"
+    },
+    {
+      "slug": "gb-harvest-moon-gb",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Harvest Moon GB (USA)",
+      "original_relative_path": "GameBezels/GBC/Harvest Moon GB (USA).png",
+      "original_sha256": "1f5a20f2d512ce666945aec6a4c5c77ae0fa10734b022c846d06d6f4697e742a"
+    },
+    {
+      "slug": "gtg",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702"
+    },
+    {
+      "slug": "gtg2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702"
+    },
+    {
+      "slug": "gt97",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702"
+    },
+    {
+      "slug": "gt98",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702"
+    },
+    {
+      "slug": "gt99",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702"
+    },
+    {
+      "slug": "psx-ms-pacman-maze-madness",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Ms. Pacman - Maze Madness (USA)",
+      "original_relative_path": "Sony-PlayStation.png",
+      "original_sha256": "999f1a799a38021c1feb3db4c3c7d2e0a7bff893aed61fc387b5a13dbb153b75"
+    },
+    {
+      "slug": "32x-star-wars-arcade",
+      "core_name": "PicoDrive",
+      "core_library": "/opt/retropie/libretrocores/lr-picodrive/picodrive_libretro.so",
+      "core_sha256": "b9c21bc6a6c6e84dd2ec8101b09b7572ae219035db421bac6b0c1781cd3a8456",
+      "override_name": "Star Wars Arcade (USA)",
+      "original_relative_path": "GameBezels/Sega32X/Star Wars Arcade (USA).png",
+      "original_sha256": "a1c2683021b47b5b376b68cbd7d00e73ded7c61d77b1a1cb10a7cd7f8712d7a4"
+    },
+    {
+      "slug": "ultratnk",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "0971c0d12fce9120d14cde33bf53662ad3ce7dead0139e747be215c8c9fca7cf"
+    },
+    {
+      "slug": "tank8",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "d5503f792508eeabc67b7ca6665e051981cc4cb6920fea1b47cca5af11a4dbb9"
+    },
+    {
+      "slug": "mslug5",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "28ad650edbf724a7b13ffef9c791ae38aa46e82bda2818261d4d1dc1b5239d7a"
+    },
+    {
+      "slug": "stargate",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "71766512a26a57cae9ff1ec1ba4a8084939bbc55475abc863f4c179ee70343ac"
+    },
+    {
+      "slug": "sms-land-of-illusion-starring-mickey-mouse",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Land of Illusion Starring Mickey Mouse (Europe)",
+      "original_relative_path": "GameBezels/MasterSystem/Land of Illusion Starring Mickey Mouse (Europe).png",
+      "original_sha256": "9bf99648832f4be08e7e8106de8a264bb8988a07321ba70e92cf685839592159"
+    },
+    {
+      "slug": "gg-land-of-illusion-starring-mickey-mouse",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Land of Illusion Starring Mickey Mouse (USA, Europe)",
+      "original_relative_path": "Sega-Game-Gear.png",
+      "original_sha256": "05f1a94275bcbf2312547e0921f95d00bce4e23b0ee69e11b5430a58cbb17606"
+    },
+    {
+      "slug": "llander",
+      "core_name": "MAME 2003-Plus",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+      "core_sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8",
+      "original_sha256": "d16d329b6f62c26226508639063574ccc960a0bc8a2a24e56bfaa76f2724ea78"
+    },
+    {
+      "slug": "vspinbal",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "861137513091b76fda19aa3deaf07eabba710163dd9091dfe7818cd64aa4908e"
+    },
+    {
+      "slug": "truxton",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "53664ea7060e4039f9aacf5c39dae7fa4b8d83c8ed16a96613c134522a738858"
+    },
+    {
+      "slug": "blockade",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "43bc84cf955e5fd27532bacfb3c87084a60c33df4b64a0b07075d3768782dfc8"
+    },
+    {
+      "slug": "galaga88",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4b84982ebd3ae59ec3e2c86ad3de7142b0ab72131c13d211bc27d9b0a058e2ea"
+    },
+    {
+      "slug": "gbc-mega-man-xtreme",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Mega Man Xtreme (USA)",
+      "original_relative_path": "GameBezels/GBC/Mega Man Xtreme (USA).png",
+      "original_sha256": "412d85cd654a165c89a531a32e72676599735a197fb0cb4433e5982405c2991e"
+    },
+    {
+      "slug": "gunlock",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "7452a9be62d47d10b047afe46677ffd43a5ba5468248a2704d0709160ff9360d"
+    },
+    {
+      "slug": "gb-operation-c",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Operation C (USA)",
+      "original_relative_path": "GameBezels/GB/Operation C (USA).png",
+      "original_sha256": "2885508d79f3d79e444d5a06591f97275740b0b13642bbd5af16afc8acfb4e62"
+    },
+    {
+      "slug": "sspeedr",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "855807a0bd1c5041249a5a88e425a90c7f0305eb8a53588f2685ff8a9a7f0463"
+    },
+    {
+      "slug": "rotd",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8e64a7191e4b81800e0f9b833389e154e6728e8c24dfd428ddd72109b0dfb96a"
+    },
+    {
+      "slug": "aof3",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "cca41c929d4a5cdb5dd6af17ef98b3f5b60d0461e38a59a708fbc9604d58f1f9"
+    },
+    {
+      "slug": "karnovr",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "925b48391860f10070873cca764b5f5227eaf3da079c37b03b164d8c85fc0ac3"
+    },
+    {
+      "slug": "snes-super-bomberman-2",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Super Bomberman 2 (USA)",
+      "original_relative_path": "GameBezels/SNES/Super Bomberman 2 (USA).png",
+      "original_sha256": "b6ed129d0216246b7d52f88b754eebd54154ff62de51f3c02f2f1d3e82fb2c75"
+    },
+    {
+      "slug": "panicbom",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "6e720cfe19c6812224eb37400a004caa9dea2676ef79b7a851b56a7b121eb8c8"
+    },
+    {
+      "slug": "digger",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "2fb69d28d38c6abd7338bdd44eda4878bc1567b9959a26fee5cf6cc7ea2ed419"
+    },
+    {
+      "slug": "32x-brutal-unleashed-above-the-claw",
+      "core_name": "PicoDrive",
+      "core_library": "/opt/retropie/libretrocores/lr-picodrive/picodrive_libretro.so",
+      "core_sha256": "b9c21bc6a6c6e84dd2ec8101b09b7572ae219035db421bac6b0c1781cd3a8456",
+      "override_name": "Brutal Unleashed - Above the Claw (USA)",
+      "original_relative_path": "GameBezels/Sega32X/Brutal Unleashed - Above the Claw (USA).png",
+      "original_sha256": "afa9d3471abc2b5a6972f1cbc0ed1f1dfea80aa62c9419ff9cd876cfe875afff"
+    },
+    {
+      "slug": "snes-super-bomber-man-5",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Super Bomber Man 5 (Japan)",
+      "original_relative_path": "GameBezels/SFC/Super Bomber Man 5 (Japan).png",
+      "original_sha256": "5fa8ff65bffae0d62768fe6e43bfd32801188114e84bd1d6b7c3e97e679f58d8"
+    },
+    {
+      "slug": "goonies",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "cab16aca93757f79f050a8e34b67ac874957e09a2a18b809474e83e102770bce"
+    },
+    {
+      "slug": "shangon",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "99aef85435d321a2663ce30b9b9dc6390b4ed40724e8f22bf5f127adf959009f"
+    },
+    {
+      "slug": "cclimber",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "fd410e51b4bba088ebcaad29abfb0730ce86a448e7c9975d3937963c0638e5bf"
+    },
+    {
+      "slug": "samsho5",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "bd275afef68fe46558144b40f034ba348d943d6ee6c6f8fb465cdded45d32a2e"
+    },
+    {
+      "slug": "phoenix",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d81c54536749737347000c96173a0442a49cbd6628d459616f8f35b00edadf47"
+    },
+    {
+      "slug": "fatfury3",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "70366a32f6dc65eafd0d632ea02ca6ca3df65bb7e29dac93cc726dbb2cc622a6"
+    },
+    {
+      "slug": "dspirit",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "34353ba3044af0f0266e95b9fe1f06bad9bd38746c7a25c0605d06e2c973f89a"
+    },
+    {
+      "slug": "turfmast",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f55e831e7c1e534986d7c4a0e863a33764ea9c36020aed6f35ea1707df6b313e"
+    },
+    {
+      "slug": "cyberbal",
+      "core_name": "MAME 2000",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2000/mame2000_libretro.so",
+      "core_sha256": "44fe5089842c60305a886a23cdb8a9354bd0726cc4e697db976017388bfff9f7",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "gba-mario-golf-advance-tour",
+      "core_name": "mGBA",
+      "core_library": "/opt/retropie/libretrocores/lr-mgba/mgba_libretro.so",
+      "core_sha256": "4edd5f0c3318bb763f1d69f2ded0c09f64b4751b15152ed22b5d6911509dd408",
+      "override_name": "Mario Golf - Advance Tour (USA)",
+      "original_relative_path": "GameBezels/GBA/Mario Golf - Advance Tour (USA).png",
+      "original_sha256": "7d7d11eac159f5545ccee43bda3a60f2d7dcb2452243fa15c12fdd40c8430989"
+    },
+    {
+      "slug": "aof2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0aaf049e658c329359c8abd23e66767691ec878067976aef565eebab9dd89597"
+    },
+    {
+      "slug": "dbz2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "4e824d83dc57124de60f3405d116e35d869e97c6f7bdf48822fe04bf21b881b2"
+    },
+    {
+      "slug": "circusc",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "b2a75db2a9d2842000de6c65ca146be1dcb7716f29f0eae491ab0f5397b4d621"
+    },
+    {
+      "slug": "pooyan",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "c6998d9c65464863fe12c2e9c7ef4a7a131a9f3976415a60bd66aeeeda02f40d"
+    },
+    {
+      "slug": "btoads",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "dfddaf9ff68b1df7c47670c327fe4fecb927be8c654a433e6ede200c14580894"
+    },
+    {
+      "slug": "junglek",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "f4d953c7945f8474fdd98ec6cb64a2642c4f2a09a5f2fd0b351af2f33ab3c077"
+    },
+    {
+      "slug": "a2600-jungle-hunt",
+      "core_name": "Stella 2014",
+      "core_library": "/opt/retropie/libretrocores/lr-stella2014/stella2014_libretro.so",
+      "core_sha256": "89825145a07ee98ec1446bdb5c82e0810ff08913cd745d1ef25b63e8146b23d3",
+      "override_name": "Jungle Hunt (USA)",
+      "original_relative_path": "GameBezels/Atari2600/Jungle Hunt (USA).png",
+      "original_sha256": "e388a56d7e5683c75321c7c71c66c96b551eaeca90bf0071337cb335c4090ab1"
+    },
+    {
+      "slug": "psx-rampage-through-time",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Rampage - Through Time (USA)",
+      "original_relative_path": "GameBezels/PSX/Rampage - Through Time (USA).png",
+      "original_sha256": "8475d6784783330c4770dc7d260ce4ee3987b0dcb27b7d98e2876c0bd4da326b"
+    },
+    {
+      "slug": "a2600-space-invaders",
+      "core_name": "Stella 2014",
+      "core_library": "/opt/retropie/libretrocores/lr-stella2014/stella2014_libretro.so",
+      "core_sha256": "89825145a07ee98ec1446bdb5c82e0810ff08913cd745d1ef25b63e8146b23d3",
+      "override_name": "Space Invaders (USA)",
+      "original_relative_path": "GameBezels/Atari2600/Space Invaders (USA).png",
+      "original_sha256": "0cc3c2f3fe1ef6cf1e8ae3937a87e86582ea3d7e38222c507e39993a8c36fd91"
+    },
+    {
+      "slug": "rastan",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "eb2aa28279559ed6cb010c498e19418e459feba04bcdf799639ae4d42e234e97"
+    },
+    {
+      "slug": "pzloop2",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "584a5251cd81fbcdbd927a6ac5a4f0231f7ee0a635f5246105e08ce55ac6a04a"
+    },
+    {
+      "slug": "starforc",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "47d4c9f18ec999152fb3bf8516a60637a9110bcf2f3d15e0c5739ce01517f2a2"
+    },
+    {
+      "slug": "jackal",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "79bea0e9c9cb169455cb6344ba65972d836a68ffd96c13d4397f793ceff2e989"
+    },
+    {
+      "slug": "sg1000-girl-s-garden",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Girl's Garden (Japan)",
+      "original_relative_path": "GameBezels/SG-1000/Girl's Garden (Japan).png",
+      "original_sha256": "8c70513d6bc287bee1da8a1feb687d5870a82e852fe7ccf503b09fd890276596"
+    },
+    {
+      "slug": "snes-super-bomber-man-3",
+      "core_name": "Snes9x 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "core_sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "override_name": "Super Bomber Man 3 (Japan)",
+      "original_relative_path": "Super-Nintendo-Entertainment-System.png",
+      "original_sha256": "bc57d68f2372e243a6940d7c6bdbb337e4c79b01f2d0ad6ef97be806b64557b7"
+    },
+    {
+      "slug": "gdarius2",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "620435906c2f6df38e15bc79708026e49d2edde7bce7d1437985a7784367ffd3"
+    },
+    {
+      "slug": "timeplt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3ba03fd9db9bd981e034990e38f45acf6987388312ef69b2f6eddd887336b3a9"
+    },
+    {
+      "slug": "startrek",
+      "core_name": "MAME 2015",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2015/mame2015_libretro.so",
+      "core_sha256": "021ebaf6746ee5ade8ad8abc9a42781e48406a00c870b63b2725f052ffb28f17",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "groovef",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "49b2ae1809668e5901bb3c3254988e63624b1af6c0d41b4a1e885a631a83d2d9"
+    },
+    {
+      "slug": "mercs",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f25826685e22fca9def1bb989003be481c9bd58246f1baca74001293097b6dff"
+    },
+    {
+      "slug": "spnchout",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "504f8f784d54f620245561e361f398db9d91f7b85cfb600ba2fe9a77df5319b7"
+    },
+    {
+      "slug": "1944",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "10yard",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "c09d69dfbcb7e69c0986e3583c6aa56fd2c6de70ea8a49f35b48cd4e1919b163"
+    },
+    {
+      "slug": "bionicc",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "46605d154ec39efcfd2adaefcc1532f4eeea0ef528a61ab0926c2503333aaf17"
+    },
+    {
+      "slug": "nes-bionic-commando",
+      "core_name": "FCEUmm",
+      "core_library": "/opt/retropie/libretrocores/lr-fceumm/fceumm_libretro.so",
+      "core_sha256": "33426c06c3a69b3664d63f6bda5dbd6b7c6eb67c3e3b8a0c1958a65229485730",
+      "override_name": "Bionic Commando (USA)",
+      "original_relative_path": "GameBezels/NES/Bionic Commando (USA).png",
+      "original_sha256": "4a6f0438922ff8ed15a3335909ddf7fb681f03712f037e8071fc28f0cf32c896"
+    },
+    {
+      "slug": "sidepckt",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "cdb0b03cbba73f15a871d90ccafc770a27a711e4a1523b151fb1e0b272aaf342"
+    },
+    {
+      "slug": "gravitar",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "aaf1f8a6d09dbfef9cfa679fcd368a7db40aed775f4daf70ab31c188665dda0e"
+    },
+    {
+      "slug": "alphaho",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "47e1d57c26ae4ae0b8d3e71bb28d547a94858819ea90b2518eca93eb731eb819"
+    },
+    {
+      "slug": "headon2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "4cda68fa39210b487d10a7973d96c9f033756931d3d4557dd8b3048151b72c9e"
+    },
+    {
+      "slug": "invho2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "e21447217a73257f4a824f8eadf965f0b2f5d76ebde965a5aadebc28baf85980"
+    },
+    {
+      "slug": "breakers",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "917d01cb82376f876d693f6cabeb1cc68acbb6480729193c1426cbb477b0248d"
+    },
+    {
+      "slug": "breakrev",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "d47674944fa4a15a97693fe209383eeaf8e40ff9960ba1afe182e1b6c3a68935"
+    },
+    {
+      "slug": "timekill",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "ac434db1b3d2f36bd99c80832935a0235c8b2286a2fdfbbafa0601262f8fbf4b"
+    },
+    {
+      "slug": "galaxyfg",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "44ed10084da9d90268dcc8edaece75ab6f5f72895af3423f3223abced29c23e1"
+    },
+    {
+      "slug": "popnpop",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "fc9c89d2c7b80c9c78b92bce406227d6263a24e5c6e134b8897ef09135cdb522"
+    },
+    {
+      "slug": "smgp",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "2c8526d205a611a961cd8e4da0b6cd7814ad4d0cc5fe5202e98af4baf95ede80"
+    },
+    {
+      "slug": "gg-super-monaco-gp",
+      "core_name": "Genesis Plus GX",
+      "core_library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+      "core_sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815",
+      "override_name": "Super Monaco GP (USA, Europe)",
+      "original_relative_path": "Sega-Game-Gear.png",
+      "original_sha256": "05f1a94275bcbf2312547e0921f95d00bce4e23b0ee69e11b5430a58cbb17606"
+    },
+    {
+      "slug": "gbc-pokemon-puzzle-challenge",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Pokemon Puzzle Challenge (USA)",
+      "original_relative_path": "GameBezels/GBC/Pokemon Puzzle Challenge (USA).png",
+      "original_sha256": "b46b1c55836bf6af51f6fadd6bc388d0366ed8dd58c4ef781eec95783a3942c7"
+    },
+    {
+      "slug": "roadf",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c50ce16793f60cece3b9c2e1979da42d576ada0e22e070c6597ae4d32857cb8e"
+    },
+    {
+      "slug": "psx-micro-machines-v3",
+      "core_name": "PCSX-ReARMed",
+      "core_library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "core_sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "override_name": "Micro Machines V3 (USA)",
+      "original_relative_path": "GameBezels/PSX/Micro Machines V3 (USA).png",
+      "original_sha256": "17c1fd35cb4b796565e52a89019c3055ba7e737f7190a1a8b9d4735a9cc5264b"
+    },
+    {
+      "slug": "cadash",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e1b61be7b961c313f72389201d9091f89f0e4cc7d13950188bf4374bb0a3326a"
+    },
+    {
+      "slug": "gb-teenage-mutant-ninja-turtles-fall-of-the",
+      "core_name": "Gambatte",
+      "core_library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "core_sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "override_name": "Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA)",
+      "original_relative_path": "GameBezels/GB/Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA).png",
+      "original_sha256": "a6de3acdeb88e14322c52830062a67049146e27e3cf021546cc06cd4e9f98a01"
+    },
+    {
+      "slug": "19xx",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "ladybug",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "8716f6319f628d905f2da5ff6f71f520161d9298184c1ed19be0f2d2cec47981"
+    },
+    {
+      "slug": "skykid",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "5fa9ae31b9a69cbd8f52d65d21fb4168493b4d23d55e3a292d0ae4db49cac1b4"
+    },
+    {
+      "slug": "skykiddx",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "a06092a251fafa767a3176094776790f8a03c56300f91031ab45ee3190259f2c"
+    },
+    {
+      "slug": "trojan",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "824e96795e796be41099fb9e57c54565865a548ab252a63074542ca17f7c1cea"
+    },
+    {
+      "slug": "shocktro",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "0b688610c8b49df74cb9355eba20850512dadc94dfaab558ac027f0be6cb2e0c"
+    },
+    {
+      "slug": "digdug2",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "8716e7c6520bb3ccec2e4274f5a16087898ad33eeb81dd49aeccc58fcbafabb3"
+    },
+    {
+      "slug": "dynwar",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "db9510653915f0789bdcccf6241507f52077509df4bfe86470369f30d6c4e41b"
+    },
+    {
+      "slug": "3wonders",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "44ca61c0281bcc8c2c142cc06bc0baaf522c7affface5d2dcb97dc387d2f1f5e"
+    },
+    {
+      "slug": "frontlin",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c2b59b5d3669e4f193c7c267c3e6ed3c46a3f0ed96de162ca49e5756b1bd0290"
+    },
+    {
+      "slug": "tigerh",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "e217fce7557b71d15a5fdb12a7c68c4e26e27c74c698ba514e6f4e0b76bbd697"
+    },
+    {
+      "slug": "gwarb",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "882b12cc7e24f626c7e34f1c007e9a09b134dfa6cd1f452cc8f360f36d306224"
+    },
+    {
+      "slug": "fghthist",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "96af275c7b7a2769457b35b8a81a3f677237f6ee1bac99ac7803faafa7311f09"
+    }
+  ]
+}

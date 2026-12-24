@@ -35,7 +35,7 @@ def lamps(game, ball, shared_start):
             continue
         used |= {p+'-'+k, p+'-Select'}
     # Early records list only action buttons; every active player still has Start unless the notes say otherwise.
-    if not any(b['panel_button'] == 'Start' for b in game['bindings']) and not re.search(r'no Start', game['notes'], re.I):
+    if not any(b['panel_button'] == 'Start' for b in game['bindings']) and not re.search(r'no Start (button|input)', game['notes'], re.I):
         used |= {'P%d-Start' % b['player'] for b in game['bindings']}
     if shared_start:
         used.add('P2-Start')

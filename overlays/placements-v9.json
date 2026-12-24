@@ -1,0 +1,9757 @@
+{
+ "schema_version": 1,
+ "background_alpha": 0.62,
+ "games": [
+  {
+   "id": "arcade/avsp.zip",
+   "slug": "avsp",
+   "title": "Alien vs. Predator",
+   "original": "avsp.png",
+   "sidebar": [
+    8,
+    350,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "starts": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/ssf2t.zip",
+   "slug": "ssf2t",
+   "title": "Super Street Fighter II Turbo",
+   "original": "ssf2t.png",
+   "sidebar": [
+    1704,
+    160,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/sbrkout.zip",
+   "slug": "sbrkout",
+   "title": "Super Breakout",
+   "original": "sbrkout.png",
+   "sidebar": [
+    1704,
+    300,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move Paddle",
+   "guide_note": "Plays Progressive. Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tbowl.zip",
+   "slug": "tbowl",
+   "title": "Tecmo Bowl",
+   "original": "tbowl.png",
+   "sidebar": [
+    1704,
+    440,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "A also snaps and kicks the ball. This emulator supports two players only.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/shufshot.zip",
+   "slug": "shufshot",
+   "title": "Shuffleshot",
+   "original": "shufshot.png",
+   "sidebar": [
+    1704,
+    785,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Trackball: Shoot",
+   "guide_note": "Players take turns on the P1 controls and trackball. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "nes/Super Mario Bros. (World).zip",
+   "slug": "nes-super-mario-bros",
+   "title": "Super Mario Bros.",
+   "original": "nes-super-mario-bros.png",
+   "sidebar": [
+    8,
+    700,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold B to run. B throws fireballs as Fiery Mario. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/puckman.zip",
+   "slug": "puckman",
+   "title": "Puck Man",
+   "original": "puckman.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Legend of Zelda, The (USA).zip",
+   "slug": "nes-legend-of-zelda-the",
+   "title": "The Legend of Zelda",
+   "original": "nes-legend-of-zelda-the.png",
+   "sidebar": [
+    1702,
+    660,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: choose the B item.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Tekken 3 (USA).PBP",
+   "slug": "psx-tekken-3",
+   "title": "Tekken 3",
+   "original": "psx-tekken-3.png",
+   "sidebar": [
+    1702,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Block",
+   "guide_note": "Tap Up or Down to sidestep. Up close, Left Punch+Left Kick or Right Punch+Right Kick: throw.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Legend of Zelda, The - A Link to the Past (USA).zip",
+   "slug": "snes-legend-of-zelda-the-a-link-to-the-past",
+   "title": "The Legend of Zelda: A Link to the Past",
+   "original": "snes-legend-of-zelda-the-a-link-to-the-past.png",
+   "sidebar": [
+    1702,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: choose the Y item. Hold B: spin attack. Select: save.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sega32x/Doom (Japan, USA).zip",
+   "slug": "32x-doom",
+   "title": "Doom",
+   "original": "32x-doom.png",
+   "sidebar": [
+    8,
+    790,
+    182,
+    251
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Turn",
+   "guide_note": "Tap Use to open doors, hold it to strafe.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Metal Gear Solid (USA).zip",
+   "slug": "gbc-metal-gear-solid",
+   "title": "Metal Gear Solid",
+   "original": "gbc-metal-gear-solid.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: crawl or stand. In the menu: Left/Right weapons, Up/Down items, Start codec.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Chrono Trigger (USA).zip",
+   "slug": "snes-chrono-trigger",
+   "title": "Chrono Trigger",
+   "original": "snes-chrono-trigger.png",
+   "sidebar": [
+    8,
+    80,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold L+R together to run from a battle. Select: map.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Pokemon - Blue Version (USA, Europe).zip",
+   "slug": "gb-pokemon-blue-version",
+   "title": "Pok\u00e9mon Blue Version",
+   "original": "gb-pokemon-blue-version.png",
+   "sidebar": [
+    1702,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: menu. Select rearranges items and moves in lists.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Pokemon - Red Version (USA, Europe).zip",
+   "slug": "gb-pokemon-red-version",
+   "title": "Pok\u00e9mon Red Version",
+   "original": "gb-pokemon-red-version.png",
+   "sidebar": [
+    1702,
+    730,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: menu. Select rearranges items and moves in lists.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Legend of Zelda, The - Link's Awakening (USA, Europe).zip",
+   "slug": "gb-legend-of-zelda-the-link-s-awakening",
+   "title": "The Legend of Zelda: Link's Awakening",
+   "original": "gb-legend-of-zelda-the-link-s-awakening.png",
+   "sidebar": [
+    1702,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "A also talks and reads. Start: assign items. A+B+Start+Select: save/quit.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/EarthBound (USA).zip",
+   "slug": "snes-earthbound",
+   "title": "EarthBound",
+   "original": "snes-earthbound.png",
+   "sidebar": [
+    8,
+    340,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "L is the quick way to talk and check. X needs the town map.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Final Fantasy III (USA).zip",
+   "slug": "snes-final-fantasy-iii",
+   "title": "Final Fantasy III",
+   "original": "snes-final-fantasy-iii.png",
+   "sidebar": [
+    8,
+    630,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold L+R to run from battle. In battle X skips a turn.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Street Fighter Alpha 3 (USA).PBP",
+   "slug": "psx-street-fighter-alpha-3",
+   "title": "Street Fighter Alpha 3",
+   "original": "psx-street-fighter-alpha-3.png",
+   "sidebar": [
+    1702,
+    500,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Block",
+   "guide_note": "3 Kicks is on the Hotkey button and may not work in play.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Final Fantasy (USA).zip",
+   "slug": "nes-final-fantasy",
+   "title": "Final Fantasy",
+   "original": "nes-final-fantasy.png",
+   "sidebar": [
+    8,
+    610,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: menu. Select: change marching order.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/lemmings.zip",
+   "slug": "lemmings",
+   "title": "Lemmings",
+   "original": "lemmings.png",
+   "sidebar": [
+    1702,
+    440,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Super Mario World (USA).zip",
+   "slug": "snes-super-mario-world",
+   "title": "Super Mario World",
+   "original": "snes-super-mario-world.png",
+   "sidebar": [
+    1702,
+    680,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Select: drop the reserve item. Riding Yoshi, X or Y uses his tongue. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Super Mario Advance 2 - Super Mario World (USA, Australia).zip",
+   "slug": "gba-super-mario-advance-2-super-mario-world",
+   "title": "Super Mario Advance 2: Super Mario World",
+   "original": "gba-super-mario-advance-2-super-mario-world.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "B also throws fireballs, spins the cape and uses Yoshi's tongue. R jumps off Yoshi.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "nes/Metal Gear (USA).zip",
+   "slug": "nes-metal-gear",
+   "title": "Metal Gear",
+   "original": "nes-metal-gear.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Select: weapon, equipment and radio screens.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Legend of Zelda, The - A Link to the Past & Four Swords (USA, Australia).zip",
+   "slug": "gba-legend-of-zelda-the-a-link-to-the-past-f",
+   "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+   "original": "gba-legend-of-zelda-the-a-link-to-the-past-f.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "R also talks and pulls. Start: save menu.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "gbc/Legend of Zelda, The - Oracle of Ages (USA).zip",
+   "slug": "gbc-legend-of-zelda-the-oracle-of-ages",
+   "title": "The Legend of Zelda: Oracle of Ages",
+   "original": "gbc-legend-of-zelda-the-oracle-of-ages.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "A also talks, B dives when swimming. Start: assign items. Start+Select: save menu.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Legend of Zelda, The - Oracle of Seasons (USA).zip",
+   "slug": "gbc-legend-of-zelda-the-oracle-of-seasons",
+   "title": "The Legend of Zelda: Oracle of Seasons",
+   "original": "gbc-legend-of-zelda-the-oracle-of-seasons.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "A also talks, B dives when swimming. Start: assign items. Start+Select: save menu.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Final Fantasy II (USA).zip",
+   "slug": "snes-final-fantasy-ii",
+   "title": "Final Fantasy II",
+   "original": "snes-final-fantasy-ii.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold L+R together to run from a battle.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Final Fantasy IV Advance (USA, Australia).zip",
+   "slug": "gba-final-fantasy-iv-advance",
+   "title": "Final Fantasy IV Advance",
+   "original": "gba-final-fantasy-iv-advance.png",
+   "sidebar": [
+    8,
+    490,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold L + R to flee a battle. Start: main menu, or pause in battle.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "arcade/mario.zip",
+   "slug": "mario",
+   "title": "Mario Bros.",
+   "original": "mario.png",
+   "sidebar": [
+    8,
+    440,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Left / Right",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Mario Bros. (USA).zip",
+   "slug": "a7800-mario-bros",
+   "title": "Mario Bros.",
+   "original": "a7800-mario-bros.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Run",
+   "guide_note": "Bump pests from below, then run into them to kick them off.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Super Mario Bros. 3 (USA).zip",
+   "slug": "nes-super-mario-bros-3",
+   "title": "Super Mario Bros. 3",
+   "original": "nes-super-mario-bros-3.png",
+   "sidebar": [
+    8,
+    700,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold B: run and carry shells. Tail: B spins, tap A to fly. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Donkey Kong (USA).zip",
+   "slug": "a7800-donkey-kong",
+   "title": "Donkey Kong",
+   "original": "a7800-donkey-kong.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Run/Climb",
+   "guide_note": "Jump into a hammer to grab it. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Donkey Kong Country (USA, Europe).zip",
+   "slug": "gbc-donkey-kong-country",
+   "title": "Donkey Kong Country",
+   "original": "gbc-donkey-kong-country.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold B to carry a barrel, release to throw. Down + B: hand slap (Donkey).",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Donkey Kong Country (USA).zip",
+   "slug": "snes-donkey-kong-country",
+   "title": "Donkey Kong Country",
+   "original": "snes-donkey-kong-country.png",
+   "sidebar": [
+    8,
+    770,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Y to run and carry barrels; Down+Y: ground slap. Select: swap Kongs. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Pokemon - Ruby Version (USA, Europe) (Rev 2).zip",
+   "slug": "gba-pokemon-ruby-version",
+   "title": "Pok\u00e9mon Ruby Version",
+   "original": "gba-pokemon-ruby-version.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    198
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: menu. Hold B to run once you have the Running Shoes.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "gba/Pokemon - Sapphire Version (USA, Europe) (Rev 2).zip",
+   "slug": "gba-pokemon-sapphire-version",
+   "title": "Pok\u00e9mon Sapphire Version",
+   "original": "gba-pokemon-sapphire-version.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    198
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: menu. Hold B to run once you have the Running Shoes.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "gba/Legend of Zelda, The - The Minish Cap (USA).zip",
+   "slug": "gba-legend-of-zelda-the-the-minish-cap",
+   "title": "The Legend of Zelda: The Minish Cap",
+   "original": "gba-legend-of-zelda-the-the-minish-cap.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "R also lifts, opens and talks. L fuses Kinstones with people showing a thought bubble.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "arcade/contra.zip",
+   "slug": "contra",
+   "title": "Contra",
+   "original": "contra.png",
+   "sidebar": [
+    8,
+    220,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Contra (USA).zip",
+   "slug": "nes-contra",
+   "title": "Contra",
+   "original": "nes-contra.png",
+   "sidebar": [
+    1702,
+    60,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down: lie flat. Down+A: drop down a level.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Ms. Pac-Man (USA).zip",
+   "slug": "a2600-ms-pac-man",
+   "title": "Ms. Pac-Man",
+   "original": "a2600-ms-pac-man.png",
+   "sidebar": [
+    8,
+    680,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "No button in play. B only starts the game.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Ms. Pac-Man (USA).zip",
+   "slug": "a7800-ms-pac-man",
+   "title": "Ms. Pac-Man",
+   "original": "a7800-ms-pac-man.png",
+   "sidebar": [
+    8,
+    490,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Buttons are not used during play. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Castlevania (USA).zip",
+   "slug": "nes-castlevania",
+   "title": "Castlevania",
+   "original": "nes-castlevania.png",
+   "sidebar": [
+    1702,
+    590,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up+B: special weapon. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Dragon Warrior (USA).zip",
+   "slug": "nes-dragon-warrior",
+   "title": "Dragon Warrior",
+   "original": "nes-dragon-warrior.png",
+   "sidebar": [
+    1702,
+    480,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Talk, search, doors and stairs are all in the A menu.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Dragon Warrior I & II (USA).zip",
+   "slug": "gbc-dragon-warrior-i-ii",
+   "title": "Dragon Warrior I & II",
+   "original": "gbc-dragon-warrior-i-ii.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "A talks, opens doors and searches. Start: save to the Field Log.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/boxyboy.zip",
+   "slug": "boxyboy",
+   "title": "Boxy Boy",
+   "original": "boxyboy.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Secret of Mana (USA).zip",
+   "slug": "snes-secret-of-mana",
+   "title": "Secret of Mana",
+   "original": "snes-secret-of-mana.png",
+   "sidebar": [
+    1702,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold B to charge a weapon. Select: change hero. Player 2 joins with Start; Player 3 needs a multitap.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Super Metroid (Japan, USA).zip",
+   "slug": "snes-super-metroid",
+   "title": "Super Metroid",
+   "original": "snes-super-metroid.png",
+   "sidebar": [
+    1702,
+    440,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Select: choose missiles and items. Down twice: morph ball.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Metroid (USA).zip",
+   "slug": "nes-metroid",
+   "title": "Metroid",
+   "original": "nes-metroid.png",
+   "sidebar": [
+    8,
+    20,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Select: missiles on/off. Down: morph ball, then B drops bombs.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Prince of Persia (USA, Europe).zip",
+   "slug": "gg-prince-of-persia",
+   "title": "Prince of Persia",
+   "original": "gg-prince-of-persia.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold B while walking for careful steps. Up climbs, Down ducks or picks up.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Prince of Persia (Europe).zip",
+   "slug": "sms-prince-of-persia",
+   "title": "Prince of Persia",
+   "original": "sms-prince-of-persia.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold B to step carefully. In a fight B strikes, A blocks.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Super Mario RPG - Legend of the Seven Stars (USA).zip",
+   "slug": "snes-super-mario-rpg-legend-of-the-seven-star",
+   "title": "Super Mario RPG: Legend of the Seven Stars",
+   "original": "snes-super-mario-rpg-legend-of-the-seven-star.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "First word: walking. Second word: in battle. Time A for extra damage.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Frogger (USA).zip",
+   "slug": "a2600-frogger",
+   "title": "Frogger",
+   "original": "a2600-frogger.png",
+   "sidebar": [
+    8,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Hop",
+   "guide_note": "No button in play. B only restarts after a game. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Pokemon - Crystal Version (USA, Europe) (Rev A).zip",
+   "slug": "gbc-pokemon-crystal-version",
+   "title": "Pok\u00e9mon Crystal Version",
+   "original": "gbc-pokemon-crystal-version.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: menu. Select also reorders items and moves.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Mortal Kombat II (World).zip",
+   "slug": "md-mortal-kombat-ii",
+   "title": "Mortal Kombat II",
+   "original": "md-mortal-kombat-ii.png",
+   "sidebar": [
+    1702,
+    750,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: block. Forward or back + Low Punch: high punch. Options has a six-button mode with a different layout.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sega32x/Mortal Kombat II (Japan, USA).zip",
+   "slug": "32x-mortal-kombat-ii",
+   "title": "Mortal Kombat II",
+   "original": "32x-mortal-kombat-ii.png",
+   "sidebar": [
+    1720,
+    640,
+    192,
+    265
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "First choose the six-button pad in Options (Extra Controls). Up jumps, Down crouches. Down+High Punch: uppercut.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Mortal Kombat II (USA).zip",
+   "slug": "snes-mortal-kombat-ii",
+   "title": "Mortal Kombat II",
+   "original": "snes-mortal-kombat-ii.png",
+   "sidebar": [
+    1702,
+    290,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Castlevania - Aria of Sorrow (USA).zip",
+   "slug": "gba-castlevania-aria-of-sorrow",
+   "title": "Castlevania: Aria of Sorrow",
+   "original": "gba-castlevania-aria-of-sorrow.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up + B: bullet soul. Down + A: drop through thin floors, or slide.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "gba/Fire Emblem (USA, Australia).zip",
+   "slug": "gba-fire-emblem",
+   "title": "Fire Emblem",
+   "original": "gba-fire-emblem.png",
+   "sidebar": [
+    1770,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Cursor",
+   "guide_note": "Hold B to move the cursor faster. Start: overview map.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "nes/Castlevania III - Dracula's Curse (USA).zip",
+   "slug": "nes-castlevania-iii-dracula-s-curse",
+   "title": "Castlevania III: Dracula's Curse",
+   "original": "nes-castlevania-iii-dracula-s-curse.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up+B: special weapon. Select: switch to partner.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/galaga.zip",
+   "slug": "galaga",
+   "title": "Galaga",
+   "original": "galaga.png",
+   "sidebar": [
+    165,
+    390,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Left / Right",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Galaga (USA).zip",
+   "slug": "a7800-galaga",
+   "title": "Galaga",
+   "original": "a7800-galaga.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold the button for rapid fire. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Metroid Fusion (USA, Australia).zip",
+   "slug": "gba-metroid-fusion",
+   "title": "Metroid Fusion",
+   "original": "gba-metroid-fusion.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold R + B: missile (power bomb in ball form). L + Down: aim down. Down twice: ball.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "atari2600/E.T. - The Extra-Terrestrial (USA).zip",
+   "slug": "a2600-e-t-the-extra-terrestrial",
+   "title": "E.T. the Extra-Terrestrial",
+   "original": "a2600-e-t-the-extra-terrestrial.png",
+   "sidebar": [
+    1702,
+    60,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "B while moving: run. B standing in a zone: use power. In a well: B, then Up.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Q-bert (USA).zip",
+   "slug": "a2600-q-bert",
+   "title": "Q*bert",
+   "original": "a2600-q-bert.png",
+   "sidebar": [
+    8,
+    670,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Diagonal Hops",
+   "guide_note": "Up = up-right, Right = down-right, Down = down-left, Left = up-left.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sg-1000/Q-bert (Japan).zip",
+   "slug": "sg1000-q-bert",
+   "title": "Q*bert",
+   "original": "sg1000-q-bert.png",
+   "sidebar": [
+    1790,
+    770,
+    122,
+    168
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Diagonal Hops",
+   "guide_note": "Hop with diagonals only. Buttons just start the game.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/sqbert.zip",
+   "slug": "sqbert",
+   "title": "Faster, Harder, More Challenging Q*bert",
+   "original": "sqbert.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/qbertqub.zip",
+   "slug": "qbertqub",
+   "title": "Q*bert's Qubes",
+   "original": "qbertqub.png",
+   "sidebar": [
+    1702,
+    700,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Dragon Warrior III (USA).zip",
+   "slug": "gbc-dragon-warrior-iii",
+   "title": "Dragon Warrior III",
+   "original": "gbc-dragon-warrior-iii.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Select memorizes what was just said, for Recall. Start: save to the Field Log.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Kirby's Dream Land (USA, Europe).zip",
+   "slug": "gb-kirby-s-dream-land",
+   "title": "Kirby's Dream Land",
+   "original": "gb-kirby-s-dream-land.png",
+   "sidebar": [
+    1702,
+    770,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Up: Fly, Down: Eat",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Star Fox (USA).zip",
+   "slug": "snes-star-fox",
+   "title": "Star Fox",
+   "original": "snes-star-fox.png",
+   "sidebar": [
+    8,
+    510,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Tap L or R twice: barrel roll. Select: change view.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/hcastle.zip",
+   "slug": "hcastle",
+   "title": "Haunted Castle",
+   "original": "hcastle.png",
+   "sidebar": [
+    8,
+    290,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Super Mario Land (World).zip",
+   "slug": "gb-super-mario-land",
+   "title": "Super Mario Land",
+   "original": "gb-super-mario-land.png",
+   "sidebar": [
+    8,
+    110,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "In the submarine and plane levels A and B both shoot.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/asteroid.zip",
+   "slug": "asteroid",
+   "title": "Asteroids",
+   "original": "asteroid.png",
+   "sidebar": [
+    1710,
+    700,
+    202,
+    279
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Left / Right",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Asteroids (USA).zip",
+   "slug": "a2600-asteroids",
+   "title": "Asteroids",
+   "original": "a2600-asteroids.png",
+   "sidebar": [
+    8,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Turn, Up Goes",
+   "guide_note": "Stick Down: hyperspace, shields or flip, depending on the game number. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Asteroids (USA).zip",
+   "slug": "a7800-asteroids",
+   "title": "Asteroids",
+   "original": "a7800-asteroids.png",
+   "sidebar": [
+    1702,
+    200,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Turn, Up Goes",
+   "guide_note": "Stick Down: hyperspace.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Asteroids (USA).PBP",
+   "slug": "psx-asteroids",
+   "title": "Asteroids",
+   "original": "psx-asteroids.png",
+   "sidebar": [
+    1702,
+    350,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Turn, Up Flips",
+   "guide_note": "Flip is on the Hotkey button and may not work in play. Hold Laser 5 seconds to charge. Stick Up flips, Down thrusts.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/ssf2xj.zip",
+   "slug": "ssf2xj",
+   "title": "Super Street Fighter II X: Grand Master Challenge",
+   "original": "ssf2xj.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/CTR - Crash Team Racing (USA).chd",
+   "slug": "psx-ctr-crash-team-racing",
+   "title": "Crash Team Racing",
+   "original": "psx-ctr-crash-team-racing.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Change View is on the Hotkey button and may not work in play. Hold Hop and steer to power slide. Players 3-4 need a multitap.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Super Mario All-Stars (USA).zip",
+   "slug": "snes-super-mario-all-stars",
+   "title": "Super Mario All-Stars",
+   "original": "snes-super-mario-all-stars.png",
+   "sidebar": [
+    8,
+    210,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold X or Y to run and carry. Buttons shown are for layout A, the default. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/gauntlet2p.zip",
+   "slug": "gauntlet2p",
+   "title": "Gauntlet",
+   "original": "gauntlet2p.png",
+   "sidebar": [
+    1702,
+    290,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "This driver has no Start input.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [],
+   "trackball": false
+  },
+  {
+   "id": "nes/Castlevania II - Simon's Quest (USA).zip",
+   "slug": "nes-castlevania-ii-simon-s-quest",
+   "title": "Castlevania II: Simon's Quest",
+   "original": "nes-castlevania-ii-simon-s-quest.png",
+   "sidebar": [
+    1702,
+    600,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up+B: use weapon or item. Start: item screen.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Mortal Kombat 3 (USA).chd",
+   "slug": "psx-mortal-kombat-3",
+   "title": "Mortal Kombat 3",
+   "original": "psx-mortal-kombat-3.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Advance Wars (USA) (Rev 1).zip",
+   "slug": "gba-advance-wars",
+   "title": "Advance Wars",
+   "original": "gba-advance-wars.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Cursor",
+   "guide_note": "Hold B on a unit to see its attack range. Start: overview map.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "mastersystem/OutRun (World).zip",
+   "slug": "sms-outrun",
+   "title": "OutRun",
+   "original": "sms-outrun.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Down: high gear. Up: low gear.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Metroid - Zero Mission (USA).zip",
+   "slug": "gba-metroid-zero-mission",
+   "title": "Metroid: Zero Mission",
+   "original": "gba-metroid-zero-mission.png",
+   "sidebar": [
+    1770,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold R + B: missile (power bomb in ball form). L + Down: aim down. Down twice: ball.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "megadrive/Super Street Fighter II - The New Challengers (USA).zip",
+   "slug": "md-super-street-fighter-ii-the-new-challeng",
+   "title": "Super Street Fighter II: The New Challengers",
+   "original": "md-super-street-fighter-ii-the-new-challeng.png",
+   "sidebar": [
+    8,
+    680,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Mario & Luigi - Superstar Saga (USA, Australia).zip",
+   "slug": "gba-mario-luigi-superstar-saga",
+   "title": "Mario & Luigi: Superstar Saga",
+   "original": "gba-mario-luigi-superstar-saga.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "A/B do the shown action (jump at first). Battle: A Mario, B Luigi. Start: swap.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "psx/Soul Blade (USA).chd",
+   "slug": "psx-soul-blade",
+   "title": "Soul Blade",
+   "original": "psx-soul-blade.png",
+   "sidebar": [
+    8,
+    540,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Side Slash is the horizontal attack.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Castlevania - Bloodlines (USA).zip",
+   "slug": "md-castlevania-bloodlines",
+   "title": "Castlevania: Bloodlines",
+   "original": "md-castlevania-bloodlines.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up+Special Weapon: stronger special weapon, uses more jewels.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Pitfall! - Pitfall Harry's Jungle Adventure (USA).zip",
+   "slug": "a2600-pitfall-pitfall-harry-s-jungle-adventure",
+   "title": "Pitfall!",
+   "original": "a2600-pitfall-pitfall-harry-s-jungle-adventure.png",
+   "sidebar": [
+    8,
+    700,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Run/Climb",
+   "guide_note": "Jump to catch a vine; pull down to let go. Up/Down on ladders.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/digdug.zip",
+   "slug": "digdug",
+   "title": "Dig Dug",
+   "original": "digdug.png",
+   "sidebar": [
+    8,
+    280,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Dig Dug (USA).zip",
+   "slug": "a2600-dig-dug",
+   "title": "Dig Dug",
+   "original": "a2600-dig-dug.png",
+   "sidebar": [
+    8,
+    680,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Dig",
+   "guide_note": "Tap to stun, then hold or keep pumping. Pump also starts the game.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Dig Dug (USA).zip",
+   "slug": "a7800-dig-dug",
+   "title": "Dig Dug",
+   "original": "a7800-dig-dug.png",
+   "sidebar": [
+    8,
+    640,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Dig",
+   "guide_note": "Hold or tap the button to inflate; one or two pumps only stun. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Adventure (USA).zip",
+   "slug": "a2600-adventure",
+   "title": "Adventure",
+   "original": "a2600-adventure.png",
+   "sidebar": [
+    8,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Touch an item to carry it. Start revives you at the castle; Select picks the level.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Altered Beast (USA, Europe).zip",
+   "slug": "md-altered-beast",
+   "title": "Altered Beast",
+   "original": "md-altered-beast.png",
+   "sidebar": [
+    1702,
+    110,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "As a beast, Punch and Kick become that beast's attacks.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Super Castlevania IV (USA).zip",
+   "slug": "snes-super-castlevania-iv",
+   "title": "Super Castlevania IV",
+   "original": "snes-super-castlevania-iv.png",
+   "sidebar": [
+    8,
+    750,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Any direction+Y: whip that way. Hold Y: limp whip.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Final Fantasy Adventure (USA).zip",
+   "slug": "gb-final-fantasy-adventure",
+   "title": "Final Fantasy Adventure",
+   "original": "gb-final-fantasy-adventure.png",
+   "sidebar": [
+    1702,
+    760,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: items, magic and equipment.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Earthworm Jim (USA).zip",
+   "slug": "md-earthworm-jim",
+   "title": "Earthworm Jim",
+   "original": "md-earthworm-jim.png",
+   "sidebar": [
+    8,
+    670,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Tap Jump in the air to helicopter down.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/gng.zip",
+   "slug": "gng",
+   "title": "Ghosts'n Goblins",
+   "original": "gng.png",
+   "sidebar": [
+    8,
+    250,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/ddragon.zip",
+   "slug": "ddragon",
+   "title": "Double Dragon",
+   "original": "ddragon.png",
+   "sidebar": [
+    1702,
+    440,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Double Dragon (USA).zip",
+   "slug": "a7800-double-dragon",
+   "title": "Double Dragon",
+   "original": "a7800-double-dragon.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up+Kick: jump, Kick again: jump kick. Tap toward twice: head butt. Up-diagonal+Punch: elbow.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Kid Icarus (USA, Europe).zip",
+   "slug": "nes-kid-icarus",
+   "title": "Kid Icarus",
+   "original": "nes-kid-icarus.png",
+   "sidebar": [
+    1702,
+    740,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up: aim up. Start: status screen.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Mike Tyson's Punch-Out!! (Japan, USA).zip",
+   "slug": "nes-mike-tyson-s-punch-out",
+   "title": "Mike Tyson's Punch-Out!!",
+   "original": "nes-mike-tyson-s-punch-out.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Dodge/Block",
+   "guide_note": "Hold up to hit the face. Start: uppercut (needs a star). Down: block.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/goldnaxe.zip",
+   "slug": "goldnaxe",
+   "title": "Golden Axe",
+   "original": "goldnaxe.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Golden Axe (World).zip",
+   "slug": "md-golden-axe",
+   "title": "Golden Axe",
+   "original": "md-golden-axe.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Attack+Jump together: special attack. Tap Left or Right twice to run.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Super Mario Land 2 - 6 Golden Coins (USA, Europe).zip",
+   "slug": "gb-super-mario-land-2-6-golden-coins",
+   "title": "Super Mario Land 2: 6 Golden Coins",
+   "original": "gb-super-mario-land-2-6-golden-coins.png",
+   "sidebar": [
+    1702,
+    760,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold B to carry a shell. Paused in a cleared level, Select exits it.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Metroid II - Return of Samus (World).zip",
+   "slug": "gb-metroid-ii-return-of-samus",
+   "title": "Metroid II: Return of Samus",
+   "original": "gb-metroid-ii-return-of-samus.png",
+   "sidebar": [
+    1702,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down twice: morph ball. Select toggles beam and missiles.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Mortal Kombat 4 (USA).PBP",
+   "slug": "psx-mortal-kombat-4",
+   "title": "Mortal Kombat 4",
+   "original": "psx-mortal-kombat-4.png",
+   "sidebar": [
+    1702,
+    460,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Step In is on the Hotkey button and may not work in play. Step In and Step Out sidestep into or out of the screen.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Marvel vs. Capcom - Clash of Super Heroes (USA).chd",
+   "slug": "psx-marvel-vs-capcom-clash-of-super-heroes",
+   "title": "Marvel vs. Capcom: Clash of Super Heroes",
+   "original": "psx-marvel-vs-capcom-clash-of-super-heroes.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Block",
+   "guide_note": "3 Kicks is on the Hotkey button and may not work in play.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/arkanoid.zip",
+   "slug": "arkanoid",
+   "title": "Arkanoid",
+   "original": "arkanoid.png",
+   "sidebar": [
+    1545,
+    490,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/arkatour.zip",
+   "slug": "arkatour",
+   "title": "Tournament Arkanoid",
+   "original": "arkatour.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Kung-Fu Master (USA).zip",
+   "slug": "a7800-kung-fu-master",
+   "title": "Kung-Fu Master",
+   "original": "a7800-kung-fu-master.png",
+   "sidebar": [
+    8,
+    120,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Left/Right or Down + B kicks, diagonal + B punches. Stick Up jumps. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Centipede (USA).zip",
+   "slug": "a2600-centipede",
+   "title": "Centipede",
+   "original": "a2600-centipede.png",
+   "sidebar": [
+    8,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Fire for continuous sparks. Select: Easy or Standard play.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Centipede (USA).zip",
+   "slug": "a7800-centipede",
+   "title": "Centipede",
+   "original": "a7800-centipede.png",
+   "sidebar": [
+    8,
+    400,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold the button for rapid fire.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/berzerk.zip",
+   "slug": "berzerk",
+   "title": "Berzerk",
+   "original": "berzerk.png",
+   "sidebar": [
+    8,
+    300,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Berzerk (USA).zip",
+   "slug": "a2600-berzerk",
+   "title": "Berzerk",
+   "original": "a2600-berzerk.png",
+   "sidebar": [
+    8,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Fire and push the stick to stand still and shoot that way.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Golden Sun (USA, Europe).zip",
+   "slug": "gba-golden-sun",
+   "title": "Golden Sun",
+   "original": "gba-golden-sun.png",
+   "sidebar": [
+    8,
+    470,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "World map: L looks around, R shows the map. Set the L/R shortcuts under Psynergy.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "pcengine/Street Fighter II' - Champion Edition (Japan).zip",
+   "slug": "pce-street-fighter-ii-champion-edition",
+   "title": "Street Fighter II': Champion Edition",
+   "original": "pce-street-fighter-ii-champion-edition.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Block: hold away from the opponent. Player 2 needs a multitap. If only two buttons work, tap Hotkey once for six-button mode.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/ToeJam & Earl (World).zip",
+   "slug": "md-toejam-earl",
+   "title": "ToeJam & Earl",
+   "original": "md-toejam-earl.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Action to sneak. In the presents list Y opens, A toggles drop.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Mortal Kombat Trilogy (USA) (v1.1).chd",
+   "slug": "psx-mortal-kombat-trilogy",
+   "title": "Mortal Kombat Trilogy",
+   "original": "psx-mortal-kombat-trilogy.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Street Fighter II Turbo (USA).zip",
+   "slug": "snes-street-fighter-ii-turbo",
+   "title": "Street Fighter II Turbo",
+   "original": "snes-street-fighter-ii-turbo.png",
+   "sidebar": [
+    1702,
+    560,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "pcengine/Splatterhouse (Japan).zip",
+   "slug": "pce-splatterhouse",
+   "title": "Splatterhouse",
+   "original": "pce-splatterhouse.png",
+   "sidebar": [
+    1702,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Jump, hold Down and press Attack before landing: sliding kick.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Castle of Illusion Starring Mickey Mouse (USA).zip",
+   "slug": "sms-castle-of-illusion-starring-mickey-mouse",
+   "title": "Castle of Illusion Starring Mickey Mouse",
+   "original": "sms-castle-of-illusion-starring-mickey-mouse.png",
+   "sidebar": [
+    1702,
+    170,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "In the air, B is the bounce attack. Tap Jump to swim.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/paperboy.zip",
+   "slug": "paperboy",
+   "title": "Paperboy",
+   "original": "paperboy.png",
+   "sidebar": [
+    1702,
+    660,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Steer",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "gba/Final Fantasy Tactics Advance (USA, Australia).zip",
+   "slug": "gba-final-fantasy-tactics-advance",
+   "title": "Final Fantasy Tactics Advance",
+   "original": "gba-final-fantasy-tactics-advance.png",
+   "sidebar": [
+    1770,
+    10,
+    142,
+    294
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Cursor",
+   "guide_note": "L: laws on the map, shortcut in battle. Hold B for a faster map cursor.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "psx/Gran Turismo 2 (USA) (Arcade Mode).chd",
+   "slug": "psx-gran-turismo-2",
+   "title": "Gran Turismo 2",
+   "original": "psx-gran-turismo-2.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Shift Down is on the Hotkey button and may not work in play. Shifting is only for manual transmission, so choose automatic.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/missile.zip",
+   "slug": "missile",
+   "title": "Missile Command",
+   "original": "missile.png",
+   "sidebar": [
+    1702,
+    300,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "atari2600/Missile Command (USA).zip",
+   "slug": "a2600-missile-command",
+   "title": "Missile Command",
+   "original": "a2600-missile-command.png",
+   "sidebar": [
+    8,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Aim",
+   "guide_note": "The missile explodes where the cursor was when you pressed Launch. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/ghouls.zip",
+   "slug": "ghouls",
+   "title": "Ghouls'n Ghosts",
+   "original": "ghouls.png",
+   "sidebar": [
+    1702,
+    490,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Ghouls'n Ghosts (USA, Europe).zip",
+   "slug": "sms-ghouls-n-ghosts",
+   "title": "Ghouls'n Ghosts",
+   "original": "sms-ghouls-n-ghosts.png",
+   "sidebar": [
+    8,
+    490,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Attack, then release: magic. Start: choose magic.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Ghouls 'n Ghosts (USA, Europe).zip",
+   "slug": "md-ghouls-n-ghosts",
+   "title": "Ghouls'n Ghosts",
+   "original": "md-ghouls-n-ghosts.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up or Down + Attack aims. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Killer Instinct (USA).zip",
+   "slug": "snes-killer-instinct",
+   "title": "Killer Instinct",
+   "original": "snes-killer-instinct.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/bzone.zip",
+   "slug": "bzone",
+   "title": "Battle Zone",
+   "original": "bzone.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Battlezone (USA).zip",
+   "slug": "a2600-battlezone",
+   "title": "Battlezone",
+   "original": "a2600-battlezone.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Drive",
+   "guide_note": "Fire also starts the game. Select picks one of three levels.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/bradley.zip",
+   "slug": "bradley",
+   "title": "Bradley Trainer",
+   "original": "bradley.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Some original controls are not connected on this cabinet.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Battletoads (World).zip",
+   "slug": "md-battletoads",
+   "title": "Battletoads",
+   "original": "md-battletoads.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Tap Left or Right twice to run.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Marvel Super Heroes vs. Street Fighter (USA).chd",
+   "slug": "psx-marvel-super-heroes-vs-street-fighter",
+   "title": "Marvel Super Heroes vs. Street Fighter",
+   "original": "psx-marvel-super-heroes-vs-street-fighter.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Block",
+   "guide_note": "3 Punches is on the Hotkey button and may not work in play.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/Castlevania - The Adventure (USA).zip",
+   "slug": "gb-castlevania-the-adventure",
+   "title": "Castlevania: The Adventure",
+   "original": "gb-castlevania-the-adventure.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/bublbobl.zip",
+   "slug": "bublbobl",
+   "title": "Bubble Bobble",
+   "original": "bublbobl.png",
+   "sidebar": [
+    8,
+    170,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Left / Right",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Bubble Bobble (USA).zip",
+   "slug": "nes-bubble-bobble",
+   "title": "Bubble Bobble",
+   "original": "nes-bubble-bobble.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold A to ride on bubbles.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Classic Bubble Bobble (USA).zip",
+   "slug": "gbc-classic-bubble-bobble",
+   "title": "Classic Bubble Bobble",
+   "original": "gbc-classic-bubble-bobble.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Select: pause and scroll around the level.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Pac-Man World (USA).chd",
+   "slug": "psx-pac-man-world",
+   "title": "Pac-Man World",
+   "original": "psx-pac-man-world.png",
+   "sidebar": [
+    8,
+    310,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Status is on the Hotkey button and may not work in play. Jump twice: butt-bounce. Hold Rev Roll, then release; Zoom is for Maze mode only.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Legend of Zelda, The - Link's Awakening DX (USA, Europe) (Rev B).zip",
+   "slug": "gbc-legend-of-zelda-the-link-s-awakening-dx",
+   "title": "The Legend of Zelda: Link's Awakening DX",
+   "original": "gbc-legend-of-zelda-the-link-s-awakening-dx.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "A also talks and reads. Start: assign items. A+B+Start+Select: save/quit.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Sonic The Hedgehog (World).zip",
+   "slug": "gg-sonic-the-hedgehog",
+   "title": "Sonic the Hedgehog",
+   "original": "gg-sonic-the-hedgehog.png",
+   "sidebar": [
+    8,
+    740,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Press Down while running to roll.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sega32x/Knuckles' Chaotix (Japan, USA).zip",
+   "slug": "32x-knuckles-chaotix",
+   "title": "Knuckles' Chaotix",
+   "original": "32x-knuckles-chaotix.png",
+   "sidebar": [
+    1720,
+    430,
+    192,
+    265
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Jump again in midair: glide, boost or fly, by character. Down+Jump: spin dash.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/R4 - Ridge Racer Type 4 (USA) (Disc 1).chd",
+   "slug": "psx-r4-ridge-racer-type-4",
+   "title": "R4: Ridge Racer Type 4",
+   "original": "psx-r4-ridge-racer-type-4.png",
+   "sidebar": [
+    8,
+    390,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Shift buttons work only with manual transmission (MT).",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/R4 - Ridge Racer Type 4 (USA) (Disc 2).chd",
+   "slug": "psx-r4-ridge-racer-type-4x",
+   "title": "Ridge Racer Turbo",
+   "original": "psx-r4-ridge-racer-type-4x.png",
+   "sidebar": [
+    8,
+    390,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Shift buttons work only with manual transmission.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/fatfury1.zip",
+   "slug": "fatfury1",
+   "title": "Fatal Fury : King of Fighters",
+   "original": "fatfury1.png",
+   "sidebar": [
+    1702,
+    750,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Mario Tennis (USA).zip",
+   "slug": "gbc-mario-tennis",
+   "title": "Mario Tennis",
+   "original": "gbc-mario-tennis.png",
+   "sidebar": [
+    8,
+    700,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Aim",
+   "guide_note": "A+B: flat shot or smash. A then B: lob. B then A: drop shot.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Shantae (USA).zip",
+   "slug": "gbc-shantae",
+   "title": "Shantae",
+   "original": "gbc-shantae.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up + B: use item. Hold B to run. Start: items.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "pcengine/R-Type Part-1 (Japan).zip",
+   "slug": "pce-r-type-part-1",
+   "title": "R-Type I",
+   "original": "pce-r-type-part-1.png",
+   "sidebar": [
+    1702,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Hold Shot to charge the wave cannon. A releases or recalls the Force.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tmnt22pu.zip",
+   "slug": "tmnt22pu",
+   "title": "Teenage Mutant Ninja Turtles: Turtles in Time",
+   "original": "tmnt22pu.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Teenage Mutant Ninja Turtles IV - Turtles in Time (USA).zip",
+   "slug": "snes-teenage-mutant-ninja-turtles-iv-turtles",
+   "title": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+   "original": "snes-teenage-mutant-ninja-turtles-iv-turtles.png",
+   "sidebar": [
+    8,
+    610,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Special costs energy. Y+B together also does it.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Excitebike (Japan, USA).zip",
+   "slug": "nes-excitebike",
+   "title": "Excitebike",
+   "original": "nes-excitebike.png",
+   "sidebar": [
+    8,
+    310,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Change Lanes",
+   "guide_note": "In the air, left and right tilt the bike. Turbo overheats the engine.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Phantasy Star IV (USA).zip",
+   "slug": "md-phantasy-star-iv",
+   "title": "Phantasy Star IV: The End of the Millennium",
+   "original": "md-phantasy-star-iv.png",
+   "sidebar": [
+    8,
+    430,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Primal Rage (USA).PBP",
+   "slug": "psx-primal-rage",
+   "title": "Primal Rage",
+   "original": "psx-primal-rage.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Block",
+   "guide_note": "Special moves: hold the attack buttons, then move the stick.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sega32x/Primal Rage (USA, Europe).zip",
+   "slug": "32x-primal-rage",
+   "title": "Primal Rage",
+   "original": "32x-primal-rage.png",
+   "sidebar": [
+    1702,
+    560,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Specials: hold the buttons, then move the stick.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Streets of Rage II (World).zip",
+   "slug": "gg-streets-of-rage-ii",
+   "title": "Streets of Rage II",
+   "original": "gg-streets-of-rage-ii.png",
+   "sidebar": [
+    8,
+    740,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Attack also picks up items and weapons. Attack+Jump throws a held weapon.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Streets of Rage II (Europe).zip",
+   "slug": "sms-streets-of-rage-ii",
+   "title": "Streets of Rage II",
+   "original": "sms-streets-of-rage-ii.png",
+   "sidebar": [
+    8,
+    80,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Attack+Jump together: special attack. Attack also picks up items.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Streets of Rage 2 (USA).zip",
+   "slug": "md-streets-of-rage-2",
+   "title": "Streets of Rage 2",
+   "original": "md-streets-of-rage-2.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Attack also picks up items and weapons.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Spy Hunter (USA).zip",
+   "slug": "a2600-spy-hunter",
+   "title": "Spy Hunter",
+   "original": "a2600-spy-hunter.png",
+   "sidebar": [
+    8,
+    620,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Drive",
+   "guide_note": "Up/Down: speed. Player 2's B button drops smoke screen and oil slick.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/robotron.zip",
+   "slug": "robotron",
+   "title": "Robotron: 2084",
+   "original": "robotron.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "These buttons stand in for the second stick. Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Robotron - 2084 (USA).zip",
+   "slug": "a7800-robotron-2084",
+   "title": "Robotron: 2084",
+   "original": "a7800-robotron-2084.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Fires the way you move. Or aim and fire with the Player 2 stick. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Mario vs. Donkey Kong (USA, Australia).zip",
+   "slug": "gba-mario-vs-donkey-kong",
+   "title": "Mario vs. Donkey Kong",
+   "original": "gba-mario-vs-donkey-kong.png",
+   "sidebar": [
+    8,
+    770,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Press L and R together to scroll around the level. Down + A: handstand.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "snes/F-Zero (USA).zip",
+   "slug": "snes-f-zero",
+   "title": "F-Zero",
+   "original": "snes-f-zero.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Super Jet: earned each lap. In the air, down lifts the nose.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/mwalk.zip",
+   "slug": "mwalk",
+   "title": "Michael Jackson's Moonwalker",
+   "original": "mwalk.png",
+   "sidebar": [
+    8,
+    470,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "starts": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/dstlk.zip",
+   "slug": "dstlk",
+   "title": "Darkstalkers - the night warriors",
+   "original": "dstlk.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Lion King, The (World).zip",
+   "slug": "md-lion-king-the",
+   "title": "The Lion King",
+   "original": "md-lion-king-the.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Slash and Maul: adult Simba only. Down while running: roll.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/btime.zip",
+   "slug": "btime",
+   "title": "Burger Time",
+   "original": "btime.png",
+   "sidebar": [
+    1702,
+    150,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/cppicf.zip",
+   "slug": "cppicf",
+   "title": "Peter Pepper's Ice Cream Factory",
+   "original": "cppicf.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "arcade/supbtime.zip",
+   "slug": "supbtime",
+   "title": "Super Burger Time",
+   "original": "supbtime.png",
+   "sidebar": [
+    8,
+    270,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tmnt2po.zip",
+   "slug": "tmnt2po",
+   "title": "Teenage Mutant Ninja Turtles",
+   "original": "tmnt2po.png",
+   "sidebar": [
+    8,
+    80,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Mario Kart - Super Circuit (USA).zip",
+   "slug": "gba-mario-kart-super-circuit",
+   "title": "Mario Kart: Super Circuit",
+   "original": "gba-mario-kart-super-circuit.png",
+   "sidebar": [
+    1770,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Down + B when stopped: reverse. Hold Up or Down with L to throw ahead or behind.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "psx/Twisted Metal 2 (USA).PBP",
+   "slug": "psx-twisted-metal-2",
+   "title": "Twisted Metal 2",
+   "original": "psx-twisted-metal-2.png",
+   "sidebar": [
+    8,
+    500,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Fire Weapon is on the Hotkey button and may not work in play. Stick Up also accelerates, Down reverses. View: Select + Up or Down.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Donkey Kong Junior (USA).zip",
+   "slug": "a7800-donkey-kong-junior",
+   "title": "Donkey Kong Junior",
+   "original": "a7800-donkey-kong-junior.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Run/Climb",
+   "guide_note": "Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/garou.zip",
+   "slug": "garou",
+   "title": "Garou: Mark of the Wolves",
+   "original": "garou.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Joust (USA).zip",
+   "slug": "a2600-joust",
+   "title": "Joust",
+   "original": "a2600-joust.png",
+   "sidebar": [
+    1702,
+    320,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Turn",
+   "guide_note": "Tap Flap repeatedly to fly.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/defender.zip",
+   "slug": "defender",
+   "title": "Defender",
+   "original": "defender.png",
+   "sidebar": [
+    1702,
+    760,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Up / Down",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players. Stick left or right reverses the ship.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Defender (USA).zip",
+   "slug": "a2600-defender",
+   "title": "Defender",
+   "original": "a2600-defender.png",
+   "sidebar": [
+    8,
+    700,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Fire below the city: smart bomb. Fire at the very top: hyperspace. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Gauntlet Legends (USA).PBP",
+   "slug": "psx-gauntlet-legends",
+   "title": "Gauntlet Legends",
+   "original": "psx-gauntlet-legends.png",
+   "sidebar": [
+    8,
+    150,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Attack+Potion: throw the potion. Turbo+Potion: shield. Turbo+Attack: power attack.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Gunstar Heroes (Japan).zip",
+   "slug": "gg-gunstar-heroes",
+   "title": "Gunstar Heroes",
+   "original": "gg-gunstar-heroes.png",
+   "sidebar": [
+    8,
+    740,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Tap Start to change weapon, hold it to pause. Shoot+Jump guards.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Gunstar Heroes (USA).zip",
+   "slug": "md-gunstar-heroes",
+   "title": "Gunstar Heroes",
+   "original": "md-gunstar-heroes.png",
+   "sidebar": [
+    1702,
+    730,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Near an enemy, Shoot then a direction throws. Down+Shoot grabs items.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/todruaga.zip",
+   "slug": "todruaga",
+   "title": "The Tower of Druaga",
+   "original": "todruaga.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Hold the button to keep the sword out. Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "pcengine/Tower of Druaga, The (Japan).zip",
+   "slug": "pce-tower-of-druaga-the",
+   "title": "The Tower of Druaga",
+   "original": "pce-tower-of-druaga-the.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Sword to keep it drawn. Facing a wall with the mattock, Sword breaks it.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/NBA Jam Tournament Edition (World).zip",
+   "slug": "md-nba-jam-tournament-edition",
+   "title": "NBA Jam Tournament Edition",
+   "original": "md-nba-jam-tournament-edition.png",
+   "sidebar": [
+    1702,
+    370,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Turbo+Shoot near the basket: dunk. Turbo+Pass on defense: shove. Players 3-4 need a multitap.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/NBA Jam - Tournament Edition (USA).chd",
+   "slug": "psx-nba-jam-tournament-edition",
+   "title": "NBA Jam: Tournament Edition",
+   "original": "psx-nba-jam-tournament-edition.png",
+   "sidebar": [
+    8,
+    430,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Turbo+Shoot: dunk. Tap Shoot: head fake. Players 3-4 need a multitap.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sega32x/NBA Jam Tournament Edition (World).zip",
+   "slug": "32x-nba-jam-tournament-edition",
+   "title": "NBA Jam: Tournament Edition",
+   "original": "32x-nba-jam-tournament-edition.png",
+   "sidebar": [
+    1702,
+    370,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Turbo and shoot near the basket to dunk. Players 3-4 need a multitap.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/NBA Jam - Tournament Edition (USA).zip",
+   "slug": "snes-nba-jam-tournament-edition",
+   "title": "NBA Jam: Tournament Edition",
+   "original": "snes-nba-jam-tournament-edition.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Turbo+Shoot near the basket: dunk. Turbo+Pass on defense: shove. Players 3-4 need a multitap.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Mega Man X4 (USA).PBP",
+   "slug": "psx-mega-man-x4",
+   "title": "Mega Man X4",
+   "original": "psx-mega-man-x4.png",
+   "sidebar": [
+    8,
+    700,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Attack to charge. Jump at a wall to climb it.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/mslug.zip",
+   "slug": "mslug",
+   "title": "Metal Slug - Super Vehicle-001",
+   "original": "mslug.png",
+   "sidebar": [
+    8,
+    160,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Contra III - The Alien Wars (USA).zip",
+   "slug": "snes-contra-iii-the-alien-wars",
+   "title": "Contra III: The Alien Wars",
+   "original": "snes-contra-iii-the-alien-wars.png",
+   "sidebar": [
+    1702,
+    600,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "L+R+Y: spin and fire both. Top view: L/R turn, B defends.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/iceclimb.zip",
+   "slug": "iceclimb",
+   "title": "Vs. Ice Climber",
+   "original": "iceclimb.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gb/DuckTales (USA).zip",
+   "slug": "gb-ducktales",
+   "title": "DuckTales",
+   "original": "gb-ducktales.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Pogo: jump, then hold B in the air. Toward an object + B: swing cane.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/DuckTales (USA).zip",
+   "slug": "nes-ducktales",
+   "title": "DuckTales",
+   "original": "nes-ducktales.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Pogo: jump, then hold down+B. Beside an object, push toward it+B.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Marvel Super Heroes (USA).chd",
+   "slug": "psx-marvel-super-heroes",
+   "title": "Marvel Super Heroes",
+   "original": "psx-marvel-super-heroes.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Block",
+   "guide_note": "3 Punches is on the Hotkey button and may not work in play. Hold away to block. Select chooses an Infinity Gem.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Dragon Warrior Monsters (USA).zip",
+   "slug": "gbc-dragon-warrior-monsters",
+   "title": "Dragon Warrior Monsters",
+   "original": "gbc-dragon-warrior-monsters.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start: switch between HP/MP and level display.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Desert Strike - Return to the Gulf (USA, Europe).zip",
+   "slug": "gg-desert-strike-return-to-the-gulf",
+   "title": "Desert Strike: Return to the Gulf",
+   "original": "gg-desert-strike-return-to-the-gulf.png",
+   "sidebar": [
+    8,
+    740,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Start opens the map.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Desert Strike (Europe).zip",
+   "slug": "sms-desert-strike",
+   "title": "Desert Strike",
+   "original": "sms-desert-strike.png",
+   "sidebar": [
+    8,
+    360,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Both buttons together: Hellfire missile. Start: map and status.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sega32x/Space Harrier (Japan, USA).zip",
+   "slug": "32x-space-harrier",
+   "title": "Space Harrier",
+   "original": "32x-space-harrier.png",
+   "sidebar": [
+    1720,
+    520,
+    192,
+    265
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Hold a button for automatic fire.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Comix Zone (USA).zip",
+   "slug": "md-comix-zone",
+   "title": "Comix Zone",
+   "original": "md-comix-zone.png",
+   "sidebar": [
+    1702,
+    630,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down over an item picks it up. Near levers, Attack pulls.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Aladdin (USA).zip",
+   "slug": "md-aladdin",
+   "title": "Aladdin",
+   "original": "md-aladdin.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/simpsons2pj.zip",
+   "slug": "simpsons2pj",
+   "title": "The Simpsons",
+   "original": "simpsons2pj.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/mappy.zip",
+   "slug": "mappy",
+   "title": "Mappy",
+   "original": "mappy.png",
+   "sidebar": [
+    1545,
+    360,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Left / Right",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Alien Trilogy (USA).PBP",
+   "slug": "psx-alien-trilogy",
+   "title": "Alien Trilogy",
+   "original": "psx-alien-trilogy.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Run is on the Hotkey button and may not work in play. Hold Look and press Action to look up, Next Weapon to look down.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Karateka (USA).zip",
+   "slug": "a7800-karateka",
+   "title": "Karateka",
+   "original": "a7800-karateka.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Run/Fight",
+   "guide_note": "In stance: Left punches, Right kicks, diagonals high/low. Hold Walk + Left/Right to step. Select starts the game.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/polepos.zip",
+   "slug": "polepos",
+   "title": "Pole Position",
+   "original": "polepos.png",
+   "sidebar": [
+    1702,
+    310,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Steer",
+   "guide_note": "This driver has no Start input.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [],
+   "trackball": true
+  },
+  {
+   "id": "atari2600/Pole Position (USA).zip",
+   "slug": "a2600-pole-position",
+   "title": "Pole Position",
+   "original": "a2600-pole-position.png",
+   "sidebar": [
+    8,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer, Gears",
+   "guide_note": "Gas is automatic. Stick Up: low gear. Stick Down: high gear.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/aburner2.zip",
+   "slug": "aburner2",
+   "title": "After Burner II",
+   "original": "aburner2.png",
+   "sidebar": [
+    1740,
+    390,
+    172,
+    198
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Some original controls are not connected on this cabinet.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "sega32x/After Burner (Japan, USA).zip",
+   "slug": "32x-after-burner",
+   "title": "After Burner",
+   "original": "32x-after-burner.png",
+   "sidebar": [
+    1720,
+    330,
+    192,
+    265
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "pcengine/After Burner II (Japan).zip",
+   "slug": "pce-after-burner-ii",
+   "title": "After Burner II",
+   "original": "pce-after-burner-ii.png",
+   "sidebar": [
+    8,
+    450,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Start controls speed: hold to speed up or slow down, tap for afterburner.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Dr. Robotnik's Mean Bean Machine (USA, Europe).zip",
+   "slug": "gg-dr-robotnik-s-mean-bean-machine",
+   "title": "Dr. Robotnik's Mean Bean Machine",
+   "original": "gg-dr-robotnik-s-mean-bean-machine.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down drops the beans faster.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Dr. Robotnik's Mean Bean Machine (Europe).zip",
+   "slug": "sms-dr-robotnik-s-mean-bean-machine",
+   "title": "Dr. Robotnik's Mean Bean Machine",
+   "original": "sms-dr-robotnik-s-mean-bean-machine.png",
+   "sidebar": [
+    8,
+    650,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move/Drop",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/Mega Man 3 (USA).zip",
+   "slug": "nes-mega-man-3",
+   "title": "Mega Man 3",
+   "original": "nes-mega-man-3.png",
+   "sidebar": [
+    8,
+    660,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down+A: slide. Start: weapon menu.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "nes/River City Ransom (USA).zip",
+   "slug": "nes-river-city-ransom",
+   "title": "River City Ransom",
+   "original": "nes-river-city-ransom.png",
+   "sidebar": [
+    1702,
+    660,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "A+B together: jump. Tap a direction twice: run. With a weapon, B throws.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Sonic Chaos (USA, Europe).zip",
+   "slug": "gg-sonic-chaos",
+   "title": "Sonic Chaos",
+   "original": "gg-sonic-chaos.png",
+   "sidebar": [
+    8,
+    740,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Down, press Jump, then release Down: spin dash. Tails: Up+Jump flies.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Sonic Chaos (Europe).zip",
+   "slug": "sms-sonic-chaos",
+   "title": "Sonic Chaos",
+   "original": "sms-sonic-chaos.png",
+   "sidebar": [
+    8,
+    650,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down+Jump: spin dash. Up+Jump: dash (Sonic) or fly (Tails).",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "pcengine/Gradius (Japan).zip",
+   "slug": "pce-gradius",
+   "title": "Gradius",
+   "original": "pce-gradius.png",
+   "sidebar": [
+    1702,
+    690,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Fly",
+   "guide_note": "Press Power Up when the power you want is lit. Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/commando.zip",
+   "slug": "commando",
+   "title": "Commando",
+   "original": "commando.png",
+   "sidebar": [
+    1545,
+    190,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari7800/Commando (USA).zip",
+   "slug": "a7800-commando",
+   "title": "Commando",
+   "original": "a7800-commando.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Two players take turns.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/gunsmoke.zip",
+   "slug": "gunsmoke",
+   "title": "Gun.Smoke",
+   "original": "gunsmoke.png",
+   "sidebar": [
+    1702,
+    250,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "snes/Super Ghouls'n Ghosts (USA).zip",
+   "slug": "snes-super-ghouls-n-ghosts",
+   "title": "Super Ghouls'n Ghosts",
+   "original": "snes-super-ghouls-n-ghosts.png",
+   "sidebar": [
+    8,
+    630,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "B again in the air: double jump. Hold attack in gold armor: magic.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Strider (USA, Europe).zip",
+   "slug": "sms-strider",
+   "title": "Strider",
+   "original": "sms-strider.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down+Jump: slide.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Cool Spot (Europe).zip",
+   "slug": "sms-cool-spot",
+   "title": "Cool Spot",
+   "original": "sms-cool-spot.png",
+   "sidebar": [
+    8,
+    260,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Up while jumping to go higher.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tapper.zip",
+   "slug": "tapper",
+   "title": "Tapper",
+   "original": "tapper.png",
+   "sidebar": [
+    8,
+    170,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "atari2600/Combat (USA).zip",
+   "slug": "a2600-combat",
+   "title": "Combat",
+   "original": "a2600-combat.png",
+   "sidebar": [
+    8,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Drive",
+   "guide_note": "Needs two players. Select changes the game (tanks, biplanes, jets). Start begins it.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/kof94.zip",
+   "slug": "kof94",
+   "title": "The King of Fighters '94",
+   "original": "kof94.png",
+   "sidebar": [
+    8,
+    430,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/hsf2.zip",
+   "slug": "hsf2",
+   "title": "Hyper Street Fighter II: The Anniversary Edition",
+   "original": "hsf2.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Super Mario Bros. Deluxe (USA, Europe) (Rev B).zip",
+   "slug": "gbc-super-mario-bros-deluxe",
+   "title": "Super Mario Bros. Deluxe",
+   "original": "gbc-super-mario-bros-deluxe.png",
+   "sidebar": [
+    1702,
+    730,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up/Down: look up or down.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gbc/Tomb Raider - Curse of the Sword (USA, Europe).zip",
+   "slug": "gbc-tomb-raider-curse-of-the-sword",
+   "title": "Tomb Raider: Curse of the Sword",
+   "original": "gbc-tomb-raider-curse-of-the-sword.png",
+   "sidebar": [
+    1702,
+    720,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Up: jump, Down: pick up. Hold B in a jump to grab ledges. Start: inventory.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "megadrive/Revenge of Shinobi, The (USA, Europe).zip",
+   "slug": "md-revenge-of-shinobi-the",
+   "title": "The Revenge of Shinobi",
+   "original": "md-revenge-of-shinobi-the.png",
+   "sidebar": [
+    1702,
+    540,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Jump again at the top of a jump: somersault. Down+Jump: drop down.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gba/Harvest Moon - Friends of Mineral Town (USA).zip",
+   "slug": "gba-harvest-moon-friends-of-mineral-town",
+   "title": "Harvest Moon: Friends of Mineral Town",
+   "original": "gba-harvest-moon-friends-of-mineral-town.png",
+   "sidebar": [
+    1770,
+    110,
+    142,
+    294
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "L + B: switch tools. L calls the dog or horse. Start: game menus.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "arcade/samsho.zip",
+   "slug": "samsho",
+   "title": "Samurai Shodown",
+   "original": "samsho.png",
+   "sidebar": [
+    8,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Shinobi (USA, Europe).zip",
+   "slug": "gg-shinobi",
+   "title": "Shinobi",
+   "original": "gg-shinobi.png",
+   "sidebar": [
+    8,
+    60,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Start opens the menu to change ninja or use ninjutsu. Down+Jump jumps down.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Rampage - World Tour (USA).chd",
+   "slug": "psx-rampage-world-tour",
+   "title": "Rampage World Tour",
+   "original": "psx-rampage-world-tour.png",
+   "sidebar": [
+    1702,
+    340,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Tap Jump in the air to fly. Down + Jump: defend.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/ikarijpb.zip",
+   "slug": "ikarijpb",
+   "title": "Ikari Warriors",
+   "original": "ikarijpb.png",
+   "sidebar": [
+    165,
+    630,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move, Ball: Aim",
+   "guide_note": "P2 buttons differ: see below.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "arcade/spf2t.zip",
+   "slug": "spf2t",
+   "title": "Super Puzzle Fighter II X",
+   "original": "spf2t.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/sftm.zip",
+   "slug": "sftm",
+   "title": "Street Fighter: The Movie",
+   "original": "sftm.png",
+   "sidebar": [
+    8,
+    680,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "gamegear/Sonic The Hedgehog - Triple Trouble (USA, Europe).zip",
+   "slug": "gg-sonic-the-hedgehog-triple-trouble",
+   "title": "Sonic the Hedgehog: Triple Trouble",
+   "original": "gg-sonic-the-hedgehog-triple-trouble.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down+Jump: spin dash. Up+Jump: strike dash (Sonic) or fly (Tails).",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/powerins.zip",
+   "slug": "powerins",
+   "title": "Power Instinct",
+   "original": "powerins.png",
+   "sidebar": [
+    1702,
+    660,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/pwrinst2.zip",
+   "slug": "pwrinst2",
+   "title": "Power Instinct 2",
+   "original": "pwrinst2.png",
+   "sidebar": [
+    8,
+    100,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/dkong3.zip",
+   "slug": "dkong3",
+   "title": "Donkey Kong 3",
+   "original": "dkong3.png",
+   "sidebar": [
+    1702,
+    730,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/neomrdo.zip",
+   "slug": "neomrdo",
+   "title": "Neo Mr. Do!",
+   "original": "neomrdo.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "psx/Frogger (USA).PBP",
+   "slug": "psx-frogger",
+   "title": "Frogger",
+   "original": "psx-frogger.png",
+   "sidebar": [
+    8,
+    440,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Hop",
+   "guide_note": "Camera Left is on the Hotkey button and may not work in play. Croak calls baby frogs. Players 3-4 need a multitap.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "sg-1000/Flicky (Japan).zip",
+   "slug": "sg1000-flicky",
+   "title": "Flicky",
+   "original": "sg1000-flicky.png",
+   "sidebar": [
+    1790,
+    770,
+    122,
+    198
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Jumping also throws the item you picked up.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "gba/Super Mario Advance 4 - Super Mario Bros. 3 (USA, Australia) (Rev 1).zip",
+   "slug": "gba-super-mario-advance-4-super-mario-bros-3",
+   "title": "Super Mario Advance 4: Super Mario Bros. 3",
+   "original": "gba-super-mario-advance-4-super-mario-bros-3.png",
+   "sidebar": [
+    8,
+    730,
+    142,
+    294
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "L opens items on the map. Hold B near a shell to carry it, release to kick.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false,
+   "sidebar_style": "compact"
+  },
+  {
+   "id": "megadrive/Contra - Hard Corps (USA, Korea).zip",
+   "slug": "md-contra-hard-corps",
+   "title": "Contra: Hard Corps",
+   "original": "md-contra-hard-corps.png",
+   "sidebar": [
+    1702,
+    580,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Hold Shoot, press Change Weapon: move or stand while firing. Down+Jump: slide.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/popeye.zip",
+   "slug": "popeye",
+   "title": "Popeye",
+   "original": "popeye.png",
+   "sidebar": [
+    1702,
+    710,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/mslug3.zip",
+   "slug": "mslug3",
+   "title": "Metal Slug 3",
+   "original": "mslug3.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/mslug3b6.zip",
+   "slug": "mslug3b6",
+   "title": "Metal Slug 6",
+   "original": "mslug3b6.png",
+   "sidebar": [
+    8,
+    130,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Change Fighter: press D while walking. A + D: random weapon.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tron.zip",
+   "slug": "tron",
+   "title": "Tron",
+   "original": "tron.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+   "player_notes": {
+    "P2": "2P START / SHARED P1"
+   },
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Micro Machines (Europe).zip",
+   "slug": "sms-micro-machines",
+   "title": "Micro Machines",
+   "original": "sms-micro-machines.png",
+   "sidebar": [
+    1702,
+    550,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "Tank: Brake+Gas together fires. Brake also reverses.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/kof97.zip",
+   "slug": "kof97",
+   "title": "The King of Fighters '97",
+   "original": "kof97.png",
+   "sidebar": [
+    8,
+    460,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/narc.zip",
+   "slug": "narc",
+   "title": "Narc",
+   "original": "narc.png",
+   "sidebar": [
+    1702,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "mastersystem/Sonic The Hedgehog 2 (Europe).zip",
+   "slug": "sms-sonic-the-hedgehog-2",
+   "title": "Sonic The Hedgehog 2",
+   "original": "sms-sonic-the-hedgehog-2.png",
+   "sidebar": [
+    8,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Move",
+   "guide_note": "Down while running: roll.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  }
+ ]
+}

@@ -1,0 +1,6161 @@
+{
+ "review_date": "2026-12-24",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-genesis-plus-gx": {
+   "name": "Genesis Plus GX",
+   "version": "v1.7.4 a110a05",
+   "library": "/opt/retropie/libretrocores/lr-genesis-plus-gx/genesis_plus_gx_libretro.so",
+   "sha256": "48b54e8edc7a5c53acc4f927a5d173adca56e34f669d90d4e16d723ed99fc815"
+  },
+  "lr-fbneo": {
+   "name": "FinalBurn Neo",
+   "version": "v1.0.0.01  8f90b8a",
+   "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+   "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255"
+  },
+  "lr-snes9x2010": {
+   "name": "Snes9x 2010",
+   "version": "1.52.4 753abcc",
+   "library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+   "sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7"
+  },
+  "lr-fbalpha2012": {
+   "name": "FB Alpha 2012",
+   "version": "v0.2.97.29 7b731d0",
+   "library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+   "sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855"
+  },
+  "lr-pcsx-rearmed": {
+   "name": "PCSX-ReARMed",
+   "version": "r22 4ee722a",
+   "library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+   "sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58"
+  },
+  "lr-gambatte": {
+   "name": "Gambatte",
+   "version": "v0.5.0-netlink",
+   "library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+   "sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e"
+  },
+  "lr-mame2003": {
+   "name": "MAME 2003 (0.78)",
+   "version": "0.78 6728888",
+   "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+   "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704"
+  },
+  "lr-mame2010": {
+   "name": "MAME 2010",
+   "version": "0.139 932e6f2",
+   "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+   "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd"
+  },
+  "lr-stella2014": {
+   "name": "Stella 2014",
+   "version": "3.9.3 f843da4",
+   "library": "/opt/retropie/libretrocores/lr-stella2014/stella2014_libretro.so",
+   "sha256": "89825145a07ee98ec1446bdb5c82e0810ff08913cd745d1ef25b63e8146b23d3"
+  },
+  "lr-fceumm": {
+   "name": "FCEUmm",
+   "version": "(SVN) 9b884e8",
+   "library": "/opt/retropie/libretrocores/lr-fceumm/fceumm_libretro.so",
+   "sha256": "33426c06c3a69b3664d63f6bda5dbd6b7c6eb67c3e3b8a0c1958a65229485730"
+  },
+  "lr-beetle-pce-fast": {
+   "name": "Beetle PCE Fast",
+   "version": "v0.9.38.7 b29972b",
+   "library": "/opt/retropie/libretrocores/lr-beetle-pce-fast/mednafen_pce_fast_libretro.so",
+   "sha256": "a3dd2571668a65c6b1a4a86bccf4ba63fcde6656ee123f3977eef8e4c539d78e"
+  },
+  "lr-mame2000": {
+   "name": "MAME 2000",
+   "version": "0.37b5 bb37cc6",
+   "library": "/opt/retropie/libretrocores/lr-mame2000/mame2000_libretro.so",
+   "sha256": "44fe5089842c60305a886a23cdb8a9354bd0726cc4e697db976017388bfff9f7"
+  },
+  "lr-mame2003-plus": {
+   "name": "MAME 2003-Plus",
+   "version": " 8136403",
+   "library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+   "sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8"
+  },
+  "lr-mgba": {
+   "name": "mGBA",
+   "version": "0.8.4 c962262",
+   "library": "/opt/retropie/libretrocores/lr-mgba/mgba_libretro.so",
+   "sha256": "4edd5f0c3318bb763f1d69f2ded0c09f64b4751b15152ed22b5d6911509dd408"
+  },
+  "lr-picodrive": {
+   "name": "PicoDrive",
+   "version": "1.98-ed7c974",
+   "library": "/opt/retropie/libretrocores/lr-picodrive/picodrive_libretro.so",
+   "sha256": "b9c21bc6a6c6e84dd2ec8101b09b7572ae219035db421bac6b0c1781cd3a8456"
+  },
+  "lr-mame2015": {
+   "name": "MAME 2015",
+   "version": "0.160 ef41361",
+   "library": "/opt/retropie/libretrocores/lr-mame2015/mame2015_libretro.so",
+   "sha256": "021ebaf6746ee5ade8ad8abc9a42781e48406a00c870b63b2725f052ffb28f17"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "md-sonic-the-hedgehog-2": {
+   "id": "megadrive/Sonic the Hedgehog 2 (World).zip",
+   "title": "Sonic The Hedgehog 2",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Jump",
+     "B": "Jump",
+     "A": "Jump"
+    },
+    "P2": {
+     "Y": "Jump",
+     "B": "Jump",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/sega-genesis-mini-game-manuals/SONIC_THE_HEDGEHOG2_djvu.txt"
+   ],
+   "notes": "Hold Down, tap a button, release: spin dash. Physical tests pending. No LED assignments.",
+   "popularity_rank": 295
+  },
+  "bonkadv": {
+   "id": "arcade/bonkadv.zip",
+   "title": "Bonk's Adventure - Arcade Version",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Head Butt",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Head Butt",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_kaneko16.cpp",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 296
+  },
+  "snes-shadowrun": {
+   "id": "snes/Shadowrun (USA).zip",
+   "title": "Shadowrun",
+   "core": "lr-snes9x2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Aim/ Fire",
+     "B": "Action",
+     "X": "Spell",
+     "Y": "Items",
+     "L": "Examine",
+     "R": "Open Door"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/download/SNESManuals/Shadowrun%20%28USA%29_djvu.txt"
+   ],
+   "notes": "B: hand cursor to talk, take and use. Select: party status. Physical tests pending. No LED assignments.",
+   "popularity_rank": 297
+  },
+  "captcomm": {
+   "id": "arcade/captcomm.zip",
+   "title": "Captain Commando",
+   "core": "lr-fbneo",
+   "active_stations": 4,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P3": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P4": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 298
+  },
+  "mslug2": {
+   "id": "arcade/mslug2.zip",
+   "title": "Metal Slug 2 - Super Vehicle-001/II",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Grenade",
+     "A": "Jump/ Board"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Grenade",
+     "A": "Jump/ Board"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 299,
+   "also": [
+    "neogeo/mslug2.zip"
+   ]
+  },
+  "sfiii2": {
+   "id": "arcade/sfiii2.zip",
+   "title": "Street Fighter III 2nd Impact : Giant Attack",
+   "core": "lr-fbalpha2012",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Kick",
+     "Y": "Weak Punch",
+     "A": "Medium Kick",
+     "X": "Medium Punch",
+     "L": "Strong Punch",
+     "R": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Kick",
+     "Y": "Weak Punch",
+     "A": "Medium Kick",
+     "X": "Medium Punch",
+     "L": "Strong Punch",
+     "R": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/cps3/d_cps3.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 301
+  },
+  "pacland": {
+   "id": "arcade/pacland.zip",
+   "title": "Pac-Land",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacland.cpp",
+    "controls.dat:pacland@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 302
+  },
+  "psx-twisted-metal-4": {
+   "id": "psx/Twisted Metal 4 (USA).chd",
+   "title": "Twisted Metal 4",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas",
+     "X": "Reverse",
+     "Y": "Hand Brake",
+     "A": "Rear View",
+     "L": "Next Weapon",
+     "R": "Next Weapon",
+     "RT": "Machine Gun"
+    },
+    "P2": {
+     "B": "Gas",
+     "X": "Reverse",
+     "Y": "Hand Brake",
+     "A": "Rear View",
+     "L": "Next Weapon",
+     "R": "Next Weapon",
+     "RT": "Machine Gun"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Twisted%20Metal%204%20%28USA%29.pdf"
+   ],
+   "notes": "Fire Weapon is on the Hotkey button and may not work in play. Tap Gas twice for turbo. Players 3-4 need a multitap. psxdatacenter lists a different layout (Square gas, Triangle turbo); the US manual default is used. Players 3-4 need the multitap enabled in the emulator core; controls for each pad are the same. 'Fire Weapon' is only on L2, which is the cabinet's Hotkey button. Physical tests pending. No LED assignments.",
+   "popularity_rank": 303
+  },
+  "trackfld": {
+   "id": "arcade/trackfld.zip",
+   "title": "Track & Field",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Run",
+     "Y": "Run",
+     "A": "Jump/ Throw"
+    },
+    "P2": {
+     "B": "Run",
+     "Y": "Run",
+     "A": "Jump/ Throw"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_trackfld.cpp",
+    "controls.dat:trackfld@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 307
+  },
+  "psx-star-wars-episode-i-jedi-power-battles": {
+   "id": "psx/Star Wars - Episode I - Jedi Power Battles (USA).chd",
+   "title": "Star Wars Episode I: Jedi Power Battles",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Slash",
+     "B": "Hack",
+     "X": "Heavy Attack",
+     "A": "Jump",
+     "L": "Block",
+     "R": "Lock On",
+     "RT": "Run"
+    },
+    "P2": {
+     "Y": "Slash",
+     "B": "Hack",
+     "X": "Heavy Attack",
+     "A": "Jump",
+     "L": "Block",
+     "R": "Lock On",
+     "RT": "Run"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Star%20Wars%20-%20Episode%20I%20-%20Jedi%20Power%20Battles%20%28USA%29.pdf",
+    "https://psxdatacenter.com/games/U/S/SLUS-01046.html"
+   ],
+   "notes": "Force is on the Hotkey button and may not work in play. Jump twice: Jedi double jump. Vehicle stages use other controls. 'Force' is only on L2, which is the cabinet's Hotkey button. Physical tests pending. No LED assignments.",
+   "popularity_rank": 308
+  },
+  "gg-ristar-the-shooting-star": {
+   "id": "gamegear/Ristar - The Shooting Star (World).zip",
+   "title": "Ristar: The Shooting Star",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Grab",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/retrokit-manuals/gamegear/gamegear-compressed.zip/Ristar%20%28en%29.pdf"
+   ],
+   "notes": "Aim the grab with the stick. Physical tests pending. No LED assignments.",
+   "popularity_rank": 309
+  },
+  "psx-capcom-vs-snk-pro": {
+   "id": "psx/Capcom vs. SNK Pro (USA).PBP",
+   "title": "Capcom vs. SNK Pro",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Light Punch",
+     "B": "Light Kick",
+     "X": "Heavy Punch",
+     "A": "Heavy Kick"
+    },
+    "P2": {
+     "Y": "Light Punch",
+     "B": "Light Kick",
+     "X": "Heavy Punch",
+     "A": "Heavy Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/details/sles-03889-en-es-it-manual_RAW"
+   ],
+   "notes": "Light Punch + Light Kick: dodge. Toward/away + Heavy up close: throw. From the PAL English manual; it labels no action for the shoulder buttons. Physical tests pending. No LED assignments.",
+   "popularity_rank": 310,
+   "also": [
+    "psx/Capcom vs. SNK Pro (USA).chd"
+   ]
+  },
+  "ddonpach": {
+   "id": "arcade/ddonpach.zip",
+   "title": "DoDonPachi",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cave/d_dodonpachi.cpp",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 312
+  },
+  "psx-dodonpachi": {
+   "id": "psx/DoDonPachi (Japan) (v1.1).chd",
+   "title": "DoDonPachi",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Shot/ Laser",
+     "B": "Bomb",
+     "A": "Auto Fire",
+     "L": "Slow"
+    },
+    "P2": {
+     "Y": "Shot/ Laser",
+     "B": "Bomb",
+     "A": "Auto Fire",
+     "L": "Slow"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://psxdatacenter.com/games/J/D/SLPS-01364.html",
+    "https://shmups.wiki/library/DoDonPachi"
+   ],
+   "notes": "Tap Shot for spread, hold it for the laser. Select adds credits. No PlayStation manual found; buttons from psxdatacenter. Tap/hold behaviour is documented for the arcade A button and assumed the same here. Physical tests pending. No LED assignments.",
+   "popularity_rank": 313
+  },
+  "gbc-mario-golf": {
+   "id": "gbc/Mario Golf (USA).zip",
+   "title": "Mario Golf",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Swing",
+     "B": "Shot Type"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/details/mario-golf-game-boy-color-manual"
+   ],
+   "notes": "A starts the gauge, then sets power, then sets impact. Two-player needs a link cable. B also replays the shot before the ball stops. Physical tests pending. No LED assignments.",
+   "popularity_rank": 314
+  },
+  "snes-kirby-s-dream-course": {
+   "id": "snes/Kirby's Dream Course (USA).zip",
+   "title": "Kirby's Dream Course",
+   "core": "lr-snes9x2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Shoot",
+     "B": "Spin/ Power",
+     "Y": "View Map",
+     "L": "Turn 45",
+     "R": "Turn 45"
+    },
+    "P2": {
+     "A": "Shoot",
+     "B": "Spin/ Power",
+     "Y": "View Map",
+     "L": "Turn 45",
+     "R": "Turn 45"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/details/kirbys-dream-course-usa"
+   ],
+   "notes": "While moving: A for extra speed, B for your power. Up/down: fly or roll. Two players take turns. Two players take turns hitting. Manual assigns nothing to X. Physical tests pending. No LED assignments.",
+   "popularity_rank": 315
+  },
+  "gb-gargoyle-s-quest": {
+   "id": "gb/Gargoyle's Quest (USA, Europe).zip",
+   "title": "Gargoyle's Quest",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump/ Hover",
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Gargoyle%27s%20Quest%20%28USA%2C%20Europe%29.pdf"
+   ],
+   "notes": "Press A again in the air to hover. On the map A opens the menu, B cancels. Select does nothing on the overhead map; the manual lists no use for it in action stages. Physical tests pending. No LED assignments.",
+   "popularity_rank": 316
+  },
+  "lifefrce": {
+   "id": "arcade/lifefrce.zip",
+   "title": "Life Force",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Missile"
+    },
+    "P2": {
+     "B": "Fire",
+     "Y": "Missile"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nemesis.c",
+    "controls.dat:salamand"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 317
+  },
+  "salamand": {
+   "id": "arcade/salamand.zip",
+   "title": "Salamander",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Missile"
+    },
+    "P2": {
+     "B": "Fire",
+     "A": "Missile"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_nemesis.cpp",
+    "controls.dat:salamand@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 318
+  },
+  "cninja": {
+   "id": "arcade/cninja.zip",
+   "title": "Caveman Ninja",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_cninja.cpp",
+    "controls.dat:cninja@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 319
+  },
+  "radarscp": {
+   "id": "arcade/radarscp.zip",
+   "title": "Radar Scope",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dkong.c",
+    "controls.dat:radarscp"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 320
+  },
+  "nwarr": {
+   "id": "arcade/nwarr.zip",
+   "title": "Night Warriors - darkstalkers' revenge",
+   "core": "lr-fbalpha2012",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Kick",
+     "Y": "Weak Punch",
+     "A": "Medium Kick",
+     "X": "Medium Punch",
+     "L": "Strong Punch",
+     "R": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Kick",
+     "Y": "Weak Punch",
+     "A": "Medium Kick",
+     "X": "Medium Punch",
+     "L": "Strong Punch",
+     "R": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 321
+  },
+  "columns": {
+   "id": "arcade/columns.zip",
+   "title": "Columns",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Switch Pieces"
+    },
+    "P2": {
+     "B": "Switch Pieces"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/segac2.c",
+    "controls.dat:columns"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 322
+  },
+  "gg-columns": {
+   "id": "gamegear/Columns (USA, Europe).zip",
+   "title": "Columns",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Cycle Gems",
+     "A": "Cycle Gems"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAGameGearManuals/Columns%20%28USA%2C%20Europe%29.pdf",
+    "https://archive.org/details/columns-sega-game-gear-manual"
+   ],
+   "notes": "Down drops the column faster. Two-player mode needs a link cable, so it is one player here. Physical tests pending. No LED assignments.",
+   "popularity_rank": 323,
+   "also": [
+    "mastersystem/Columns (USA, Europe).zip"
+   ]
+  },
+  "pacmania": {
+   "id": "arcade/pacmania.zip",
+   "title": "Pac-Mania",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Bounce",
+     "Y": "Bounce",
+     "X": "Bounce"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos1.c",
+    "controls.dat:pacmania"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 328
+  },
+  "1943": {
+   "id": "arcade/1943.zip",
+   "title": "1943: The Battle of Midway",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Special"
+    },
+    "P2": {
+     "B": "Fire",
+     "Y": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/1943.c",
+    "controls.dat:1943"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 329
+  },
+  "1943kai": {
+   "id": "arcade/1943kai.zip",
+   "title": "1943 Kai: Midway Kaisen",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Special"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_1943.cpp",
+    "https://en.wikipedia.org/wiki/1943_Kai",
+    "controls/game-controls.json 1943 (BUTTON1 Fire, BUTTON2 Special)",
+    "controls.dat:1943kai@mame2010"
+   ],
+   "notes": "A uses fuel. B+A together: loop. Physical tests pending. No LED assignments.",
+   "popularity_rank": 330
+  },
+  "sgemf": {
+   "id": "arcade/sgemf.zip",
+   "title": "Super Gem Fighter Mini Mix",
+   "core": "lr-fbalpha2012",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Special",
+     "A": "Kick"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Special",
+     "A": "Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 331
+  },
+  "fatfury2": {
+   "id": "arcade/fatfury2.zip",
+   "title": "Fatal Fury 2",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Quick Punch",
+     "Y": "Strong Punch",
+     "A": "Quick Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Quick Punch",
+     "Y": "Strong Punch",
+     "A": "Quick Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 332,
+   "also": [
+    "neogeo/fatfury2.zip"
+   ]
+  },
+  "snes-super-bomberman": {
+   "id": "snes/Super Bomberman (USA).zip",
+   "title": "Super Bomberman",
+   "core": "lr-snes9x2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Punch Bomb",
+     "L": "Punch Bomb",
+     "R": "Stop Bomb"
+    },
+    "P2": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Punch Bomb",
+     "L": "Punch Bomb",
+     "R": "Stop Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/download/SNESManuals/Super%20Bomberman%20%28USA%29_djvu.txt"
+   ],
+   "notes": "B, X/R and Y/L need the remote, kick and glove items. Players 3-4 need a multitap. Scan filed as USA is the PAL booklet. 3-4 players need a multitap. Physical tests pending. No LED assignments.",
+   "popularity_rank": 334
+  },
+  "md-shining-force-ii": {
+   "id": "megadrive/Shining Force II (USA).zip",
+   "title": "Shining Force II",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Menu/ Confirm",
+     "B": "Cancel",
+     "A": "Talk/ Search"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAGenesisMegaDriveManuals/Shining%20Force%20II%20%28USA%29.pdf"
+   ],
+   "notes": "In battle, Cancel frees the cursor to look around. Physical tests pending. No LED assignments.",
+   "popularity_rank": 335
+  },
+  "gb-donkey-kong-land": {
+   "id": "gb/Donkey Kong Land (USA, Europe).zip",
+   "title": "Donkey Kong Land",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump/ Swim",
+     "B": "Roll/ Grab"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Donkey%20Kong%20Land%20%28USA%2C%20Europe%29.pdf"
+   ],
+   "notes": "Hold B to carry a barrel, release to throw. Select also dismounts an animal. Physical tests pending. No LED assignments.",
+   "popularity_rank": 336
+  },
+  "snowbros": {
+   "id": "arcade/snowbros.zip",
+   "title": "Snow Bros. - Nick & Tom",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Throw/ Kick",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Throw/ Kick",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_hyperpac.cpp",
+    "Instructions printed on the installed bezel snowbros.png",
+    "controls.dat:snowbros@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 337
+  },
+  "renegade": {
+   "id": "arcade/renegade.zip",
+   "title": "Renegade",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack Left",
+     "Y": "Attack Right",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_renegade.cpp",
+    "https://github.com/mamedev/mame/blob/master/src/mame/technos/renegade.cpp",
+    "controls.dat:renegade@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 339
+  },
+  "a2600-river-raid": {
+   "id": "atari2600/River Raid (USA).zip",
+   "title": "River Raid",
+   "core": "lr-stella2014",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    },
+    "P2": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/stella2014-libretro/blob/f843da44b1828110f697bbc13142cf3b782e2f04",
+    "https://atariage.com/manual_html_page.php?SoftwareID=1255"
+   ],
+   "notes": "Up: faster, Down: slower. Hold Fire for continuous shots. Two players take turns. In two-player games the second player takes turns on the P2 joystick. Physical tests pending. No LED assignments.",
+   "popularity_rank": 340
+  },
+  "nes-blaster-master": {
+   "id": "nes/Blaster Master (USA).zip",
+   "title": "Blaster Master",
+   "core": "lr-fceumm",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump",
+     "B": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/libretro-fceumm/blob/9b884e87057ab293d298aa620ff86c217d88e591",
+    "https://archive.org/download/NESManuals/Blaster%20Master%20%28USA%29_djvu.txt"
+   ],
+   "notes": "Select: leave or enter the tank. On foot A throws grenades. Down+B: special. Grenade function of A applies when Jason is out of the vehicle (manual footnote). Physical tests pending. No LED assignments.",
+   "popularity_rank": 343
+  },
+  "sheriff": {
+   "id": "arcade/sheriff.zip",
+   "title": "Sheriff",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Stick\u00a02 Right",
+     "Y": "Stick\u00a02 Left",
+     "X": "Stick\u00a02 Up",
+     "B": "Down/ Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/8080bw_drivers.c",
+    "input type"
+   ],
+   "notes": "These buttons stand in for the second stick. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 344
+  },
+  "gaiden": {
+   "id": "arcade/gaiden.zip",
+   "title": "Ninja Gaiden",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "X": "Grab",
+     "B": "Attack",
+     "Y": "Jump"
+    },
+    "P2": {
+     "X": "Grab",
+     "B": "Attack",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gaiden.c",
+    "https://r.mprd.se/MAME/manuals/arcade/gaiden.pdf",
+    "https://raw.githubusercontent.com/jotego/jtcores/master/cores/gaiden/cfg/mame2mra.toml",
+    "https://www.gamesdatabase.org/mame-rom/gaiden",
+    "mame2003 source: src/drivers/gaiden.c INPUT_PORTS",
+    "controls.dat:shadoww"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 345
+  },
+  "shadoww": {
+   "id": "arcade/shadoww.zip",
+   "title": "Shadow Warriors",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Grab",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Grab",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_gaiden.cpp",
+    "https://r.mprd.se/MAME/manuals/arcade/gaiden.pdf",
+    "https://raw.githubusercontent.com/jotego/jtcores/master/cores/gaiden/cfg/mame2mra.toml",
+    "https://www.gamesdatabase.org/mame-rom/shadoww",
+    "mame2003 source: src/drivers/gaiden.c INPUT_PORTS",
+    "controls.dat:shadoww@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 346
+  },
+  "rygar": {
+   "id": "arcade/rygar.zip",
+   "title": "Rygar",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_tecmo.cpp",
+    "history.dat"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 347
+  },
+  "scramble": {
+   "id": "arcade/scramble.zip",
+   "title": "Scramble",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Laser",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/galaxian/d_galaxian.cpp",
+    "library data related_controls (controls.dat)",
+    "https://adb.arcadeitalia.net/?mame=scramble"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 348
+  },
+  "sinistar": {
+   "id": "arcade/sinistar.zip",
+   "title": "Sinistar",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Sinibomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/williams.c",
+    "controls.dat:sinistar"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 349
+  },
+  "psx-battle-arena-toshinden": {
+   "id": "psx/Battle Arena Toshinden (USA).chd",
+   "title": "Battle Arena Toshinden",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Weak Slash",
+     "X": "Hard Slash",
+     "B": "Weak Kick",
+     "A": "Hard Kick",
+     "L": "Roll Front",
+     "R": "Roll Front",
+     "RT": "Roll Back"
+    },
+    "P2": {
+     "Y": "Weak Slash",
+     "X": "Hard Slash",
+     "B": "Weak Kick",
+     "A": "Hard Kick",
+     "L": "Roll Front",
+     "R": "Roll Front",
+     "RT": "Roll Back"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://www.gamesdatabase.org/Media/SYSTEM/Sony_Playstation//Manual/formated/Battle_Arena_Toshinden_-_1995_-_Sony_Computer_Entertainment.pdf",
+    "https://archive.org/details/battle-arena-toshinden-the-unauthorized-edition",
+    "https://almarsguides.com/retro/walkthroughs/ps1/games/battlearenatoshinden1/misc/controls/"
+   ],
+   "notes": "Tap Down twice to dodge. Hold away from the enemy to block. The printed table in the US manual swaps Circle and Square (Circle soft weapon, Square strong kick), but the options screenshot in the same manual, the US strategy book and a USA control list all show Square = weak slash and Circle = hard kick; the screenshot layout is used here. Worth one cabinet test. Physical tests pending. No LED assignments.",
+   "popularity_rank": 350
+  },
+  "punchout": {
+   "id": "arcade/punchout.zip",
+   "title": "Punch-out!!",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Left Punch",
+     "Y": "Hook Uppercut",
+     "A": "Right Punch"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_punchout.cpp",
+    "controls.dat:punchout@mame2010"
+   ],
+   "notes": "This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 351
+  },
+  "psx-simpsons-the-wrestling": {
+   "id": "psx/Simpsons, The - Wrestling (USA).PBP",
+   "title": "The Simpsons Wrestling",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Light Attack",
+     "X": "Medium Attack",
+     "A": "Heavy Attack",
+     "B": "Jump",
+     "L": "Grab/ Pin",
+     "R": "Taunt",
+     "RT": "Taunt"
+    },
+    "P2": {
+     "Y": "Light Attack",
+     "X": "Medium Attack",
+     "A": "Heavy Attack",
+     "B": "Jump",
+     "L": "Grab/ Pin",
+     "R": "Taunt",
+     "RT": "Taunt"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Simpsons%2C%20The%20-%20Wrestling%20%28USA%29.pdf",
+    "https://psxdatacenter.com/games/U/T/SLUS-01227.html"
+   ],
+   "notes": "Tap Light Attack for combos. Pin when the opponent is down. Physical tests pending. No LED assignments.",
+   "popularity_rank": 352
+  },
+  "sg1000-choplifter": {
+   "id": "sg-1000/Choplifter (Japan).zip",
+   "title": "Choplifter",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire/ Bomb",
+     "A": "Turn"
+    },
+    "P2": {
+     "B": "Fire/ Bomb",
+     "A": "Turn"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://www.smspower.org/Scans/Choplifter-SG-JP-Manual",
+    "https://www.smspower.org/Games/Choplifter-SG"
+   ],
+   "notes": "Hold Turn to reverse, tap to face front. Facing front, B drops bombs. Two players take turns. Two players take turns, and player 2 uses their own stick (player 2 controls), not player 1\u2019s. Physical tests pending. No LED assignments.",
+   "popularity_rank": 354
+  },
+  "sg1000-elevator-action": {
+   "id": "sg-1000/Elevator Action (Japan).zip",
+   "title": "Elevator Action",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/retrokit-manuals/sg-1000/sg-1000-compressed.zip/Elevator%20Action%20%28ja%29.pdf",
+    "https://www.smspower.org/Games/ElevatorAction-SG"
+   ],
+   "notes": "Up/Down moves the elevator; Down also ducks. A jump into an enemy kicks. Two players take turns. Two players take turns, and player 2 uses their own stick (player 2 controls), not player 1\u2019s. Physical tests pending. No LED assignments.",
+   "popularity_rank": 355
+  },
+  "gbc-pokemon-pinball": {
+   "id": "gbc/Pokemon Pinball (USA).zip",
+   "title": "Pok\u00e9mon Pinball",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Right Flipper",
+     "B": "Tilt Left"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyColorManuals/Pokemon%20Pinball%20%28USA%29.pdf"
+   ],
+   "notes": "A also launches the ball. Stick Down tilts right. Default key configuration; it can be changed in the game options. Physical tests pending. No LED assignments.",
+   "popularity_rank": 356
+  },
+  "snes-mega-man-x2": {
+   "id": "snes/Mega Man X2 (USA).zip",
+   "title": "Mega Man X2",
+   "core": "lr-snes9x2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Dash",
+     "B": "Jump",
+     "Y": "Shoot",
+     "L": "Change Weapon",
+     "R": "Change Weapon"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/download/SNESManuals/Mega%20Man%20X2%20%28USA%29_djvu.txt",
+    "https://strategywiki.org/wiki/Mega_Man_X2/Controls"
+   ],
+   "notes": "Hold Y to charge. Tap B against a wall to climb. Sources say L and R cycle weapons but not which one goes forward. Physical tests pending. No LED assignments.",
+   "popularity_rank": 358
+  },
+  "gg-super-off-road": {
+   "id": "gamegear/Super Off Road (USA, Europe).zip",
+   "title": "Super Off Road",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas",
+     "A": "Nitro"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/retrokit-manuals/gamegear/gamegear-compressed.zip/Super%20Off%20Road%20%28en%29.pdf"
+   ],
+   "notes": "Two-player mode needs a link cable, so it is one player here. Physical tests pending. No LED assignments.",
+   "popularity_rank": 359
+  },
+  "lastblad": {
+   "id": "arcade/lastblad.zip",
+   "title": "Bakumatsu Roman: Gekka no Kenshi",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Slash",
+     "Y": "Kick",
+     "A": "Strong Slash",
+     "X": "Repel"
+    },
+    "P2": {
+     "B": "Weak Slash",
+     "Y": "Kick",
+     "A": "Strong Slash",
+     "X": "Repel"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 360,
+   "also": [
+    "neogeo/lastblad.zip"
+   ]
+  },
+  "hangonjr": {
+   "id": "arcade/hangonjr.zip",
+   "title": "Hang-on Jr.",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {}
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/segasyse.c"
+   ],
+   "notes": "Trackball works. Physical tests pending. No LED assignments.",
+   "popularity_rank": 362
+  },
+  "sg1000-hang-on-ii": {
+   "id": "sg-1000/Hang-On II (Japan).zip",
+   "title": "Hang-On II",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Brake",
+     "A": "Gas"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://www.smspower.org/Scans/HangOnII-SG-JP-Manual",
+    "https://www.smspower.org/Games/HangOnII-SG"
+   ],
+   "notes": "Down shifts up, Up shifts down. Physical tests pending. No LED assignments.",
+   "popularity_rank": 363
+  },
+  "gg-tails-adventures": {
+   "id": "gamegear/Tails Adventures (World).zip",
+   "title": "Tails Adventures",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Use Item",
+     "A": "Jump/ Fly"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/manual-pt-tailsadventure-gg/manual-pt-tailsadventure.pdf"
+   ],
+   "notes": "Hold Up and press Jump twice to fly. Start, then Left/Right, changes item. Physical tests pending. No LED assignments.",
+   "popularity_rank": 364
+  },
+  "pce-die-hard": {
+   "id": "pcengine/Die Hard (Japan).zip",
+   "title": "Die Hard",
+   "core": "lr-beetle-pce-fast",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump",
+     "B": "Shoot/ Punch"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/beetle-pce-fast-libretro/blob/b29972b83e54599239781efd6c0c2d77ad65f3b7",
+    "https://archive.org/download/retrokit-manuals/pcengine/pcengine-compressed.zip/Die%20Hard%20%28ja%29.pdf"
+   ],
+   "notes": "B punches when you have no weapon. Physical tests pending. No LED assignments.",
+   "popularity_rank": 365
+  },
+  "donpachi": {
+   "id": "arcade/donpachi.zip",
+   "title": "DonPachi",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot/ Laser",
+     "Y": "Auto Fire",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot/ Laser",
+     "Y": "Auto Fire",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cave/d_donpachi.cpp",
+    "Instructions printed on the installed bezel donpachi.png",
+    "https://adb.arcadeitalia.net/?mame=donpachi (arcade-history text)"
+   ],
+   "notes": "Tap for shots, hold for the laser. Physical tests pending. No LED assignments.",
+   "popularity_rank": 366
+  },
+  "md-battletoads-double-dragon": {
+   "id": "megadrive/Battletoads & Double Dragon (USA).zip",
+   "title": "Battletoads & Double Dragon",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Attack",
+     "B": "Jump",
+     "A": "Attack"
+    },
+    "P2": {
+     "Y": "Attack",
+     "B": "Jump",
+     "A": "Attack"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://almarsguides.com/retro/walkthroughs/genesis/games/battletoadsdoubledragon/misc/controls/"
+   ],
+   "notes": "Tap Left or Right twice to run. Single secondary source; Genesis manual not found. The Retro-Bit reprint manual on archive.org is the NES version. Physical tests pending. No LED assignments.",
+   "popularity_rank": 367
+  },
+  "sms-impossible-mission": {
+   "id": "mastersystem/Impossible Mission (Europe).zip",
+   "title": "Impossible Mission",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAMasterSystemManuals/Impossible%20Mission%20%28Europe%29_djvu.txt"
+   ],
+   "notes": "Both buttons are the same. In terminals they select; Up searches or rides lifts. Manual: \"Button 1 = Start/Somersault/Terminal and Computer Functions, Button 2 = As Button 1\". Physical tests pending. No LED assignments.",
+   "popularity_rank": 368
+  },
+  "hook": {
+   "id": "arcade/hook.zip",
+   "title": "Hook",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp",
+    "Instructions printed on the installed bezel hook.png"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 369
+  },
+  "kchamp": {
+   "id": "arcade/kchamp.zip",
+   "title": "Karate Champ",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Stick\u00a02 Right",
+     "Y": "Stick\u00a02 Left",
+     "X": "Stick\u00a02 Up",
+     "B": "Stick\u00a02 Down"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/kchamp.c",
+    "input type"
+   ],
+   "notes": "These buttons stand in for the second stick. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 370
+  },
+  "ddragon2": {
+   "id": "arcade/ddragon2.zip",
+   "title": "Double Dragon II - The Revenge",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack Left",
+     "Y": "Attack Right",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack Left",
+     "Y": "Attack Right",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_ddragon.cpp",
+    "https://adb.arcadeitalia.net/?mame=ddragon2 (arcade-history text).json (arcade-history text)",
+    "Instructions printed on the installed bezel ddragon2.png",
+    "controls.dat:ddragon2@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 372
+  },
+  "superpac": {
+   "id": "arcade/superpac.zip",
+   "title": "Super Pac-Man",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Super Speed"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superpac.c",
+    "controls.dat:superpac"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 373
+  },
+  "bnzabros": {
+   "id": "arcade/bnzabros.zip",
+   "title": "Bonanza Bros.",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Jump"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system24.c",
+    "https://images.launchbox-app.com/419b2bfc-70f5-43ae-a0f3-ad948183da58.jpg",
+    "https://images.launchbox-app.com/0dc5a051-c6fd-4911-8f39-99b439e2b282.png"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 374
+  },
+  "opwolf": {
+   "id": "arcade/opwolf.zip",
+   "title": "Operation Wolf",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Rocket Gun"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_taitomisc.cpp",
+    "controls.dat:opwolf@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 375
+  },
+  "gbc-mickey-s-speedway-usa": {
+   "id": "gbc/Mickey's Speedway USA (USA).zip",
+   "title": "Mickey's Speedway USA",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Gas",
+     "B": "Brake"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyColorManuals/Mickey%27s%20Speedway%20USA%20%28USA%29.pdf"
+   ],
+   "notes": "Up: use power-up. Down: drop it behind you. B also reverses in Driving School. The manual control page lists no function for Select. Two-player needs a link cable. Physical tests pending. No LED assignments.",
+   "popularity_rank": 376
+  },
+  "kof99": {
+   "id": "arcade/kof99.zip",
+   "title": "The King of Fighters '99 : Millennium Battle",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 377,
+   "also": [
+    "neogeo/kof99.zip"
+   ]
+  },
+  "psx-king-of-fighters-99-the": {
+   "id": "psx/King of Fighters '99, The (USA).chd",
+   "title": "The King of Fighters '99",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Light Punch",
+     "A": "Light Kick",
+     "Y": "Strong Punch",
+     "X": "Strong Kick",
+     "R": "Special 1",
+     "RT": "Special 2",
+     "L": "Special 3"
+    },
+    "P2": {
+     "B": "Light Punch",
+     "A": "Light Kick",
+     "Y": "Strong Punch",
+     "X": "Strong Kick",
+     "R": "Special 1",
+     "RT": "Special 2",
+     "L": "Special 3"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://psxdatacenter.com/games/U/T/SLUS-01332.html",
+    "https://almarsguides.com/retro/walkthroughs/ps1/games/thekingoffighters99/misc/controls/"
+   ],
+   "notes": "Special 4 is on the Hotkey button and may not work in play. Two secondary sources agree; neither explains what Special 1-4 do (probably button combinations). No PlayStation manual found. 'Special 4' is only on L2, which is the cabinet's Hotkey button. Physical tests pending. No LED assignments.",
+   "popularity_rank": 379
+  },
+  "redearth": {
+   "id": "arcade/redearth.zip",
+   "title": "Red Earth",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Kick",
+     "Y": "Weak Punch",
+     "A": "Medium Kick",
+     "X": "Medium Punch",
+     "L": "Strong Punch",
+     "R": "Strong Kick",
+     "RT": "All Kicks"
+    },
+    "P2": {
+     "B": "Weak Kick",
+     "Y": "Weak Punch",
+     "A": "Medium Kick",
+     "X": "Medium Punch",
+     "L": "Strong Punch",
+     "R": "Strong Kick",
+     "RT": "All Kicks"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/cps3/d_cps3.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 380
+  },
+  "aerofgt": {
+   "id": "arcade/aerofgt.zip",
+   "title": "Aero Fighters",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Fire",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_aerofgt.cpp",
+    "controls.dat:aerofgt@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 381
+  },
+  "pce-bomberman-94": {
+   "id": "pcengine/Bomberman '94 (Japan).zip",
+   "title": "Bomberman '94",
+   "core": "lr-beetle-pce-fast",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Bomb",
+     "B": "Item/ Ability"
+    },
+    "P2": {
+     "A": "Bomb",
+     "B": "Item/ Ability"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/beetle-pce-fast-libretro/blob/b29972b83e54599239781efd6c0c2d77ad65f3b7",
+    "https://archive.org/download/jp_Bomber94/jp_Bomber94.pdf"
+   ],
+   "notes": "B sets off remote bombs, stops kicked bombs, or uses your Rooey's skill. Players 2-4 need a multitap. The game supports 5 players in battle mode; 4 is the cabinet limit. Players 2-4 need the PC Engine multitap. Normal game is one player. Physical tests pending. No LED assignments.",
+   "popularity_rank": 382
+  },
+  "gb-tennis": {
+   "id": "gb/Tennis (World).zip",
+   "title": "Tennis",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Strong Shot",
+     "B": "Lob/ Weak"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Tennis%20%28World%29.pdf"
+   ],
+   "notes": "Serve: A tosses the ball, then A hits a fast serve or B a slow one. Select only changes the score display while paused. Two-player needs a link cable. Physical tests pending. No LED assignments.",
+   "popularity_rank": 383
+  },
+  "gb-mario-s-picross": {
+   "id": "gb/Mario's Picross (USA, Europe).zip",
+   "title": "Mario's Picross",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Chisel",
+     "B": "Mark X"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Mario%27s%20Picross%20%28USA%2C%20Europe%29.pdf"
+   ],
+   "notes": "Manual lists no in-puzzle use for Select (only file erasing). Physical tests pending. No LED assignments.",
+   "popularity_rank": 384
+  },
+  "blktiger": {
+   "id": "arcade/blktiger.zip",
+   "title": "Black Tiger",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Mace",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_blktiger.cpp",
+    "controls.dat:blktiger@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 385
+  },
+  "rallyx": {
+   "id": "arcade/rallyx.zip",
+   "title": "Rally X",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Smoke Screen"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_rallyx.cpp",
+    "https://images.launchbox-app.com/4cc1f8ae-eb93-4a06-a906-1507b666fade.png",
+    "https://www.gamesdatabase.org/mame-rom/rallyx"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 386
+  },
+  "slammast": {
+   "id": "arcade/slammast.zip",
+   "title": "Saturday Night Slam Masters",
+   "core": "lr-fbneo",
+   "active_stations": 4,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    },
+    "P3": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    },
+    "P4": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 389
+  },
+  "snes-saturday-night-slam-masters": {
+   "id": "snes/Saturday Night Slam Masters (Europe).zip",
+   "title": "Saturday Night Slam Masters",
+   "core": "lr-snes9x2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Attack",
+     "B": "Jump",
+     "A": "Pin"
+    },
+    "P2": {
+     "Y": "Attack",
+     "B": "Jump",
+     "A": "Pin"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/details/saturday-night-slam-masters-usa"
+   ],
+   "notes": "Toward enemy+Y: grab. Tap forward twice to run; if pinned, mash all buttons. Players 3-4 need a multitap. US manual used for the European release; 3-4 players in Team Battle Royal need a multitap. Physical tests pending. No LED assignments.",
+   "popularity_rank": 390
+  },
+  "mbombrd": {
+   "id": "arcade/mbombrd.zip",
+   "title": "Muscle Bomber Duo : Ultimate Team Battle",
+   "core": "lr-fbneo",
+   "active_stations": 4,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    },
+    "P3": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    },
+    "P4": {
+     "B": "Attack",
+     "Y": "Pin",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 391
+  },
+  "spelunkr": {
+   "id": "arcade/spelunkr.zip",
+   "title": "Spelunker",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m62.cpp",
+    "https://github.com/MiSTer-devel/Distribution_MiSTer (_Arcade MRA button names)",
+    "https://strategywiki.org (strategywiki.json)"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 394
+  },
+  "gg-dynamite-headdy": {
+   "id": "gamegear/Dynamite Headdy (USA, Europe).zip",
+   "title": "Dynamite Headdy",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAGameGearManuals/Dynamite%20Headdy%20%28USA%2C%20Europe%29.pdf"
+   ],
+   "notes": "The stick aims the head attack. Physical tests pending. No LED assignments.",
+   "popularity_rank": 396
+  },
+  "sms-dynamite-headdy": {
+   "id": "mastersystem/Dynamite Headdy (Brazil).zip",
+   "title": "Dynamite Headdy",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://gopherproxy.meulie.net/gopher.endangeredsoft.org/0/gamefaqs-archive/sms/dynamite-headdy/FAQ_Walkthrough-by--IceQueenZer0.txt",
+    "https://archive.org/download/SEGAGameGearManuals/Dynamite%20Headdy%20%28USA%2C%20Europe%29_djvu.txt"
+   ],
+   "notes": "Down+Jump: drop from a platform. Master System guide and the Game Gear manual (parent version) agree. Physical tests pending. No LED assignments.",
+   "popularity_rank": 397
+  },
+  "gunfight": {
+   "id": "arcade/gunfight.zip",
+   "title": "Gun Fight",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot"
+    },
+    "P2": {
+     "B": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/8080bw_drivers.c",
+    "library data history (arcade-history): the trigger button fires"
+   ],
+   "notes": "Trackball works. Physical tests pending. No LED assignments.",
+   "popularity_rank": 398
+  },
+  "kof95": {
+   "id": "arcade/kof95.zip",
+   "title": "The King of Fighters '95",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 399,
+   "also": [
+    "neogeo/kof95.zip"
+   ]
+  },
+  "chiller": {
+   "id": "arcade/chiller.zip",
+   "title": "Chiller",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/exidy440.c",
+    "controls.dat:chiller"
+   ],
+   "notes": "Trackball works. Physical tests pending. No LED assignments.",
+   "popularity_rank": 403
+  },
+  "twinbee": {
+   "id": "arcade/twinbee.zip",
+   "title": "Twinbee",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_nemesis.cpp",
+    "https://github.com/MiSTer-devel/Distribution_MiSTer (_Arcade MRA button names)"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 404
+  },
+  "gb-mega-man-dr-wily-s-revenge": {
+   "id": "gb/Mega Man - Dr. Wily's Revenge (USA).zip",
+   "title": "Mega Man: Dr. Wily's Revenge",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump",
+     "B": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Mega%20Man%20-%20Dr.%20Wily%27s%20Revenge%20%28USA%29.pdf",
+    "https://strategywiki.org/wiki/Mega_Man:_Dr._Wily's_Revenge/Gameplay"
+   ],
+   "notes": "Start: choose a weapon. Neither source lists a use for Select. Physical tests pending. No LED assignments.",
+   "popularity_rank": 406
+  },
+  "revx": {
+   "id": "arcade/revx.zip",
+   "title": "Revolution X",
+   "core": "lr-mame2010",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "A": "Fire",
+     "B": "Bomb"
+    },
+    "P2": {
+     "A": "Fire",
+     "B": "Bomb"
+    },
+    "P3": {
+     "A": "Fire",
+     "B": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/midxunit.c",
+    "controls.dat:revx"
+   ],
+   "notes": "Trackball works. Physical tests pending. No LED assignments.",
+   "popularity_rank": 407
+  },
+  "psx-star-wars-masters-of-teras-kasi": {
+   "id": "psx/Star Wars - Masters of Teras Kasi (USA).chd",
+   "title": "Star Wars: Masters of Teras Kasi",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Left Punch",
+     "X": "Right Punch",
+     "B": "Left Kick",
+     "A": "Right Kick",
+     "L": "Sidestep Front",
+     "R": "Run Right",
+     "RT": "Draw Weapon"
+    },
+    "P2": {
+     "Y": "Left Punch",
+     "X": "Right Punch",
+     "B": "Left Kick",
+     "A": "Right Kick",
+     "L": "Sidestep Front",
+     "R": "Run Right",
+     "RT": "Draw Weapon"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Star%20Wars%20-%20Masters%20of%20Teras%20Kasi%20%28USA%29.pdf"
+   ],
+   "notes": "Sidestep Back is on the Hotkey button and may not work in play. Weapon out: X overhead, Y/A side strikes, B kick. 'Sidestep Back' is only on L2, which is the cabinet's Hotkey button. Physical tests pending. No LED assignments.",
+   "popularity_rank": 408
+  },
+  "klax": {
+   "id": "arcade/klax.zip",
+   "title": "Klax",
+   "core": "lr-mame2000",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Start/ Flip"
+    },
+    "P2": {
+     "B": "Start/ Flip"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2000-libretro/blob/bb37cc6abedc05e7ca0708500a4c80e6949b9521/src/drivers/klax.c",
+    "controls.dat:klax"
+   ],
+   "notes": "This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 409
+  },
+  "pce-klax": {
+   "id": "pcengine/Klax (Japan).zip",
+   "title": "Klax",
+   "core": "lr-beetle-pce-fast",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Flip Tile"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/beetle-pce-fast-libretro/blob/b29972b83e54599239781efd6c0c2d77ad65f3b7",
+    "https://archive.org/download/NECTurboGrafx-16Manuals/Klax%20%28USA%29.pdf"
+   ],
+   "notes": "Catch tiles and flip them into the bins, three or more in a row. From the US manual; it gives button II no use in play. Physical tests pending. No LED assignments.",
+   "popularity_rank": 410
+  },
+  "nes-r-c-pro-am": {
+   "id": "nes/R.C. Pro-Am (USA).zip",
+   "title": "R.C. Pro-Am",
+   "core": "lr-fceumm",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Fire/ Horn",
+     "B": "Gas"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/libretro-fceumm/blob/9b884e87057ab293d298aa620ff86c217d88e591",
+    "https://archive.org/download/NESManuals/R.C.%20Pro-Am%20%28USA%29_djvu.txt"
+   ],
+   "notes": "A fires the missile or bomb you carry. Physical tests pending. No LED assignments.",
+   "popularity_rank": 411
+  },
+  "athena": {
+   "id": "arcade/athena.zip",
+   "title": "Athena",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump",
+     "A": "Attack"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp",
+    "controls.dat:athena@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 412
+  },
+  "aliensyn": {
+   "id": "arcade/aliensyn.zip",
+   "title": "Alien Syndrome",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    },
+    "P2": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp",
+    "controls.dat:aliensyn@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 413
+  },
+  "psx-rampage-2-universal-tour": {
+   "id": "psx/Rampage 2 - Universal Tour (USA).PBP",
+   "title": "Rampage 2: Universal Tour",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Kick",
+     "X": "Jump",
+     "A": "Special"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Kick",
+     "X": "Jump",
+     "A": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Rampage%202%20-%20Universal%20Tour%20%28USA%29.pdf",
+    "https://psxdatacenter.com/games/U/R/SLUS-00742.html"
+   ],
+   "notes": "Tap Jump rapidly to flap. Down+Jump on a roof: stomp. Player 3 needs a multitap. Three players need the multitap enabled in the emulator core; controls for each pad are the same. Physical tests pending. No LED assignments.",
+   "popularity_rank": 415,
+   "also": [
+    "psx/Rampage 2 - Universal Tour (USA).chd"
+   ]
+  },
+  "tnzs": {
+   "id": "arcade/tnzs.zip",
+   "title": "The NewZealand Story",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_tnzs.cpp",
+    "https://images.launchbox-app.com/70cd6a08-cc48-4fde-b238-980f3d705f6c.png"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 418
+  },
+  "kotm": {
+   "id": "arcade/kotm.zip",
+   "title": "King of the Monsters",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Run",
+     "A": "Kick"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Run",
+     "A": "Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 420,
+   "also": [
+    "neogeo/kotm.zip"
+   ]
+  },
+  "pitfight": {
+   "id": "arcade/pitfight.zip",
+   "title": "Pit Fighter",
+   "core": "lr-mame2003",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Kick",
+     "X": "Start/ Jump"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Kick",
+     "X": "Start/ Jump"
+    },
+    "P3": {
+     "B": "Punch",
+     "Y": "Kick",
+     "X": "Start/ Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/atarig1.c",
+    "controls.dat:pitfight"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 422
+  },
+  "kof2003": {
+   "id": "arcade/kof2003.zip",
+   "title": "The King of Fighters 2003",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 423,
+   "also": [
+    "neogeo/kof2003.zip"
+   ]
+  },
+  "md-teenage-mutant-ninja-turtles-the-hyperst": {
+   "id": "megadrive/Teenage Mutant Ninja Turtles - The Hyperstone Heist (USA).zip",
+   "title": "Teenage Mutant Ninja Turtles: The Hyperstone Heist",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Attack",
+     "B": "Jump",
+     "A": "Dash"
+    },
+    "P2": {
+     "Y": "Attack",
+     "B": "Jump",
+     "A": "Dash"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAGenesisMegaDriveManuals/Teenage%20Mutant%20Ninja%20Turtles%20-%20The%20Hyperstone%20Heist%20%28USA%29.pdf"
+   ],
+   "notes": "Attack+Jump together: special attack (costs energy). Push a direction with Dash. Physical tests pending. No LED assignments.",
+   "popularity_rank": 426
+  },
+  "mpatrol": {
+   "id": "arcade/mpatrol.zip",
+   "title": "Moon Patrol",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Jump",
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mpatrol.c",
+    "controls.dat:mpatrol"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 427
+  },
+  "panic": {
+   "id": "arcade/panic.zip",
+   "title": "Space Panic",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Dig Hole",
+     "Y": "Fill Hole"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/cosmic.c",
+    "controls.dat:panic"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 428
+  },
+  "solomon": {
+   "id": "arcade/solomon.zip",
+   "title": "Solomon's Key",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Block",
+     "A": "Fireball"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_solomon.cpp",
+    "https://images.launchbox-app.com/efd6a74e-5b9b-4662-9ae5-63165bc9a6a3.png",
+    "https://adb.arcadeitalia.net/?mame=solomon : CREATE BLOCK/DESTROY BLOCK, MAGIC",
+    "https://strategywiki.org/wiki/Solomon%27s_Key/Gameplay",
+    "history.dat"
+   ],
+   "notes": "B makes or removes a block. Joystick up: jump. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 429
+  },
+  "kof2000": {
+   "id": "arcade/kof2000.zip",
+   "title": "The King of Fighters 2000",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 431,
+   "also": [
+    "neogeo/kof2000.zip"
+   ]
+  },
+  "pengo": {
+   "id": "arcade/pengo.zip",
+   "title": "Pengo",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Push"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_pacman.cpp",
+    "controls.dat:pengo@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 433
+  },
+  "karnov": {
+   "id": "arcade/karnov.zip",
+   "title": "Karnov",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Option",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_karnov.cpp",
+    "controls.dat:karnov@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 434
+  },
+  "irobot": {
+   "id": "arcade/irobot.zip",
+   "title": "I, Robot",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/irobot.c",
+    "https://images.launchbox-app.com/479e15d8-148b-42ff-a34a-7269ff1c91f2.png",
+    "https://images.launchbox-app.com/7cebd5d8-b205-4ef1-9b76-27f0e96a1c31.png",
+    "controls.dat:irobot"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 435
+  },
+  "term2": {
+   "id": "arcade/term2.zip",
+   "title": "Terminator 2 - Judgment Day",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Trigger",
+     "B": "Bomb"
+    },
+    "P2": {
+     "A": "Trigger",
+     "B": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/midyunit.c",
+    "controls.dat:term2"
+   ],
+   "notes": "Trackball works. Physical tests pending. No LED assignments.",
+   "popularity_rank": 436
+  },
+  "cluclu": {
+   "id": "arcade/cluclu.zip",
+   "title": "Vs. Clu Clu Land",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Fire Wave",
+     "B": "Fire Wave"
+    },
+    "P2": {
+     "Y": "Fire Wave",
+     "B": "Fire Wave"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vsnes.c",
+    "https://images.launchbox-app.com/d539ab46-ee1c-4560-9900-b261110da8c7.png",
+    "controls.dat:cluclu"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 437
+  },
+  "rampart": {
+   "id": "arcade/rampart.zip",
+   "title": "Rampart",
+   "core": "lr-mame2003",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "B": "Place/ Fire",
+     "Y": "Rotate/ Fire"
+    },
+    "P2": {
+     "B": "Place/ Fire",
+     "Y": "Rotate/ Fire"
+    },
+    "P3": {
+     "B": "Place/ Fire",
+     "Y": "Rotate/ Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/rampart.c",
+    "controls.dat:rampart"
+   ],
+   "notes": "Trackball works. This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 438
+  },
+  "roadblst": {
+   "id": "arcade/roadblst.zip",
+   "title": "Road Blasters",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas",
+     "L": "Special Weapon",
+     "R": "Special Weapon",
+     "Y": "Lasers"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/atarisy1.c",
+    "https://github.com/mamedev/mame/blob/master/src/mame/atari/atarisy1.cpp",
+    "mame2010 source:  atarisy1.c",
+    "controls.dat:roadblst",
+    "driver"
+   ],
+   "notes": "Trackball works. This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 439
+  },
+  "gbc-kirby-tilt-n-tumble": {
+   "id": "gbc/Kirby - Tilt 'n' Tumble (USA).zip",
+   "title": "Kirby: Tilt 'n' Tumble",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump/ Blast",
+     "B": "Blue Tiles"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyColorManuals/Kirby%20-%20Tilt%20%27n%27%20Tumble%20%28USA%29.pdf"
+   ],
+   "notes": "Kirby moves by tilting the console, so this cannot be played properly here. A: jump, air blast, paddle rafts, show red tiles. Kirby is moved by tilting the console (cartridge accelerometer). Without tilt input the game cannot be played properly on the cabinet. Physical tests pending. No LED assignments.",
+   "popularity_rank": 440
+  },
+  "bosco": {
+   "id": "arcade/bosco.zip",
+   "title": "Bosconian",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bosco.c",
+    "controls.dat:bosco"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 441
+  },
+  "pang": {
+   "id": "arcade/pang.zip",
+   "title": "Pang",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot"
+    },
+    "P2": {
+     "B": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mitchell.cpp",
+    "https://github.com/mamedev/mame/blob/master/src/mame/capcom/mitchell.cpp"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 442
+  },
+  "pang3": {
+   "id": "arcade/pang3.zip",
+   "title": "Pang! 3",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot 1",
+     "A": "Shot 2"
+    },
+    "P2": {
+     "B": "Shot 1",
+     "A": "Shot 2"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 443
+  },
+  "mpang": {
+   "id": "arcade/mpang.zip",
+   "title": "Mighty! Pang",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot 1",
+     "A": "Shot 2"
+    },
+    "P2": {
+     "B": "Shot 1",
+     "A": "Shot 2"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 444
+  },
+  "pce-darius-plus": {
+   "id": "pcengine/Darius Plus (Japan).zip",
+   "title": "Darius Plus",
+   "core": "lr-beetle-pce-fast",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Bomb",
+     "B": "Shot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/beetle-pce-fast-libretro/blob/b29972b83e54599239781efd6c0c2d77ad65f3b7",
+    "https://archive.org/details/dariuspluspcenginehiresscans"
+   ],
+   "notes": "Bomb hits ground targets, Shot hits air targets. Physical tests pending. No LED assignments.",
+   "popularity_rank": 448
+  },
+  "forgottn": {
+   "id": "arcade/forgottn.zip",
+   "title": "Forgotten Worlds",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Turn -",
+     "A": "Turn +",
+     "R": "Attack"
+    },
+    "P2": {
+     "B": "Turn -",
+     "A": "Turn +",
+     "R": "Attack"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "driver"
+   ],
+   "notes": "Some original controls are not connected on this cabinet. Physical tests pending. No LED assignments.",
+   "popularity_rank": 449
+  },
+  "drgninja": {
+   "id": "arcade/drgninja.zip",
+   "title": "Dragonninja",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c",
+    "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp",
+    "mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 451
+  },
+  "gaplus": {
+   "id": "arcade/gaplus.zip",
+   "title": "Gaplus",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gaplus.c",
+    "controls.dat:gaplus"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 452
+  },
+  "harddriv": {
+   "id": "arcade/harddriv.zip",
+   "title": "Hard Drivin'",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/harddriv.c",
+    "input type"
+   ],
+   "notes": "Trackball works. Physical tests pending. No LED assignments.",
+   "popularity_rank": 453
+  },
+  "rainbow": {
+   "id": "arcade/rainbow.zip",
+   "title": "Rainbow Islands",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Rainbow",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/rainbow.c",
+    "controls.dat:rainbow"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 454
+  },
+  "gbc-rainbow-islands": {
+   "id": "gbc/Rainbow Islands (Europe).zip",
+   "title": "Rainbow Islands",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump",
+     "B": "Rainbow"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://almarsguides.com/retro/walkthroughs/gbc/games/rainbow-islands/misc/controls/"
+   ],
+   "notes": "One secondary source; no manual found. Select is not listed. Physical tests pending. No LED assignments.",
+   "popularity_rank": 455
+  },
+  "pitfall2": {
+   "id": "arcade/pitfall2.zip",
+   "title": "Pitfall II",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys1.cpp",
+    "https://adb.arcadeitalia.net/?mame=pitfall2 (arcade-history text)",
+    "controls.dat:pitfall2@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 456
+  },
+  "sg1000-pitfall-ii-the-lost-caverns": {
+   "id": "sg-1000/Pitfall II - The Lost Caverns (Japan).zip",
+   "title": "Pitfall II: The Lost Caverns",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Jump",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://www.smspower.org/Scans/PitfallII-SG-JP-Manual",
+    "https://www.smspower.org/Games/PitfallII-SG"
+   ],
+   "notes": "Jump to grab ropes, balloons and rings. Up/Down climbs ladders. Two players take turns. Two players take turns, and player 2 uses their own stick (player 2 controls), not player 1\u2019s. Physical tests pending. No LED assignments.",
+   "popularity_rank": 457
+  },
+  "lkage": {
+   "id": "arcade/lkage.zip",
+   "title": "The Legend of Kage",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Sword",
+     "A": "Star Knives"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_lkage.cpp",
+    "controls.dat:lkage@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 459
+  },
+  "drgnbstr": {
+   "id": "arcade/drgnbstr.zip",
+   "title": "Dragon Buster",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Sword",
+     "A": "Magic"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_skykid.cpp",
+    "https://github.com/jotego/jtcores (mame2mra.toml button names)",
+    "https://strategywiki.org (strategywiki.json)",
+    "https://images.launchbox-app.com/ee6fbb4f-31b7-4ba5-8dbc-db1e44475574.png"
+   ],
+   "notes": "Push up to jump; push up again in the air for a double jump. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 460
+  },
+  "kof96": {
+   "id": "arcade/kof96.zip",
+   "title": "The King of Fighters '96",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 461,
+   "also": [
+    "neogeo/kof96.zip"
+   ]
+  },
+  "gyruss": {
+   "id": "arcade/gyruss.zip",
+   "title": "Gyruss",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_gyruss.cpp",
+    "controls.dat:gyruss@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 463
+  },
+  "mrdrillr": {
+   "id": "arcade/mrdrillr.zip",
+   "title": "Mr. Driller",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Drill"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos12.c",
+    "https://www.gamesdatabase.org/mame-rom/mrdrillr",
+    "https://images.launchbox-app.com/5310919b-0e89-44a6-a8e6-9cbf2ae40ba7.png",
+    "controls.dat entry (arcade-9.input.json)"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 464
+  },
+  "gb-kirby-s-pinball-land": {
+   "id": "gb/Kirby's Pinball Land (USA, Europe).zip",
+   "title": "Kirby's Pinball Land",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Right Flipper",
+     "B": "Shake"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Kirby%27s%20Pinball%20Land%20%28USA%2C%20Europe%29.pdf"
+   ],
+   "notes": "A also launches the ball. Up shakes the table too. Physical tests pending. No LED assignments.",
+   "popularity_rank": 465
+  },
+  "ccastles": {
+   "id": "arcade/ccastles.zip",
+   "title": "Crystal Castles",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ccastles.c",
+    "controls.dat:ccastles"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 466
+  },
+  "astorm": {
+   "id": "arcade/astorm.zip",
+   "title": "Alien Storm",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Special",
+     "A": "Roll"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Special",
+     "A": "Roll"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys18.cpp",
+    "controls.dat:astorm@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 467
+  },
+  "gorf": {
+   "id": "arcade/gorf.zip",
+   "title": "Gorf",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/astrocde.c",
+    "controls.dat:gorf"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 468
+  },
+  "shdancer": {
+   "id": "arcade/shdancer.zip",
+   "title": "Shadow Dancer",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Ninja Magic",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys18.cpp",
+    "controls.dat:shdancer@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 469
+  },
+  "nes-bomberman-ii": {
+   "id": "nes/Bomberman II (USA).zip",
+   "title": "Bomberman II",
+   "core": "lr-fceumm",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Bomb",
+     "B": "Detonate"
+    },
+    "P2": {
+     "A": "Bomb",
+     "B": "Detonate"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/libretro-fceumm/blob/9b884e87057ab293d298aa620ff86c217d88e591",
+    "https://archive.org/download/NESManuals/Bomberman%20II%20%28USA%29_djvu.txt"
+   ],
+   "notes": "B works after picking up the detonator, normal mode only. Player 3 needs a multitap. Normal mode is one player; VS mode is 2 players, Battle mode 3 players (third player needs a multi-player adapter emulated). Physical tests pending. No LED assignments.",
+   "popularity_rank": 470
+  },
+  "starglad": {
+   "id": "arcade/starglad.zip",
+   "title": "Star Gladiator Episode I: Final Crusade",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Vertical Slash",
+     "X": "Side Slash",
+     "B": "Guard",
+     "A": "Kick"
+    },
+    "P2": {
+     "Y": "Vertical Slash",
+     "X": "Side Slash",
+     "B": "Guard",
+     "A": "Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c",
+    "https://images.launchbox-app.com/437261b9-00fd-4893-8bfc-9032f4502b13.jpg",
+    "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/sony/zn.cpp"
+   ],
+   "notes": "A vertical, B horizontal slash. All three attacks: Plasma Strike. Physical tests pending. No LED assignments.",
+   "popularity_rank": 471
+  },
+  "mslug4": {
+   "id": "arcade/mslug4.zip",
+   "title": "Metal Slug 4",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Grenade",
+     "A": "Jump/ Board",
+     "X": "Slug Attack"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Grenade",
+     "A": "Jump/ Board",
+     "X": "Slug Attack"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 472,
+   "also": [
+    "neogeo/mslug4.zip"
+   ]
+  },
+  "gberet": {
+   "id": "arcade/gberet.zip",
+   "title": "Green Beret",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Weapon",
+     "A": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_gberet.cpp",
+    "controls.dat:gberet@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 474
+  },
+  "battleg": {
+   "id": "arcade/battleg.zip",
+   "title": "Battle Garegga",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot",
+     "Y": "Special Weapon",
+     "X": "Change Formation"
+    },
+    "P2": {
+     "B": "Shot",
+     "Y": "Special Weapon",
+     "X": "Change Formation"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/toaplan2.c",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 475
+  },
+  "gg-spider-man-vs-the-kingpin": {
+   "id": "gamegear/Spider-Man vs. The Kingpin (USA, Europe).zip",
+   "title": "Spider-Man vs. The Kingpin",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch/ Web",
+     "A": "Jump/ Stick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/spider-man-vs-the-kingpin-sega-game-gear-manual/Spiderman_gg_us_manual_11zon.pdf"
+   ],
+   "notes": "B + Left/Right fires web. A+B + Left/Right swings. Tap A twice to stick to a wall. Physical tests pending. No LED assignments.",
+   "popularity_rank": 476
+  },
+  "cybots": {
+   "id": "arcade/cybots.zip",
+   "title": "Cyberbots : Fullmetal Madness",
+   "core": "lr-fbalpha2012",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Low Attack",
+     "Y": "Boost",
+     "A": "High Attack",
+     "X": "Weapon"
+    },
+    "P2": {
+     "B": "Low Attack",
+     "Y": "Boost",
+     "A": "High Attack",
+     "X": "Weapon"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 477
+  },
+  "gg-star-wars": {
+   "id": "gamegear/Star Wars (USA).zip",
+   "title": "Star Wars",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack/ Run",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAGameGearManuals/Star%20Wars%20%28USA%29.pdf"
+   ],
+   "notes": "Hold B to run. Trench: B torpedo, A laser. Start, standing still: character menu. Physical tests pending. No LED assignments.",
+   "popularity_rank": 478
+  },
+  "gbc-r-type-dx": {
+   "id": "gbc/R-Type DX (USA, Europe).zip",
+   "title": "R-Type DX",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Launch Pod",
+     "B": "Fire/ Charge"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyColorManuals/R-Type%20DX%20%28USA%2C%20Europe%29.pdf"
+   ],
+   "notes": "Hold B to charge the cannon. A launches and recalls the Power Pod. Default Normal Fire. The Rapid Fire options (chosen with Select on the start screen) change the functions of A, B and Select. Physical tests pending. No LED assignments.",
+   "popularity_rank": 479
+  },
+  "totcarn": {
+   "id": "arcade/totcarn.zip",
+   "title": "Total Carnage",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "X": "Stick\u00a02 Up",
+     "B": "Stick\u00a02 Down",
+     "Y": "Stick\u00a02 Left",
+     "A": "Stick\u00a02 Right"
+    },
+    "P2": {
+     "X": "Stick\u00a02 Up",
+     "B": "Stick\u00a02 Down",
+     "Y": "Stick\u00a02 Left",
+     "A": "Stick\u00a02 Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midyunit.c",
+    "input type"
+   ],
+   "notes": "These buttons stand in for the second stick. Physical tests pending. No LED assignments.",
+   "popularity_rank": 480
+  },
+  "bladestl": {
+   "id": "arcade/bladestl.zip",
+   "title": "Blades Of Steel",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Fight",
+     "A": "Pass/ Face-off"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Fight",
+     "A": "Pass/ Face-off"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_bladestl.cpp",
+    "controls.dat:bladestl@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 481
+  },
+  "nes-blades-of-steel": {
+   "id": "nes/Blades of Steel (USA).zip",
+   "title": "Blades of Steel",
+   "core": "lr-fceumm",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Shoot",
+     "B": "Pass/ Switch"
+    },
+    "P2": {
+     "A": "Shoot",
+     "B": "Pass/ Switch"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/libretro-fceumm/blob/9b884e87057ab293d298aa620ff86c217d88e591",
+    "https://archive.org/download/NESManuals/Blades%20of%20Steel%20%28USA%29_djvu.txt"
+   ],
+   "notes": "Fight: B punches, A blocks. On defense B switches player. Physical tests pending. No LED assignments.",
+   "popularity_rank": 482
+  },
+  "gb-blades-of-steel": {
+   "id": "gb/Blades of Steel (USA).zip",
+   "title": "Blades of Steel",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Shoot",
+     "B": "Pass/ Switch"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_Game_Boy//Manual/formated/Blades_Of_Steel_-_1991_-_Konami.pdf"
+   ],
+   "notes": "Defence: B switches player. Fights: B jab, A block, Up/Down head or body. A is not used on defence. Select only chooses 1 or 2 players in the menus; two-player needs a link cable. Physical tests pending. No LED assignments.",
+   "popularity_rank": 483
+  },
+  "gba-mario-tennis-power-tour": {
+   "id": "gba/Mario Tennis - Power Tour (USA, Australia) (En,Fr,De,Es,It).zip",
+   "title": "Mario Tennis: Power Tour",
+   "core": "lr-mgba",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Topspin",
+     "B": "Slice",
+     "L": "Cancel/ Dive",
+     "R": "Power Shot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mgba/blob/c9622629653ca844a565a24c94573a96474a4be2",
+    "https://almarsguides.com/retro/walkthroughs/GBA/games/MarioTennisPowerTour/misc/controls/"
+   ],
+   "notes": "A+B: flat shot or smash. A then B: lob, B then A: drop shot. Hold R + A/B: power. Secondary source only. Select is not listed. Physical tests pending. No LED assignments.",
+   "popularity_rank": 484
+  },
+  "congo": {
+   "id": "arcade/congo.zip",
+   "title": "Congo Bongo",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_zaxxon.cpp",
+    "controls.dat:congo@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 485
+  },
+  "psychos": {
+   "id": "arcade/psychos.zip",
+   "title": "Psycho Soldier",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Primary Fire",
+     "A": "Secondary Fire"
+    },
+    "P2": {
+     "B": "Primary Fire",
+     "A": "Secondary Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp",
+    "controls.dat:psychos@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 487
+  },
+  "psx-nba-hangtime": {
+   "id": "psx/NBA Hangtime (USA).chd",
+   "title": "NBA Hangtime",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot/ Block",
+     "X": "Shoot/ Block",
+     "A": "Pass/ Steal",
+     "Y": "Turbo",
+     "L": "Turbo",
+     "R": "Turbo",
+     "RT": "Turbo"
+    },
+    "P2": {
+     "B": "Shoot/ Block",
+     "X": "Shoot/ Block",
+     "A": "Pass/ Steal",
+     "Y": "Turbo",
+     "L": "Turbo",
+     "R": "Turbo",
+     "RT": "Turbo"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/details/nba-hangtime-ps-1",
+    "https://psxdatacenter.com/games/U/N/SLUS-00329.html"
+   ],
+   "notes": "Defense: Steal+Turbo is a hard shove. Players 3-4 need a multitap. Players 3-4 need the multitap enabled in the emulator core; controls for each pad are the same. Physical tests pending. No LED assignments.",
+   "popularity_rank": 488
+  },
+  "psx-contra-legacy-of-war": {
+   "id": "psx/Contra - Legacy of War (USA).PBP",
+   "title": "Contra: Legacy of War",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Jump",
+     "Y": "Lie Down",
+     "X": "Next Weapon",
+     "L": "Strafe",
+     "R": "Strafe",
+     "RT": "Bomb"
+    },
+    "P2": {
+     "B": "Fire",
+     "A": "Jump",
+     "Y": "Lie Down",
+     "X": "Next Weapon",
+     "L": "Strafe",
+     "R": "Strafe",
+     "RT": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Contra%20-%20Legacy%20of%20War%20%28USA%29.pdf",
+    "https://psxdatacenter.com/games/U/C/SLUS-00288.html"
+   ],
+   "notes": "Strafe toggles on and off. Physical tests pending. No LED assignments.",
+   "popularity_rank": 490
+  },
+  "bombjack": {
+   "id": "arcade/bombjack.zip",
+   "title": "Bomb Jack",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_bombjack.cpp",
+    "controls.dat:bombjack@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 491
+  },
+  "sg1000-bomb-jack": {
+   "id": "sg-1000/Bomb Jack (Japan).zip",
+   "title": "Bomb Jack",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Jump",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/retrokit-manuals/sg-1000/sg-1000-compressed.zip/Bomb%20Jack%20%28en%29.pdf",
+    "https://www.smspower.org/Games/BombJack-SG"
+   ],
+   "notes": "Two players take turns. Two players take turns, and player 2 uses their own stick (player 2 controls), not player 1\u2019s. Physical tests pending. No LED assignments.",
+   "popularity_rank": 492
+  },
+  "citycon": {
+   "id": "arcade/citycon.zip",
+   "title": "City Connection",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_citycon.cpp",
+    "controls.dat:citycon@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 493
+  },
+  "kof2001": {
+   "id": "arcade/kof2001.zip",
+   "title": "The King of Fighters 2001",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 494,
+   "also": [
+    "neogeo/kof2001.zip"
+   ]
+  },
+  "toki": {
+   "id": "arcade/toki.zip",
+   "title": "Toki",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_toki.cpp",
+    "controls.dat:toki@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 497
+  },
+  "rbffspec": {
+   "id": "arcade/rbffspec.zip",
+   "title": "Real Bout Fatal Fury Special",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Power Attack",
+     "A": "Kick",
+     "X": "Change Plane"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Power Attack",
+     "A": "Kick",
+     "X": "Change Plane"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 498,
+   "also": [
+    "neogeo/rbffspec.zip"
+   ]
+  },
+  "avspirit": {
+   "id": "arcade/avspirit.zip",
+   "title": "Avenging Spirit",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp",
+    "controls.dat:avspirit@mame2010",
+    "history.dat"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 500
+  },
+  "psx-chocobo-racing": {
+   "id": "psx/Chocobo Racing (USA).chd",
+   "title": "Chocobo Racing",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Gas",
+     "B": "Brake",
+     "X": "Reverse",
+     "L": "Use Ability",
+     "R": "Magic Stone"
+    },
+    "P2": {
+     "Y": "Gas",
+     "B": "Brake",
+     "X": "Reverse",
+     "L": "Use Ability",
+     "R": "Magic Stone"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Chocobo%20Racing%20%28USA%29.pdf"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 501
+  },
+  "a2600-raiders-of-the-lost-ark": {
+   "id": "atari2600/Raiders of the Lost Ark (USA).zip",
+   "title": "Raiders of the Lost Ark",
+   "core": "lr-stella2014",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Drop Item"
+    },
+    "P2": {
+     "B": "Use Item"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/stella2014-libretro/blob/f843da44b1828110f697bbc13142cf3b782e2f04",
+    "https://atariage.com/manual_html_page.php?SoftwareID=1240"
+   ],
+   "notes": "Needs both sticks: the Player 2 stick moves Indy, and Player 2's B button uses the item. One player uses two controllers. Left port (P1): inventory cursor, Fire drops. Right port (P2): move Indy, Fire uses the selected item. Physical tests pending. No LED assignments.",
+   "popularity_rank": 502
+  },
+  "twinspri": {
+   "id": "arcade/twinspri.zip",
+   "title": "Twinkle Star Sprites",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot/ Stopper",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot/ Stopper",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 503,
+   "also": [
+    "neogeo/twinspri.zip"
+   ]
+  },
+  "lastbld2": {
+   "id": "arcade/lastbld2.zip",
+   "title": "Bakumatsu Roman Dai Ni Maku: Gekka no Kenshi",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Slash",
+     "Y": "Kick",
+     "A": "Strong Slash",
+     "X": "Repel"
+    },
+    "P2": {
+     "B": "Weak Slash",
+     "Y": "Kick",
+     "A": "Strong Slash",
+     "X": "Repel"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 505,
+   "also": [
+    "neogeo/lastbld2.zip"
+   ]
+  },
+  "rbff1": {
+   "id": "arcade/rbff1.zip",
+   "title": "Real Bout Fatal Fury",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Power Attack",
+     "A": "Kick",
+     "X": "Change Plane"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Power Attack",
+     "A": "Kick",
+     "X": "Change Plane"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 507,
+   "also": [
+    "neogeo/rbff1.zip"
+   ]
+  },
+  "inthunt": {
+   "id": "arcade/inthunt.zip",
+   "title": "In the Hunt",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Missile"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Missile"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m92.cpp",
+    "https://images.launchbox-app.com/62f63db4-3486-453c-a8ce-9f0041712981.png"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 509
+  },
+  "gb-harvest-moon-gb": {
+   "id": "gb/Harvest Moon GB (USA).zip",
+   "title": "Harvest Moon GB",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Tool/ Talk",
+     "B": "Run/ Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_Game_Boy//Manual/formated/Harvest_Moon_Gb_-_1997_-_Natsume.pdf",
+    "https://strategywiki.org/wiki/Harvest_Moon_GB/Controls"
+   ],
+   "notes": "Start: switch between bare hands and your two tools. Select pauses with time and date; a second press opens the menu to call your pet or horse. Physical tests pending. No LED assignments.",
+   "popularity_rank": 510
+  },
+  "gtg": {
+   "id": "arcade/gtg.zip",
+   "title": "Golden Tee Golf",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Swing"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/itech8.c",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 511
+  },
+  "gtg2": {
+   "id": "arcade/gtg2.zip",
+   "title": "Golden Tee Golf II",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Face Right",
+     "B": "Face Left"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/itech8.c",
+    "driver"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 512
+  },
+  "gt97": {
+   "id": "arcade/gt97.zip",
+   "title": "Golden Tee '97",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Face Left",
+     "B": "Face Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/itech32.c",
+    "controls.dat:gt97"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 513
+  },
+  "gt98": {
+   "id": "arcade/gt98.zip",
+   "title": "Golden Tee '98",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Face Left",
+     "B": "Face Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/itech32.c",
+    "controls.dat:gt98"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 514
+  },
+  "gt99": {
+   "id": "arcade/gt99.zip",
+   "title": "Golden Tee '99",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Face Left",
+     "B": "Face Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/itech32.c",
+    "controls.dat:gt99"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 515
+  },
+  "psx-ms-pacman-maze-madness": {
+   "id": "psx/Ms. Pacman - Maze Madness (USA).PBP",
+   "title": "Ms. Pac-Man Maze Madness",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "X": "Zoom In",
+     "A": "Zoom In",
+     "Y": "Zoom Out",
+     "B": "Zoom Out"
+    },
+    "P2": {
+     "X": "Zoom In",
+     "A": "Zoom In",
+     "Y": "Zoom Out",
+     "B": "Zoom Out"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/details/img-20230822-0006",
+    "https://psxdatacenter.com/games/U/M/SLUS-01018.html"
+   ],
+   "notes": "Stats is on the Hotkey button and may not work in play. In bonus rounds B (or Up) fires. Players 3-4 need a multitap. The quest is one player; up to 4 play the Multiplayer mode. Players 3-4 need the multitap enabled in the emulator core; controls for each pad are the same. 'Stats' is only on L2, which is the cabinet's Hotkey button. Physical tests pending. No LED assignments.",
+   "popularity_rank": 516
+  },
+  "32x-star-wars-arcade": {
+   "id": "sega32x/Star Wars Arcade (USA).zip",
+   "title": "Star Wars Arcade",
+   "core": "lr-picodrive",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Slow Down",
+     "B": "Speed Up",
+     "A": "Laser",
+     "L": "Change View",
+     "R": "Proton Torpedo"
+    },
+    "P2": {
+     "Y": "Slow Down",
+     "B": "Speed Up",
+     "A": "Laser",
+     "L": "Change View",
+     "R": "Proton Torpedo"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/picodrive/blob/ed7c974ecc8c43c53278bef5b0c2255e5b84acde",
+    "https://archive.org/download/SEGA32XManuals_201812/Star%20Wars%20Arcade%20%28USA%29.pdf"
+   ],
+   "notes": "Torpedoes fire only when the sight is locked on. Six-button pad mapping. With 3 buttons: B+C torpedo, Start changes view. Two-player mode: player 1 flies, player 2 is gunner, both aim and fire. Physical tests pending. No LED assignments.",
+   "popularity_rank": 517
+  },
+  "ultratnk": {
+   "id": "arcade/ultratnk.zip",
+   "title": "Ultra Tank",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire/ Down",
+     "X": "Stick\u00a02 Up"
+    },
+    "P2": {
+     "B": "Fire/ Down",
+     "X": "Stick\u00a02 Up"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ultratnk.c",
+    "controls.dat:ultratnk",
+    "input type"
+   ],
+   "notes": "These buttons stand in for the second stick. Physical tests pending. No LED assignments.",
+   "popularity_rank": 520
+  },
+  "tank8": {
+   "id": "arcade/tank8.zip",
+   "title": "Tank 8",
+   "core": "lr-mame2010",
+   "active_stations": 4,
+   "panel_actions": {
+    "P1": {
+     "A": "Fire"
+    },
+    "P2": {
+     "A": "Fire"
+    },
+    "P3": {
+     "A": "Fire"
+    },
+    "P4": {
+     "A": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tank8.c",
+    "controls.dat:tank8"
+   ],
+   "notes": "The original second stick is not connected on this cabinet. This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 521
+  },
+  "mslug5": {
+   "id": "arcade/mslug5.zip",
+   "title": "Metal Slug 5",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Grenade",
+     "A": "Jump/ Board",
+     "X": "Slug Attack"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Grenade",
+     "A": "Jump/ Board",
+     "X": "Slug Attack"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 522,
+   "also": [
+    "neogeo/mslug5.zip"
+   ]
+  },
+  "stargate": {
+   "id": "arcade/stargate.zip",
+   "title": "Stargate",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Fire",
+     "B": "Thrust",
+     "R": "Smart Bomb",
+     "L": "Hyper/ Inviso"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/williams.c",
+    "controls.dat:stargate",
+    "driver"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Stick left or right reverses the ship. Physical tests pending. No LED assignments.",
+   "popularity_rank": 524
+  },
+  "sms-land-of-illusion-starring-mickey-mouse": {
+   "id": "mastersystem/Land of Illusion Starring Mickey Mouse (Europe).zip",
+   "title": "Land of Illusion Starring Mickey Mouse",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Grab/ Throw",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAMasterSystemManuals/Land%20of%20Illusion%20Starring%20Mickey%20Mouse%20%28Europe%29_djvu.txt"
+   ],
+   "notes": "In the air, B is the bounce attack. Tap Jump to swim. Physical tests pending. No LED assignments.",
+   "popularity_rank": 526
+  },
+  "gg-land-of-illusion-starring-mickey-mouse": {
+   "id": "gamegear/Land of Illusion Starring Mickey Mouse (USA, Europe).zip",
+   "title": "Land of Illusion Starring Mickey Mouse",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Lift/ Throw",
+     "A": "Jump/ Bounce"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/SEGAGameGearManuals/Land%20of%20Illusion%20Starring%20Mickey%20Mouse%20%28USA%2C%20Europe%29.pdf"
+   ],
+   "notes": "Press Jump again in midair for the bounce attack. Jump also swims. Physical tests pending. No LED assignments.",
+   "popularity_rank": 527
+  },
+  "llander": {
+   "id": "arcade/llander.zip",
+   "title": "Lunar Lander",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Abort"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/asteroid.c",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 528
+  },
+  "vspinbal": {
+   "id": "arcade/vspinbal.zip",
+   "title": "Vs. Pinball",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Right Flipper",
+     "B": "Left Flipper"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vsnes.c",
+    "https://images.launchbox-app.com/d4743c8d-418a-495d-8a9a-2b26ebe4e94b.png",
+    "controls.dat:vspinbal"
+   ],
+   "notes": "Right Flipper button also releases the ball. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 530
+  },
+  "truxton": {
+   "id": "arcade/truxton.zip",
+   "title": "Truxton",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/toaplan/d_toaplan1.cpp",
+    "https://www.arcade-museum.com/Videogame/tatsujin",
+    "https://www.arcade-museum.com/Videogame/truxton"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 531
+  },
+  "blockade": {
+   "id": "arcade/blockade.zip",
+   "title": "Blockade",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {},
+    "P2": {}
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/blockade.c"
+   ],
+   "notes": "This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 532
+  },
+  "galaga88": {
+   "id": "arcade/galaga88.zip",
+   "title": "Galaga \u00b488",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos1.c",
+    "labels.json, controls.dat:galaga88 lists BUTTON3 as N/A",
+    "controls.dat:galaga88"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 533
+  },
+  "gbc-mega-man-xtreme": {
+   "id": "gbc/Mega Man Xtreme (USA).zip",
+   "title": "Mega Man Xtreme",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump/ Climb",
+     "B": "Shoot/ Charge"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/details/mega-man-xtreme-manual",
+    "https://strategywiki.org/wiki/Mega_Man_Xtreme/Controls"
+   ],
+   "notes": "Tap Left/Right twice, or Down + A: dash. A against a wall: wall kick. Default control setting; it can be changed in Option mode. Physical tests pending. No LED assignments.",
+   "popularity_rank": 534
+  },
+  "gunlock": {
+   "id": "arcade/gunlock.zip",
+   "title": "Gunlock",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Laser"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Laser"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c",
+    "https://shmups.wiki/library/Gunlock"
+   ],
+   "notes": "Y fires at every target locked on below you. Physical tests pending. No LED assignments.",
+   "popularity_rank": 535
+  },
+  "gb-operation-c": {
+   "id": "gb/Operation C (USA).zip",
+   "title": "Operation C",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Jump",
+     "B": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Operation%20C%20%28USA%29.pdf"
+   ],
+   "notes": "A does nothing in the top-view areas (2 and 4). Physical tests pending. No LED assignments.",
+   "popularity_rank": 536
+  },
+  "sspeedr": {
+   "id": "arcade/sspeedr.zip",
+   "title": "Super Speed Race",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas/ High"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/sspeedr.c",
+    "input type"
+   ],
+   "notes": "Trackball works. This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 537
+  },
+  "rotd": {
+   "id": "arcade/rotd.zip",
+   "title": "Rage of the Dragons",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Strong Punch",
+     "A": "Weak Kick",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 538,
+   "also": [
+    "neogeo/rotd.zip"
+   ]
+  },
+  "aof3": {
+   "id": "arcade/aof3.zip",
+   "title": "Art of Fighting 3 - The Path of the Warrior",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Hard Brow",
+     "A": "Kick",
+     "X": "Raz"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Hard Brow",
+     "A": "Kick",
+     "X": "Raz"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 540,
+   "also": [
+    "neogeo/aof3.zip"
+   ]
+  },
+  "karnovr": {
+   "id": "arcade/karnovr.zip",
+   "title": "Fighter's History Dynamite",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fast Punch",
+     "Y": "Fast Kick",
+     "A": "Strong Punch",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Fast Punch",
+     "Y": "Fast Kick",
+     "A": "Strong Punch",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 543,
+   "also": [
+    "neogeo/karnovr.zip"
+   ]
+  },
+  "snes-super-bomberman-2": {
+   "id": "snes/Super Bomberman 2 (USA).zip",
+   "title": "Super Bomberman 2",
+   "core": "lr-snes9x2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Jump"
+    },
+    "P2": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/download/SNESManuals/Super%20Bomberman%202%20%28USA%29_djvu.txt",
+    "https://strategywiki.org/wiki/Super_Bomberman_2/Controls"
+   ],
+   "notes": "B and X need the remote and kick items. Y only jumps on battle stage 10. Players 3-4 need a multitap. 3-4 players need a multitap. Physical tests pending. No LED assignments.",
+   "popularity_rank": 545
+  },
+  "panicbom": {
+   "id": "arcade/panicbom.zip",
+   "title": "Panic Bomber",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Change Shape"
+    },
+    "P2": {
+     "B": "Change Shape"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 546,
+   "also": [
+    "neogeo/panicbom.zip"
+   ]
+  },
+  "digger": {
+   "id": "arcade/digger.zip",
+   "title": "Digger",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Dig",
+     "Y": "Fill"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vicdual.c",
+    "controls.dat:digger"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 548
+  },
+  "32x-brutal-unleashed-above-the-claw": {
+   "id": "sega32x/Brutal Unleashed - Above the Claw (USA).zip",
+   "title": "Brutal Unleashed: Above the Claw",
+   "core": "lr-picodrive",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "L": "Light Punch",
+     "X": "Medium Punch",
+     "R": "Hard Punch",
+     "Y": "Light Kick",
+     "B": "Medium Kick",
+     "A": "Hard Kick"
+    },
+    "P2": {
+     "L": "Light Punch",
+     "X": "Medium Punch",
+     "R": "Hard Punch",
+     "Y": "Light Kick",
+     "B": "Medium Kick",
+     "A": "Hard Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/picodrive/blob/ed7c974ecc8c43c53278bef5b0c2255e5b84acde",
+    "https://archive.org/download/SEGA32XManuals_201812/Brutal%20Unleashed%20-%20Above%20the%20Claw%20%28USA%29.pdf"
+   ],
+   "notes": "Down+Left/Right blocks. Special moves must be learned first. Six-button pad mapping. With 3 buttons: A light, B medium, C hard, Start switches punches and kicks. Physical tests pending. No LED assignments.",
+   "popularity_rank": 549
+  },
+  "snes-super-bomber-man-5": {
+   "id": "snes/Super Bomber Man 5 (Japan).zip",
+   "title": "Super Bomberman 5",
+   "core": "lr-snes9x2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Punch/ Louie"
+    },
+    "P2": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Punch/ Louie"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/details/super-bomberman-5-jpn"
+   ],
+   "notes": "B, X, Y need the remote, kick and glove items (Y also with a Louie). Players 3-4 need a multitap. Japanese manual, page 6. L/R only scroll the map screen. Multitap needed for 3+ players; capped at 4. Physical tests pending. No LED assignments.",
+   "popularity_rank": 550
+  },
+  "goonies": {
+   "id": "arcade/goonies.zip",
+   "title": "Vs. The Goonies",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Jump",
+     "B": "Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vsnes.c",
+    "https://images.launchbox-app.com/c4513319-b94e-41c5-8c4b-d93130870f1b.jpg",
+    "https://github.com/mamedev/mame/blob/master/src/mame/nintendo/vsnes.cpp",
+    "controls.dat:goonies"
+   ],
+   "notes": "Down + B sets a bomb. Physical tests pending. No LED assignments.",
+   "popularity_rank": 551
+  },
+  "shangon": {
+   "id": "arcade/shangon.zip",
+   "title": "Super Hang-on",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Super Charger",
+     "RT": "Gas"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_outrun.cpp",
+    "driver"
+   ],
+   "notes": "Some original controls are not connected on this cabinet. Physical tests pending. No LED assignments.",
+   "popularity_rank": 553
+  },
+  "cclimber": {
+   "id": "arcade/cclimber.zip",
+   "title": "Crazy Climber",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "X": "Stick\u00a02 Up",
+     "B": "Stick\u00a02 Down",
+     "Y": "Stick\u00a02 Left",
+     "A": "Stick\u00a02 Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/cclimber.c",
+    "input type"
+   ],
+   "notes": "These buttons stand in for the second stick. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 555
+  },
+  "samsho5": {
+   "id": "arcade/samsho5.zip",
+   "title": "Samurai Shodown V",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Light Attack",
+     "Y": "Kick",
+     "A": "Medium Attack",
+     "X": "Dodge/ Roll"
+    },
+    "P2": {
+     "B": "Light Attack",
+     "Y": "Kick",
+     "A": "Medium Attack",
+     "X": "Dodge/ Roll"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 557,
+   "also": [
+    "neogeo/samsho5.zip"
+   ]
+  },
+  "phoenix": {
+   "id": "arcade/phoenix.zip",
+   "title": "Phoenix",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Force Field"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_phoenix.cpp",
+    "controls.dat:phoenix@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 559
+  },
+  "fatfury3": {
+   "id": "arcade/fatfury3.zip",
+   "title": "Fatal Fury 3: Road to the Final Victory",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Quick Punch",
+     "Y": "Power Punch",
+     "A": "Quick Kick",
+     "X": "Power Kick"
+    },
+    "P2": {
+     "B": "Quick Punch",
+     "Y": "Power Punch",
+     "A": "Quick Kick",
+     "X": "Power Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 560,
+   "also": [
+    "neogeo/fatfury3.zip"
+   ]
+  },
+  "dspirit": {
+   "id": "arcade/dspirit.zip",
+   "title": "Dragon Spirit)",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos1.c",
+    "https://images.launchbox-app.com/bca9c24e-0e58-46d0-80ae-7410a10e414f.png",
+    "https://github.com/jotego/jtcores (mame2mra.toml button names)",
+    "controls.dat:dspirit"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 564
+  },
+  "turfmast": {
+   "id": "arcade/turfmast.zip",
+   "title": "Neo Turf Masters",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Power/ Height",
+     "Y": "Slice",
+     "A": "Hook"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 565,
+   "also": [
+    "neogeo/turfmast.zip"
+   ]
+  },
+  "cyberbal": {
+   "id": "arcade/cyberbal.zip",
+   "title": "Cyberball",
+   "core": "lr-mame2000",
+   "active_stations": 4,
+   "panel_actions": {
+    "P1": {
+     "B": "Action"
+    },
+    "P2": {
+     "B": "Action"
+    },
+    "P3": {
+     "B": "Action"
+    },
+    "P4": {
+     "B": "Action"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2000-libretro/blob/bb37cc6abedc05e7ca0708500a4c80e6949b9521/src/drivers/cyberbal.c",
+    "controls.dat:cyberbal"
+   ],
+   "notes": "This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 567
+  },
+  "gba-mario-golf-advance-tour": {
+   "id": "gba/Mario Golf - Advance Tour (USA).zip",
+   "title": "Mario Golf: Advance Tour",
+   "core": "lr-mgba",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Swing",
+     "B": "Shot Type",
+     "L": "Range Marker",
+     "R": "Range Marker"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mgba/blob/c9622629653ca844a565a24c94573a96474a4be2",
+    "https://archive.org/details/mario-golf-advance-tour-usa_202604"
+   ],
+   "notes": "A, A: auto swing. A, B: manual power, then A or B at impact (AA topspin, BB back). Up to four players can take turns on one system (Multiplayer, Without Game Link). In Story mode A talks and B dashes. Physical tests pending. No LED assignments.",
+   "popularity_rank": 568
+  },
+  "aof2": {
+   "id": "arcade/aof2.zip",
+   "title": "Art of Fighting 2",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Throw",
+     "A": "Kick",
+     "X": "Psyche"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Throw",
+     "A": "Kick",
+     "X": "Psyche"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 569,
+   "also": [
+    "neogeo/aof2.zip"
+   ]
+  },
+  "dbz2": {
+   "id": "arcade/dbz2.zip",
+   "title": "Dragonball Z 2 - Super Battle",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "Y": "Weak Kick",
+     "A": "Strong Punch",
+     "X": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "Y": "Weak Kick",
+     "A": "Strong Punch",
+     "X": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_dbz.cpp",
+    "https://adb.arcadeitalia.net/?mame=dbz2",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 572
+  },
+  "circusc": {
+   "id": "arcade/circusc.zip",
+   "title": "Circus Charlie",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_circusc.cpp",
+    "controls.dat:circusc@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 573
+  },
+  "pooyan": {
+   "id": "arcade/pooyan.zip",
+   "title": "Pooyan",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_pooyan.cpp",
+    "controls.dat:pooyan@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 574
+  },
+  "btoads": {
+   "id": "arcade/btoads.zip",
+   "title": "Battletoads",
+   "core": "lr-mame2003",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "B": "Start/ Attack",
+     "Y": "Jump"
+    },
+    "P2": {
+     "B": "Start/ Attack",
+     "Y": "Jump"
+    },
+    "P3": {
+     "B": "Start/ Attack",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/btoads.c",
+    "controls.dat:btoads"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 575
+  },
+  "junglek": {
+   "id": "arcade/junglek.zip",
+   "title": "Jungle King",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump/ Knife"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taitosj.c",
+    "controls.dat:junglek"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 576
+  },
+  "a2600-jungle-hunt": {
+   "id": "atari2600/Jungle Hunt (USA).zip",
+   "title": "Jungle Hunt",
+   "core": "lr-stella2014",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Jump/ Stab"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/stella2014-libretro/blob/f843da44b1828110f697bbc13142cf3b782e2f04",
+    "https://atariage.com/manual_html_page.php?SoftwareID=2339"
+   ],
+   "notes": "River: B stabs crocodiles. Boulders: pull down to duck, Up + Jump for more lift. Physical tests pending. No LED assignments.",
+   "popularity_rank": 577
+  },
+  "psx-rampage-through-time": {
+   "id": "psx/Rampage - Through Time (USA).chd",
+   "title": "Rampage Through Time",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Kick",
+     "X": "Jump",
+     "A": "Special"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Kick",
+     "X": "Jump",
+     "A": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Rampage%20-%20Through%20Time%20%28USA%29.pdf",
+    "https://psxdatacenter.com/games/U/R/SLUS-01065.html"
+   ],
+   "notes": "Down+Jump on a roof: stomp. Punch toward an object to grab or eat it. Player 3 needs a multitap. Three players need the multitap enabled in the emulator core; controls for each pad are the same. Physical tests pending. No LED assignments.",
+   "popularity_rank": 578
+  },
+  "a2600-space-invaders": {
+   "id": "atari2600/Space Invaders (USA).zip",
+   "title": "Space Invaders",
+   "core": "lr-stella2014",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    },
+    "P2": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/stella2014-libretro/blob/f843da44b1828110f697bbc13142cf3b782e2f04",
+    "https://atariage.com/manual_html_page.php?SoftwareID=1306"
+   ],
+   "notes": "Select changes the game: 1-16 one player, 33-48 two players at once. Games 17-32 alternate turns instead. Physical tests pending. No LED assignments.",
+   "popularity_rank": 579
+  },
+  "rastan": {
+   "id": "arcade/rastan.zip",
+   "title": "Rastan",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_taitomisc.cpp",
+    "controls.dat:rastan@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 580
+  },
+  "pzloop2": {
+   "id": "arcade/pzloop2.zip",
+   "title": "Puzz Loop 2",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot"
+    },
+    "P2": {
+     "B": "Shot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps2.cpp",
+    "driver"
+   ],
+   "notes": "Some original controls are not connected on this cabinet. Physical tests pending. No LED assignments.",
+   "popularity_rank": 585
+  },
+  "starforc": {
+   "id": "arcade/starforc.zip",
+   "title": "Star Force",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/senjyo.c",
+    "controls.dat:starforc"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 586
+  },
+  "jackal": {
+   "id": "arcade/jackal.zip",
+   "title": "Jackal",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Machine Gun",
+     "A": "Hand Grenade"
+    },
+    "P2": {
+     "B": "Machine Gun",
+     "A": "Hand Grenade"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_jackal.cpp",
+    "controls.dat:jackal@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 588
+  },
+  "sg1000-girl-s-garden": {
+   "id": "sg-1000/Girl's Garden (Japan).zip",
+   "title": "Girl's Garden",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Honey Pot",
+     "A": "Honey Pot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://www.smspower.org/Scans/GirlsGarden-SG-JP-Manual",
+    "https://www.smspower.org/Games/GirlsGarden-SG"
+   ],
+   "notes": "The pot distracts bears. In the challenge stage the buttons jump. Physical tests pending. No LED assignments.",
+   "popularity_rank": 590
+  },
+  "snes-super-bomber-man-3": {
+   "id": "snes/Super Bomber Man 3 (Japan).zip",
+   "title": "Super Bomberman 3",
+   "core": "lr-snes9x2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Louie Skill"
+    },
+    "P2": {
+     "A": "Bomb",
+     "B": "Detonate",
+     "X": "Stop Bomb",
+     "Y": "Louie Skill"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29",
+    "https://archive.org/details/superbomberman3pal"
+   ],
+   "notes": "B and X need the remote and kick items. Y works while riding a Louie. Players 3-4 need a multitap. PAL manual used for the Japanese release. Battle mode takes up to 5 players with a multitap; capped at 4. Physical tests pending. No LED assignments.",
+   "popularity_rank": 594
+  },
+  "gdarius2": {
+   "id": "arcade/gdarius2.zip",
+   "title": "G-darius Ver.2",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Shoot",
+     "B": "Capture",
+     "X": "Rapid Fire"
+    },
+    "P2": {
+     "A": "Shoot",
+     "B": "Capture",
+     "X": "Rapid Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c",
+    "https://images.launchbox-app.com/662f21bd-c12d-4390-8cbc-55708adaf72a.png",
+    "https://www.gamesdatabase.org/mame-rom/gdarius2"
+   ],
+   "notes": "Hold Shoot after a capture to charge the beam. Physical tests pending. No LED assignments.",
+   "popularity_rank": 595
+  },
+  "timeplt": {
+   "id": "arcade/timeplt.zip",
+   "title": "Time Pilot",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_timeplt.cpp",
+    "controls.dat:timeplt@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 596
+  },
+  "startrek": {
+   "id": "arcade/startrek.zip",
+   "title": "Star Trek",
+   "core": "lr-mame2015",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Thrust",
+     "A": "Fire",
+     "X": "Photons",
+     "Y": "Warp"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/segag80v.c",
+    "controls.dat:startrek"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 597
+  },
+  "groovef": {
+   "id": "arcade/groovef.zip",
+   "title": "Groove on Fight - Gouketsuji Ichizoku 3",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Weak Punch",
+     "B": "Strong Punch",
+     "X": "Overhead Attack",
+     "Y": "Weak Kick",
+     "L": "Strong Kick",
+     "R": "Dash Attack"
+    },
+    "P2": {
+     "A": "Weak Punch",
+     "B": "Strong Punch",
+     "X": "Overhead Attack",
+     "Y": "Weak Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/stv.c",
+    "https://www.gamesdatabase.org/mame-rom/groovef : 6 (WEAK PUNCH, STRONG PUNCH, OVERHEAD ATTACK, WEAK KICK, STRONG KICK, DASH ATTACK)"
+   ],
+   "notes": "P2 buttons differ: see below. Physical tests pending. No LED assignments.",
+   "popularity_rank": 598
+  },
+  "mercs": {
+   "id": "arcade/mercs.zip",
+   "title": "Mercs",
+   "core": "lr-fbneo",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot",
+     "A": "Special"
+    },
+    "P2": {
+     "B": "Shot",
+     "A": "Special"
+    },
+    "P3": {
+     "B": "Shot",
+     "A": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 599
+  },
+  "spnchout": {
+   "id": "arcade/spnchout.zip",
+   "title": "Super Punch-out!!",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Left Punch",
+     "Y": "Knockout Punch",
+     "A": "Right Punch"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_punchout.cpp",
+    "library data related_controls (controls.dat)",
+    "https://adb.arcadeitalia.net/?mame=spnchout",
+    "bezel_png spnchout.png (instruction card)",
+    "controls.dat:spnchout@mame2010"
+   ],
+   "notes": "Joystick: dodge left/right, guard up/down. This driver has no Start input. Physical tests pending. No LED assignments.",
+   "popularity_rank": 600
+  },
+  "1944": {
+   "id": "arcade/1944.zip",
+   "title": "1944 : The Loop Master",
+   "core": "lr-fbalpha2012",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shot",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 601
+  },
+  "10yard": {
+   "id": "arcade/10yard.zip",
+   "title": "10-yard Fight",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Lateral",
+     "A": "Pass/ Hike"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/m58.c",
+    "controls.dat:10yardj"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 602
+  },
+  "bionicc": {
+   "id": "arcade/bionicc.zip",
+   "title": "Bionic Commando",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "A": "Bionic Reach"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_bionicc.cpp",
+    "controls.dat:bionicc@mame2010"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 604
+  },
+  "nes-bionic-commando": {
+   "id": "nes/Bionic Commando (USA).zip",
+   "title": "Bionic Commando",
+   "core": "lr-fceumm",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Bionic Arm",
+     "B": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/libretro-fceumm/blob/9b884e87057ab293d298aa620ff86c217d88e591",
+    "https://archive.org/download/NESManuals/Bionic%20Commando%20%28USA%29_djvu.txt",
+    "https://almarsguides.com/retro/walkthroughs/nes/games/bioniccommando/misc/controls/"
+   ],
+   "notes": "There is no jump. Start: use medicine or flare bomb. US manual contradicts itself: page 5 swaps the two buttons, page 6 says guns are used by Button B. The independent guide confirms A = arm, B = gun. Physical tests pending. No LED assignments.",
+   "popularity_rank": 605
+  },
+  "sidepckt": {
+   "id": "arcade/sidepckt.zip",
+   "title": "Side Pocket",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Ball Spin",
+     "A": "Power/ Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/dataeast/d_sidepckt.cpp",
+    "https://images.launchbox-app.com/00fe8339-e10a-4e9a-8116-cf47695e7851.jpg"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 606
+  },
+  "gravitar": {
+   "id": "arcade/gravitar.zip",
+   "title": "Gravitar",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "X": "Tractor/ Shield",
+     "B": "Fire",
+     "Y": "Thrust"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bwidow.c",
+    "controls.dat:gravitar"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 607
+  },
+  "alphaho": {
+   "id": "arcade/alphaho.zip",
+   "title": "Alpha Fighter / Head On",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas",
+     "Y": "Game Select"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vicdual.c",
+    "controls.dat:alphaho",
+    "driver"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 608
+  },
+  "headon2": {
+   "id": "arcade/headon2.zip",
+   "title": "Head On 2",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Speed Up"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vicdual.c",
+    "https://www.gamesdatabase.org/mame-rom/headon2",
+    "https://images.launchbox-app.com/f2549306-63cc-4474-a26e-5b0bf801afcd.jpg"
+   ],
+   "notes": "Hold to accelerate; let go to change several lanes. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 609
+  },
+  "invho2": {
+   "id": "arcade/invho2.zip",
+   "title": "Invinco / Head On 2",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire/ Gas",
+     "Y": "Game Select"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vicdual.c",
+    "controls.dat:invho2",
+    "driver"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 610
+  },
+  "breakers": {
+   "id": "arcade/breakers.zip",
+   "title": "Breakers",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Hard Punch",
+     "A": "Kick",
+     "X": "Hard Kick"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Hard Punch",
+     "A": "Kick",
+     "X": "Hard Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 612
+  },
+  "breakrev": {
+   "id": "arcade/breakrev.zip",
+   "title": "Breakers Revenge",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Punch",
+     "Y": "Hard Punch",
+     "A": "Kick",
+     "X": "Hard Kick"
+    },
+    "P2": {
+     "B": "Punch",
+     "Y": "Hard Punch",
+     "A": "Kick",
+     "X": "Hard Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 613,
+   "also": [
+    "neogeo/breakrev.zip"
+   ]
+  },
+  "timekill": {
+   "id": "arcade/timekill.zip",
+   "title": "Time Killers",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Left Arm",
+     "Y": "Right Arm",
+     "X": "Left Leg",
+     "A": "Right Leg",
+     "L": "Head"
+    },
+    "P2": {
+     "B": "Left Arm",
+     "Y": "Right Arm",
+     "X": "Left Leg",
+     "A": "Right Leg",
+     "L": "Head"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/itech32.c",
+    "controls.dat:timekill"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 615
+  },
+  "galaxyfg": {
+   "id": "arcade/galaxyfg.zip",
+   "title": "Galaxy Fight: Universal Warriors",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Subdued Attack",
+     "Y": "Strong Attack",
+     "A": "Medium Attack",
+     "X": "Taunt Opponent"
+    },
+    "P2": {
+     "B": "Subdued Attack",
+     "Y": "Strong Attack",
+     "A": "Medium Attack",
+     "X": "Taunt Opponent"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 616,
+   "also": [
+    "neogeo/galaxyfg.zip"
+   ]
+  },
+  "popnpop": {
+   "id": "arcade/popnpop.zip",
+   "title": "Pop'n Pop",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Release Balloon",
+     "Y": "Swap Balloon"
+    },
+    "P2": {
+     "B": "Release Balloon",
+     "Y": "Swap Balloon"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c",
+    "https://images.launchbox-app.com/popnpop.png"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 618
+  },
+  "smgp": {
+   "id": "arcade/smgp.zip",
+   "title": "Super Monaco Gp",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "L": "Shift Down",
+     "R": "Shift Up",
+     "RT": "Gas"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_xbrd.cpp",
+    "driver"
+   ],
+   "notes": "Some original controls are not connected on this cabinet. Physical tests pending. No LED assignments.",
+   "popularity_rank": 619
+  },
+  "gg-super-monaco-gp": {
+   "id": "gamegear/Super Monaco GP (USA, Europe).zip",
+   "title": "Super Monaco GP",
+   "core": "lr-genesis-plus-gx",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas",
+     "A": "Brake"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/Genesis-Plus-GX/blob/a110a0598ee87de9294751a6645d9164654ffe1e",
+    "https://archive.org/download/retrokit-manuals/gamegear/gamegear-compressed.zip/Super%20Monaco%20GP%20%28en%29.pdf"
+   ],
+   "notes": "Automatic gears. With 7-speed: B shifts down, A shifts up. Automatic transmission mapping; the setting screen selects the gearbox and the manual does not state the default. Two-player mode needs a link cable, so it is one player here. Physical tests pending. No LED assignments.",
+   "popularity_rank": 620
+  },
+  "gbc-pokemon-puzzle-challenge": {
+   "id": "gbc/Pokemon Puzzle Challenge (USA).zip",
+   "title": "Pok\u00e9mon Puzzle Challenge",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Swap",
+     "B": "Undo"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://strategywiki.org/wiki/Pok%C3%A9mon_Puzzle_Challenge/Controls",
+    "https://almarsguides.com/retro/walkthroughs/gbc/games/pokemonpuzzlechallenge/misc/controls/"
+   ],
+   "notes": "Undo is for Puzzle Mode. No manual found. StrategyWiki gives B as taking back one switch; Almar lists B only as cancel. How to raise the stack by hand is not documented in either. Physical tests pending. No LED assignments.",
+   "popularity_rank": 621
+  },
+  "roadf": {
+   "id": "arcade/roadf.zip",
+   "title": "Road Fighter",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Low Gear",
+     "Y": "High Gear"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/hyperspt.c",
+    "controls.dat:roadf"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 623
+  },
+  "psx-micro-machines-v3": {
+   "id": "psx/Micro Machines V3 (USA).chd",
+   "title": "Micro Machines V3",
+   "core": "lr-pcsx-rearmed",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas",
+     "Y": "Brake/ Reverse",
+     "X": "Jump",
+     "L": "Jump",
+     "R": "Jump",
+     "A": "Weapon/ Horn",
+     "RT": "Weapon/ Horn"
+    },
+    "P2": {
+     "B": "Gas",
+     "Y": "Brake/ Reverse",
+     "X": "Jump",
+     "L": "Jump",
+     "R": "Jump",
+     "A": "Weapon/ Horn",
+     "RT": "Weapon/ Horn"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0",
+    "https://archive.org/download/SonyPlaystationManuals/Micro%20Machines%20V3%20%28USA%29.pdf",
+    "https://psxdatacenter.com/games/U/M/SLUS-00559.html"
+   ],
+   "notes": "Drop Item is on the Hotkey button and may not work in play. Players 3-4 need a multitap. Up to 8 players by sharing pads. Party Play mode uses different controls, shown on screen before the race. Players 3-4 need the multitap enabled in the emulator core; controls for each pad are the same. 'Drop Item' is only on L2, which is the cabinet's Hotkey button. Physical tests pending. No LED assignments.",
+   "popularity_rank": 624
+  },
+  "cadash": {
+   "id": "arcade/cadash.zip",
+   "title": "Cadash",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_asuka.cpp",
+    "controls.dat:cadash@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 626
+  },
+  "gb-teenage-mutant-ninja-turtles-fall-of-the": {
+   "id": "gb/Teenage Mutant Ninja Turtles - Fall of the Foot Clan (USA).zip",
+   "title": "Teenage Mutant Ninja Turtles: Fall of the Foot Clan",
+   "core": "lr-gambatte",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Attack",
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274",
+    "https://archive.org/download/NintendoGameBoyManuals/Teenage%20Mutant%20Ninja%20Turtles%20-%20Fall%20of%20the%20Foot%20Clan%20%28USA%29.pdf",
+    "https://strategywiki.org/wiki/Teenage_Mutant_Ninja_Turtles:_Fall_of_the_Foot_Clan/Controls"
+   ],
+   "notes": "Down + A: throw a shuriken. A and B can be swapped on the configuration screen; default shown. Physical tests pending. No LED assignments.",
+   "popularity_rank": 627
+  },
+  "19xx": {
+   "id": "arcade/19xx.zip",
+   "title": "19XX : The War Against Destiny",
+   "core": "lr-fbalpha2012",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shot",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/capcom/d_cps2.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 629
+  },
+  "ladybug": {
+   "id": "arcade/ladybug.zip",
+   "title": "Lady Bug",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {}
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_ladybug.cpp",
+    "https://images.launchbox-app.com/acffdc53-f515-41d8-9ff4-2e49c719acb8.png",
+    "https://images.launchbox-app.com/a41c48c1-1370-487b-a27d-5f028e113d24.png",
+    "https://github.com/mamedev/mame/blob/master/src/mame/universal/ladybug.cpp"
+   ],
+   "notes": "Joystick only. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 631
+  },
+  "skykid": {
+   "id": "arcade/skykid.zip",
+   "title": "Sky Kid",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Loop"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Loop"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_skykid.cpp",
+    "https://adb.arcadeitalia.net/?mame=skykid : Buttons: 2 (FIRE, LOOP)",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 632
+  },
+  "skykiddx": {
+   "id": "arcade/skykiddx.zip",
+   "title": "Sky Kid Deluxe",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Loop"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Loop"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_namcos86.cpp",
+    "https://adb.arcadeitalia.net/?mame=skykid : Buttons: 2 (FIRE, LOOP)"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 633
+  },
+  "trojan": {
+   "id": "arcade/trojan.zip",
+   "title": "Trojan",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Sword",
+     "A": "Shield"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_lwings.cpp",
+    "https://images.launchbox-app.com/b5bda644-230e-4c8d-92e1-dba2e0e0beed.jpg"
+   ],
+   "notes": "Push up to jump. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 634
+  },
+  "shocktro": {
+   "id": "arcade/shocktro.zip",
+   "title": "Shock Troopers",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shot",
+     "Y": "Special Attack",
+     "A": "Evasive Maneuver",
+     "X": "Change Player"
+    },
+    "P2": {
+     "B": "Shot",
+     "Y": "Special Attack",
+     "A": "Evasive Maneuver",
+     "X": "Change Player"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+    "controls.dat:neogeo@mame2010",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 636,
+   "also": [
+    "neogeo/shocktro.zip"
+   ]
+  },
+  "digdug2": {
+   "id": "arcade/digdug2.zip",
+   "title": "Dig Dug II",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "Y": "Drill",
+     "B": "Pump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/mappy.c",
+    "https://www.gamesdatabase.org/mame-rom/digdug2",
+    "mame2003 source: src/drivers/mappy.c INPUT_PORTS",
+    "controls.dat entry (arcade-9.input.json)"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 639
+  },
+  "dynwar": {
+   "id": "arcade/dynwar.zip",
+   "title": "Dynasty Wars",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack Left",
+     "Y": "Special",
+     "A": "Attack Right"
+    },
+    "P2": {
+     "B": "Attack Left",
+     "Y": "Special",
+     "A": "Attack Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "driver"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 640
+  },
+  "3wonders": {
+   "id": "arcade/3wonders.zip",
+   "title": "Three Wonders",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/capcom/d_cps1.cpp",
+    "controls.dat:3wonders@mame2010"
+   ],
+   "notes": "Physical tests pending. No LED assignments.",
+   "popularity_rank": 641
+  },
+  "frontlin": {
+   "id": "arcade/frontlin.zip",
+   "title": "Front Line",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Tank/ Grenade"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taitosj.c",
+    "controls.dat:frontlin"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 642
+  },
+  "tigerh": {
+   "id": "arcade/tigerh.zip",
+   "title": "Tiger Heli",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Mini-Gun",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/toaplan/d_slapfght.cpp",
+    "https://r.mprd.se/MAME/manuals/arcade/tigerh.pdf",
+    "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/toaplan/slapfght.cpp",
+    "mame2003 source: src/drivers/slapfght.c INPUT_PORTS",
+    "fbneo source: src/burn/drv/toaplan/d_slapfght.cpp",
+    "controls.dat entry (arcade-9.input.json)",
+    "controls.dat:tigerh@mame2003"
+   ],
+   "notes": "Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending. No LED assignments.",
+   "popularity_rank": 644
+  },
+  "gwarb": {
+   "id": "arcade/gwarb.zip",
+   "title": "Guerrilla War",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Grenade"
+    },
+    "P2": {
+     "B": "Fire",
+     "Y": "Grenade"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/snk.c",
+    "controls.dat:gwar"
+   ],
+   "notes": "Trackball works. Physical tests pending. No LED assignments.",
+   "popularity_rank": 645
+  },
+  "fghthist": {
+   "id": "arcade/fghthist.zip",
+   "title": "Fighter's History",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Weak Punch",
+     "B": "Medium Punch",
+     "X": "Strong Punch",
+     "Y": "Weak Kick",
+     "L": "Medium Kick",
+     "R": "Strong Kick"
+    },
+    "P2": {
+     "A": "Weak Punch",
+     "B": "Medium Punch",
+     "X": "Strong Punch",
+     "Y": "Weak Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/deco32.c",
+    "https://images.launchbox-app.com/8cafa13f-f53a-4cfa-9aaf-4dc7348f3bc8.jpg",
+    "https://www.gamesdatabase.org/mame-rom/fghthist"
+   ],
+   "notes": "P2 buttons differ: see below. Physical tests pending. No LED assignments.",
+   "popularity_rank": 647
+  }
+ }
+}
