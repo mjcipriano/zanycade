@@ -34,3 +34,7 @@ For every new bezel, record the safe sidebar rectangle and protected instruction
 Released images are immutable artifacts. Put changes in a new release directory and make new overrides point there. Preserve originals, previous releases and rollback records. Rebuilding with a different Chromium/font version can change antialiasing bytes; keep the validated release PNGs and their hashes even when SVG source is retained.
 
 Optional movement note: `sidebar_note` at local (125,211), 12px, above the shortcut. Use short text such as Joystick: Move. Optional `player_notes` identifies shared controls on a dimmed station; explain alternating play in `guide_note`. Keep the physical button geometry unchanged.
+
+## Compact sidebar for narrow strips
+
+Set `sidebar_style` to `compact` in a placement when the free bezel strip is too narrow for the 210×290 panel. The sidebar then has one row per used button: a small diagram with that button's position filled in, and its action beside it. The default is `panel`. Golden Tee 2K and Tony Hawk's Pro Skater 2 in v8 are the examples.

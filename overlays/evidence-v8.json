@@ -1,0 +1,1815 @@
+{
+  "review_date": "2026-12-23",
+  "status": "source_reviewed; physical tests pending",
+  "cores": {
+    "lr-mame2003": {
+      "name": "MAME 2003 (0.78)",
+      "version": "0.78 6728888",
+      "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-18T22:20:15-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mame2003-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"67288881c05f67d808646d6838043ca815f5535e\"\npkg_repo_date=\"2021-04-10T15:52:40+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-mame2010": {
+      "name": "MAME 2010",
+      "version": "0.139 932e6f2",
+      "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-21T01:38:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mame2010-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"932e6f2c4f13b67b29ab33428a4037dee9a236a8\"\npkg_repo_date=\"2021-04-12T17:24:29+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-mame2000": {
+      "name": "MAME 2000",
+      "version": "0.37b5 bb37cc6",
+      "library": "/opt/retropie/libretrocores/lr-mame2000/mame2000_libretro.so",
+      "sha256": "44fe5089842c60305a886a23cdb8a9354bd0726cc4e697db976017388bfff9f7",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-03-14T09:50:13-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mame2000-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"bb37cc6abedc05e7ca0708500a4c80e6949b9521\"\npkg_repo_date=\"2021-03-12T02:14:56+01:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-fbneo": {
+      "name": "FinalBurn Neo",
+      "version": "v1.0.0.01  8f90b8a",
+      "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "pkg": "pkg_origin=\"source\"\npkg_date=\"2021-04-26T19:07:59-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/FBNeo.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"8f90b8a38592a5e912058ecee9367077c426e1af\"\npkg_repo_date=\"2021-04-26T17:38:44+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-stella2014": {
+      "name": "Stella 2014",
+      "version": "3.9.3 f843da4",
+      "library": "/opt/retropie/libretrocores/lr-stella2014/stella2014_libretro.so",
+      "sha256": "89825145a07ee98ec1446bdb5c82e0810ff08913cd745d1ef25b63e8146b23d3",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-20T22:20:27-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/stella2014-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"f843da44b1828110f697bbc13142cf3b782e2f04\"\npkg_repo_date=\"2021-03-25T21:30:57+01:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-prosystem": {
+      "name": "ProSystem",
+      "version": "1.3e 2f8bf38",
+      "library": "/opt/retropie/libretrocores/lr-prosystem/prosystem_libretro.so",
+      "sha256": "9344caaa4db693f42a030fa9e2964e4d90c335112e16c3ffcb34565836d39e22",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-20T22:19:04-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/prosystem-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"2f8bf387d665dea43e442d36b8a3a40f4d39574b\"\npkg_repo_date=\"2021-03-25T21:27:45+01:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-gambatte": {
+      "name": "Gambatte",
+      "version": "v0.5.0-netlink",
+      "library": "/opt/retropie/libretrocores/lr-gambatte/gambatte_libretro.so",
+      "sha256": "34f7ba65b723083e98376cd2ecaf6d19c4bdacd910fe4dd9f2539c4a1609001e",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-20T22:12:18-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/gambatte-libretro.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"d7adc32658b9a3204422f075361f3315edc5d274\"\npkg_repo_date=\"2021-03-25T21:19:11+01:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-mgba": {
+      "name": "mGBA",
+      "version": "0.8.4 c962262",
+      "library": "/opt/retropie/libretrocores/lr-mgba/mgba_libretro.so",
+      "sha256": "4edd5f0c3318bb763f1d69f2ded0c09f64b4751b15152ed22b5d6911509dd408",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-03-10T00:11:27-05:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/mgba.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"c9622629653ca844a565a24c94573a96474a4be2\"\npkg_repo_date=\"2021-03-09T04:54:29+01:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-pcsx-rearmed": {
+      "name": "PCSX-ReARMed",
+      "version": "r22 4ee722a",
+      "library": "/opt/retropie/libretrocores/lr-pcsx-rearmed/pcsx_rearmed_libretro.so",
+      "sha256": "fdd6b99b0d37c2ff3696f15fade9e682cb2934939798fc39b7d545a598ac1c58",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-20T22:18:05-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/pcsx_rearmed.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"4ee722a52cb0fb56260ccd3962537e5c772800e0\"\npkg_repo_date=\"2021-04-20T22:59:16+02:00\"\npkg_repo_extra=\"\"\n"
+    },
+    "lr-snes9x2010": {
+      "name": "Snes9x 2010",
+      "version": "1.52.4 753abcc",
+      "library": "/opt/retropie/libretrocores/lr-snes9x2010/snes9x2010_libretro.so",
+      "sha256": "18532797aebba8d2bd64c62a53d064140d757aaf6a5f7a11a71b4bd2d36b60d7",
+      "pkg": "pkg_origin=\"binary\"\npkg_date=\"2021-04-23T08:36:12-04:00\"\npkg_repo_type=\"git\"\npkg_repo_url=\"https://github.com/libretro/snes9x2010.git\"\npkg_repo_branch=\"master\"\npkg_repo_commit=\"753abccb223a040b057feec4e163f0c14a7faa29\"\npkg_repo_date=\"2021-04-23T13:19:59+02:00\"\npkg_repo_extra=\"\"\n"
+    }
+  },
+  "mapping_review": "Each panel button was traced through the installed core revision to its RetroPad input, then to the exact driver input bit. Saved cabinet control files were applied where they differ from defaults. MAME 2010 stores the pedal press key under the name decrement: its saved-name table and its internal order are reversed.",
+  "configuration": "Live settings, core overrides, saved core controls and bezels were captured read-only. No arcade RetroArch remaps exist. No setting, player-count option, emulator choice or viewport was changed.",
+  "games": {
+    "720": {
+      "id": "arcade/720.zip",
+      "title": "720 Degrees",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Kick",
+          "Y": "Jump"
+        }
+      },
+      "driver": "src/drivers/atarisy2.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/atarisy2.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/720.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players. The original spinner-style stick is mapped to rotation; steering feel is untested. Physical tests pending. No LED assignments."
+    },
+    "astdelux": {
+      "id": "arcade/astdelux.zip",
+      "title": "Asteroids Deluxe",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Thrust",
+          "X": "Shields"
+        }
+      },
+      "driver": "src/drivers/asteroid.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/asteroid.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/astdelux.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "ataxx": {
+      "id": "arcade/ataxx.zip",
+      "title": "Ataxx",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Select"
+        },
+        "P2": {
+          "B": "Select"
+        }
+      },
+      "driver": "src/drivers/ataxx.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ataxx.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/ataxx.pdf"
+      ],
+      "notes": "P1 uses the trackball or stick; P2 uses the stick.  Physical tests pending. No LED assignments."
+    },
+    "bublbob2": {
+      "id": "arcade/bublbob2.zip",
+      "title": "Bubble Bobble II",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Bubble",
+          "Y": "Jump"
+        },
+        "P2": {
+          "B": "Bubble",
+          "Y": "Jump"
+        }
+      },
+      "driver": "src/drivers/taito_f3.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "Web search copy of the arcade-history numbered control listing (site not fetched directly)"
+      ],
+      "notes": "Action names come from a secondary numbered control listing. Physical tests pending. No LED assignments."
+    },
+    "cloak": {
+      "id": "arcade/cloak.zip",
+      "title": "Cloak & Dagger",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "X": "Fire Up",
+          "B": "Fire Down",
+          "Y": "Fire Left",
+          "A": "Fire Right",
+          "L": "Light Fuse"
+        }
+      },
+      "driver": "src/drivers/cloak.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/cloak.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/cloak.pdf"
+      ],
+      "notes": "The four fire buttons stand in for the original right-hand stick. Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "ddribble": {
+      "id": "arcade/ddribble.zip",
+      "title": "Double Dribble",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Dribble",
+          "Y": "Shoot",
+          "X": "Pass"
+        },
+        "P2": {
+          "B": "Dribble",
+          "Y": "Shoot",
+          "X": "Pass"
+        }
+      },
+      "driver": "src/drivers/ddrible.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ddrible.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/ddribble.pdf"
+      ],
+      "notes": "Hold Dribble to move with the ball. Shoot also jumps on defense.  Physical tests pending. No LED assignments."
+    },
+    "dkong": {
+      "id": "arcade/dkong.zip",
+      "title": "Donkey Kong",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Jump"
+        }
+      },
+      "driver": "src/drivers/dkong.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dkong.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/dkong.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "drmario": {
+      "id": "arcade/drmario.zip",
+      "title": "Vs. Dr. Mario",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Rotate Left",
+          "Y": "Rotate Right"
+        },
+        "P2": {
+          "B": "Rotate Left",
+          "Y": "Rotate Right"
+        }
+      },
+      "driver": "src/drivers/vsnes.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vsnes.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "Original NES Dr. Mario manual"
+      ],
+      "notes": "Stick: left/right moves the capsule; down drops it faster. Rotation directions follow the original console manual for the same A/B inputs. Physical tests pending. No LED assignments."
+    },
+    "ga2": {
+      "id": "arcade/ga2.zip",
+      "title": "Golden Axe: The Revenge of Death Adder",
+      "core": "lr-mame2003",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Magic"
+        },
+        "P2": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Magic"
+        },
+        "P3": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Magic"
+        },
+        "P4": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Magic"
+        }
+      },
+      "driver": "src/drivers/system32.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system32.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "Instruction panel in the installed bezel artwork"
+      ],
+      "notes": "Physical tests pending. No LED assignments."
+    },
+    "gaunt22p": {
+      "id": "arcade/gaunt22p.zip",
+      "title": "Gauntlet 2",
+      "core": "lr-mame2003",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Magic/ Start"
+        },
+        "P2": {
+          "B": "Fire",
+          "Y": "Magic/ Start"
+        },
+        "P3": {
+          "B": "Fire",
+          "Y": "Magic/ Start"
+        },
+        "P4": {
+          "B": "Fire",
+          "Y": "Magic/ Start"
+        }
+      },
+      "driver": "src/drivers/gauntlet.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/atari/gauntlet.cpp"
+      ],
+      "notes": "This is the two-player version; the driver maps four stations. Y also starts each player. The two-player ROM set exposes four stations in the driver; how many can join is untested. Physical tests pending. No LED assignments."
+    },
+    "invadpt2": {
+      "id": "arcade/invadpt2.zip",
+      "title": "Space Invaders Part 2",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire Laser"
+        }
+      },
+      "driver": "src/drivers/8080bw_drivers.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/8080bw_drivers.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/invadpt2.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "joust": {
+      "id": "arcade/joust.zip",
+      "title": "Joust",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Flap"
+        },
+        "P2": {
+          "B": "Flap"
+        }
+      },
+      "driver": "src/drivers/williams.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/williams.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/joust.pdf"
+      ],
+      "notes": "Physical tests pending. No LED assignments."
+    },
+    "marble": {
+      "id": "arcade/marble.zip",
+      "title": "Marble Madness",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {},
+        "P2": {}
+      },
+      "driver": "src/drivers/atarisy1.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/atarisy1.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/marble.pdf"
+      ],
+      "notes": "P1 uses the trackball; P2 uses the stick. No action buttons in play.  Physical tests pending. No LED assignments."
+    },
+    "milliped": {
+      "id": "arcade/milliped.zip",
+      "title": "Millipede",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire"
+        }
+      },
+      "driver": "src/drivers/centiped.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/centiped.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/milliped.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "minigolf": {
+      "id": "arcade/minigolf.zip",
+      "title": "Mini Golf",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Tee Select"
+        }
+      },
+      "driver": "src/drivers/balsente.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/balsente.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json"
+      ],
+      "notes": "One to four players take turns on the P1 controls. P1-P4 Start chooses the number of players.  Physical tests pending. No LED assignments."
+    },
+    "nbahangt": {
+      "id": "arcade/nbahangt.zip",
+      "title": "Nba Hangtime",
+      "core": "lr-mame2003",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "B": "Turbo",
+          "Y": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        },
+        "P2": {
+          "B": "Turbo",
+          "Y": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        },
+        "P3": {
+          "B": "Turbo",
+          "Y": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        },
+        "P4": {
+          "B": "Turbo",
+          "Y": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        }
+      },
+      "driver": "src/drivers/midwunit.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/nbahangt.pdf"
+      ],
+      "notes": "The installed driver defaults to its four-player cabinet setting. Physical tests pending. No LED assignments."
+    },
+    "pacman": {
+      "id": "arcade/pacman.zip",
+      "title": "Pac-Man",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {}
+      },
+      "driver": "src/drivers/pacman.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/pacman.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://r.mprd.se/MAME/manuals/arcade/pacman.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players. No action buttons.  Physical tests pending. No LED assignments."
+    },
+    "pbaction": {
+      "id": "arcade/pbaction.zip",
+      "title": "Pinball Action",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Left Flipper",
+          "Y": "Right Flipper",
+          "X": "Shake/ Launch",
+          "A": "Shake/ Launch"
+        }
+      },
+      "driver": "src/drivers/pbaction.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/pbaction.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json"
+      ],
+      "notes": "The original panel marks both side buttons Start and Shake. In MAME, X launches the ball and A shakes.   Physical tests pending. No LED assignments."
+    },
+    "polepos2": {
+      "id": "arcade/polepos2.zip",
+      "title": "Pole Position II",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Gas",
+          "Y": "Brake",
+          "L": "Gear",
+          "R": "Gear"
+        }
+      },
+      "driver": "src/drivers/polepos.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/polepos.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/polepos2.pdf",
+        "Cabinet's saved core control file, reviewed read-only"
+      ],
+      "notes": "No Start button: insert a coin, then press Gas. L or R switches between low and high gear.  Physical tests pending. No LED assignments."
+    },
+    "qix": {
+      "id": "arcade/qix.zip",
+      "title": "Qix",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fast Draw",
+          "Y": "Slow Draw"
+        }
+      },
+      "driver": "src/drivers/qix.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/qix.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/qix.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "rmpgwt": {
+      "id": "arcade/rmpgwt.zip",
+      "title": "Rampage: World Tour",
+      "core": "lr-mame2003",
+      "active_stations": 3,
+      "panel_actions": {
+        "P1": {
+          "B": "Jump",
+          "Y": "Punch",
+          "X": "Kick"
+        },
+        "P2": {
+          "B": "Jump",
+          "Y": "Punch",
+          "X": "Kick"
+        },
+        "P3": {
+          "B": "Jump",
+          "Y": "Punch",
+          "X": "Kick"
+        }
+      },
+      "driver": "src/drivers/midwunit.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/midway/midwunit.cpp"
+      ],
+      "notes": "The left copy of the duplicated instruction art is retained in full. Physical tests pending. No LED assignments."
+    },
+    "shufshot": {
+      "id": "arcade/shufshot.zip",
+      "title": "Shuffleshot",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Zoom",
+          "Y": "Wax"
+        },
+        "P2": {
+          "B": "Zoom",
+          "Y": "Wax"
+        }
+      },
+      "driver": "src/drivers/itech32.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/itech32.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/shufshot.pdf",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/itech/itech32.cpp"
+      ],
+      "notes": "P1 uses the trackball. P2 shares it when taking turns.  Physical tests pending. No LED assignments."
+    },
+    "smashtv": {
+      "id": "arcade/smashtv.zip",
+      "title": "Smash T.v.",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "X": "Fire Up",
+          "B": "Fire Down",
+          "Y": "Fire Left",
+          "A": "Fire Right"
+        },
+        "P2": {
+          "X": "Fire Up",
+          "B": "Fire Down",
+          "Y": "Fire Left",
+          "A": "Fire Right"
+        }
+      },
+      "driver": "src/drivers/midyunit.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midyunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/smashtv.pdf"
+      ],
+      "notes": "The four fire buttons stand in for the original right-hand stick. Press two for diagonals.  Physical tests pending. No LED assignments."
+    },
+    "tempest": {
+      "id": "arcade/tempest.zip",
+      "title": "Tempest",
+      "core": "lr-mame2003",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Super Zapper"
+        }
+      },
+      "driver": "src/drivers/tempest.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/tempest.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/tempest.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "warlords": {
+      "id": "arcade/warlords.zip",
+      "title": "Warlords",
+      "core": "lr-mame2003",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "B": "Power Stone"
+        },
+        "P2": {
+          "B": "Power Stone"
+        },
+        "P3": {
+          "B": "Power Stone"
+        },
+        "P4": {
+          "B": "Power Stone"
+        }
+      },
+      "driver": "src/drivers/centiped.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/centiped.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/warlords.pdf",
+        "Instruction panel in the installed bezel artwork"
+      ],
+      "notes": "Power Stone starts the game. In play, hold it to catch a fireball and release it to throw. The installed driver defaults to its four-player cocktail setting. Physical tests pending. No LED assignments."
+    },
+    "wwfmania": {
+      "id": "arcade/wwfmania.zip",
+      "title": "WWF: Wrestlemania",
+      "core": "lr-mame2003",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Punch",
+          "Y": "Block",
+          "X": "Power Punch",
+          "A": "Kick",
+          "L": "Power Kick"
+        },
+        "P2": {
+          "B": "Punch",
+          "Y": "Block",
+          "X": "Power Punch",
+          "A": "Kick",
+          "L": "Power Kick"
+        }
+      },
+      "driver": "src/drivers/midwunit.c",
+      "sources": [
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+        "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/wwfmania.pdf",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/midway/midwunit.cpp"
+      ],
+      "notes": "Punch + Kick together: Run.  Physical tests pending. No LED assignments."
+    },
+    "altbeast": {
+      "id": "arcade/altbeast.zip",
+      "title": "Altered Beast",
+      "core": "lr-mame2010",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "A": "Punch",
+          "B": "Kick",
+          "Y": "Jump"
+        },
+        "P2": {
+          "A": "Punch",
+          "B": "Kick",
+          "X": "Jump"
+        }
+      },
+      "driver": "src/mame/drivers/segas16b.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/altbeast.pdf",
+        "Cabinet's saved core control file, reviewed read-only"
+      ],
+      "notes": "Jump is Y for P1 and X for P2, following this cabinet's saved controls.  Physical tests pending. No LED assignments."
+    },
+    "balonfgt": {
+      "id": "arcade/balonfgt.zip",
+      "title": "Vs. Balloon Fight",
+      "core": "lr-mame2010",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "A": "Rapid Flap",
+          "B": "Flap Once"
+        },
+        "P2": {
+          "A": "Rapid Flap",
+          "B": "Flap Once"
+        }
+      },
+      "driver": "src/mame/drivers/vsnes.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/vsnes.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "Original NES Balloon Fight manual"
+      ],
+      "notes": "Hold A to keep flapping; press B for a single flap. Flap behavior follows the original console manual for the same A/B inputs. Physical tests pending. No LED assignments."
+    },
+    "centiped": {
+      "id": "arcade/centiped.zip",
+      "title": "Centipede",
+      "core": "lr-mame2010",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Fire"
+        }
+      },
+      "driver": "src/mame/drivers/centiped.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/centiped.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "Cabinet's saved core control file, reviewed read-only",
+        "Instruction panel in the installed bezel artwork"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "dunkmnia": {
+      "id": "arcade/dunkmnia.zip",
+      "title": "Dunk Mania",
+      "core": "lr-mame2010",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "A": "Shift",
+          "B": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        },
+        "P2": {
+          "A": "Shift",
+          "B": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        },
+        "P3": {
+          "A": "Shift",
+          "B": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        },
+        "P4": {
+          "A": "Shift",
+          "B": "Shoot/ Block",
+          "X": "Pass/ Steal"
+        }
+      },
+      "driver": "src/mame/drivers/namcos11.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/namcos11.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://r.mprd.se/MAME/manuals/arcade/dunkmnia.pdf"
+      ],
+      "notes": "Physical tests pending. No LED assignments."
+    },
+    "f1gpstr2": {
+      "id": "arcade/f1gpstr2.zip",
+      "title": "F-1 Grand Prix Star II",
+      "core": "lr-mame2010",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "A": "Gas",
+          "B": "Brake",
+          "X": "Low Gear",
+          "Y": "High Gear"
+        }
+      },
+      "driver": "src/mame/drivers/cischeat.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cischeat.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c"
+      ],
+      "notes": "P2 Start selects Race Together for linked cabinets.  Physical tests pending. No LED assignments."
+    },
+    "finalap3": {
+      "id": "arcade/finalap3.zip",
+      "title": "Final Lap 3",
+      "core": "lr-mame2010",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "A": "Gas+ Shift",
+          "B": "Brake"
+        }
+      },
+      "driver": "src/mame/drivers/namcos2.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/namcos2.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c"
+      ],
+      "notes": "No Start button. Gas and Shift share A in the current settings, so each press also changes gear. Gas and gear shift share one input in the installed defaults; no remap was made. Physical tests pending. No LED assignments."
+    },
+    "finalapr": {
+      "id": "arcade/finalapr.zip",
+      "title": "Final Lap R",
+      "core": "lr-mame2010",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "A": "Gas",
+          "B": "Brake",
+          "Y": "Gear Change"
+        }
+      },
+      "driver": "src/mame/drivers/namcofl.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/namcofl.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c"
+      ],
+      "notes": "No Start button in this driver. Y switches between low and high gear.  Physical tests pending. No LED assignments."
+    },
+    "gt2k": {
+      "id": "arcade/gt2k.zip",
+      "title": "Golden Tee 2k",
+      "core": "lr-mame2010",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "A": "Face Left",
+          "B": "Face Right"
+        },
+        "P2": {
+          "A": "Face Left",
+          "B": "Face Right"
+        }
+      },
+      "driver": "src/mame/drivers/itech32.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/itech32.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "Instruction panel in the installed bezel artwork",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/itech/itech32.cpp"
+      ],
+      "notes": "Trackball: pull back, then push forward to swing. Players share the trackball in turn.  Physical tests pending. No LED assignments."
+    },
+    "gt3d": {
+      "id": "arcade/gt3d.zip",
+      "title": "Golden Tee 3d Golf",
+      "core": "lr-mame2010",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "A": "Face Left",
+          "B": "Face Right"
+        },
+        "P2": {
+          "A": "Face Left",
+          "B": "Face Right"
+        }
+      },
+      "driver": "src/mame/drivers/itech32.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/itech32.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/gt3d.pdf",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/itech/itech32.cpp"
+      ],
+      "notes": "Trackball: pull back, then push forward to swing. Players share the trackball in turn.  Physical tests pending. No LED assignments."
+    },
+    "rampage": {
+      "id": "arcade/rampage.zip",
+      "title": "Rampage",
+      "core": "lr-mame2010",
+      "active_stations": 3,
+      "panel_actions": {
+        "P1": {
+          "A": "Punch",
+          "B": "Jump"
+        },
+        "P2": {
+          "A": "Punch",
+          "B": "Jump"
+        },
+        "P3": {
+          "A": "Punch",
+          "B": "Jump"
+        }
+      },
+      "driver": "src/mame/drivers/mcr3.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/mcr3.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/rampage.pdf",
+        "Instruction panel in the installed bezel artwork"
+      ],
+      "notes": "Insert a coin, then press Jump to join.  Physical tests pending. No LED assignments."
+    },
+    "sbrkout": {
+      "id": "arcade/sbrkout.zip",
+      "title": "Super Breakout",
+      "core": "lr-mame2010",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "A": "Serve",
+          "B": "Prog. Game",
+          "X": "Double Game",
+          "Y": "Cavity Game"
+        }
+      },
+      "driver": "src/mame/drivers/sbrkout.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/sbrkout.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/sbrkout.pdf"
+      ],
+      "notes": "B, X and Y choose the game: Progressive, Double or Cavity. Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "spyhunt": {
+      "id": "arcade/spyhunt.zip",
+      "title": "Spy Hunter",
+      "core": "lr-mame2010",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Gas",
+          "A": "Weapon Van",
+          "Y": "Machine Guns",
+          "X": "Missiles",
+          "L": "Oil Slick",
+          "R": "Smoke Screen"
+        }
+      },
+      "driver": "src/mame/drivers/mcr3.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/mcr3.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/spyhunt.pdf",
+        "Cabinet's saved core control file, reviewed read-only",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/midway/mcr3.cpp"
+      ],
+      "notes": "No Start button in this driver: insert a coin and drive. Stick: left/right steers, up/down shifts gear. Gas on B follows the cabinet's saved controls. This core stores the pedal's press key under the name 'decrement'. Physical tests pending. No LED assignments."
+    },
+    "sqix": {
+      "id": "arcade/sqix.zip",
+      "title": "Super Qix",
+      "core": "lr-mame2010",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "A": "Draw"
+        }
+      },
+      "driver": "src/mame/drivers/superqix.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superqix.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "Instruction panel in the installed bezel artwork"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "wcbowldx": {
+      "id": "arcade/wcbowldx.zip",
+      "title": "World Class Bowling Deluxe",
+      "core": "lr-mame2010",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "A": "Hook Left",
+          "B": "Hook Right"
+        },
+        "P2": {
+          "A": "Hook Left",
+          "B": "Hook Right"
+        }
+      },
+      "driver": "src/mame/drivers/itech32.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/itech32.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/wcbowl.pdf"
+      ],
+      "notes": "Trackball: roll forward to bowl. Players share the trackball in turn.  Physical tests pending. No LED assignments."
+    },
+    "wwfwfest": {
+      "id": "arcade/wwfwfest.zip",
+      "title": "Wwf Wrestlefest",
+      "core": "lr-mame2010",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "A": "A Button",
+          "B": "B Button"
+        },
+        "P2": {
+          "A": "A Button",
+          "B": "B Button"
+        },
+        "P3": {
+          "A": "A Button",
+          "B": "B Button"
+        },
+        "P4": {
+          "A": "A Button",
+          "B": "B Button"
+        }
+      },
+      "driver": "src/mame/drivers/wwfwfest.c",
+      "sources": [
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/wwfwfest.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+        "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/wwfwfest.pdf"
+      ],
+      "notes": "The original panel names these only A and B. Moves depend on position; watch the on-screen prompts.  Physical tests pending. No LED assignments."
+    },
+    "elevator": {
+      "id": "arcade/elevator.zip",
+      "title": "Elevator Action",
+      "core": "lr-mame2000",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire",
+          "A": "Jump/ Kick"
+        }
+      },
+      "driver": "src/drivers/taitosj.c",
+      "sources": [
+        "https://github.com/libretro/mame2000-libretro/blob/bb37cc6abedc05e7ca0708500a4c80e6949b9521/src/drivers/taitosj.c",
+        "https://github.com/libretro/mame2000-libretro/blob/bb37cc6abedc05e7ca0708500a4c80e6949b9521/src/libretro/libretro.c",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/elevator.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "chasehq": {
+      "id": "arcade/chasehq.zip",
+      "title": "Chase H.q.",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Gas",
+          "A": "Brake",
+          "Y": "Turbo",
+          "R": "Gear"
+        }
+      },
+      "driver": "src/burn/drv/taito/d_taitoz.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_taitoz.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/chasehq.pdf"
+      ],
+      "notes": "R switches between low and high gear.  Physical tests pending. No LED assignments."
+    },
+    "ddp2": {
+      "id": "arcade/ddp2.zip",
+      "title": "DoDonPachi II - Bee Storm",
+      "core": "lr-fbneo",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "B": "Shot/ Laser",
+          "A": "Bomb",
+          "Y": "Auto Fire",
+          "X": "Cycle Options"
+        },
+        "P2": {
+          "B": "Shot/ Laser",
+          "A": "Bomb",
+          "Y": "Auto Fire",
+          "X": "Cycle Options"
+        },
+        "P3": {
+          "B": "Shot/ Laser",
+          "A": "Bomb",
+          "Y": "Auto Fire",
+          "X": "Cycle Options"
+        },
+        "P4": {
+          "B": "Shot/ Laser",
+          "A": "Bomb",
+          "Y": "Auto Fire",
+          "X": "Cycle Options"
+        }
+      },
+      "driver": "src/burn/drv/pgm/d_pgm.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pgm/d_pgm.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://shmups.wiki/library/DoDonPachi_2"
+      ],
+      "notes": "Tap B for Shot; hold it for Laser. Action names come from a secondary game wiki; the driver maps four stations. Physical tests pending. No LED assignments."
+    },
+    "galagamf": {
+      "id": "arcade/galagamf.zip",
+      "title": "Galaga",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire"
+        }
+      },
+      "driver": "src/burn/drv/pre90s/d_galaga.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_galaga.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/galaga.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "gradius3": {
+      "id": "arcade/gradius3.zip",
+      "title": "Gradius III",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Power Up",
+          "A": "Shoot",
+          "Y": "Missile"
+        }
+      },
+      "driver": "src/burn/drv/konami/d_gradius3.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_gradius3.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "Instruction panel in the installed bezel artwork",
+        "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/konami/gradius3.cpp"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "hangon": {
+      "id": "arcade/hangon.zip",
+      "title": "Hang-on",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "RT": "Gas"
+        }
+      },
+      "driver": "src/burn/drv/sega/d_hangon.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_hangon.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://r.mprd.se/MAME/manuals/arcade/hangon.pdf"
+      ],
+      "notes": "Brake shares the Hotkey button, so Brake + Gas also switches this guide. Releasing Gas slows the bike. The brake shares the RetroArch hotkey button, which may block it in play. No remap was made. Physical tests pending. No LED assignments."
+    },
+    "invaders": {
+      "id": "arcade/invaders.zip",
+      "title": "Space Invaders / Space Invaders M",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire"
+        }
+      },
+      "driver": "src/burn/drv/pre90s/d_invaders.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_invaders.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/invaders.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "mrdo": {
+      "id": "arcade/mrdo.zip",
+      "title": "Mr. Do!",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Throw"
+        }
+      },
+      "driver": "src/burn/drv/pre90s/d_mrdo.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mrdo.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/mrdo.pdf"
+      ],
+      "notes": "Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "ncommand": {
+      "id": "neogeo/ncommand.zip",
+      "title": "Ninja Commando",
+      "core": "lr-fbneo",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Shoot",
+          "A": "Somer- sault",
+          "Y": "Ninja Tricks"
+        },
+        "P2": {
+          "B": "Shoot",
+          "A": "Somer- sault",
+          "Y": "Ninja Tricks"
+        }
+      },
+      "driver": "src/burn/drv/neogeo/d_neogeo.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "Web search copy of the arcade-history numbered control listing (site not fetched directly)"
+      ],
+      "notes": "Action names come from a secondary control listing of the Neo Geo A/B/C buttons. Physical tests pending. No LED assignments."
+    },
+    "qbert": {
+      "id": "arcade/qbert.zip",
+      "title": "Q*bert",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {}
+      },
+      "driver": "src/burn/drv/pre90s/d_qbert.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_qbert.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/qbert.pdf"
+      ],
+      "notes": "The original cabinet's stick was turned 45 degrees, so each direction hops diagonally. Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "rtype": {
+      "id": "arcade/rtype.zip",
+      "title": "R-Type",
+      "core": "lr-fbneo",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Fire",
+          "A": "Force"
+        }
+      },
+      "driver": "src/burn/drv/irem/d_m72.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json",
+        "https://r.mprd.se/MAME/manuals/arcade/rtype.pdf"
+      ],
+      "notes": "Hold Fire for a stronger shot. Force launches or recalls the pod. Alternating turns share P1 controls. P2 Start selects two players.  Physical tests pending. No LED assignments."
+    },
+    "tbowl": {
+      "id": "arcade/tbowl.zip",
+      "title": "Tecmo Bowl",
+      "core": "lr-fbneo",
+      "active_stations": 4,
+      "panel_actions": {
+        "P1": {
+          "B": "Jump",
+          "A": "Pass/ Tackle"
+        },
+        "P2": {
+          "B": "Jump",
+          "A": "Pass/ Tackle"
+        },
+        "P3": {
+          "B": "Jump",
+          "A": "Pass/ Tackle"
+        },
+        "P4": {
+          "B": "Jump",
+          "A": "Pass/ Tackle"
+        }
+      },
+      "driver": "src/burn/drv/pre90s/d_tbowl.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_tbowl.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json"
+      ],
+      "notes": "A also snaps and kicks the ball.  Physical tests pending. No LED assignments."
+    },
+    "wwfsstar": {
+      "id": "arcade/wwfsstar.zip",
+      "title": "Wwf Superstars",
+      "core": "lr-fbneo",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Punch",
+          "A": "Kick"
+        },
+        "P2": {
+          "B": "Punch",
+          "A": "Kick"
+        }
+      },
+      "driver": "src/burn/drv/pre90s/d_wwfsstar.cpp",
+      "sources": [
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_wwfsstar.cpp",
+        "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+        "https://raw.githubusercontent.com/yo1dog/controls-dat-json/668dfb2b98be07c586c7042147e49bbc6f7246a3/json/controls.json"
+      ],
+      "notes": "Physical tests pending. No LED assignments."
+    },
+    "a2600-mario-bros": {
+      "id": "atari2600/Mario Bros. (USA).zip",
+      "title": "Mario Bros.",
+      "core": "lr-stella2014",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Jump"
+        },
+        "P2": {
+          "B": "Jump"
+        }
+      },
+      "driver": null,
+      "sources": [
+        "https://github.com/libretro/stella2014-libretro/blob/f843da44b1828110f697bbc13142cf3b782e2f04/libretro.cxx",
+        "https://atariage.com/manual_html_page.php?SoftwareLabelID=286"
+      ],
+      "notes": "Start is the console Reset switch; Coin/Select is the console Game Select switch.  Physical tests pending. No LED assignments."
+    },
+    "a7800-pole-position-2": {
+      "id": "atari7800/Pole Position II (USA).zip",
+      "title": "Pole Position II",
+      "core": "lr-prosystem",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Gas",
+          "A": "Brake"
+        }
+      },
+      "driver": null,
+      "sources": [
+        "https://github.com/libretro/prosystem-libretro/blob/2f8bf387d665dea43e442d36b8a3a40f4d39574b/core/libretro.c",
+        "https://discmaster.textfiles.com/view/1886/1000gamemanuals.iso/Atari%207800/Pole%20Position%202.txt"
+      ],
+      "notes": "Stick: left/right steers; up selects high gear, down selects low gear.  Physical tests pending. No LED assignments."
+    },
+    "gb-batman": {
+      "id": "gb/Batman - The Video Game (World).zip",
+      "title": "Batman : The Video Game",
+      "core": "lr-gambatte",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "A": "Jump",
+          "B": "Fire"
+        }
+      },
+      "driver": null,
+      "sources": [
+        "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp",
+        "https://almarsguides.com/retro/walkthroughs/gameboy/games/batman/misc/controls/"
+      ],
+      "notes": "P1 only. Start pauses. Action names come from a secondary game guide. Physical tests pending. No LED assignments."
+    },
+    "gb-dr-mario": {
+      "id": "gb/Dr. Mario (World).zip",
+      "title": "Dr. Mario",
+      "core": "lr-gambatte",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "A": "Rotate Right",
+          "B": "Rotate Left"
+        }
+      },
+      "driver": null,
+      "sources": [
+        "https://github.com/libretro/gambatte-libretro/blob/d7adc32658b9a3204422f075361f3315edc5d274/libgambatte/libretro/libretro.cpp",
+        "https://almarsguides.com/retro/walkthroughs/gameboy/games/dr-mario/misc/controls/",
+        "Original NES Dr. Mario manual"
+      ],
+      "notes": "P1 only: the Game Link is disconnected. Start pauses.  Physical tests pending. No LED assignments."
+    },
+    "gba-thps2": {
+      "id": "gba/Tony Hawk's Pro Skater 2 (USA, Europe).zip",
+      "title": "Tony Hawk's Pro Skater 2",
+      "core": "lr-mgba",
+      "active_stations": 1,
+      "panel_actions": {
+        "P1": {
+          "B": "Ollie",
+          "A": "Grind",
+          "L": "Flip",
+          "R": "Grab"
+        }
+      },
+      "driver": null,
+      "sources": [
+        "https://github.com/libretro/mgba/blob/c9622629653ca844a565a24c94573a96474a4be2/src/platform/libretro/libretro.c",
+        "https://almarsguides.com/retro/walkthroughs/gba/games/tonyhawksproskater2/misc/controls/"
+      ],
+      "notes": "P1 only. Start pauses. Action names come from a secondary game guide. Default trick layout only. Physical tests pending. No LED assignments."
+    },
+    "psx-xmen-ma2": {
+      "id": "psx/X-Men - Mutant Academy 2 (USA).chd",
+      "title": "X-Men : Mutant Academy 2",
+      "core": "lr-pcsx-rearmed",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "Y": "Punch 1",
+          "X": "Punch 2",
+          "R": "Punch 3",
+          "B": "Kick 1",
+          "A": "Kick 2",
+          "RT": "Kick 3",
+          "L": "Counter"
+        },
+        "P2": {
+          "Y": "Punch 1",
+          "X": "Punch 2",
+          "R": "Punch 3",
+          "B": "Kick 1",
+          "A": "Kick 2",
+          "RT": "Kick 3",
+          "L": "Counter"
+        }
+      },
+      "driver": null,
+      "sources": [
+        "https://github.com/libretro/pcsx_rearmed/blob/4ee722a52cb0fb56260ccd3962537e5c772800e0/frontend/libretro.c",
+        "https://psxdatacenter.com/games/U/X/SLUS-01382.html"
+      ],
+      "notes": "Default layout. Throw is on the Hotkey button; Throw + Kick 3 also switches this guide. Throw shares the RetroArch hotkey button, which may block it in play. No remap was made. Physical tests pending. No LED assignments."
+    },
+    "snes-mario-kart": {
+      "id": "snes/Super Mario Kart (USA).zip",
+      "title": "Super Mario Kart",
+      "core": "lr-snes9x2010",
+      "active_stations": 2,
+      "panel_actions": {
+        "P1": {
+          "B": "Gas",
+          "Y": "Brake",
+          "A": "Use Item",
+          "X": "Rear View",
+          "L": "Hop",
+          "R": "Hop"
+        },
+        "P2": {
+          "B": "Gas",
+          "Y": "Brake",
+          "A": "Use Item",
+          "X": "Rear View",
+          "L": "Hop",
+          "R": "Hop"
+        }
+      },
+      "driver": null,
+      "sources": [
+        "https://github.com/libretro/snes9x2010/blob/753abccb223a040b057feec4e163f0c14a7faa29/libretro/libretro.c",
+        "https://almarsguides.com/retro/walkthroughs/snes/games/supermariokart/misc/controls/"
+      ],
+      "notes": "Hop while steering to slide. Rear View works in one-player modes. Start pauses. Action names come from a secondary game guide. Physical tests pending. No LED assignments."
+    }
+  },
+  "source_files": [
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/atarisy2.c",
+      "sha256": "8489a97efc2181a96bb41342edba332c781b0551a1f24fbb0c64277b8cff9ae9"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/mame2003/mame2003.c",
+      "sha256": "5ae71f0a5756ffd2a0ece09a5dd6a6ee2c0408d1c203ad785ceceb533be47a9d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/inptport.c",
+      "sha256": "db7a9a7aef9dcf17ffd8a4a6712d3793fb5db58e02aa5e4b154a403c1c6982db"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/asteroid.c",
+      "sha256": "be4056b24b14ec7a4c5c011c9465c730d78aba4569b88385f3a699e743d89361"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ataxx.c",
+      "sha256": "94e89a5366fd3001b1653f9643d097ee2c585dda95c20da893a0c7c4a364299b"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c",
+      "sha256": "151311327f1b5f9bc3d08223ba973c262f03c9832d8c8105c48c5779c076cdf7"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/cloak.c",
+      "sha256": "c99e23648e0c44937f1a5fbfb7c68d033b58759f55d283d2617be8bee215c05d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ddrible.c",
+      "sha256": "da73c2699dd6eca7b430738014b370d00ef4cb4fd0076b9c6b53babd43712903"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dkong.c",
+      "sha256": "eeb24f250665b6c4b2e56a3ed67a11f18285b27acc881d235c02d81159bf4513"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/vsnes.c",
+      "sha256": "89db4cdfa29c5918daedef06421086005dcf6e972daa4e0d0eee8b90258fda1e"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/system32.c",
+      "sha256": "b78ec39a6cbd66149e4f3279c2164c83faed534e60f10f4b5d64c27b8e66422c"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/gauntlet.c",
+      "sha256": "9505f9031d9ca0ade4be65fb9d576c5b3f36fb0bbe175257cf4bb4edfd3e855d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/8080bw_drivers.c",
+      "sha256": "ed0422aa399af33e4f9c385c4898c4e590ac3e0be326205720f17bab0873b7cb"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/williams.c",
+      "sha256": "0845f04e82f4d7e6ec42cfc933bbe5d14ed42f7e32b8bdb5512ed3e6fdb29383"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/atarisy1.c",
+      "sha256": "d408fccdb8ba999836ff9c5d8995a9dbcc389f5cef4dcfa4797ac41eacf8fe1d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/centiped.c",
+      "sha256": "96840f6aada47af288f63f1ecc2cd055c57efd2006ab84729b0dc54f236dd80d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/balsente.c",
+      "sha256": "4c2ca343e1b19b1ac874b9e183f1ab2bda295ab3184a891eb4002336552bfcd7"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midwunit.c",
+      "sha256": "e2b92c4e77c4de1fbbe7d832c0a4ec3c03cd1b76c5f6f0c121374fe830c61fba"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/pacman.c",
+      "sha256": "0f0de3e2dbc7f28eb7cf8a93a2bb0d24de7d667403260102c0573341899b6a0e"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/pbaction.c",
+      "sha256": "5b50fc43780b0a260ed75fba4d662a7e3d3329bb1f2fd20b7f7a94087881cb63"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/polepos.c",
+      "sha256": "b22bea6b6b81bdc3498de5288a951ec1ddc4be5395fa1320bb143bed037a55e1"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/qix.c",
+      "sha256": "fed8116a9508bbbc747d45c6be30b5d4eca948bfae853e7676c8552c4e21ffcc"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/itech32.c",
+      "sha256": "aaf328868f137d2518f6d4b74cfd3059a07742fa6b13b676e038f386bd557ed8"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/midyunit.c",
+      "sha256": "1ef90e406b1f8a8a46035e0db9827c1a67d81351608eaf9a25b7703c12ae6e13"
+    },
+    {
+      "url": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/tempest.c",
+      "sha256": "20c56113c4aca9c36e288c61fe2d99824681a036f876c27456a507279170d567"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c",
+      "sha256": "3997c2ff7af9ce105c8c4c31857969d3df815bcf8ce6cc85ec800a0314fc01f3"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/osd/retro/retromain.c",
+      "sha256": "f740fe142a8bb042d83bfd7a4aa1e044c00c580ac5de7467182582e5f0d5defb"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inpttype.h",
+      "sha256": "b3de9a188e05ea5db24dfc8353d4a3f035565158f13be964cca226769ce190d6"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/emu/inptport.c",
+      "sha256": "787cc775eca4ca98de553596f22236b17575d3f16b79d28e8869fc8ac5dc883d"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/vsnes.c",
+      "sha256": "b43500fe1811a6c2d5564e342d564038ee9585d1aed938f399f013639e2712b5"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/centiped.c",
+      "sha256": "c0047649101c5ce6db88ff29f0f1334db24b6c3e48c19cb492187fb7f79d606e"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/namcos11.c",
+      "sha256": "cde0a744ca2653ed6c83d6e542e4db2418bf9370ff240e76c3a79cc82ac0bb7f"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/cischeat.c",
+      "sha256": "0a354d97e1bae9f9b3703710ed0c7d0ab50ddc84d1ecebc1ba7730e384032e14"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/namcos2.c",
+      "sha256": "567cb7a9c72aee8786ec23f5d037787e8b47d0f96800205b3082ffca49321b32"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/namcofl.c",
+      "sha256": "89335b32bc1721e6e3dfff474cab4916051ab4e0a99313451e802fa77f980c80"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/itech32.c",
+      "sha256": "56687278bb6872934b679da9f1926bf97096e6e47e42a067c83f11f900a50c98"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/mcr3.c",
+      "sha256": "e6f8556b1a7eb669da922ec6bf57b63b545c23cab7e7a9fbf08cc4ab7ee7510f"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/sbrkout.c",
+      "sha256": "6339f71d26b83ce3129f0d2160fb062bd067e4a65bc17051b4398979646ad054"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superqix.c",
+      "sha256": "ff0f9f81c5b984b7eda65b197d83775c4a6b74a2ea0336596fc655a362c875b0"
+    },
+    {
+      "url": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/wwfwfest.c",
+      "sha256": "1436084ba1d8010fa7f56184e6ffc8239f71f82290fa367c97446aa0851e21f3"
+    },
+    {
+      "url": "https://github.com/libretro/mame2000-libretro/blob/bb37cc6abedc05e7ca0708500a4c80e6949b9521/src/drivers/taitosj.c",
+      "sha256": "adb343cccdfb9dfa8b272ebd2567a33aa63197cdd0efb90e5c5fe3b472612837"
+    },
+    {
+      "url": "https://github.com/libretro/mame2000-libretro/blob/bb37cc6abedc05e7ca0708500a4c80e6949b9521/src/libretro/libretro.c",
+      "sha256": "b4fe91050a95d9c94f70b61a91494bc58b1552d377589fed641205bea176906f"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_taitoz.cpp",
+      "sha256": "8d60138c1f6adc3f4b27be6b767dd544d944376e3c2ac526c2010bb6fe834251"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burner/libretro/retro_input.cpp",
+      "sha256": "200a40a36ca5875c5ad73e87ee6b2ffa87ee09e523cdbc5ff5d348010cef8ac6"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pgm/d_pgm.cpp",
+      "sha256": "6598fc25e7855431b94c26fd628009fa23bab7c9fd57d0cb06f6af804d44f42c"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_galaga.cpp",
+      "sha256": "69dbf1a05856b1dcd914e1f06f7ffce3f6a68e52f959bd2dfcd0338bb0b133a7"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/konami/d_gradius3.cpp",
+      "sha256": "82cf181fe6a7ec9a7ceee69fbac2cac633edc4428976847236dac83214e2d4a4"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_hangon.cpp",
+      "sha256": "33af7b418190d037fa1f29359ce15aed39330f3d7ee4d39139f31e2ad750e80c"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_invaders.cpp",
+      "sha256": "1afad4014aff0cbb262239c0f928474df9ec9546ba740bfec81de7d602110043"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_mrdo.cpp",
+      "sha256": "7aa438273385043328cf3f5006d058ddbc9fbfa24e31a279fc193b498df37ff8"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/neogeo/d_neogeo.cpp",
+      "sha256": "abf64dd9cdb09881b6a224745e505e658b61726f4d08080ab728039ca6e7861c"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_qbert.cpp",
+      "sha256": "474d0d269a873071d90c34c864e38ecdb87566dc0b837c5c7da85bb1030df542"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/irem/d_m72.cpp",
+      "sha256": "f1a36490012369881b0d47d02312ceae78198c45ebc118bd74d0344aa6d4cbcc"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_tbowl.cpp",
+      "sha256": "558fb600707153b0db8e34f9a043b6b8c4ef45c7918e4e488e626f83d57c91ac"
+    },
+    {
+      "url": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_wwfsstar.cpp",
+      "sha256": "6069f087c4b5d8bb397049e9d1d071bbdc624a700bde89a022f749806aecb414"
+    },
+    {
+      "url": "https://github.com/libretro/stella2014-libretro/blob/f843da44b1828110f697bbc13142cf3b782e2f04/libretro.cxx",
+      "sha256": "3bd94e3ae3575d9f9c1b44ad4c13ae2d22d47bddc39854b65e3634e028fd2a6a"
+    },
+    {
+      "url": "https://github.com/libretro/prosystem-libretro/blob/2f8bf387d665dea43e442d36b8a3a40f4d39574b/core/libretro.c",
+      "sha256": "92a02befd42aaf546e1972553ab243f30705edbf8ece50b8473a2a0acf2517a8"
+    },
+    {
+      "url": "https://github.com/libretro/mgba/blob/c9622629653ca844a565a24c94573a96474a4be2/src/platform/libretro/libretro.c",
+      "sha256": "1541f9c1faca0ee80b068638f67720789f14c405d467f178b65b35a4a9adeafb"
+    }
+  ],
+  "pending": {
+    "arcade/apb.zip": "The driver exposes two unnamed buttons. Siren and Fire are the two actions, but no source ties either one to its input bit.",
+    "arcade/fatfury3.zip": "Button names could only be inferred from a different game in the series.",
+    "arcade/ninjak.zip": "Only an unnumbered Attack / Jump listing was found.",
+    "arcade/wldcourt.zip": "Sources disagree on which button is which.",
+    "arcade/twinqix.zip": "Sources disagree on which button is which.",
+    "arcade/kf2k5uni.zip": "The configured core has no driver for this game.",
+    "arcade/tws96.zip": "The configured core has no driver for this game."
+  }
+}

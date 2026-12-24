@@ -55,3 +55,5 @@ Release v5 adds nine Tetris-family guides across five libretro cores. overlays/T
 Release v6 adds four personal-collection guides: shinobi, mslugx, scontra and dkongjr. Shinobi input numbering differs across cores; use the hardware-bit correlation recorded in overlays/evidence-v6.json. Upright alternating/shared controls differ from simultaneous two-player guides. Physical checks pending.
 
 Release v7 adds Aliens, Magic Sword and Double Dragon 3. Use overlays/BATCH_WORKFLOW.md and tools/build_overlay_batch.py for concise repeatable batches. Player-count capability is not the active DIP mode; Double Dragon 3 remains two-player. Ninja Kids awaits primary action evidence. Physical tests pending.
+
+Release v8 adds 61 collection games; 99 of 118 saved references now have guides. The other 19 and their reasons are in overlays/COLLECTIONS.md. Read "v8 mapping traps" in overlays/AGENTS.md before mapping MAME 2010 or FBNeo driving games. Physical tests pending.

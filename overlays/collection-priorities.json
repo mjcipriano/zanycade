@@ -38,7 +38,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/aliens.zip",
@@ -60,7 +60,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/apb.zip",
@@ -70,7 +70,8 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "pending",
+      "pending_reason": "The driver exposes two unnamed buttons. Siren and Fire are the two actions, but no source ties either one to its input bit."
     },
     {
       "id": "arcade/arkretrn.zip",
@@ -93,7 +94,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/ataxx.zip",
@@ -103,7 +104,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/avsp.zip",
@@ -125,7 +126,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/bublbob2.zip",
@@ -136,7 +137,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/captaven.zip",
@@ -158,7 +159,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/chasehq.zip",
@@ -169,7 +170,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/cloak.zip",
@@ -180,7 +181,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/ddp2.zip",
@@ -192,7 +193,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/ddragon3.zip",
@@ -214,7 +215,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/ddsom.zip",
@@ -261,7 +262,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/dkongjr.zip",
@@ -284,7 +285,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/dunkmnia.zip",
@@ -295,7 +296,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/elevator.zip",
@@ -306,7 +307,7 @@
       ],
       "configured_emulator": "lr-mame2000",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/f1gpstr2.zip",
@@ -317,7 +318,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/fatfury3.zip",
@@ -328,7 +329,8 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "pending",
+      "pending_reason": "Button names could only be inferred from a different game in the series."
     },
     {
       "id": "arcade/finalap3.zip",
@@ -339,7 +341,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/finalapr.zip",
@@ -349,7 +351,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/frogger.zip",
@@ -372,7 +374,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/galagamf.zip",
@@ -383,7 +385,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/galaxian.zip",
@@ -406,7 +408,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/gradius3.zip",
@@ -417,7 +419,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/gt2k.zip",
@@ -428,7 +430,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/gt3d.zip",
@@ -438,7 +440,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/hangon.zip",
@@ -449,7 +451,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/invaders.zip",
@@ -460,7 +462,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/invadpt2.zip",
@@ -470,7 +472,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/joust.zip",
@@ -481,7 +483,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/jrpacman.zip",
@@ -504,7 +506,8 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "pending",
+      "pending_reason": "The configured core has no driver for this game."
     },
     {
       "id": "arcade/marble.zip",
@@ -517,7 +520,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/milliped.zip",
@@ -528,7 +531,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/minigolf.zip",
@@ -539,7 +542,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/mk.zip",
@@ -584,7 +587,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/mshvsfj.zip",
@@ -655,7 +658,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/nbajam.zip",
@@ -688,7 +691,8 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "pending",
+      "pending_reason": "Only an unnumbered Attack / Jump listing was found."
     },
     {
       "id": "arcade/pacman.zip",
@@ -700,7 +704,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/pacplus.zip",
@@ -723,7 +727,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/polepos2.zip",
@@ -734,7 +738,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/qbert.zip",
@@ -745,7 +749,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/qix.zip",
@@ -757,7 +761,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/rampage.zip",
@@ -768,7 +772,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/rmpgwt.zip",
@@ -780,7 +784,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/rtype.zip",
@@ -791,7 +795,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/rtype2.zip",
@@ -826,7 +830,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/scontra.zip",
@@ -881,7 +885,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/simpsons.zip",
@@ -906,7 +910,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/spang.zip",
@@ -941,7 +945,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/sqix.zip",
@@ -953,7 +957,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/ssriders.zip",
@@ -975,7 +979,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/tempest.zip",
@@ -986,7 +990,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/tgm2.zip",
@@ -1032,7 +1036,8 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "pending",
+      "pending_reason": "Sources disagree on which button is which."
     },
     {
       "id": "arcade/tws96.zip",
@@ -1043,7 +1048,8 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "pending",
+      "pending_reason": "The configured core has no driver for this game."
     },
     {
       "id": "arcade/umk3.zip",
@@ -1065,7 +1071,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/wcbowldx.zip",
@@ -1076,7 +1082,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/wldcourt.zip",
@@ -1086,7 +1092,8 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "pending",
+      "pending_reason": "Sources disagree on which button is which."
     },
     {
       "id": "arcade/wwfmania.zip",
@@ -1098,7 +1105,7 @@
       ],
       "configured_emulator": "lr-mame2003",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/wwfsstar.zip",
@@ -1109,7 +1116,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/wwfwfest.zip",
@@ -1120,7 +1127,7 @@
       ],
       "configured_emulator": "lr-mame2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "arcade/xmcota.zip",
@@ -1166,7 +1173,7 @@
       ],
       "configured_emulator": "lr-stella2014",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "atari7800/Pole Position II (USA).zip",
@@ -1176,7 +1183,7 @@
       ],
       "configured_emulator": "lr-prosystem",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "gb/Batman - The Video Game (World).zip",
@@ -1186,7 +1193,7 @@
       ],
       "configured_emulator": "lr-gambatte",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "gb/Dr. Mario (World).zip",
@@ -1196,7 +1203,7 @@
       ],
       "configured_emulator": "lr-gambatte",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "gba/Tony Hawk's Pro Skater 2 (USA, Europe).zip",
@@ -1206,7 +1213,7 @@
       ],
       "configured_emulator": "lr-mgba",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "godot-engine/DotsAdventure-v0.3.zip",
@@ -1266,7 +1273,7 @@
       ],
       "configured_emulator": "lr-fbneo",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "ports/Jump 'n Bump.sh",
@@ -1306,7 +1313,7 @@
       ],
       "configured_emulator": "lr-pcsx-rearmed",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "snes/Super Mario Kart (USA).zip",
@@ -1316,7 +1323,7 @@
       ],
       "configured_emulator": "lr-snes9x2010",
       "inventory_present": true,
-      "mapping_status": "pending"
+      "mapping_status": "source_reviewed"
     },
     {
       "id": "tg16/Taito Chase H.Q. (USA).zip",

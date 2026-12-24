@@ -1,5 +1,7 @@
 # Cabinet control overlays
 
+[Release v8](releases/v8/README.md) adds 61 games and completes every saved reference whose controls could be established. [Coverage and remaining games](COLLECTIONS.md).
+
 [Release v7](releases/v7/README.md) adds Aliens, Magic Sword and Double Dragon 3. [One-command batch workflow](BATCH_WORKFLOW.md) documents cached evidence, limited-context delegation and reproducible builds.
 
 [Release v6](releases/v6/README.md) adds Shinobi, Metal Slug X, Super Contra and Donkey Kong Jr. from personal collections, with action labels, inline previews and rollback records.

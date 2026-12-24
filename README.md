@@ -1,6 +1,6 @@
 # Zanycade
 
-[Latest control guides: v6](overlays/releases/v6/README.md) — Shinobi, Metal Slug X, Super Contra and Donkey Kong Jr.
+[Latest control guides: v8](overlays/releases/v8/README.md) — 61 games from the saved favorites and personal collections.
 
 [Tetris control guides](overlays/TETRIS.md): nine installed guides, with source evidence, inline examples, rebuild instructions and four documented exceptions.
 

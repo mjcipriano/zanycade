@@ -1,0 +1,2101 @@
+{
+  "schema_version": 1,
+  "background_alpha": 0.62,
+  "games": [
+    {
+      "id": "arcade/720.zip",
+      "slug": "720",
+      "title": "720 Degrees",
+      "original": "720.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          215
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick or ball: Turn",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/astdelux.zip",
+      "slug": "astdelux",
+      "title": "Asteroids Deluxe",
+      "original": "astdelux.png",
+      "sidebar": [
+        8,
+        250,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          200
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Rotate",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/ataxx.zip",
+      "slug": "ataxx",
+      "title": "Ataxx",
+      "original": "ataxx.png",
+      "sidebar": [
+        8,
+        735,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          710
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "P1 uses the trackball or stick; P2 uses the stick.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/bublbob2.zip",
+      "slug": "bublbob2",
+      "title": "Bubble Bobble II",
+      "original": "bublbob2.png",
+      "sidebar": [
+        1704,
+        520,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          500
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/cloak.zip",
+      "slug": "cloak",
+      "title": "Cloak & Dagger",
+      "original": "cloak.png",
+      "sidebar": [
+        1704,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "The four fire buttons stand in for the original right-hand stick. Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/ddribble.zip",
+      "slug": "ddribble",
+      "title": "Double Dribble",
+      "original": "ddribble.png",
+      "sidebar": [
+        1704,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          200
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold Dribble to move with the ball. Shoot also jumps on defense.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/dkong.zip",
+      "slug": "dkong",
+      "title": "Donkey Kong",
+      "original": "dkong.png",
+      "sidebar": [
+        8,
+        205,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          200
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/drmario.zip",
+      "slug": "drmario",
+      "title": "Vs. Dr. Mario",
+      "original": "drmario.png",
+      "sidebar": [
+        1704,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "Stick: left/right moves the capsule; down drops it faster.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/ga2.zip",
+      "slug": "ga2",
+      "title": "Golden Axe: The Revenge of Death Adder",
+      "original": "ga2.png",
+      "sidebar": [
+        1704,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          575
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/gaunt22p.zip",
+      "slug": "gaunt22p",
+      "title": "Gauntlet 2",
+      "original": "gaunt22p.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "This is the two-player version; the driver maps four stations. Y also starts each player.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/invadpt2.zip",
+      "slug": "invadpt2",
+      "title": "Space Invaders Part 2",
+      "original": "invadpt2.png",
+      "sidebar": [
+        1704,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/joust.zip",
+      "slug": "joust",
+      "title": "Joust",
+      "original": "joust.png",
+      "sidebar": [
+        1704,
+        370,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/marble.zip",
+      "slug": "marble",
+      "title": "Marble Madness",
+      "original": "marble.png",
+      "sidebar": [
+        1704,
+        200,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          185
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Trackball: Roll",
+      "guide_note": "P1 uses the trackball; P2 uses the stick. No action buttons in play.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/milliped.zip",
+      "slug": "milliped",
+      "title": "Millipede",
+      "original": "milliped.png",
+      "sidebar": [
+        8,
+        220,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          200
+        ],
+        [
+          1560,
+          280,
+          360,
+          320
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Trackball: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/minigolf.zip",
+      "slug": "minigolf",
+      "title": "Mini Golf",
+      "original": "minigolf.png",
+      "sidebar": [
+        8,
+        120,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          900,
+          220,
+          180
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Trackball: Putt",
+      "guide_note": "One to four players take turns on the P1 controls. P1-P4 Start chooses the number of players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1",
+        "P3": "3P START / SHARED P1",
+        "P4": "4P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/nbahangt.zip",
+      "slug": "nbahangt",
+      "title": "Nba Hangtime",
+      "original": "nbahangt.png",
+      "sidebar": [
+        1704,
+        650,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/pacman.zip",
+      "slug": "pacman",
+      "title": "Pac-Man",
+      "original": "pacman.png",
+      "sidebar": [
+        1704,
+        325,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1560,
+          620,
+          360,
+          410
+        ],
+        [
+          1560,
+          0,
+          360,
+          310
+        ],
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players. No action buttons.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/pbaction.zip",
+      "slug": "pbaction",
+      "title": "Pinball Action",
+      "original": "pbaction.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "X: Launch ball",
+      "guide_note": "The original panel marks both side buttons Start and Shake. In MAME, X launches the ball and A shakes. ",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/polepos2.zip",
+      "slug": "polepos2",
+      "title": "Pole Position II",
+      "original": "polepos2.png",
+      "sidebar": [
+        1704,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "No Start button: insert a coin, then press Gas. L or R switches between low and high gear.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/qix.zip",
+      "slug": "qix",
+      "title": "Qix",
+      "original": "qix.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/rmpgwt.zip",
+      "slug": "rmpgwt",
+      "title": "Rampage: World Tour",
+      "original": "rmpgwt.png",
+      "sidebar": [
+        1704,
+        740,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/shufshot.zip",
+      "slug": "shufshot",
+      "title": "Shuffleshot",
+      "original": "shufshot.png",
+      "sidebar": [
+        1704,
+        785,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Trackball: Shoot",
+      "guide_note": "P1 uses the trackball. P2 shares it when taking turns.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/smashtv.zip",
+      "slug": "smashtv",
+      "title": "Smash T.v.",
+      "original": "smashtv.png",
+      "sidebar": [
+        1704,
+        255,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "The four fire buttons stand in for the original right-hand stick. Press two for diagonals.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/tempest.zip",
+      "slug": "tempest",
+      "title": "Tempest",
+      "original": "tempest.png",
+      "sidebar": [
+        1704,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Rotate",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/warlords.zip",
+      "slug": "warlords",
+      "title": "Warlords",
+      "original": "warlords.png",
+      "sidebar": [
+        8,
+        785,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ],
+        [
+          0,
+          200,
+          220,
+          500
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Move Shield",
+      "guide_note": "Power Stone starts the game. In play, hold it to catch a fireball and release it to throw.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/wwfmania.zip",
+      "slug": "wwfmania",
+      "title": "WWF: Wrestlemania",
+      "original": "wwfmania.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          90
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Punch + Kick together: Run.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/altbeast.zip",
+      "slug": "altbeast",
+      "title": "Altered Beast",
+      "original": "altbeast.png",
+      "sidebar": [
+        8,
+        120,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          420,
+          220,
+          180
+        ],
+        [
+          0,
+          780,
+          220,
+          160
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Jump is Y for P1 and X for P2, following this cabinet's saved controls.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/balonfgt.zip",
+      "slug": "balonfgt",
+      "title": "Vs. Balloon Fight",
+      "original": "balonfgt.png",
+      "sidebar": [
+        1704,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          1020,
+          220,
+          60
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "Hold A to keep flapping; press B for a single flap.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/centiped.zip",
+      "slug": "centiped",
+      "title": "Centipede",
+      "original": "centiped.png",
+      "sidebar": [
+        1570,
+        335,
+        240,
+        331
+      ],
+      "safe_region": [
+        1550,
+        330,
+        280,
+        340
+      ],
+      "protected_regions": [
+        [
+          1450,
+          810,
+          470,
+          270
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Trackball: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/dunkmnia.zip",
+      "slug": "dunkmnia",
+      "title": "Dunk Mania",
+      "original": "dunkmnia.png",
+      "sidebar": [
+        1704,
+        35,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/f1gpstr2.zip",
+      "slug": "f1gpstr2",
+      "title": "F-1 Grand Prix Star II",
+      "original": "f1gpstr2.png",
+      "sidebar": [
+        1704,
+        180,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          30,
+          220,
+          100
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "P2 Start selects Race Together for linked cabinets.",
+      "player_notes": {
+        "P2": "START: LINKED RACE ONLY"
+      }
+    },
+    {
+      "id": "arcade/finalap3.zip",
+      "slug": "finalap3",
+      "title": "Final Lap 3",
+      "original": "finalap3.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          1020,
+          220,
+          60
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "No Start button. Gas and Shift share A in the current settings, so each press also changes gear.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/finalapr.zip",
+      "slug": "finalapr",
+      "title": "Final Lap R",
+      "original": "finalapr.png",
+      "sidebar": [
+        8,
+        58,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          56
+        ],
+        [
+          0,
+          1020,
+          220,
+          60
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "No Start button in this driver. Y switches between low and high gear.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/gt2k.zip",
+      "slug": "gt2k",
+      "title": "Golden Tee 2k",
+      "original": "gt2k.png",
+      "sidebar": [
+        1702,
+        330,
+        112,
+        230
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          40,
+          220,
+          280
+        ],
+        [
+          1816,
+          0,
+          104,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Ball: Swing",
+      "guide_note": "Trackball: pull back, then push forward to swing. Players share the trackball in turn.",
+      "player_notes": {},
+      "sidebar_style": "compact"
+    },
+    {
+      "id": "arcade/gt3d.zip",
+      "slug": "gt3d",
+      "title": "Golden Tee 3d Golf",
+      "original": "gt3d.png",
+      "sidebar": [
+        8,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Trackball: Swing",
+      "guide_note": "Trackball: pull back, then push forward to swing. Players share the trackball in turn.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/rampage.zip",
+      "slug": "rampage",
+      "title": "Rampage",
+      "original": "rampage.png",
+      "sidebar": [
+        1704,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          765,
+          220,
+          315
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Insert a coin, then press Jump to join.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/sbrkout.zip",
+      "slug": "sbrkout",
+      "title": "Super Breakout",
+      "original": "sbrkout.png",
+      "sidebar": [
+        1704,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1560,
+          880,
+          360,
+          200
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Move Paddle",
+      "guide_note": "B, X and Y choose the game: Progressive, Double or Cavity. Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/spyhunt.zip",
+      "slug": "spyhunt",
+      "title": "Spy Hunter",
+      "original": "spyhunt.png",
+      "sidebar": [
+        1704,
+        785,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          200,
+          220,
+          270
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Up / Down: Shift Gear",
+      "guide_note": "No Start button in this driver: insert a coin and drive. Stick: left/right steers, up/down shifts gear.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/sqix.zip",
+      "slug": "sqix",
+      "title": "Super Qix",
+      "original": "sqix.png",
+      "sidebar": [
+        1704,
+        620,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1560,
+          0,
+          360,
+          190
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/wcbowldx.zip",
+      "slug": "wcbowldx",
+      "title": "World Class Bowling Deluxe",
+      "original": "wcbowldx.png",
+      "sidebar": [
+        1704,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Trackball: Bowl",
+      "guide_note": "Trackball: roll forward to bowl. Players share the trackball in turn.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/wwfwfest.zip",
+      "slug": "wwfwfest",
+      "title": "Wwf Wrestlefest",
+      "original": "wwfwfest.png",
+      "sidebar": [
+        1704,
+        100,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          90
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "The original panel names these only A and B. Moves depend on position; watch the on-screen prompts.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/elevator.zip",
+      "slug": "elevator",
+      "title": "Elevator Action",
+      "original": "elevator.png",
+      "sidebar": [
+        1704,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/chasehq.zip",
+      "slug": "chasehq",
+      "title": "Chase H.q.",
+      "original": "chasehq.png",
+      "sidebar": [
+        1704,
+        380,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "R switches between low and high gear.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/ddp2.zip",
+      "slug": "ddp2",
+      "title": "DoDonPachi II - Bee Storm",
+      "original": "ddp2.png",
+      "sidebar": [
+        1704,
+        170,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          466,
+          220,
+          130
+        ],
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Tap B for Shot; hold it for Laser.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/galagamf.zip",
+      "slug": "galagamf",
+      "title": "Galaga",
+      "original": "galagamf.png",
+      "sidebar": [
+        1704,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/gradius3.zip",
+      "slug": "gradius3",
+      "title": "Gradius III",
+      "original": "gradius3.png",
+      "sidebar": [
+        8,
+        600,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          595
+        ],
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/hangon.zip",
+      "slug": "hangon",
+      "title": "Hang-on",
+      "original": "hangon.png",
+      "sidebar": [
+        1704,
+        180,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          60,
+          220,
+          90
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "Brake shares the Hotkey button, so Brake + Gas also switches this guide. Releasing Gas slows the bike.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/invaders.zip",
+      "slug": "invaders",
+      "title": "Space Invaders / Space Invaders M",
+      "original": "invaders.png",
+      "sidebar": [
+        1704,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1560,
+          660,
+          360,
+          340
+        ],
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/mrdo.zip",
+      "slug": "mrdo",
+      "title": "Mr. Do!",
+      "original": "mrdo.png",
+      "sidebar": [
+        1704,
+        40,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "neogeo/ncommand.zip",
+      "slug": "ncommand",
+      "title": "Ninja Commando",
+      "original": "ncommand.png",
+      "sidebar": [
+        1704,
+        580,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          130
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/qbert.zip",
+      "slug": "qbert",
+      "title": "Q*bert",
+      "original": "qbert.png",
+      "sidebar": [
+        1704,
+        720,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1560,
+          0,
+          360,
+          680
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Hop",
+      "guide_note": "The original cabinet's stick was turned 45 degrees, so each direction hops diagonally. Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/rtype.zip",
+      "slug": "rtype",
+      "title": "R-Type",
+      "original": "rtype.png",
+      "sidebar": [
+        1704,
+        390,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          340
+        ],
+        [
+          1700,
+          730,
+          220,
+          130
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold Fire for a stronger shot. Force launches or recalls the pod. Alternating turns share P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      }
+    },
+    {
+      "id": "arcade/tbowl.zip",
+      "slug": "tbowl",
+      "title": "Tecmo Bowl",
+      "original": "tbowl.png",
+      "sidebar": [
+        1704,
+        440,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          0,
+          220,
+          200
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "A also snaps and kicks the ball.",
+      "player_notes": {}
+    },
+    {
+      "id": "arcade/wwfsstar.zip",
+      "slug": "wwfsstar",
+      "title": "Wwf Superstars",
+      "original": "wwfsstar.png",
+      "sidebar": [
+        1704,
+        30,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          325,
+          220,
+          755
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {}
+    },
+    {
+      "id": "atari2600/Mario Bros. (USA).zip",
+      "slug": "a2600-mario-bros",
+      "title": "Mario Bros.",
+      "original": "a2600-mario-bros.png",
+      "sidebar": [
+        1704,
+        5,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          900,
+          220,
+          180
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "Start is the console Reset switch; Coin/Select is the console Game Select switch.",
+      "player_notes": {}
+    },
+    {
+      "id": "atari7800/Pole Position II (USA).zip",
+      "slug": "a7800-pole-position-2",
+      "title": "Pole Position II",
+      "original": "a7800-pole-position-2.png",
+      "sidebar": [
+        1704,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          770,
+          220,
+          310
+        ],
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Up / Down: Shift Gear",
+      "guide_note": "Stick: left/right steers; up selects high gear, down selects low gear.",
+      "player_notes": {}
+    },
+    {
+      "id": "gb/Batman - The Video Game (World).zip",
+      "slug": "gb-batman",
+      "title": "Batman : The Video Game",
+      "original": "gb-batman.png",
+      "sidebar": [
+        1650,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        1560,
+        0,
+        360,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "P1 only. Start pauses.",
+      "player_notes": {}
+    },
+    {
+      "id": "gb/Dr. Mario (World).zip",
+      "slug": "gb-dr-mario",
+      "title": "Dr. Mario",
+      "original": "gb-dr-mario.png",
+      "sidebar": [
+        20,
+        340,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        360,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Down: Faster Fall",
+      "guide_note": "P1 only: the Game Link is disconnected. Start pauses.",
+      "player_notes": {
+        "P2": "LINK NOT CONNECTED"
+      }
+    },
+    {
+      "id": "gba/Tony Hawk's Pro Skater 2 (USA, Europe).zip",
+      "slug": "gba-thps2",
+      "title": "Tony Hawk's Pro Skater 2",
+      "original": "gba-thps2.png",
+      "sidebar": [
+        1774,
+        20,
+        142,
+        400
+      ],
+      "safe_region": [
+        1770,
+        0,
+        150,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          150,
+          110
+        ],
+        [
+          1770,
+          1000,
+          150,
+          80
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "P1 only. Start pauses.",
+      "player_notes": {},
+      "sidebar_style": "compact"
+    },
+    {
+      "id": "psx/X-Men - Mutant Academy 2 (USA).chd",
+      "slug": "psx-xmen-ma2",
+      "title": "X-Men : Mutant Academy 2",
+      "original": "psx-xmen-ma2.png",
+      "sidebar": [
+        1704,
+        250,
+        210,
+        290
+      ],
+      "safe_region": [
+        1700,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ],
+        [
+          1700,
+          730,
+          220,
+          350
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Default layout. Throw is on the Hotkey button; Throw + Kick 3 also switches this guide.",
+      "player_notes": {}
+    },
+    {
+      "id": "snes/Super Mario Kart (USA).zip",
+      "slug": "snes-mario-kart",
+      "title": "Super Mario Kart",
+      "original": "snes-mario-kart.png",
+      "sidebar": [
+        8,
+        275,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        220,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          270
+        ],
+        [
+          1700,
+          990,
+          220,
+          90
+        ]
+      ],
+      "placement_note": "Reviewed original image; instruction panels and logos retained; guide outside gameplay.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "Hop while steering to slide. Rear View works in one-player modes. Start pauses.",
+      "player_notes": {}
+    }
+  ]
+}

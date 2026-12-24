@@ -14,6 +14,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 COLORS = {'red':'#f04558','blue':'#458dff','green':'#41dc9c','yellow':'#ffd34e','white/cyan':'#bcf6ff'}
+# P1 button centers in the 210x290 sidebar, keyed by panel button.
+P1_COORDS = {'Y':(65,105),'X':(109,81),'L':(157,69),'B':(65,155),'A':(109,131),'R':(157,119),'RT':(25,195)}
 def text(x,y,value,size=24,anchor='middle',color='#ffffff'):
     return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{color}">{html.escape(value)}</text>'
 def circle(x,y,label,color,r=26):
@@ -55,13 +57,30 @@ def cabinet(layout,colors,mappings=None,player_notes=None):
 
 def sidebar(alpha,colors,mappings=None,note=None):
     out=[f'<rect x="1" y="1" width="208" height="288" rx="12" fill="#091725" fill-opacity="{alpha}" stroke="#d2e9ff" stroke-opacity="0.4"/>',text(105,30,'PLAYER 1',18)]
-    coords={'Y':(65,105),'X':(109,81),'L':(157,69),'B':(65,155),'A':(109,131),'R':(157,119),'RT':(25,195)}
-    for k,(x,y) in coords.items():
+    for k,(x,y) in P1_COORDS.items():
         label=(mappings or {}).get('P1',{}).get(k)
         if mappings is not None:out.append(action_circle(x,y,label or 'Unused',colors['P1-'+k],23 if label else 18))
         else:out.append(circle(x,y,k,colors['P1-'+k],18))
     if note:out.append(text(125,211,note,12))
     out += [text(105,238,'HOTKEY + RT',16),text(105,263,'CABINET GUIDE',14)]
+    return ''.join(out)
+
+def compact_sidebar(w,h,alpha,colors,mappings=None,note=None):
+    """Narrow side strips: one row per used P1 button, with its panel position."""
+    used=(mappings or {}).get('P1',{})
+    if not used:raise ValueError('Compact sidebar needs reviewed P1 button actions')
+    out=[f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="10" fill="#091725" fill-opacity="{alpha}" stroke="#d2e9ff" stroke-opacity="0.4"/>',text(w/2,24,'PLAYER 1',14)]
+    order=[k for k in P1_COORDS if k in used];step=(h-94)/len(order)
+    if step<44:raise ValueError('Compact sidebar is too short for its actions')
+    for i,k in enumerate(order):
+        top=38+i*step
+        for key,(x,y) in P1_COORDS.items():
+            cx,cy=6+(x-25)*0.27,top+(y-69)*0.27
+            out.append(f'<circle cx="{cx:.1f}" cy="{cy+4:.1f}" r="{5.5 if key==k else 3}" fill="{colors["P1-"+k] if key==k else "#102337"}" stroke="{"#ffffff" if key==k else "#71879b"}" stroke-width="1"/>')
+        parts=used[k].split()
+        for j,part in enumerate(parts):out.append(text(52,top+(24 if len(parts)==1 else 17+15*j),part,14,'start'))
+    if note:out.append(text(w/2,h-44,note,11))
+    out+=[text(w/2,h-27,'HOTKEY + RT',12),text(w/2,h-11,'FULL GUIDE',11)]
     return ''.join(out)
 
 def within(a,b):
@@ -96,12 +115,18 @@ def build(source,output,release_name="v1",placements_file=None):
         original=output/'originals'/game['original'];original.parent.mkdir(exist_ok=True);original.write_bytes(raw)
         image=f'<image width="1920" height="1080" xlink:href="data:image/png;base64,{base64.b64encode(raw).decode()}"/>'
         x,y,w,h=rect
-        mini=f'<g transform="translate({x} {y}) scale({w/210} {h/290})">{sidebar(placements["background_alpha"],colors,mappings,game.get("sidebar_note"))}</g>'
+        style=game.get('sidebar_style','panel')
+        if style=='panel':
+            panel=sidebar(placements['background_alpha'],colors,mappings,game.get('sidebar_note'));size=(210,290)
+        elif style=='compact':
+            panel=compact_sidebar(w,h,placements['background_alpha'],colors,mappings,game.get('sidebar_note'));size=(w,h)
+        else:raise ValueError('Unknown sidebar style: '+game['slug'])
+        mini=f'<g transform="translate({x} {y}) scale({w/size[0]} {h/size[1]})">{panel}</g>'
         header=text(960,117,game['title'].upper()+' · CABINET CONTROLS',35)+text(960,160,'HOTKEY + RT: close guide  •  Pause separately',22)
         if game.get('guide_note'):header+=text(960,195,game['guide_note'],20)
         full='<rect x="80" y="65" width="1760" height="950" rx="22" fill="#091725" fill-opacity="0.62"/>'+header+'<g transform="translate(140 205) scale(0.8)">'+cabinet(layout,colors,mappings,game.get('player_notes'))+'</g>'+text(960,1000,'Game actions from installed-core source and configuration • physical test pending' if mappings else 'Physical button labels • game-action assignments awaiting verification',20)
         slug=game['slug']
-        (output/f'{slug}-sidebar.svg').write_text(svg(sidebar(placements['background_alpha'],colors,mappings,game.get('sidebar_note')),210,290))
+        (output/f'{slug}-sidebar.svg').write_text(svg(panel,*size))
         for state,layer in [('play',mini),('help',mini+full)]:
             (output/f'{slug}-{state}.svg').write_text(svg(image+layer))
         cfg='overlays = 2\n'

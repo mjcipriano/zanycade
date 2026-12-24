@@ -60,3 +60,14 @@ Shinobi's installed FBNeo System16afire3 table orders bits 0/1/2 as Fire 1/2/3, 
 Use [BATCH_WORKFLOW.md](BATCH_WORKFLOW.md) and `tools/build_overlay_batch.py` for subsequent sets. One limited-context research subagent may handle exact input tables/manuals; keep deployment with the parent. Reuse revision-pinned source and capture settings once per batch. Print concise summaries, retain full logs on disk.
 
 v7 confirms Aliens Shoot 1/Shoot 2 (not Jump), Magic Sword's unused third generic input, and Double Dragon 3's Punch/Jump/Kick ordering. Double Dragon 3 and Ninja Kids default to two players despite supporting three/four. Check actual DIP options before enabling additional stations. Ninja Kids action evidence remains pending.
+
+## v8 mapping traps
+
+- MAME 2010 writes saved sequence types in the order standard, decrement, increment, while its enum is standard, increment, decrement. A saved `type="decrement"` is therefore the pedal **press** key. Spy Hunter: B is Gas; A is only the Weapons Van.
+- FBNeo has per-game branches in `retro_input.cpp`. Chase H.Q. and Hang-On do not follow the generic table; read the branch first.
+- MAME 2003 Warlords defaults to cocktail mode, so four stations are active.
+- A game with no Start input in its driver needs a `guide_note`, not an invented Start action.
+- An action on RetroPad button 4 (Hotkey) can be intercepted by RetroArch. Say so in `guide_note`; do not remap.
+- Two actions can share one button in saved settings (Final Lap 3 Gas and Shift). Label both.
+- Some override files do not exist yet (Elevator Action, Pole Position II). The installer creates them and its restore removes them.
+- Generic two-button drivers stay pending unless a source ties an action to the exact input bit or button number.
