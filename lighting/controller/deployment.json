@@ -1,11 +1,14 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-24",
   "sha256": {
     "/home/pi/custom/led-assignments.json": "fac9beeeeb4a558227d49f3683390db7845ea1c09ae69b060ec2f7cee299c478",
-    "/home/pi/custom/setLedByGame.py": "79b216af26890229c9f0a1cd28fc1115920f490f604f89b1580927d4d36fb000",
+    "/home/pi/custom/setLedByGame.py": "2276d665238f2134becf7c7ec366db678efaac2eb2234339c7290c4c5d0d2e7e",
     "/opt/retropie/configs/all/runcommand-onstart.sh": "3a57b82f757b5d59ce4ade5d4f8bb72c9da97128c15f522eb0e980f1853c5ec6",
     "/opt/retropie/configs/all/runcommand-onend.sh": "26a155c4be2a60caf7706348ea22910a230d65ccf22cba546827d533031d7c0c",
-    "/opt/retropie/configs/all/autostart.sh": "6446bfa31a2ec7a290be09988cd48b45e1d2627d70e1ef2f9a34366212dfbbfd"
+    "/opt/retropie/configs/all/autostart.sh": "6446bfa31a2ec7a290be09988cd48b45e1d2627d70e1ef2f9a34366212dfbbfd",
+    "/home/pi/custom/lamp-channels.json": "f7790a2147e615d30106a3ef9d629cecdc40da07dc93293036947ee81bea7ae4",
+    "/home/pi/custom/game-lamps.json": "f7b391ae553606ab7fc10bbb9e4c633d0f1309b036e142fc29ba182e09ad28de"
   },
-  "verification": "Python 3.7 hardware-free tests and selected/menu PWM register readback passed; camera mapping pending"
+  "verification": "Installed files hash-checked; Pac-Man, The Simpsons and Street Fighter II selections and the menu confirmed by PWM register readback. Channel map confirmed by the 2026-12-23 lamp test video.",
+  "backup": "/home/pi/.local/share/zanycade/light-backups/tmpxjkr6j5c"
 }

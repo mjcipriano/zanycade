@@ -11,6 +11,10 @@ import html
 import json
 import re
 from pathlib import Path
+try:
+    from PIL import ImageFont
+    FONT=ImageFont.truetype('DejaVuSans.ttf',100)
+except (ImportError,OSError):FONT=None
 
 ROOT = Path(__file__).resolve().parents[1]
 COLORS = {'red':'#f04558','blue':'#458dff','green':'#41dc9c','yellow':'#ffd34e','white/cyan':'#bcf6ff'}
@@ -28,20 +32,28 @@ def load_sources():
     colors={c['id']:COLORS[c['photographed_color']] for c in trace['controls']}
     return layout,colors
 
-def action_circle(x,y,label,color,r=23):
-    parts=label.split()
+def fit(word,size,limit=41):
+    """Shrink a word whose measured width would leave the button circle."""
+    if len(word)<=5:return size
+    if FONT is None:return size if len(word)<=7 else max(7,round(size*7.2/len(word),1))
+    width=FONT.getlength(word)*size/100
+    return size if width<=limit else max(7,round(size*limit/width,1))
+def action_circle(x,y,label,color,r=23,limit=41):
+    parts=label.split(' ')
     out=f'<circle cx="{x}" cy="{y}" r="{r}" fill="#102337" stroke="{color}" stroke-width="3"/>'
     if len(parts)==2:
-        out+=text(x,y-2,parts[0],11)+text(x,y+11,parts[1],11)
-    else:out+=text(x,y+4,label,10)
+        out+=text(x,y-2,parts[0],fit(parts[0],11))+text(x,y+11,parts[1],fit(parts[1],11))
+    else:out+=text(x,y+4,label,fit(label,10,limit))
     return out
 
-def cabinet(layout,colors,mappings=None,player_notes=None):
+def cabinet(layout,colors,mappings=None,player_notes=None,starts=None,trackball=True):
+    """`starts` lists the stations whose Start button works; None draws Start with its station."""
     out=['<path d="M10 30 H2030 V450 L1645 825 H385 L10 450 Z" fill="#071421" fill-opacity="0.62" stroke="#92acc6" stroke-width="3"/>']
     for p,info in layout['players'].items():
         unused=mappings is not None and p not in mappings
         out.append('<g opacity="0.35">' if unused else '<g>')
-        x,y=info['start'];out += [text(x,y-58,p,33),circle(x,y,'',colors[p+'-Start']),text(x,y+57,'START',18)]
+        x,y=info['start'];out.append(text(x,y-58,p,33));start=circle(x,y,'',colors[p+'-Start'])+text(x,y+57,'START',18)
+        if starts is None:out.append(start)
         x,y=info['joystick'];out += [f'<circle cx="{x}" cy="{y}" r="58" fill="#20384c" stroke="#71879b" stroke-width="2"/>',circle(x,y,'',info['joystick_color'],29),text(x,y+90,'MOVE',19)]
         for key,(x,y) in info['buttons'].items():
             label=(mappings or {}).get(p,{}).get(key)
@@ -49,9 +61,10 @@ def cabinet(layout,colors,mappings=None,player_notes=None):
         x,y=info['select'];out += [circle(x,y,'',colors[p+'-Select'],19),text(x,y+42,p+' COIN / SELECT',18)]
         if unused:out.append(text(info['start'][0],220,(player_notes or {}).get(p,'NOT USED IN THIS GAME'),20))
         out.append('</g>')
+        if starts is not None:out.append(f'<g opacity="{1 if p in starts else 0.35}">{start}</g>')
     for key,(x,y) in layout['utilities'].items():
         out += [circle(x,y,'',colors['Utility-'+key],20),text(x,y-36,key.upper(),15)]
-    x,y=layout['trackball'];out += [circle(x,y,'','#41dc9c',62),text(x,y+99,'TRACKBALL',23)]
+    x,y=layout['trackball'];out += ['<g>' if trackball else '<g opacity="0.35">',circle(x,y,'','#41dc9c',62),text(x,y+99,'TRACKBALL',23),'</g>']
     out += [text(1024,760,'PLAYER-FACING VIEW',25),text(1024,809,'Front / outer-face coin buttons shown below',20)]
     return ''.join(out)
 
@@ -59,7 +72,7 @@ def sidebar(alpha,colors,mappings=None,note=None):
     out=[f'<rect x="1" y="1" width="208" height="288" rx="12" fill="#091725" fill-opacity="{alpha}" stroke="#d2e9ff" stroke-opacity="0.4"/>',text(105,30,'PLAYER 1',18)]
     for k,(x,y) in P1_COORDS.items():
         label=(mappings or {}).get('P1',{}).get(k)
-        if mappings is not None:out.append(action_circle(x,y,label or 'Unused',colors['P1-'+k],23 if label else 18))
+        if mappings is not None:out.append(action_circle(x,y,label or 'Unused',colors['P1-'+k],23 if label else 18,41 if label else 31))
         else:out.append(circle(x,y,k,colors['P1-'+k],18))
     if note:out.append(text(125,211,note,12))
     out += [text(105,238,'HOTKEY + RT',16),text(105,263,'CABINET GUIDE',14)]
@@ -77,7 +90,7 @@ def compact_sidebar(w,h,alpha,colors,mappings=None,note=None):
         for key,(x,y) in P1_COORDS.items():
             cx,cy=6+(x-25)*0.27,top+(y-69)*0.27
             out.append(f'<circle cx="{cx:.1f}" cy="{cy+4:.1f}" r="{5.5 if key==k else 3}" fill="{colors["P1-"+k] if key==k else "#102337"}" stroke="{"#ffffff" if key==k else "#71879b"}" stroke-width="1"/>')
-        parts=used[k].split()
+        parts=used[k].split(' ')
         for j,part in enumerate(parts):out.append(text(52,top+(24 if len(parts)==1 else 17+15*j),part,14,'start'))
     if note:out.append(text(w/2,h-44,note,11))
     out+=[text(w/2,h-27,'HOTKEY + RT',12),text(w/2,h-11,'FULL GUIDE',11)]
@@ -103,12 +116,14 @@ def build(source,output,release_name="v1",placements_file=None):
     for game in placements['games']:
         record=catalog[game['id']]
         mappings=None
-        if record['verification'] in ('source_reviewed','cabinet_tested') and record['bindings']:
+        if record['verification'] in ('input_reviewed','source_reviewed','cabinet_tested') and (record['bindings'] or game.get('stations')):
             mappings={}
             for binding in record['bindings']:
                 mappings.setdefault('P'+str(binding['player']),{})
                 if binding['panel_button'] in ('Start','Select'):continue
                 mappings['P'+str(binding['player'])][binding['panel_button']]=record['actions'][binding['action']]
+        for p in game.get('stations',[]):
+            if mappings is not None:mappings.setdefault(p,{})  # a station can be active with the joystick alone
         rect=game['sidebar']
         if not within(rect,game['safe_region']) or any(overlaps(rect,p) for p in game['protected_regions']):raise ValueError('Unsafe guide placement: '+game['slug'])
         src=source/game['original'];raw=src.read_bytes()
@@ -122,9 +137,9 @@ def build(source,output,release_name="v1",placements_file=None):
             panel=compact_sidebar(w,h,placements['background_alpha'],colors,mappings,game.get('sidebar_note'));size=(w,h)
         else:raise ValueError('Unknown sidebar style: '+game['slug'])
         mini=f'<g transform="translate({x} {y}) scale({w/size[0]} {h/size[1]})">{panel}</g>'
-        header=text(960,117,game['title'].upper()+' · CABINET CONTROLS',35)+text(960,160,'HOTKEY + RT: close guide  •  Pause separately',22)
-        if game.get('guide_note'):header+=text(960,195,game['guide_note'],20)
-        full='<rect x="80" y="65" width="1760" height="950" rx="22" fill="#091725" fill-opacity="0.62"/>'+header+'<g transform="translate(140 205) scale(0.8)">'+cabinet(layout,colors,mappings,game.get('player_notes'))+'</g>'+text(960,1000,'Game actions from installed-core source and configuration • physical test pending' if mappings else 'Physical button labels • game-action assignments awaiting verification',20)
+        heading=game['title'].upper()+' · CABINET CONTROLS';header=text(960,117,heading,min(35,round(1700/len(heading)/.72)))+text(960,160,'HOTKEY + RT: close guide  •  Pause separately',22)
+        if game.get('guide_note'):header+=text(960,195,game['guide_note'],min(20,round(1700/(len(game['guide_note'])*.55),1)))
+        full='<rect x="80" y="65" width="1760" height="950" rx="22" fill="#091725" fill-opacity="0.62"/>'+header+'<g transform="translate(140 205) scale(0.8)">'+cabinet(layout,colors,mappings,game.get('player_notes'),game.get('starts'),game.get('trackball',True))+'</g>'+text(960,1000,'Button numbers from the installed core • action names not found • physical test pending' if record['verification']=='input_reviewed' else 'Game actions from installed-core source and configuration • physical test pending' if mappings else 'Physical button labels • game-action assignments awaiting verification',20)
         slug=game['slug']
         (output/f'{slug}-sidebar.svg').write_text(svg(panel,*size))
         for state,layer in [('play',mini),('help',mini+full)]:

@@ -14,7 +14,7 @@ The catalog covers all **2,913 inventory file entries** captured December 13, 20
 | `installed-settings.json` | Sanitized selection facts from installed system defaults and ROM overrides, plus the discovered SNES remap file |
 | `arcade-reference.json` | Extracted input facts and action labels from pinned upstream sources, with URLs and SHA-256 hashes |
 
-Keys in the override file are **exact inventory-relative ROM paths**, including extension, such as `arcade/1943.zip`. Different versions and systems keep separate records. Titles are display labels, never lookup keys. The override file contains 131 source-reviewed game mappings, including the v2–v8 overlay batches and Street Fighter II. None is marked cabinet-tested; physical checks remain pending.
+Keys in the override file are **exact inventory-relative ROM paths**, including extension, such as `arcade/1943.zip`. Different versions and systems keep separate records. Titles are display labels, never lookup keys. The override file covers every game that runs in RetroArch and has a driver in its emulator: see [how it was made](../overlays/METHOD.md). None is marked cabinet-tested; physical checks remain pending.
 
 `reference_*` fields describe historical emulator metadata. `actions`, `bindings` and `led_channels` are reserved for reviewed cabinet-specific information. An upstream `BUTTON1` is not automatically panel A, Linux input 0 or PCA9685 channel 0. The configured emulator is the stored selection, not proof of which executable a custom launcher ultimately runs.
 
@@ -35,7 +35,7 @@ Each `games` override accepts:
 | `actions` | Object mapping a stable action ID to a description, e.g. `{"fire":"Fire"}` |
 | `bindings` | Array of `{player, action, panel_button, evidence}`; player 1–4; panel button A/B/X/Y/L/R/RT/Start/Select |
 | `led_channels` | `null` means unresolved; an array selects verified channels 0–15; `[]` deliberately means off |
-| `verification` | `unverified`, `source_reviewed`, or `cabinet_tested` |
+| `verification` | `unverified`, `input_reviewed` (button positions known, some names missing), `source_reviewed`, or `cabinet_tested` |
 | `evidence` | Array of references to manuals, source locations or dated cabinet-test records |
 | `notes` | Game-specific caveats, combinations, alternate modes or unresolved details |
 

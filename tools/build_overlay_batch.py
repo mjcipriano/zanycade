@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build, render, validate and package a reviewed overlay batch with concise output.
+"""Build, render, compress, validate and package a reviewed overlay batch with concise output.
 
 Reads a JSON job with release, originals, output, placements, targets and chromium.
 Relative paths resolve against the job file. Does not connect to or change the cabinet.
@@ -22,6 +22,7 @@ def commands(job_file):
         ('catalog', [sys.executable, str(ROOT/'tools/build_game_controls.py')]),
         ('build', [sys.executable, str(ROOT/'tools/build_overlays.py'), '--source-dir', path('originals'), '--output-dir', output, '--release-name', job['release'], '--placements', path('placements')]),
         ('render', ['node', str(ROOT/'tools/render_overlays.mjs'), output, path('chromium')]),
+        ('compress', [sys.executable, str(ROOT/'tools/compress_overlays.py'), output]),
         ('validate', [sys.executable, str(ROOT/'tools/validate_overlays.py'), output]),
         ('package', [sys.executable, str(ROOT/'tools/package_overlay_release.py'), output, path('targets')]),
     ]

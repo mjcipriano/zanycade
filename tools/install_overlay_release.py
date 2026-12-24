@@ -63,10 +63,11 @@ def install(release,apply):
         raw=(release/name).read_bytes()
         if digest(raw)!=sha:raise ValueError('Asset hash mismatch: '+name)
         if name.endswith('.png') and (raw[:8]!=b'\x89PNG\r\n\x1a\n' or raw[16:24]!=b'\x00\x00\x07\x80\x00\x00\x04\x38'):raise ValueError('Expected 1920x1080 PNG')
-    planned=[]
+    planned=[];cores={}  # each core library is hashed once per run
     for t in targets['games']:
         core=Path(t['core_library'])
-        if digest(core.read_bytes())!=t['core_sha256']:raise ValueError('Installed core changed: '+str(core))
+        if core not in cores:cores[core]=digest(core.read_bytes())
+        if cores[core]!=t['core_sha256']:raise ValueError('Installed core changed: '+str(core))
         override_name=t.get('override_name',t['slug'])
         if Path(override_name).name!=override_name or override_name in ('','.','..'):raise ValueError('Invalid override name')
         path=CONFIG/t['core_name']/(override_name+'.cfg')

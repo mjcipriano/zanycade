@@ -122,11 +122,11 @@
       "love_raw_button": 1,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 0,
       "candidate_led_channels": [
         0
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -142,11 +142,11 @@
       "love_raw_button": 2,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 1,
       "candidate_led_channels": [
         1
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -162,11 +162,11 @@
       "love_raw_button": 3,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 2,
       "candidate_led_channels": [
         2
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -182,11 +182,11 @@
       "love_raw_button": 4,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 3,
       "candidate_led_channels": [
         3
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -202,12 +202,12 @@
       "love_raw_button": 7,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 4,
       "candidate_led_channels": [
         4,
         5
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -223,12 +223,12 @@
       "love_raw_button": 8,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 5,
       "candidate_led_channels": [
         4,
         5
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -244,11 +244,11 @@
       "love_raw_button": 6,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 6,
       "candidate_led_channels": [
         6
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -300,11 +300,11 @@
       "love_raw_button": 1,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 8,
       "candidate_led_channels": [
         8
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -320,11 +320,11 @@
       "love_raw_button": 2,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 9,
       "candidate_led_channels": [
         9
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -340,11 +340,11 @@
       "love_raw_button": 3,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 10,
       "candidate_led_channels": [
         10
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -360,11 +360,11 @@
       "love_raw_button": 4,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 11,
       "candidate_led_channels": [
         11
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -380,12 +380,12 @@
       "love_raw_button": 7,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 12,
       "candidate_led_channels": [
         12,
         13
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -401,12 +401,12 @@
       "love_raw_button": 8,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 13,
       "candidate_led_channels": [
         12,
         13
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -422,11 +422,11 @@
       "love_raw_button": 6,
       "input_evidence": "configuration + label correlation; physical press untested",
       "encoder_socket": null,
-      "confirmed_led_channel": null,
+      "confirmed_led_channel": 14,
       "candidate_led_channels": [
         14
       ],
-      "led_evidence": "wave geometry + game assignments; hypothesis, not continuity",
+      "led_evidence": "confirmed: single-channel lamp test on video, 2026-12-23",
       "harness": "individual leads at center station",
       "notes": "Color describes photograph, not a measured LED spectrum."
     },
@@ -646,5 +646,14 @@
       "harness": "small utility-button wiring below trackball near hinge",
       "notes": "Do not infer a raw event or shortcut macro from the printed label."
     }
-  ]
+  ],
+  "led_test": {
+    "date": "2026-12-23",
+    "method": "Each PCA9685 channel lit alone in order 0-15 while the owner filmed the panel; lamps read from the video.",
+    "unconnected_channels": [
+      7,
+      15
+    ],
+    "always_lit": "Start, Coin/Select, trackball, P3 and P4 lamps stayed on with every channel off, so this controller does not switch them."
+  }
 }

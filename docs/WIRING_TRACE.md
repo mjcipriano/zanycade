@@ -2,7 +2,7 @@
 
 The map combines cabinet photographs, supplied design references, installed input
 configuration and lighting source. **No electrical continuity, physical input or
-lamp-response test has been performed.** A candidate channel is not a verified connection.
+button-press test has been performed.** P1 and P2 lamp channels were confirmed separately; see the channel map.
 
 ![Player-facing controls](../media/diagrams/control-trace.svg)
 
@@ -99,43 +99,24 @@ This makes separate outer-player lighting plausible, but **does not prove always
 lighting or exclusion from PCA9685 control**. The actual split or shared grounds may be
 inside taped sections. The orange board's role remains open.
 
-## Candidate PCA9685 channel map
+## PCA9685 channel map
 
-The strongest new evidence is the actual `waveArray` in both installed
-[game controller](../lighting/snapshot-2026-12-13/rootfs/home/pi/custom/setLedByGame.py)
-and [startup animation](../lighting/snapshot-2026-12-13/rootfs/home/pi/custom/test/adafruit/ledSetGame.py):
+**Confirmed by lamp test, 23 December 2026.** Each channel was lit alone, in order, while the panel was filmed. Every channel drives one lamp.
 
-```text
-6 → [3,1] → [2,0] → [4,5] → 14 → [11,9] → [10,8] → [12,13]
-```
+| Button | P1 channel | P2 channel |
+|---|---|---|
+| A | 0 | 8 |
+| B | 1 | 9 |
+| X | 2 | 10 |
+| Y | 3 | 11 |
+| L | 4 | 12 |
+| R | 5 | 13 |
+| RT | 6 | 14 |
+| No lamp | 7 | 15 |
 
-This matches a sweep across **two seven-button center clusters**: RT, left column,
-middle column, right column, then the next player's RT and three columns. The second
-bank repeats the first at +8. The six-button `sega32x` assignment selects 0–5 and 8–13;
-four-button assignments select 0–3 and 8–11. Together these support the following
-working model, but do not uniquely prove it:
+Start, Coin/Select, trackball, P3 and P4 lamps stayed lit with every channel off, so this controller does not switch them. `confirmed_led_channel` in [control-trace.json](../hardware/control-trace.json) records the same map.
 
-| Physical control candidate | P1 bank candidate | P2 bank candidate | Support / ambiguity |
-|---|---|---|---|
-| A | 0 | 8 | Conventional A/B assignment and middle-column wave pair; untested. |
-| B | 1 | 9 | Conventional A/B assignment and left-column wave pair; untested. |
-| X | 2 | 10 | Partner of A in middle-column wave pair; untested. |
-| Y | 3 | 11 | Partner of B in left-column wave pair; untested. |
-| L and R | {4,5} | {12,13} | Right-column pair; neither game assignments nor the wave distinguish top from bottom. |
-| RT | 6 | 14 | Isolated first element before the three columns. |
-| Unknown | 7 | 15 | Not in the wave or selective game sets; included by all-channel operations. |
-
-The A/B choices also assume the author's lighting labels follow the conventional
-button meanings; the script itself does not name them. Pair orientation and player-bank
-assignment remain hypotheses. Channels 7/15 might be spare or serve other lamps;
-there is no evidence sufficient to label them Start or Coin. Any output might feed
-more than one lamp. P3/P4 grouping with these channels remains unproved.
-
-**Do not use this table as a verified control API.** The machine-readable inventory
-keeps `confirmed_led_channel` null and stores candidates separately. In particular,
-Linux RT is button 5 while its LED candidate is 6/14; Linux L is button 6 while its
-LED candidate is in 4/5 or 12/13. Copying joystick indices into lighting calls would
-be unjustified even if the candidate map is confirmed.
+LED channels are not joystick button numbers: Linux RT is button 5 and its lamp is channel 6 or 14.
 
 ## Pi control wiring reference
 

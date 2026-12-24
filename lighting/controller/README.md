@@ -6,13 +6,17 @@ Installed on 13 December 2026. The historical snapshot remains unchanged under `
 |---|---|
 | `setLedByGame.py` | `/home/pi/custom/setLedByGame.py` |
 | `led-assignments.json` | `/home/pi/custom/led-assignments.json` |
+| `game-lamps.json` | `/home/pi/custom/game-lamps.json` |
+| `lamp-channels.json` | `/home/pi/custom/lamp-channels.json` |
 | `runcommand-onstart.sh` | `/opt/retropie/configs/all/runcommand-onstart.sh` |
 | `runcommand-onend.sh` | `/opt/retropie/configs/all/runcommand-onend.sh` |
 | `autostart.sh` | `/opt/retropie/configs/all/autostart.sh` |
 
 ## Selection and operations
 
-The existing exact-ROM → system → emulator priority is retained. Channel lists are validated before opening hardware. An explicitly empty assignment means all off. Unmatched games use all channels on until a reviewed mapping exists. The historical assignments are preserved exactly; their physical correctness is still unverified.
+**Per-game lamps come first.** `game-lamps.json` and `lamp-channels.json` choose the exact buttons a game uses; see [LAMPS.md](LAMPS.md). The rules below apply to games without an entry there.
+
+The existing exact-ROM → system → emulator priority is retained. Channel lists are validated before opening hardware. An explicitly empty assignment means all off. Unmatched games use all channels on until a reviewed mapping exists. The historical assignments are preserved exactly; they are now used only for games without a lamp entry.
 
 `--dry-run` reports the selected key, channels and effect as JSON without importing hardware modules, opening I²C, taking a lock or writing logs. Importing this maintained module is also hardware-free; the historical scripts are not safe to import.
 
@@ -41,7 +45,7 @@ Errors return nonzero and are reported to stderr. Runtime requests, verified dut
 
 ## Validation
 
-Ten hardware-free tests pass on OpenOakley and the Pi's Python 3.7. They cover endpoint states across all effects, exact/system/emulator/fallback priority, empty selections, invalid inputs, paths with spaces, import safety, lock exclusion, register mismatch, hardware failure and preservation of original assignments. Shell syntax checks pass for all three hooks.
+Thirteen hardware-free tests pass on OpenOakley and the Pi's Python 3.7. They cover endpoint states across all effects, exact/system/emulator/fallback priority, empty selections, invalid inputs, paths with spaces, import safety, lock exclusion, register mismatch, hardware failure and preservation of original assignments. Shell syntax checks pass for all three hooks.
 
 Live controller checks verified the 1943 selection at channels 1/3/9/11 = 65535 with every other channel = 0, then restored the menu to all channels = 65535. These are register-level checks, not camera-confirmed lamp identification. Startup animations and game launch/end integration have not been exercised end to end since deployment.
 
@@ -50,18 +54,6 @@ python3 -m unittest discover -s lighting/controller/tests -v
 python3 lighting/controller/coverage.py > lighting/controller/coverage.csv
 ```
 
-## Camera-assisted game coverage
+## Coverage
 
-[coverage.csv](coverage.csv) lists the 2,913 inventory file entries: 3 exact-ROM matches, 313 system matches, and 2,597 without either match. Emulator-specific matches are not evaluated because the inventory does not record the active runcommand emulator. Counts include dependencies and alternate versions, not just distinct playable games. Every physical mapping remains marked unverified.
-
-Once a camera is available:
-
-1. Illuminate one channel at a time and record every affected lamp against `hardware/control-trace.json`. Multiple lamps may share a channel; software cannot split a shared circuit.
-2. Distinguish LED channels from joystick input indices and emulator button bindings. Camera evidence identifies lamps; input tests identify actions.
-3. Review each game's player count and required actions, prioritizing the owner's best-of and three/four-player sets. Match clones and emulator/core overrides explicitly.
-4. Add reviewed ROM/system/emulator assignments to `led-assignments.json`; preview them before applying. Keep unsupported or unresolved titles on the all-on fallback.
-5. Verify representative launches, return-to-menu behavior and failures on camera; retain per-game evidence and an unresolved list. Do not infer complete game coverage from inventory presence alone.
-
-## Recovery
-
-The deployment receipt and original four live files are preserved in the private investigation workspace and in a dated backup directory on the Pi. Restore the previous script and three hooks together to recover the original behavior; the historical snapshot provides their original hashes. The additional JSON config is unused by the old controller. Do not restore kernel rollback files for an LED-only rollback.
+The channel map was confirmed by lighting each channel alone on camera on 23 December 2026: see the [channel map](../../docs/WIRING_TRACE.md#pca9685-channel-map). `coverage.csv` is the 13 December report from before per-game lamps existed.

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "boards": [
+    64
+  ],
+  "lamps": {
+    "P1-A": 0,
+    "P1-B": 1,
+    "P1-X": 2,
+    "P1-Y": 3,
+    "P1-L": 4,
+    "P1-R": 5,
+    "P1-RT": 6,
+    "P1-Start": null,
+    "P1-Select": null,
+    "P2-A": 8,
+    "P2-B": 9,
+    "P2-X": 10,
+    "P2-Y": 11,
+    "P2-L": 12,
+    "P2-R": 13,
+    "P2-RT": 14,
+    "P2-Start": null,
+    "P2-Select": null,
+    "P3-A": null,
+    "P3-B": null,
+    "P3-X": null,
+    "P3-Y": null,
+    "P3-Start": null,
+    "P3-Select": null,
+    "P4-A": null,
+    "P4-B": null,
+    "P4-X": null,
+    "P4-Y": null,
+    "P4-Start": null,
+    "P4-Select": null,
+    "Trackball": null,
+    "Utility-Exit": null,
+    "Utility-Reset": null,
+    "Utility-Hotkey": null,
+    "Utility-Pause": null
+  }
+}

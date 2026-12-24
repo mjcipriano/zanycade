@@ -41,7 +41,7 @@ def build(games, settings, reference, overrides):
         if set(override) - allowed:
             raise ValueError('Unknown override field for ' + path)
         row.update(override)
-        if row['verification'] not in ('unverified', 'source_reviewed', 'cabinet_tested'):
+        if row['verification'] not in ('unverified', 'input_reviewed', 'source_reviewed', 'cabinet_tested'):
             raise ValueError('Invalid verification for ' + path)
         if not isinstance(row['actions'], dict) or not all(isinstance(k, str) and isinstance(v, str) for k, v in row['actions'].items()):
             raise ValueError('Actions must map control IDs to descriptions')
@@ -70,6 +70,8 @@ def main():
     stats = {'inventory_entries': len(rows), 'reference_input_records': sum(r['reference_control_type'] is not None for r in rows),
              'reference_action_records': sum(bool(r['reference_actions']) for r in rows),
              'configured_emulators': sum(r['configured_emulator'] is not None for r in rows),
+             'source_reviewed': sum(r['verification'] == 'source_reviewed' for r in rows),
+             'input_reviewed': sum(r['verification'] == 'input_reviewed' for r in rows),
              'cabinet_tested': sum(r['verification'] == 'cabinet_tested' for r in rows)}
     (folder/'game-controls.json').write_text(json.dumps({'schema_version': 1, 'date': '2026-12-13', 'summary': stats, 'games': rows}, indent=2)+'\n')
     fields = ['id','title','system','configured_emulator','selection_source','reference_players','reference_button_count','reference_control_type','reference_actions','verification','led_channels']

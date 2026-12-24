@@ -36,6 +36,44 @@ def load_assignments(path):
     return data['assignments']
 
 
+def load_wiring(path):
+    """Lamp name -> channel (None = lamp not wired to a driver board) and the board addresses.
+
+    Channel n is output n % 16 of board n // 16, in the order the boards are listed.
+    """
+    data = json.loads(Path(path).read_text())
+    boards, lamps = data.get('boards'), data.get('lamps')
+    if data.get('schema_version') != 1 or not isinstance(boards, list) or not isinstance(lamps, dict):
+        raise ValueError('Expected schema_version 1, boards and lamps')
+    if not boards or any(type(x) is not int or not 0x40 <= x <= 0x7f for x in boards) or len(set(boards)) != len(boards):
+        raise ValueError('Boards must be unique I2C addresses from 64 to 127')
+    used = [x for x in lamps.values() if x is not None]
+    if any(type(x) is not int or not 0 <= x < 16 * len(boards) for x in used):
+        raise ValueError('Lamp channels must be null or an output of a listed board')
+    if len(set(used)) != len(used):
+        raise ValueError('Two lamps share a channel')
+    return {'boards': boards, 'lamps': lamps}
+
+
+def load_games(path):
+    data = json.loads(Path(path).read_text())
+    if data.get('schema_version') != 1 or not isinstance(data.get('games'), dict):
+        raise ValueError('Expected schema_version 1 and a games object')
+    return data['games']
+
+
+def select_lamps(games, wiring, rom):
+    """Exact game match: its usable lamps, split into wired channels and lamps awaiting hardware."""
+    if rom not in games:
+        return None
+    lamps = games[rom]
+    unknown = [x for x in lamps if x not in wiring['lamps']]
+    if unknown:
+        raise ValueError('Unknown lamps: ' + ', '.join(unknown))
+    return {'match': 'game-lamps', 'key': rom, 'channels': sorted(wiring['lamps'][x] for x in lamps if wiring['lamps'][x] is not None),
+            'not_wired': [x for x in lamps if wiring['lamps'][x] is None]}
+
+
 def select(assignments, system, emulator, rom):
     for kind, key in [('rom', rom), ('system', system), ('emulator', emulator)]:
         if key in assignments:
@@ -60,8 +98,10 @@ def fade(pca, selected, up, sleep=time.sleep):
 
 def apply(pca, selected, effect='none', sleep=time.sleep):
     """All paths finish with exact full/off values; driver errors propagate."""
-    channels(selected)
-    set_channels(pca, ALL, 0)
+    every = list(range(len(pca.channels)))
+    if len(every) == 16:
+        channels(selected)
+    set_channels(pca, every, 0)
     if effect in ('breathe', 'startup'):
         fade(pca, ALL, True, sleep)
         fade(pca, ALL, False, sleep)
@@ -70,10 +110,10 @@ def apply(pca, selected, effect='none', sleep=time.sleep):
             set_channels(pca, ALL, 0)
             set_channels(pca, [group] if isinstance(group, int) else group, FULL)
             sleep(0.05)
-    set_channels(pca, ALL, 0)
+    set_channels(pca, every, 0)
     fade(pca, selected, True, sleep)
-    expected = [FULL if x in selected else 0 for x in ALL]
-    actual = [pca.channels[x].duty_cycle for x in ALL]
+    expected = [FULL if x in selected else 0 for x in every]
+    actual = [pca.channels[x].duty_cycle for x in every]
     if actual != expected:
         raise RuntimeError('PWM register readback differs from requested final state')
     return actual
@@ -98,19 +138,28 @@ def writer_lock(path, timeout=5.0):
             fcntl.flock(handle, fcntl.LOCK_UN)
 
 
-def hardware():
+class Boards:
+    """Several driver boards addressed as one list of channels."""
+    def __init__(self, boards):
+        self.channels = [channel for board in boards for channel in (board.channels[i] for i in range(16))]
+
+
+def hardware(addresses=(0x40,)):
     # Lazy imports are essential: PCA9685 construction writes to the chip.
     from board import SCL, SDA
     import busio
     from adafruit_pca9685 import PCA9685
     bus = busio.I2C(SCL, SDA)
     try:
-        pca = PCA9685(bus, address=0x40)
-        pca.frequency = 60
+        boards = []
+        for address in addresses:
+            board = PCA9685(bus, address=address)
+            board.frequency = 60
+            boards.append(board)
     except BaseException:
         bus.deinit()
         raise
-    return bus, pca
+    return bus, Boards(boards)
 
 
 def main(argv=None):
@@ -120,6 +169,8 @@ def main(argv=None):
     parser.add_argument('emulator', nargs='?', default='')
     parser.add_argument('rom', nargs='?', default='')
     parser.add_argument('--config', type=Path, default=base / 'led-assignments.json')
+    parser.add_argument('--games', type=Path, default=base / 'game-lamps.json')
+    parser.add_argument('--wiring', type=Path, default=base / 'lamp-channels.json')
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--effect', choices=['none', 'breathe', 'wave', 'startup'], default='none')
     parser.add_argument('--channels', nargs='*', type=int, help='Explicit channels; no values means all off')
@@ -127,6 +178,12 @@ def main(argv=None):
     try:
         assignments = load_assignments(args.config)
         plan = select(assignments, args.system, args.emulator, args.rom)
+        addresses = [0x40]
+        if args.wiring.exists():
+            wiring = load_wiring(args.wiring)
+            addresses = wiring['boards']
+            if args.games.exists():
+                plan = select_lamps(load_games(args.games), wiring, args.rom) or plan
         if args.channels is not None:
             plan = {'match': 'explicit', 'key': None, 'channels': channels(args.channels)}
         effect = 'startup' if args.rom == 'startup' and args.effect == 'none' else args.effect
@@ -143,7 +200,7 @@ def main(argv=None):
             bus = None
             try:
                 logger.info('request %s', json.dumps(plan, sort_keys=True))
-                bus, pca = hardware()
+                bus, pca = hardware(addresses)
                 actual = apply(pca, plan['channels'], effect)
                 logger.info('verified-duty %s', actual)
             except Exception:

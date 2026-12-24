@@ -25,6 +25,37 @@ class PCA:
 
 
 class Tests(unittest.TestCase):
+    WIRING = {'schema_version': 1, 'boards': [64], 'lamps': {'P1-A': 0, 'P2-A': 8, 'P3-A': None, 'Trackball': None}}
+
+    def run_main(self, wiring, games, rom):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / 'config.json').write_text(json.dumps({'schema_version': 1, 'assignments': {'arcade': [5]}}))
+            (d / 'wiring.json').write_text(json.dumps(wiring))
+            (d / 'games.json').write_text(json.dumps({'schema_version': 1, 'games': games}))
+            out = io.StringIO()
+            with patch.object(c, 'hardware', side_effect=AssertionError('hardware opened')), contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+                code = c.main(['arcade', 'core', rom, '--config', str(d / 'config.json'), '--wiring', str(d / 'wiring.json'), '--games', str(d / 'games.json'), '--dry-run'])
+            return code, json.loads(out.getvalue()) if code == 0 else None
+
+    def test_game_lamps_take_priority_and_report_unwired(self):
+        games = {'/rom/a.zip': ['P1-A', 'P2-A', 'P3-A', 'Trackball'], '/rom/none.zip': []}
+        code, plan = self.run_main(self.WIRING, games, '/rom/a.zip')
+        self.assertEqual((code, plan['channels'], plan['not_wired']), (0, [0, 8], ['P3-A', 'Trackball']))
+        self.assertEqual(self.run_main(self.WIRING, games, '/rom/none.zip')[1]['channels'], [])
+        self.assertEqual(self.run_main(self.WIRING, games, '/rom/other.zip')[1]['channels'], [5])
+
+    def test_new_board_only_needs_wiring(self):
+        wiring = {'schema_version': 1, 'boards': [64, 65], 'lamps': {'P1-A': 0, 'P2-A': 8, 'P3-A': 16, 'Trackball': 31}}
+        self.assertEqual(self.run_main(wiring, {'/rom/a.zip': ['P1-A', 'P3-A', 'Trackball']}, '/rom/a.zip')[1]['channels'], [0, 16, 31])
+        both = c.Boards([PCA(), PCA()])
+        self.assertEqual(c.apply(both, [0, 16, 31], sleep=lambda _: None), [65535 if i in (0, 16, 31) else 0 for i in range(32)])
+
+    def test_invalid_wiring(self):
+        for change in [{'boards': []}, {'boards': [64, 64]}, {'boards': [3]}, {'lamps': {'P1-A': 16}}, {'lamps': {'P1-A': 1, 'P1-B': 1}}, {'lamps': {'P1-A': True}}]:
+            self.assertEqual(self.run_main({**self.WIRING, **change}, {}, 'x')[0], 1)
+        self.assertEqual(self.run_main(self.WIRING, {'x': ['P9-Z']}, 'x')[0], 1)
+
     def test_selection_priority_and_explicit_empty(self):
         data = {'rom path': [], 'system': [2], 'emulator': [3]}
         self.assertEqual(c.select(data, 'system', 'emulator', 'rom path')['channels'], [])

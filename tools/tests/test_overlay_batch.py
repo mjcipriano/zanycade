@@ -17,7 +17,7 @@ class BatchTests(unittest.TestCase):
             job.write_text(json.dumps(dict(release='v-test', originals='original art', output='new build', placements='placements.json', targets='targets.json', chromium='/bin/chromium')))
             output, steps = batch.commands(job)
             self.assertEqual(output, str(root/'new build'))
-            self.assertEqual([name for name, _ in steps], ['catalog','build','render','validate','package'])
+            self.assertEqual([name for name, _ in steps], ['catalog','build','render','compress','validate','package'])
             self.assertIn(str(root/'original art'), steps[1][1])
             self.assertEqual(steps[-1][1][-1], str(root/'targets.json'))
             self.assertFalse((root/'new build').exists())
