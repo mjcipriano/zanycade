@@ -1,0 +1,13 @@
+{
+  "release": "v21",
+  "games": [
+    {
+      "slug": "rumba",
+      "core_name": "MAME 2015",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2015/mame2015_libretro.so",
+      "core_sha256": "021ebaf6746ee5ade8ad8abc9a42781e48406a00c870b63b2725f052ffb28f17",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    }
+  ]
+}

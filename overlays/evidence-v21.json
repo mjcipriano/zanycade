@@ -1,0 +1,34 @@
+{
+ "review_date": "2026-12-24",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-mame2015": {
+   "name": "MAME 2015",
+   "version": "0.160 ef41361",
+   "library": "/opt/retropie/libretrocores/lr-mame2015/mame2015_libretro.so",
+   "sha256": "021ebaf6746ee5ade8ad8abc9a42781e48406a00c870b63b2725f052ffb28f17"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "rumba": {
+   "id": "arcade/rumba.zip",
+   "title": "Rumba Lumber",
+   "core": "lr-mame2015",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Chop",
+     "B": "Stone Wheel"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/flstory.c",
+    "https://gaminghell.co.uk/RumbaLumber.html"
+   ],
+   "notes": "Hold or tap Chop to fell trees. Press Stone Wheel, then a direction. Physical tests pending.",
+   "popularity_rank": 2444
+  }
+ }
+}

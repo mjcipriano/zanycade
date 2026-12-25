@@ -44,6 +44,32 @@ Ten more were changed the same day, when [system files were added beside the gam
 
 MAME 2003 does not know Critter Crusher, so that game returns to the menu at once. In MAME 2010 it would stall on a frozen screen.
 
+After every game in the library was started on the cabinet, nineteen more were moved. Each was then launched on the cabinet screen from its saved setting and reached its title screen or play.
+
+| Game | Entry | Before | Now | Reason |
+|---|---|---|---|---|
+| Atomic Point (Korea) | `arcade/atomicp.zip` | `lr-fbneo` | `lr-mame2010` | Picture was garbled |
+| Bomberman 64 (USA) | `n64/Bomberman 64 (USA).z64` | system default (`mupen64plus-auto`) | `mupen64plus-gles2n64` | Screen stayed black |
+| Bomberman 64 - The Second Attack! (USA) | `n64/Bomberman 64 - The Second Attack! (USA).z64` | system default (`mupen64plus-auto`) | `mupen64plus-gles2rice` | Screen stayed black |
+| Bradley Trainer | `arcade/bradley.zip` | `lr-mame2015` | `lr-mame2003` | Its files are missing for MAME 2015 |
+| Bubble Memories: The Story of Bubble Bobble III (Ver 2.4O 1996/02/15) | `arcade/bubblem.zip` | `lr-mame2010` | `lr-mame2003` | One file is missing for MAME 2010 |
+| Cyvern - The Dragon Weapons (US) | `arcade/cyvern.zip` | `lr-mame2010` | `lr-fbneo` | Needs a Super Kaneko Nova system file, now installed |
+| Dirt Fox (Japan) | `arcade/dirtfoxj.zip` | `lr-mame2003` | `lr-fbneo` | Stopped at a steering test |
+| Dragonninja (Japan) | `arcade/drgninja.zip` | system default (`lr-mame2003`) | `lr-mame2010` | One file is missing for MAME 2003 |
+| Fighting Soccer (Joystick hack bootleg) | `arcade/fsoccerb.zip` | `lr-fbneo` | `lr-mame2010` | FBNeo marks this set as not working |
+| G-loc Air Battle (World) | `arcade/gloc.zip` | `lr-mame2010` | `lr-fbneo` | Two files are missing for MAME 2010 |
+| Hacha Mecha Fighter (19th Sep. 1991, protected) | `arcade/hachamf.zip` | system default (`lr-mame2003`) | `lr-fbalpha2012` | One file is missing for MAME 2003 |
+| Land Maker (Ver 2.01J 1998/06/01) | `arcade/landmakr.zip` | `lr-mame2003` | `lr-mame2010` | Stopped at a test switch message |
+| Lode Runner: The Dig Fight (ver. B) | `arcade/loderndf.zip` | `lr-fbneo` | `lr-mame2003` | Much faster in MAME 2003 |
+| Prime Goal Ex (Japan, PG1/VER.A) | `arcade/primglex.zip` | `lr-mame2003` | `lr-mame2003-plus` | Crashed RetroArch |
+| Rumba Lumber | `arcade/rumba.zip` | `lr-mame2000` | `lr-mame2015` | One file is missing for every other emulator |
+| Shingen Samurai-fighter (Japan, English) | `arcade/tshingen.zip` | `lr-fbneo` | `lr-mame2010` | FBNeo marks this set as not working |
+| Snapper (Korea) | `arcade/snapper.zip` | `lr-fbneo` | `lr-mame2010` | Screen stayed black |
+| Super Chase - Criminal Termination (World) | `arcade/superchs.zip` | `lr-mame2010` | `lr-mame2003` | One file is missing for MAME 2010 |
+| Tetris The Grand Master (Japan 980710) | `arcade/tgmj.zip` | `lr-mame2015` | `lr-mame2010` | Needs a Capcom board system file, now installed |
+
+The Bomberman 64 games keep the same emulator and controls; only the video plugin changed.
+
 `advmame-0.94` was selected for eleven of them, but that version is not installed.
 
 - **Title Fight** uses MAME 2003-Plus because it connects the neighbouring joystick as the second fist. FBNeo leaves the second stick unconnected.
@@ -52,10 +78,11 @@ MAME 2003 does not know Critter Crusher, so that game returns to the menu at onc
 
 ## Still not starting
 
+These and a few others are [hidden from the menu](GAME_START_TESTS.md#hidden-from-the-menu).
+
 | Game | Needs |
 |---|---|
 | Tecmo World Soccer '96 in the Neo Geo menu | The Neo Geo folder has no system file for MAME 2010. Use the entry in the Arcade menu |
 | Critter Crusher | No installed emulator runs it |
-| Rumba Lumber | `a23_11.bin`, missing from the installed ROM |
 
 The original settings are in `~/.local/share/zanycade/emulator-backups/` on the cabinet. To undo one game, choose its emulator from the runcommand menu while it loads.

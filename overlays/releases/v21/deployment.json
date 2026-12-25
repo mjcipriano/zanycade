@@ -1,0 +1,19 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v21",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v21-2oyicsrv",
+  "assets": {
+    "rumba.cfg": "98b654db36cef4c171b86b3877bfb5e8866d9c135dc196fb6eb2ab20999400d2",
+    "rumba-play.png": "8864bd8762d3240f450a2e81be38afa23accd7be01f99023f32bc4605f0fa2be",
+    "rumba-help.png": "679f4cae6007743492f292a40653eefccf218867ca25c6f4269e2199b0a1b914"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2015/rumba.cfg",
+      "existed": false,
+      "mode": 420,
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "86533014ae626e41d3ea0e89bcca34356bbca0cb213e02d18c66be78ddf22e24"
+    }
+  ],
+  "runtime_test": "pending"
+}

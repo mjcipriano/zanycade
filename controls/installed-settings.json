@@ -613,7 +613,7 @@
       "command_available": true
     },
     "arcade/atomicp.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -1233,7 +1233,7 @@
       "command_available": true
     },
     "arcade/bradley.zip": {
-      "configured_emulator": "lr-mame2015",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -1288,7 +1288,7 @@
       "command_available": true
     },
     "arcade/bubblem.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -2083,7 +2083,7 @@
       "command_available": true
     },
     "arcade/cyvern.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-fbneo",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -2308,7 +2308,7 @@
       "command_available": true
     },
     "arcade/dirtfoxj.zip": {
-      "configured_emulator": "lr-mame2003",
+      "configured_emulator": "lr-fbneo",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -2558,8 +2558,8 @@
       "command_available": true
     },
     "arcade/drgninja.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-mame2010",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/baddudes.zip": {
@@ -3033,7 +3033,7 @@
       "command_available": true
     },
     "arcade/fsoccerb.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3303,7 +3303,7 @@
       "command_available": true
     },
     "arcade/gloc.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-fbneo",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3943,8 +3943,8 @@
       "command_available": true
     },
     "arcade/hachamf.zip": {
-      "configured_emulator": "lr-mame2003",
-      "selection_source": "system_default",
+      "configured_emulator": "lr-fbalpha2012",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/hachoo.zip": {
@@ -4898,7 +4898,7 @@
       "command_available": true
     },
     "arcade/landmakr.zip": {
-      "configured_emulator": "lr-mame2003",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -5093,7 +5093,7 @@
       "command_available": true
     },
     "arcade/loderndf.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -6753,7 +6753,7 @@
       "command_available": false
     },
     "arcade/primglex.zip": {
-      "configured_emulator": "lr-mame2003",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -7503,7 +7503,7 @@
       "command_available": true
     },
     "arcade/rumba.zip": {
-      "configured_emulator": "lr-mame2000",
+      "configured_emulator": "lr-mame2015",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -7888,7 +7888,7 @@
       "command_available": true
     },
     "arcade/tshingen.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -8133,7 +8133,7 @@
       "command_available": true
     },
     "arcade/snapper.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -8988,7 +8988,7 @@
       "command_available": true
     },
     "arcade/superchs.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -9613,7 +9613,7 @@
       "command_available": true
     },
     "arcade/tgmj.zip": {
-      "configured_emulator": "lr-mame2015",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -12713,13 +12713,13 @@
       "command_available": true
     },
     "n64/Bomberman 64 (USA).z64": {
-      "configured_emulator": "mupen64plus-auto",
-      "selection_source": "system_default",
+      "configured_emulator": "mupen64plus-gles2n64",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "n64/Bomberman 64 - The Second Attack! (USA).z64": {
-      "configured_emulator": "mupen64plus-auto",
-      "selection_source": "system_default",
+      "configured_emulator": "mupen64plus-gles2rice",
+      "selection_source": "rom_override",
       "command_available": true
     },
     "n64/New Tetris, The (USA).n64": {

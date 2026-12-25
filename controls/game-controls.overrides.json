@@ -4290,67 +4290,67 @@
   },
   "arcade/tgmj.zip": {
    "actions": {
+    "start": "Start",
     "rotate_left": "Rotate Left",
-    "rotate_right": "Rotate Right",
-    "start": "Start"
+    "rotate_right": "Rotate Right"
    },
    "bindings": [
     {
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     },
     {
      "player": 1,
      "action": "rotate_left",
      "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     },
     {
      "player": 1,
      "action": "rotate_right",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     },
     {
      "player": 1,
      "action": "rotate_left",
      "panel_button": "X",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     },
     {
      "player": 2,
      "action": "rotate_left",
      "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     },
     {
      "player": 2,
      "action": "rotate_right",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     },
     {
      "player": 2,
      "action": "rotate_left",
      "panel_button": "X",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c; https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c; https://tetris.wiki/TGM_Guide#Controls"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c; https://tetris.wiki/TGM_Guide#Controls"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/zn.c",
-    "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/osd/retro/retromain.c",
-    "https://tetris.wiki/TGM_Guide#Controls"
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c",
+    "https://tetris.wiki/TGM_Guide#Controls",
+    "2026-12-24 library review; overlays/METHOD.md"
    ],
-   "notes": "Left/right: move. Down: faster fall / lock. No sonic drop or Hold. Installed MAME 2015 uses A/B/X, unlike FBNeo. Physical tests pending. No LED assignments."
+   "notes": "Left and right move; down drops and locks. This version has no hold. Physical tests pending."
   },
   "gb/Tetris (World).zip": {
    "actions": {
@@ -13425,42 +13425,42 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; controls.dat:atomicp@mame2010"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; controls.dat:atomicp@mame2010"
     },
     {
      "player": 1,
      "action": "rotate",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; controls.dat:atomicp@mame2010"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; controls.dat:atomicp@mame2010"
     },
     {
      "player": 1,
      "action": "special",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; controls.dat:atomicp@mame2010"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; controls.dat:atomicp@mame2010"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; controls.dat:atomicp@mame2010"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; controls.dat:atomicp@mame2010"
     },
     {
      "player": 2,
      "action": "rotate",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; controls.dat:atomicp@mame2010"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; controls.dat:atomicp@mame2010"
     },
     {
      "player": 2,
      "action": "special",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; controls.dat:atomicp@mame2010"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; controls.dat:atomicp@mame2010"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp",
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c",
     "controls.dat:atomicp@mame2010",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
@@ -19102,29 +19102,64 @@
   "arcade/bradley.zip": {
    "actions": {
     "start": "Start",
-    "fire": "Fire"
+    "fire": "Fire",
+    "ap_single": "AP Single",
+    "he_single": "HE Single",
+    "ap_low": "AP Low",
+    "he_low": "HE Low",
+    "ap_high": "AP High"
    },
    "bindings": [
     {
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/bzone.c; controls.dat:bradley"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c; controls.dat:bradley"
     },
     {
      "player": 1,
      "action": "fire",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c; controls.dat:bradley"
+    },
+    {
+     "player": 1,
+     "action": "ap_single",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c; controls.dat:bradley"
+    },
+    {
+     "player": 1,
+     "action": "he_single",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c; controls.dat:bradley"
+    },
+    {
+     "player": 1,
+     "action": "ap_low",
      "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/bzone.c; controls.dat:bradley"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c; controls.dat:bradley"
+    },
+    {
+     "player": 1,
+     "action": "he_low",
+     "panel_button": "L",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c; controls.dat:bradley"
+    },
+    {
+     "player": 1,
+     "action": "ap_high",
+     "panel_button": "R",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c; controls.dat:bradley"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/bzone.c",
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c",
     "controls.dat:bradley",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
-   "notes": "Some original controls are not connected on this cabinet. Physical tests pending."
+   "notes": "AP: armor piercing. HE: high explosive. Rate of fire is single, low or high. Physical tests pending."
   },
   "arcade/brain.zip": {
    "actions": {
@@ -19565,42 +19600,42 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
     },
     {
      "player": 1,
      "action": "bubble",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
     },
     {
      "player": 1,
      "action": "jump",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
     },
     {
      "player": 2,
      "action": "bubble",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
     },
     {
      "player": 2,
      "action": "jump",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; bezel instruction card: Instructions printed on the installed bezel bubblem.png; LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information); driver"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c",
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c",
     "bezel instruction card: Instructions printed on the installed bezel bubblem.png",
     "LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information)",
     "driver",
@@ -26192,42 +26227,42 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/suprnova.c; history.dat"
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp; history.dat"
     },
     {
      "player": 1,
      "action": "shoot_banish",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/suprnova.c; history.dat"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp; history.dat"
     },
     {
      "player": 1,
      "action": "bomb",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/suprnova.c; history.dat"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp; history.dat"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/suprnova.c; history.dat"
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp; history.dat"
     },
     {
      "player": 2,
      "action": "shoot_banish",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/suprnova.c; history.dat"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp; history.dat"
     },
     {
      "player": 2,
      "action": "bomb",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/suprnova.c; history.dat"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp; history.dat"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/suprnova.c",
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp",
     "history.dat",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
@@ -28249,23 +28284,37 @@
   },
   "arcade/dirtfoxj.zip": {
    "actions": {
-    "gas": "Gas"
+    "gas": "Gas",
+    "gear_up": "Gear Up",
+    "gear_down": "Gear Down"
    },
    "bindings": [
     {
      "player": 1,
      "action": "gas",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos2.c; input type"
+     "panel_button": "RT",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_namcos2.cpp; input type"
+    },
+    {
+     "player": 1,
+     "action": "gear_up",
+     "panel_button": "R",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_namcos2.cpp; input type"
+    },
+    {
+     "player": 1,
+     "action": "gear_down",
+     "panel_button": "L",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_namcos2.cpp; input type"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos2.c",
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_namcos2.cpp",
     "input type",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
-   "notes": "Trackball works. No Start button: insert a coin, then try the action buttons. Physical tests pending."
+   "notes": "Trackball works. No Start button: insert a coin, then press Gas. Physical tests pending."
   },
   "arcade/cdiscon1.zip": {
    "actions": {
@@ -30401,42 +30450,42 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
     },
     {
      "player": 1,
      "action": "attack",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
     },
     {
      "player": 1,
      "action": "jump",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
     },
     {
      "player": 2,
      "action": "attack",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
     },
     {
      "player": 2,
      "action": "jump",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c; https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp; mame2003 source: src/drivers/dec0.c INPUT_PORTS"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dec0.c",
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c",
     "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp",
     "mame2003 source: src/drivers/dec0.c INPUT_PORTS",
     "2026-12-24 library review; overlays/METHOD.md"
@@ -34884,42 +34933,42 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
     },
     {
      "player": 1,
      "action": "pass",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
     },
     {
      "player": 1,
      "action": "shoot_tackle",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
     },
     {
      "player": 2,
      "action": "pass",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
     },
     {
      "player": 2,
      "action": "shoot_tackle",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c; https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_snk.cpp",
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c",
     "https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
@@ -37093,43 +37142,50 @@
   "arcade/gloc.zip": {
    "actions": {
     "start": "Start",
-    "after_burner": "After Burner",
     "vulcan": "Vulcan",
-    "missile": "Missile"
+    "missile": "Missile",
+    "after_burner": "After Burner",
+    "throttle": "Throttle"
    },
    "bindings": [
     {
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segaybd.c; driver"
-    },
-    {
-     "player": 1,
-     "action": "after_burner",
-     "panel_button": "X",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segaybd.c; driver"
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_ybrd.cpp; driver"
     },
     {
      "player": 1,
      "action": "vulcan",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segaybd.c; driver"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_ybrd.cpp; driver"
     },
     {
      "player": 1,
      "action": "missile",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segaybd.c; driver"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_ybrd.cpp; driver"
+    },
+    {
+     "player": 1,
+     "action": "after_burner",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_ybrd.cpp; driver"
+    },
+    {
+     "player": 1,
+     "action": "throttle",
+     "panel_button": "RT",
+     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_ybrd.cpp; driver"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segaybd.c",
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_ybrd.cpp",
     "driver",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
-   "notes": "Trackball works. Some original controls are not connected on this cabinet. Physical tests pending."
+   "notes": "Trackball works. Physical tests pending."
   },
   "arcade/gstream.zip": {
    "actions": {
@@ -42754,42 +42810,42 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nmk16.c; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
+     "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
     },
     {
      "player": 1,
      "action": "shoot",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nmk16.c; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
+     "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
     },
     {
      "player": 1,
      "action": "bomb",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nmk16.c; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nmk16.c; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
+     "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
     },
     {
      "player": 2,
      "action": "shoot",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nmk16.c; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
+     "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
     },
     {
      "player": 2,
      "action": "bomb",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nmk16.c; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp; https://shmups.wiki/library/Hacha_Mecha_Fighter; https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/nmk16.c",
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp",
     "https://shmups.wiki/library/Hacha_Mecha_Fighter",
     "https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png",
     "2026-12-24 library review; overlays/METHOD.md"
@@ -51465,30 +51521,30 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
     },
     {
      "player": 1,
      "action": "shoot",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
     },
     {
      "player": 2,
      "action": "shoot",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c; LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c",
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c",
     "LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
@@ -53054,62 +53110,62 @@
    "actions": {
     "start": "Start",
     "dig_left": "Dig Left",
-    "retry": "Retry",
-    "dig_right": "Dig Right"
+    "dig_right": "Dig Right",
+    "retry": "Retry"
    },
    "bindings": [
     {
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
     },
     {
      "player": 1,
      "action": "dig_left",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
-    },
-    {
-     "player": 1,
-     "action": "retry",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
     },
     {
      "player": 1,
      "action": "dig_right",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+    },
+    {
+     "player": 1,
+     "action": "retry",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
     },
     {
      "player": 2,
      "action": "dig_left",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
-    },
-    {
-     "player": 2,
-     "action": "retry",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
     },
     {
      "player": 2,
      "action": "dig_right",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+    },
+    {
+     "player": 2,
+     "action": "retry",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c; https://strategywiki.org/wiki/Lode_Runner; mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/psikyo/d_psikyo4.cpp",
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c",
     "https://strategywiki.org/wiki/Lode_Runner",
     "mame2010 source:  psikyo4.c (\"Can be used as Retry button\")",
     "2026-12-24 library review; overlays/METHOD.md"
@@ -66660,9 +66716,9 @@
   "arcade/primglex.zip": {
    "actions": {
     "start": "Start",
+    "button_1": "Button 1",
     "button_2": "Button 2",
     "button_3": "Button 3",
-    "button_1": "Button 1",
     "button_4": "Button 4"
    },
    "bindings": [
@@ -66670,66 +66726,66 @@
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
-    },
-    {
-     "player": 1,
-     "action": "button_2",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
-    },
-    {
-     "player": 1,
-     "action": "button_3",
-     "panel_button": "X",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
     },
     {
      "player": 1,
      "action": "button_1",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+    },
+    {
+     "player": 1,
+     "action": "button_2",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+    },
+    {
+     "player": 1,
+     "action": "button_3",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
     },
     {
      "player": 1,
      "action": "button_4",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
-    },
-    {
-     "player": 2,
-     "action": "button_2",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
-    },
-    {
-     "player": 2,
-     "action": "button_3",
-     "panel_button": "X",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
     },
     {
      "player": 2,
      "action": "button_1",
      "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+    },
+    {
+     "player": 2,
+     "action": "button_2",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+    },
+    {
+     "player": 2,
+     "action": "button_3",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
     },
     {
      "player": 2,
      "action": "button_4",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c; https://psxdatacenter.com/games/J/J/SLPS-00079.html; https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
     }
    ],
    "verification": "input_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos11.c",
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c",
     "https://psxdatacenter.com/games/J/J/SLPS-00079.html",
     "https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg",
     "2026-12-24 library review; overlays/METHOD.md"
@@ -76375,62 +76431,62 @@
    "actions": {
     "start": "Start",
     "attack_left": "Attack Left",
-    "jump": "Jump",
-    "attack_right": "Attack Right"
+    "attack_right": "Attack Right",
+    "jump": "Jump"
    },
    "bindings": [
     {
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
     },
     {
      "player": 1,
      "action": "attack_left",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
-    },
-    {
-     "player": 1,
-     "action": "jump",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
     },
     {
      "player": 1,
      "action": "attack_right",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+    },
+    {
+     "player": 1,
+     "action": "jump",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
     },
     {
      "player": 2,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
     },
     {
      "player": 2,
      "action": "attack_left",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
-    },
-    {
-     "player": 2,
-     "action": "jump",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
     },
     {
      "player": 2,
      "action": "attack_right",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+    },
+    {
+     "player": 2,
+     "action": "jump",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c; https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pre90s/d_megasys1.cpp",
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c",
     "https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
@@ -78274,38 +78330,38 @@
    "actions": {
     "start": "Start",
     "turn_left": "Turn Left",
-    "fire": "Fire",
-    "turn_right": "Turn Right"
+    "turn_right": "Turn Right",
+    "fire": "Fire"
    },
    "bindings": [
     {
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
     },
     {
      "player": 1,
      "action": "turn_left",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
-    },
-    {
-     "player": 1,
-     "action": "fire",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
     },
     {
      "player": 1,
      "action": "turn_right",
-     "panel_button": "A",
-     "evidence": "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
+    },
+    {
+     "player": 1,
+     "action": "fire",
+     "panel_button": "X",
+     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c; https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_sys16b.cpp",
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c",
     "https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)",
     "2026-12-24 library review; overlays/METHOD.md"
    ],
@@ -85234,46 +85290,46 @@
   "arcade/superchs.zip": {
    "actions": {
     "start": "Start",
-    "nitro": "Nitro",
-    "gear_shift": "Gear Shift",
+    "gas": "Gas",
     "brake": "Brake",
-    "gas": "Gas"
+    "nitro": "Nitro",
+    "gear_shift": "Gear Shift"
    },
    "bindings": [
     {
      "player": 1,
      "action": "start",
      "panel_button": "Start",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
+    },
+    {
+     "player": 1,
+     "action": "gas",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
+    },
+    {
+     "player": 1,
+     "action": "brake",
+     "panel_button": "Y",
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
     },
     {
      "player": 1,
      "action": "nitro",
      "panel_button": "X",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
     },
     {
      "player": 1,
      "action": "gear_shift",
-     "panel_button": "Y",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
-    },
-    {
-     "player": 1,
-     "action": "brake",
-     "panel_button": "B",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
-    },
-    {
-     "player": 1,
-     "action": "gas",
      "panel_button": "A",
-     "evidence": "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
+     "evidence": "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superchs.c; mame2010 source: src/mame/drivers/superchs.c; driver"
     }
    ],
    "verification": "source_reviewed",
    "evidence": [
-    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/superchs.c",
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superchs.c",
     "mame2010 source: src/mame/drivers/superchs.c",
     "driver",
     "2026-12-24 library review; overlays/METHOD.md"
@@ -144896,6 +144952,40 @@
     "2026-12-24 library review; overlays/METHOD.md"
    ],
    "notes": "The buttons rotate the falling blocks; no source says which way each one turns. Physical tests pending."
+  },
+  "arcade/rumba.zip": {
+   "actions": {
+    "start": "Start",
+    "chop": "Chop",
+    "stone_wheel": "Stone Wheel"
+   },
+   "bindings": [
+    {
+     "player": 1,
+     "action": "start",
+     "panel_button": "Start",
+     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/flstory.c; https://gaminghell.co.uk/RumbaLumber.html"
+    },
+    {
+     "player": 1,
+     "action": "chop",
+     "panel_button": "A",
+     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/flstory.c; https://gaminghell.co.uk/RumbaLumber.html"
+    },
+    {
+     "player": 1,
+     "action": "stone_wheel",
+     "panel_button": "B",
+     "evidence": "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/flstory.c; https://gaminghell.co.uk/RumbaLumber.html"
+    }
+   ],
+   "verification": "source_reviewed",
+   "evidence": [
+    "https://github.com/libretro/mame2015-libretro/blob/ef41361dc9c88172617f7bbf6cd0ead4516a3c3f/src/mame/drivers/flstory.c",
+    "https://gaminghell.co.uk/RumbaLumber.html",
+    "2026-12-24 library review; overlays/METHOD.md"
+   ],
+   "notes": "Hold or tap Chop to fell trees. Press Stone Wheel, then a direction. Physical tests pending."
   }
  }
 }

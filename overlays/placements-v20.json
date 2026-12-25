@@ -1,0 +1,618 @@
+{
+ "schema_version": 1,
+ "background_alpha": 0.62,
+ "games": [
+  {
+   "id": "arcade/gloc.zip",
+   "slug": "gloc",
+   "title": "G-LOC Air Battle",
+   "original": "gloc.png",
+   "sidebar": [
+    8,
+    670,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "arcade/cyvern.zip",
+   "slug": "cyvern",
+   "title": "Cyvern - The Dragon Weapons",
+   "original": "cyvern.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/dirtfoxj.zip",
+   "slug": "dirtfoxj",
+   "title": "Dirt Fox",
+   "original": "dirtfoxj.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Steer",
+   "guide_note": "No Start button: insert a coin, then press Gas.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [],
+   "trackball": true
+  },
+  {
+   "id": "arcade/drgninja.zip",
+   "slug": "drgninja",
+   "title": "Dragonninja",
+   "original": "drgninja.png",
+   "sidebar": [
+    1702,
+    440,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tshingen.zip",
+   "slug": "tshingen",
+   "title": "Shingen Samurai-Fighter",
+   "original": "tshingen.png",
+   "sidebar": [
+    1702,
+    430,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/fsoccerb.zip",
+   "slug": "fsoccerb",
+   "title": "Fighting Soccer",
+   "original": "fsoccerb.png",
+   "sidebar": [
+    1702,
+    20,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/atomicp.zip",
+   "slug": "atomicp",
+   "title": "Atomic Point",
+   "original": "atomicp.png",
+   "sidebar": [
+    8,
+    450,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/snapper.zip",
+   "slug": "snapper",
+   "title": "Snapper",
+   "original": "snapper.png",
+   "sidebar": [
+    8,
+    280,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/landmakr.zip",
+   "slug": "landmakr",
+   "title": "Land Maker",
+   "original": "landmakr.png",
+   "sidebar": [
+    8,
+    530,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/tgmj.zip",
+   "slug": "tgmj",
+   "title": "Tetris: The Grand Master",
+   "original": "tgmj.png",
+   "sidebar": [
+    1704,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Left and right move; down drops and locks. This version has no hold.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/bubblem.zip",
+   "slug": "bubblem",
+   "title": "Bubble Memories: The Story of Bubble Bobble III",
+   "original": "bubblem.png",
+   "sidebar": [
+    8,
+    110,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Hold Bubble until you glow for a giant bubble.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/superchs.zip",
+   "slug": "superchs",
+   "title": "Super Chase - Criminal Termination",
+   "original": "superchs.png",
+   "sidebar": [
+    1702,
+    350,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Steer",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "arcade/bradley.zip",
+   "slug": "bradley",
+   "title": "Bradley Trainer",
+   "original": "bradley.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick: Steer",
+   "guide_note": "AP: armor piercing. HE: high explosive. Rate of fire is single, low or high.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/loderndf.zip",
+   "slug": "loderndf",
+   "title": "Lode Runner: The Dig Fight",
+   "original": "loderndf.png",
+   "sidebar": [
+    1702,
+    10,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/hachamf.zip",
+   "slug": "hachamf",
+   "title": "Hacha Mecha Fighter",
+   "original": "hachamf.png",
+   "sidebar": [
+    1702,
+    60,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "A bomb makes you big, invincible and stronger for a moment.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  },
+  {
+   "id": "arcade/primglex.zip",
+   "slug": "primglex",
+   "title": "Prime Goal Ex",
+   "original": "primglex.png",
+   "sidebar": [
+    8,
+    780,
+    210,
+    290
+   ],
+   "safe_region": [
+    0,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     1700,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Joystick: Move",
+   "guide_note": "Buttons: short pass, long pass, shoot.",
+   "player_notes": {},
+   "stations": [
+    "P1",
+    "P2"
+   ],
+   "starts": [
+    "P1",
+    "P2"
+   ],
+   "trackball": false
+  }
+ ]
+}

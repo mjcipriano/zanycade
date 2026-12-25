@@ -1,0 +1,895 @@
+{
+  "schema_version": 1,
+  "release": "v20",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/gloc.zip",
+      "slug": "gloc",
+      "title": "G-LOC Air Battle",
+      "original": "gloc.png",
+      "sidebar": [
+        8,
+        670,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "original_sha256": "06512274cb20a688951e7e55077a9019eb589a821055b80feee0e4d6c5942cdc",
+      "preset": "gloc.cfg",
+      "states": [
+        "gloc-play.png",
+        "gloc-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Vulcan",
+          "A": "Missile",
+          "Y": "After Burner",
+          "RT": "Throttle"
+        }
+      }
+    },
+    {
+      "id": "arcade/cyvern.zip",
+      "slug": "cyvern",
+      "title": "Cyvern - The Dragon Weapons",
+      "original": "cyvern.png",
+      "sidebar": [
+        1702,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "f3ed554bb498a9768e8128763175b7fc89bcc4244518cd471459a6f62ade741c",
+      "preset": "cyvern.cfg",
+      "states": [
+        "cyvern-play.png",
+        "cyvern-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot/ Banish",
+          "A": "Bomb"
+        },
+        "P2": {
+          "B": "Shoot/ Banish",
+          "A": "Bomb"
+        }
+      }
+    },
+    {
+      "id": "arcade/dirtfoxj.zip",
+      "slug": "dirtfoxj",
+      "title": "Dirt Fox",
+      "original": "dirtfoxj.png",
+      "sidebar": [
+        1702,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Steer",
+      "guide_note": "No Start button: insert a coin, then press Gas.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [],
+      "trackball": true,
+      "original_sha256": "3d2b242f994c686732e0347da225effb1815af066fb363b1b846d99361839bbb",
+      "preset": "dirtfoxj.cfg",
+      "states": [
+        "dirtfoxj-play.png",
+        "dirtfoxj-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "RT": "Gas",
+          "R": "Gear Up",
+          "L": "Gear Down"
+        }
+      }
+    },
+    {
+      "id": "arcade/drgninja.zip",
+      "slug": "drgninja",
+      "title": "Dragonninja",
+      "original": "drgninja.png",
+      "sidebar": [
+        1702,
+        440,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "75ccf5d92ca2b1e5dd80f6ea26890ff28c2661c0f633f6b5bb9cfaccb7f6a73b",
+      "preset": "drgninja.cfg",
+      "states": [
+        "drgninja-play.png",
+        "drgninja-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Attack",
+          "B": "Jump"
+        },
+        "P2": {
+          "A": "Attack",
+          "B": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/tshingen.zip",
+      "slug": "tshingen",
+      "title": "Shingen Samurai-Fighter",
+      "original": "tshingen.png",
+      "sidebar": [
+        1702,
+        430,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "86fbbc8ef7853d8715788e83665b897aa1e87e4c0d7893a0c31455373a6f570d",
+      "preset": "tshingen.cfg",
+      "states": [
+        "tshingen-play.png",
+        "tshingen-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Attack Left",
+          "B": "Attack Right",
+          "X": "Jump"
+        },
+        "P2": {
+          "A": "Attack Left",
+          "B": "Attack Right",
+          "X": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/fsoccerb.zip",
+      "slug": "fsoccerb",
+      "title": "Fighting Soccer",
+      "original": "fsoccerb.png",
+      "sidebar": [
+        1702,
+        20,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "0a7ccf75283ab5cab528bea884b8327cda269304a1009d87e2c201dd5be8e173",
+      "preset": "fsoccerb.cfg",
+      "states": [
+        "fsoccerb-play.png",
+        "fsoccerb-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Pass",
+          "B": "Shoot/ Tackle"
+        },
+        "P2": {
+          "A": "Pass",
+          "B": "Shoot/ Tackle"
+        }
+      }
+    },
+    {
+      "id": "arcade/atomicp.zip",
+      "slug": "atomicp",
+      "title": "Atomic Point",
+      "original": "atomicp.png",
+      "sidebar": [
+        8,
+        450,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "f043ce15a0f2a60396d441a4436c931714536009dea884a7c8617d56add0be37",
+      "preset": "atomicp.cfg",
+      "states": [
+        "atomicp-play.png",
+        "atomicp-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Rotate",
+          "B": "Special"
+        },
+        "P2": {
+          "A": "Rotate",
+          "B": "Special"
+        }
+      }
+    },
+    {
+      "id": "arcade/snapper.zip",
+      "slug": "snapper",
+      "title": "Snapper",
+      "original": "snapper.png",
+      "sidebar": [
+        8,
+        280,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": false,
+      "original_sha256": "d3ad31e47b5ad5b9eb54955bffd6b5885db9e4daef0678329ac68e5f1749087d",
+      "preset": "snapper.cfg",
+      "states": [
+        "snapper-play.png",
+        "snapper-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Turn Left",
+          "B": "Turn Right",
+          "X": "Fire"
+        }
+      }
+    },
+    {
+      "id": "arcade/landmakr.zip",
+      "slug": "landmakr",
+      "title": "Land Maker",
+      "original": "landmakr.png",
+      "sidebar": [
+        8,
+        530,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "b5d7d91c104a94a4fe17236352fc0e489247c8e9eb492273a0b907038674bfcb",
+      "preset": "landmakr.cfg",
+      "states": [
+        "landmakr-play.png",
+        "landmakr-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Shoot"
+        },
+        "P2": {
+          "A": "Shoot"
+        }
+      }
+    },
+    {
+      "id": "arcade/tgmj.zip",
+      "slug": "tgmj",
+      "title": "Tetris: The Grand Master",
+      "original": "tgmj.png",
+      "sidebar": [
+        1704,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Left and right move; down drops and locks. This version has no hold.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353",
+      "preset": "tgmj.cfg",
+      "states": [
+        "tgmj-play.png",
+        "tgmj-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Rotate Left",
+          "B": "Rotate Right",
+          "X": "Rotate Left"
+        },
+        "P2": {
+          "A": "Rotate Left",
+          "B": "Rotate Right",
+          "X": "Rotate Left"
+        }
+      }
+    },
+    {
+      "id": "arcade/bubblem.zip",
+      "slug": "bubblem",
+      "title": "Bubble Memories: The Story of Bubble Bobble III",
+      "original": "bubblem.png",
+      "sidebar": [
+        8,
+        110,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold Bubble until you glow for a giant bubble.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "c4d9cc9bb7d63ac6f9e32de9373d21929d101a12b6aae4ffed727093d46e4808",
+      "preset": "bubblem.cfg",
+      "states": [
+        "bubblem-play.png",
+        "bubblem-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Bubble",
+          "Y": "Jump"
+        },
+        "P2": {
+          "B": "Bubble",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/superchs.zip",
+      "slug": "superchs",
+      "title": "Super Chase - Criminal Termination",
+      "original": "superchs.png",
+      "sidebar": [
+        1702,
+        350,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Steer",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "original_sha256": "c1f65a5eda8d90189ee843704451fab507609d4762da7731ac4964b17ea900fc",
+      "preset": "superchs.cfg",
+      "states": [
+        "superchs-play.png",
+        "superchs-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Gas",
+          "Y": "Brake",
+          "X": "Nitro",
+          "A": "Gear Shift"
+        }
+      }
+    },
+    {
+      "id": "arcade/bradley.zip",
+      "slug": "bradley",
+      "title": "Bradley Trainer",
+      "original": "bradley.png",
+      "sidebar": [
+        8,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "AP: armor piercing. HE: high explosive. Rate of fire is single, low or high.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": false,
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353",
+      "preset": "bradley.cfg",
+      "states": [
+        "bradley-play.png",
+        "bradley-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "AP Single",
+          "X": "HE Single",
+          "A": "AP Low",
+          "L": "HE Low",
+          "R": "AP High"
+        }
+      }
+    },
+    {
+      "id": "arcade/loderndf.zip",
+      "slug": "loderndf",
+      "title": "Lode Runner: The Dig Fight",
+      "original": "loderndf.png",
+      "sidebar": [
+        1702,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "26d538fc790da1ac6bbea7e3ea2206f416cf0f7d3f31a57662b1da311a7c711e",
+      "preset": "loderndf.cfg",
+      "states": [
+        "loderndf-play.png",
+        "loderndf-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Dig Left",
+          "Y": "Dig Right",
+          "X": "Retry"
+        },
+        "P2": {
+          "B": "Dig Left",
+          "Y": "Dig Right",
+          "X": "Retry"
+        }
+      }
+    },
+    {
+      "id": "arcade/hachamf.zip",
+      "slug": "hachamf",
+      "title": "Hacha Mecha Fighter",
+      "original": "hachamf.png",
+      "sidebar": [
+        1702,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "A bomb makes you big, invincible and stronger for a moment.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "96ba670370855948a029c92183579f043b9394cc866d9cf713602260be45fd04",
+      "preset": "hachamf.cfg",
+      "states": [
+        "hachamf-play.png",
+        "hachamf-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "A": "Bomb"
+        },
+        "P2": {
+          "B": "Shoot",
+          "A": "Bomb"
+        }
+      }
+    },
+    {
+      "id": "arcade/primglex.zip",
+      "slug": "primglex",
+      "title": "Prime Goal Ex",
+      "original": "primglex.png",
+      "sidebar": [
+        8,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Buttons: short pass, long pass, shoot.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "2422d91b4b40d8958c8ea2f856570eeeb35ad39a2a527b760d9d7d4b93cdea18",
+      "preset": "primglex.cfg",
+      "states": [
+        "primglex-play.png",
+        "primglex-help.png"
+      ],
+      "action_bindings": "input_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Button 1",
+          "A": "Button 2",
+          "Y": "Button 3",
+          "X": "Button 4"
+        },
+        "P2": {
+          "B": "Button 1",
+          "A": "Button 2",
+          "Y": "Button 3",
+          "X": "Button 4"
+        }
+      }
+    }
+  ]
+}

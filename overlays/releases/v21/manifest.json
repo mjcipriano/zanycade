@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "release": "v21",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/rumba.zip",
+      "slug": "rumba",
+      "title": "Rumba Lumber",
+      "original": "rumba.png",
+      "sidebar": [
+        8,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold or tap Chop to fell trees. Press Stone Wheel, then a direction.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353",
+      "preset": "rumba.cfg",
+      "states": [
+        "rumba-play.png",
+        "rumba-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Chop",
+          "B": "Stone Wheel"
+        }
+      }
+    }
+  ]
+}

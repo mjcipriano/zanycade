@@ -1,0 +1,18 @@
+{
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/gloc.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/gloc.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/cyvern.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/cyvern.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/dirtfoxj.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/dirtfoxj.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/drgninja.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/drgninja.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/tshingen.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/tshingen.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/fsoccerb.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/fsoccerb.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/atomicp.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/atomicp.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/snapper.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/snapper.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/landmakr.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/landmakr.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/tgmj.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/tgmj.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/bubblem.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/bubblem.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/superchs.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/superchs.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/bradley.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/bradley.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/loderndf.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/loderndf.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/FB Alpha 2012/hachamf.cfg": null,
+"/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/primglex.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/primglex.cfg\"\n"
+}

@@ -2,6 +2,33 @@
 
 Games are started in the cabinet's own emulators, given a virtual coin and Start, and photographed. This finds games that do not run, without using the screen or touching saved settings. Tested December 24, 2026.
 
+## Whole library
+
+Every entry was started on December 24, 2026: 2,152 arcade and Neo Geo games and 406 console games in their own emulators without using the screen, the rest on the cabinet screen. Games that looked blank, frozen or crashed were run again for longer, then tried in every other installed emulator, then launched on the screen. Steam Link was left out because opening it can download files.
+
+- **All but nine entries start.** The nine are [hidden from the menu](#hidden-from-the-menu).
+- Nineteen games start because they were [moved to another emulator](EMULATOR_CHOICES.md).
+- A start means the game reaches a picture and responds to a coin or Start. It does not prove that it can be played to the end.
+- ZanyBattle v0.1 and v0.2 show an empty gray field; they were not tried with players.
+
+## Hidden from the menu
+
+Nothing was deleted. Each entry has `<hidden>true</hidden>` in its system's `gamelist.xml`; removing that line shows it again. Hidden entries can be shown in EmulationStation under UI Settings.
+
+| Game | Entry | Reason |
+|---|---|---|
+| Pig Newton (version C) | `arcade/pignewt.zip` | One chip was never copied; every emulator shows only blue lines |
+| Star Soldier: Vanishing Earth | `arcade/starsldr.zip` | `pifdata.bin`, `normpnt.rom` and `normslp.rom` are missing |
+| Hyper Athlete | `arcade/hyperath.zip` | `999a01.7e` and the disc image are missing |
+| Critter Crusher | `arcade/critcrsh.zip` | Stalls or fails in every installed emulator |
+| Speedball 2 Evolution | `pspminis/Speedball 2 - Evolution (USA).cso` | Black screen in all three PSP emulators |
+| Kirby: Tilt 'n' Tumble | `gbc/Kirby - Tilt 'n' Tumble (USA).zip` | Played by tilting the console; stops at the balance screen |
+| R-Type Delta | `psx/R-Type Delta (USA).PBP` | Damaged file. The `.chd` copy works and stays in the menu |
+| Tecmo World Soccer '96 | `neogeo/tws96.zip` | No system file in that folder. The Arcade entry works and stays in the menu |
+| PGM | `arcade/pgm.zip` | A system file, not a game |
+
+System files added beside the games are hidden as well.
+
 ## Moved to another emulator
 
 All 22 games in [emulator choices](EMULATOR_CHOICES.md) start. Speed was measured one game at a time during the first seconds, so play may differ.
@@ -28,7 +55,8 @@ MAME reads system (BIOS) files only from the game's own folder, and the cabinet 
 
 Tecmo World Soccer '96 and Baku Baku Animal also needed an emulator that knows them. Seven ST-V games stalled in MAME 2010 once they found the file, so they now use MAME 2003, where they start and can be closed normally. See [emulator choices](EMULATOR_CHOICES.md).
 
-- The archives can appear as entries in the Arcade menu. They are not games.
+- Two more were added later the same day: `cpzn2`, from a chip already inside `strider2.zip`, and `skns`, from the loose files in the BIOS folder. Their list and checksums are in `receipt-2.json` in the same place.
+- The archives are hidden from the Arcade menu. They are not games.
 - FBNeo finds `neogeo.zip` in this folder first, so it contains everything from the BIOS folder's copy plus the names MAME expects. Ten Neo Geo games were tested with it before installation and behave as before.
 - The file list and checksums are in `/home/pi/.local/share/zanycade/bios-copies/receipt.json` on the cabinet. Deleting those ten files undoes the change.
 
@@ -44,21 +72,9 @@ Tecmo World Soccer '96 and Baku Baku Animal also needed an emulator that knows t
 | Taito PlayStation board | 2: G-darius Ver.2 (Ver 2.03J); Super Football Champ (Ver 2.5O) | about a third |  |
 | Capcom PlayStation board | 1: Gallop Racer (English Ver 10.17.K) | about half speed |  |
 | Neo Geo | 1: Tecmo World Soccer '96 (Arcade menu; the copy in the Neo Geo menu still does not start) | full speed or close |  |
-| Super Kaneko Nova | 0:  |  | Cyvern - The Dragon Weapons (US) (own files missing) |
+| Super Kaneko Nova | 1: Cyvern - The Dragon Weapons (US) (FBNeo) | under full speed |  |
+| Capcom PlayStation board 2 | 1: Tetris The Grand Master (MAME 2010) | well under full speed |  |
 | Konami GV | 0:  |  | Hyper Athlete (GV021 Japan 1.00) (own files missing) |
-
-## Missing one of their own files
-
-| Game | Missing |
-|---|---|
-| Bubble Memories: The Story of Bubble Bobble III (Ver 2.4O 1996/02/15) | `bubblem.nv` |
-| Dragonninja (Japan) | `drgninja.25` |
-| G-loc Air Battle (World) | `epr-13170.25`, `epr-13169.24` |
-| Hacha Mecha Fighter (19th Sep. 1991, protected) | `hmf_04.rom` |
-| Pig Newton (version C) | `cpu.u25` |
-| Rumba Lumber | `a23_11.bin` |
-| Star Soldier: Vanishing Earth | `pifdata.bin`, `normpnt.rom`, `normslp.rom` |
-| Super Chase - Criminal Termination (World) | `eeprom-superchs.bin` |
 
 ## Run it again
 

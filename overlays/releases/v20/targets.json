@@ -1,0 +1,119 @@
+{
+  "release": "v20",
+  "games": [
+    {
+      "slug": "gloc",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "06512274cb20a688951e7e55077a9019eb589a821055b80feee0e4d6c5942cdc"
+    },
+    {
+      "slug": "cyvern",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "f3ed554bb498a9768e8128763175b7fc89bcc4244518cd471459a6f62ade741c"
+    },
+    {
+      "slug": "dirtfoxj",
+      "core_name": "FinalBurn Neo",
+      "core_library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255",
+      "original_sha256": "3d2b242f994c686732e0347da225effb1815af066fb363b1b846d99361839bbb"
+    },
+    {
+      "slug": "drgninja",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "75ccf5d92ca2b1e5dd80f6ea26890ff28c2661c0f633f6b5bb9cfaccb7f6a73b"
+    },
+    {
+      "slug": "tshingen",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "86fbbc8ef7853d8715788e83665b897aa1e87e4c0d7893a0c31455373a6f570d"
+    },
+    {
+      "slug": "fsoccerb",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "0a7ccf75283ab5cab528bea884b8327cda269304a1009d87e2c201dd5be8e173"
+    },
+    {
+      "slug": "atomicp",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "f043ce15a0f2a60396d441a4436c931714536009dea884a7c8617d56add0be37"
+    },
+    {
+      "slug": "snapper",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "d3ad31e47b5ad5b9eb54955bffd6b5885db9e4daef0678329ac68e5f1749087d"
+    },
+    {
+      "slug": "landmakr",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "b5d7d91c104a94a4fe17236352fc0e489247c8e9eb492273a0b907038674bfcb"
+    },
+    {
+      "slug": "tgmj",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "bubblem",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c4d9cc9bb7d63ac6f9e32de9373d21929d101a12b6aae4ffed727093d46e4808"
+    },
+    {
+      "slug": "superchs",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "c1f65a5eda8d90189ee843704451fab507609d4762da7731ac4964b17ea900fc"
+    },
+    {
+      "slug": "bradley",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_relative_path": "MAME-Horizontal.png",
+      "original_sha256": "0954cf8d1f3a10a7e1e3ead5b077f8189db0d4301418bf6f604efbcad5b24353"
+    },
+    {
+      "slug": "loderndf",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "26d538fc790da1ac6bbea7e3ea2206f416cf0f7d3f31a57662b1da311a7c711e"
+    },
+    {
+      "slug": "hachamf",
+      "core_name": "FB Alpha 2012",
+      "core_library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+      "core_sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855",
+      "original_sha256": "96ba670370855948a029c92183579f043b9394cc866d9cf713602260be45fd04"
+    },
+    {
+      "slug": "primglex",
+      "core_name": "MAME 2003-Plus",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+      "core_sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8",
+      "original_sha256": "2422d91b4b40d8958c8ea2f856570eeeb35ad39a2a527b760d9d7d4b93cdea18"
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+ "review_date": "2026-12-24",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-fbneo": {
+   "name": "FinalBurn Neo",
+   "version": "v1.0.0.01  8f90b8a",
+   "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+   "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255"
+  },
+  "lr-mame2010": {
+   "name": "MAME 2010",
+   "version": "0.139 932e6f2",
+   "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+   "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd"
+  },
+  "lr-mame2003": {
+   "name": "MAME 2003 (0.78)",
+   "version": "0.78 6728888",
+   "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+   "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704"
+  },
+  "lr-fbalpha2012": {
+   "name": "FB Alpha 2012",
+   "version": "v0.2.97.29 7b731d0",
+   "library": "/opt/retropie/libretrocores/lr-fbalpha2012/fbalpha2012_libretro.so",
+   "sha256": "0cecc1f19b37256439d2c89679bc6b1e8ed0a44eb2954a5fdded22c0fc615855"
+  },
+  "lr-mame2003-plus": {
+   "name": "MAME 2003-Plus",
+   "version": " 8136403",
+   "library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+   "sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "gloc": {
+   "id": "arcade/gloc.zip",
+   "title": "G-LOC Air Battle",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Vulcan",
+     "A": "Missile",
+     "Y": "After Burner",
+     "RT": "Throttle"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/sega/d_ybrd.cpp",
+    "driver"
+   ],
+   "notes": "Trackball works. Physical tests pending.",
+   "popularity_rank": 800
+  },
+  "cyvern": {
+   "id": "arcade/cyvern.zip",
+   "title": "Cyvern - The Dragon Weapons",
+   "core": "lr-fbneo",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot/ Banish",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot/ Banish",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_suprnova.cpp",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1882
+  },
+  "dirtfoxj": {
+   "id": "arcade/dirtfoxj.zip",
+   "title": "Dirt Fox",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "RT": "Gas",
+     "R": "Gear Up",
+     "L": "Gear Down"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/pst90s/d_namcos2.cpp",
+    "input type"
+   ],
+   "notes": "Trackball works. No Start button: insert a coin, then press Gas. Physical tests pending.",
+   "popularity_rank": 1606
+  },
+  "drgninja": {
+   "id": "arcade/drgninja.zip",
+   "title": "Dragonninja",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Attack",
+     "B": "Jump"
+    },
+    "P2": {
+     "A": "Attack",
+     "B": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/dec0.c",
+    "https://raw.githubusercontent.com/mamedev/mame/mame0270/src/mame/dataeast/dec0.cpp",
+    "mame2003 source: src/drivers/dec0.c INPUT_PORTS"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 500
+  },
+  "tshingen": {
+   "id": "arcade/tshingen.zip",
+   "title": "Shingen Samurai-Fighter",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Attack Left",
+     "B": "Attack Right",
+     "X": "Jump"
+    },
+    "P2": {
+     "A": "Attack Left",
+     "B": "Attack Right",
+     "X": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/megasys1.c",
+    "https://images.launchbox-app.com/82a6bd35-342d-46b3-82ee-db98f5bf7921.png"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1687
+  },
+  "fsoccerb": {
+   "id": "arcade/fsoccerb.zip",
+   "title": "Fighting Soccer",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Pass",
+     "B": "Shoot/ Tackle"
+    },
+    "P2": {
+     "A": "Pass",
+     "B": "Shoot/ Tackle"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/snk.c",
+    "https://images.launchbox-app.com/e3c24815-3cf4-443c-9460-350f2ba3cbac.png"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1817
+  },
+  "atomicp": {
+   "id": "arcade/atomicp.zip",
+   "title": "Atomic Point",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Rotate",
+     "B": "Special"
+    },
+    "P2": {
+     "A": "Rotate",
+     "B": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c",
+    "controls.dat:atomicp@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1938
+  },
+  "snapper": {
+   "id": "arcade/snapper.zip",
+   "title": "Snapper",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Turn Left",
+     "B": "Turn Right",
+     "X": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas16b.c",
+    "https://images.launchbox-app.com/d3e64b80-1052-40d9-8c26-f1aa7da2e435.png (LaunchBox controls image)"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 2491
+  },
+  "landmakr": {
+   "id": "arcade/landmakr.zip",
+   "title": "Land Maker",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Shoot"
+    },
+    "P2": {
+     "A": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/taito_f3.c",
+    "LaunchBox database image landmakr_2.jpg (LaunchBox Arcade - Controls Information)"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1616
+  },
+  "tgmj": {
+   "id": "arcade/tgmj.zip",
+   "title": "Tetris: The Grand Master",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Rotate Left",
+     "B": "Rotate Right",
+     "X": "Rotate Left"
+    },
+    "P2": {
+     "A": "Rotate Left",
+     "B": "Rotate Right",
+     "X": "Rotate Left"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/zn.c",
+    "https://tetris.wiki/TGM_Guide#Controls"
+   ],
+   "notes": "Left and right move; down drops and locks. This version has no hold. Physical tests pending."
+  },
+  "bubblem": {
+   "id": "arcade/bubblem.zip",
+   "title": "Bubble Memories: The Story of Bubble Bobble III",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Bubble",
+     "Y": "Jump"
+    },
+    "P2": {
+     "B": "Bubble",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f3.c",
+    "bezel instruction card: Instructions printed on the installed bezel bubblem.png",
+    "LaunchBox database image bubblem_1.png (LaunchBox Arcade - Controls Information)",
+    "driver"
+   ],
+   "notes": "Hold Bubble until you glow for a giant bubble. Physical tests pending.",
+   "popularity_rank": 900
+  },
+  "superchs": {
+   "id": "arcade/superchs.zip",
+   "title": "Super Chase - Criminal Termination",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas",
+     "Y": "Brake",
+     "X": "Nitro",
+     "A": "Gear Shift"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/superchs.c",
+    "mame2010 source: src/mame/drivers/superchs.c",
+    "driver"
+   ],
+   "notes": "Trackball works. Physical tests pending.",
+   "popularity_rank": 1348
+  },
+  "bradley": {
+   "id": "arcade/bradley.zip",
+   "title": "Bradley Trainer",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "AP Single",
+     "X": "HE Single",
+     "A": "AP Low",
+     "L": "HE Low",
+     "R": "AP High"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/bzone.c",
+    "controls.dat:bradley"
+   ],
+   "notes": "AP: armor piercing. HE: high explosive. Rate of fire is single, low or high. Physical tests pending.",
+   "popularity_rank": 160
+  },
+  "loderndf": {
+   "id": "arcade/loderndf.zip",
+   "title": "Lode Runner: The Dig Fight",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Dig Left",
+     "Y": "Dig Right",
+     "X": "Retry"
+    },
+    "P2": {
+     "B": "Dig Left",
+     "Y": "Dig Right",
+     "X": "Retry"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c",
+    "https://strategywiki.org/wiki/Lode_Runner",
+    "mame2010 source:  psikyo4.c (\"Can be used as Retry button\")"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1499
+  },
+  "hachamf": {
+   "id": "arcade/hachamf.zip",
+   "title": "Hacha Mecha Fighter",
+   "core": "lr-fbalpha2012",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/fbalpha2012/blob/7b731d010339ecda87f147a104fdf19607690cbf/svn-current/trunk/src/burn/drv/pst90s/d_nmk16.cpp",
+    "https://shmups.wiki/library/Hacha_Mecha_Fighter",
+    "https://images.launchbox-app.com/de792f7e-832d-44ca-8b3e-edc9db35b7dc.png"
+   ],
+   "notes": "A bomb makes you big, invincible and stronger for a moment. Physical tests pending.",
+   "popularity_rank": 1552
+  },
+  "primglex": {
+   "id": "arcade/primglex.zip",
+   "title": "Prime Goal Ex",
+   "core": "lr-mame2003-plus",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Button 1",
+     "A": "Button 2",
+     "Y": "Button 3",
+     "X": "Button 4"
+    },
+    "P2": {
+     "B": "Button 1",
+     "A": "Button 2",
+     "Y": "Button 3",
+     "X": "Button 4"
+    }
+   },
+   "verification": "input_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/namcos11.c",
+    "https://psxdatacenter.com/games/J/J/SLPS-00079.html",
+    "https://images.launchbox-app.com/b50fb20a-98d8-43b7-82f6-33b21e07558c.jpg"
+   ],
+   "notes": "Buttons: short pass, long pass, shoot. Physical tests pending.",
+   "popularity_rank": 2398
+  }
+ }
+}
