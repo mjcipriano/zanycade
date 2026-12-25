@@ -159912,141 +159912,141 @@
       "reference_actions": {},
       "reference_label_function": null,
       "actions": {
-        "reveal_rescue": "Reveal/ Rescue",
-        "mark_mine": "Mark Mine",
-        "scan": "Scan",
-        "chord": "Chord",
+        "dig_rescue": "Dig/ Rescue",
+        "flag_mine": "Flag Mine",
+        "your_special": "Your Special",
+        "hint": "Hint",
         "start": "Start"
       },
       "bindings": [
         {
           "player": 1,
-          "action": "reveal_rescue",
+          "action": "dig_rescue",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "mark_mine",
+          "action": "flag_mine",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "scan",
+          "action": "your_special",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "chord",
+          "action": "hint",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "reveal_rescue",
+          "action": "dig_rescue",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "mark_mine",
+          "action": "flag_mine",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "scan",
+          "action": "your_special",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "chord",
+          "action": "hint",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "reveal_rescue",
+          "action": "dig_rescue",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "mark_mine",
+          "action": "flag_mine",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "scan",
+          "action": "your_special",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "chord",
+          "action": "hint",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "reveal_rescue",
+          "action": "dig_rescue",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "mark_mine",
+          "action": "flag_mine",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "scan",
+          "action": "your_special",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "chord",
+          "action": "hint",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)"
         }
       ],
       "led_channels": null,
       "verification": "source_reviewed",
       "evidence": [
-        "Installed emulator settings and the game package",
+        "arcade-game-pack games/love2d/cobalt-sweep v2.0.0 (source and cabinet test)",
         "2026-12-24 library review; overlays/METHOD.md"
       ],
-      "notes": "Chord opens the tiles around a solved clue. Start joins or pauses. Shown on a launch card. Physical tests pending."
+      "notes": "Dig on a solved number to open the tiles around it. Start pauses. P1 Start and Select together quit. Shown on a launch card. Physical tests pending."
     },
     {
       "id": "love/love-audio-test.love",
@@ -160314,141 +160314,141 @@
       "reference_actions": {},
       "reference_label_function": null,
       "actions": {
-        "use_revive": "Use/ Revive",
-        "attack": "Attack",
-        "special": "Special",
-        "ability": "Ability",
+        "use_help": "Use/ Help",
+        "punch_throw": "Punch/ Throw",
+        "your_skill": "Your Skill",
+        "your_tool": "Your Tool",
         "start": "Start"
       },
       "bindings": [
         {
           "player": 1,
-          "action": "use_revive",
+          "action": "use_help",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "attack",
+          "action": "punch_throw",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "special",
+          "action": "your_skill",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "ability",
+          "action": "your_tool",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "use_revive",
+          "action": "use_help",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "attack",
+          "action": "punch_throw",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "special",
+          "action": "your_skill",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "ability",
+          "action": "your_tool",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "use_revive",
+          "action": "use_help",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "attack",
+          "action": "punch_throw",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "special",
+          "action": "your_skill",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "ability",
+          "action": "your_tool",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "use_revive",
+          "action": "use_help",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "attack",
+          "action": "punch_throw",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "special",
+          "action": "your_skill",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "ability",
+          "action": "your_tool",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)"
         }
       ],
       "led_channels": null,
       "verification": "source_reviewed",
       "evidence": [
-        "Installed emulator settings and the game package",
+        "arcade-game-pack games/love2d/pocket-heist v1.0.0 (source and cabinet test)",
         "2026-12-24 library review; overlays/METHOD.md"
       ],
-      "notes": "Select swaps gun and melee. Start pauses. Shown on a launch card. Physical tests pending."
+      "notes": "Stay out of the yellow light. A also cracks the vault, and gets you up when you are down. Start pauses. P1 Start and Select together quit. Shown on a launch card. Physical tests pending."
     },
     {
       "id": "love/wardens-of-the-core-love.love",
@@ -160468,9 +160468,9 @@
       "reference_label_function": null,
       "actions": {
         "build_upgrade": "Build/ Upgrade",
-        "fire": "Fire",
-        "special": "Special",
-        "next_tower": "Next Tower",
+        "attack_hold": "Attack (hold)",
+        "your_power": "Your Power",
+        "switch_dash": "Switch/ Dash",
         "start": "Start"
       },
       "bindings": [
@@ -160478,130 +160478,130 @@
           "player": 1,
           "action": "build_upgrade",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "fire",
+          "action": "attack_hold",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "special",
+          "action": "your_power",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
-          "action": "next_tower",
+          "action": "switch_dash",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 1,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
           "action": "build_upgrade",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "fire",
+          "action": "attack_hold",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "special",
+          "action": "your_power",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
-          "action": "next_tower",
+          "action": "switch_dash",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 2,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
           "action": "build_upgrade",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "fire",
+          "action": "attack_hold",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "special",
+          "action": "your_power",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
-          "action": "next_tower",
+          "action": "switch_dash",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 3,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
           "action": "build_upgrade",
           "panel_button": "A",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "fire",
+          "action": "attack_hold",
           "panel_button": "B",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "special",
+          "action": "your_power",
           "panel_button": "X",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
-          "action": "next_tower",
+          "action": "switch_dash",
           "panel_button": "Y",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         },
         {
           "player": 4,
           "action": "start",
           "panel_button": "Start",
-          "evidence": "Installed emulator settings and the game package"
+          "evidence": "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)"
         }
       ],
       "led_channels": null,
       "verification": "source_reviewed",
       "evidence": [
-        "Installed emulator settings and the game package",
+        "arcade-game-pack games/love2d/wardens-of-the-core-love v1.0.0 (source and cabinet test)",
         "2026-12-24 library review; overlays/METHOD.md"
       ],
-      "notes": "Select twice near a tower sells it. Menu: X and Y change class, P1 stick picks map. Shown on a launch card. Physical tests pending."
+      "notes": "Y switches the tower at an empty socket. Hold Select beside a tower to sell it. Start pauses. P1 Start and Select together quit. Shown on a launch card. Physical tests pending."
     },
     {
       "id": "mastersystem/Asterix (Europe).zip",

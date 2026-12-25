@@ -13,17 +13,17 @@ All four report USB 0079:0006 and SDL GUID `03000000790000000600000010010000`. T
 
 | Physical label | Players documented | Linux/ES/RetroArch zero-based button | LÖVE raw one-based button | Cobalt Sweep action | Pocket Heist action | Wardens action | LED output |
 |---|---|---|---|---|---|---|---|
-| A | all | 0 | 1 | reveal/rescue | interact/revive | build/upgrade | P1 0, P2 8 |
-| B | all | 1 | 2 | mark | attack | primary fire | P1 1, P2 9 |
-| X | all | 2 | 3 | scan | special | special | P1 2, P2 10 |
-| Y | all | 3 | 4 | chord | ability | cycle tower | P1 3, P2 11 |
-| Hotkey / L2 | physical location unverified | 4 | 5 | with P1 Start quits | verify implementation | with P1 Start quits | unknown |
-| RT / R2 | P1/P2 | 5 | 6 | optional/not core | optional/not core | optional/not core | P1 6, P2 14 |
-| L | P1/P2 | 6 | 7 | optional/not core | optional/not core | optional/not core | P1 4, P2 12 |
-| R | P1/P2 | 7 | 8 | optional/not core | optional/not core | optional/not core | P1 5, P2 13 |
-| Coin / Select | all | 8 | 9 | with P1 Start quits | weapon swap in play; debug elsewhere | fallback quit with P1 Start | always on |
-| Start | all | 9 | 10 | join/pause | join/pause/confirm | ready/launch/restart | always on |
-| Stick X/Y | all | axes 0/1 | axes 1/2 | movement/menu | movement/aim | movement/menu | n/a |
+| A | all | 0 | 1 | dig, rescue | use, crack, help a friend | build, upgrade | P1 0, P2 8 |
+| B | all | 1 | 2 | flag a mine | punch, throw | attack (hold) | P1 1, P2 9 |
+| X | all | 2 | 3 | the diver's special | the role's skill | the warden's power | P1 2, P2 10 |
+| Y | all | 3 | 4 | hint | tool (smoke bombs first) | switch tower at a socket, dash elsewhere | P1 3, P2 11 |
+| Hotkey / L2 | physical location unverified | 4 | 5 | with P1 Start quits | with P1 Start quits | with P1 Start quits | unknown |
+| RT / R2 | P1/P2 | 5 | 6 | not used | not used | attack (P1, P2) | P1 6, P2 14 |
+| L | P1/P2 | 6 | 7 | not used | not used | same as Y | P1 4, P2 12 |
+| R | P1/P2 | 7 | 8 | not used | not used | same as Y | P1 5, P2 13 |
+| Coin / Select | all | 8 | 9 | with P1 Start quits | with P1 Start quits | hold beside a tower to sell; with P1 Start quits | always on |
+| Start | all | 9 | 10 | join, pause | join, pause | join, pause | always on |
+| Stick X/Y | all | axes 0/1 | axes 1/2 | swim, menus | walk, menus | run, menus | n/a |
 
 ES confirms A/B/X/Y, Select, Start and pageup/pagedown=6/7. RetroArch adds Hotkey=4, R2=5, L=6, R=7 and exit=Start with Hotkey. LÖVE input code agrees. Godot indices are engine-specific: consult each project's InputMap or raw event handling instead of mechanically applying the LÖVE offset. Historical games do not necessarily use the same action labels.
 
