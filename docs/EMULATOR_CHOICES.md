@@ -78,7 +78,7 @@ The Bomberman 64 games keep the same emulator and controls; only the video plugi
 
 ## Still not starting
 
-These and a few others are [hidden from the menu](GAME_START_TESTS.md#hidden-from-the-menu).
+These and a few others are [not in the menu](GAME_START_TESTS.md#disabled-entries).
 
 | Game | Needs |
 |---|---|

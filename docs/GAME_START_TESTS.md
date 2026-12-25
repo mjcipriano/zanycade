@@ -6,14 +6,16 @@ Games are started in the cabinet's own emulators, given a virtual coin and Start
 
 Every entry was started on December 24, 2026: 2,152 arcade and Neo Geo games and 406 console games in their own emulators without using the screen, the rest on the cabinet screen. Games that looked blank, frozen or crashed were run again for longer, then tried in every other installed emulator, then launched on the screen. Steam Link was left out because opening it can download files.
 
-- **All but nine entries start.** The nine are [hidden from the menu](#hidden-from-the-menu).
+- **All but nine entries start.** The nine are [not in the menu](#disabled-entries).
 - Nineteen games start because they were [moved to another emulator](EMULATOR_CHOICES.md).
 - A start means the game reaches a picture and responds to a coin or Start. It does not prove that it can be played to the end.
 - ZanyBattle v0.1 and v0.2 show an empty gray field; they were not tried with players.
 
-## Hidden from the menu
+## Disabled entries
 
-Nothing was deleted. Each entry has `<hidden>true</hidden>` in its system's `gamelist.xml`; removing that line shows it again. Hidden entries can be shown in EmulationStation under UI Settings.
+Nothing was deleted. EmulationStation lists a file only if its name ends in a known extension, so `.disabled` was added to the end of each file name below. To bring one back, remove `.disabled` and restart EmulationStation. The list with checksums is in `/home/pi/.local/share/zanycade/disabled-games/receipt.json` on the cabinet.
+
+The `<hidden>` mark in `gamelist.xml` is not enough: EmulationStation applies it only in Kiosk mode, and the cabinet uses Full mode.
 
 | Game | Entry | Reason |
 |---|---|---|
@@ -27,7 +29,7 @@ Nothing was deleted. Each entry has `<hidden>true</hidden>` in its system's `gam
 | Tecmo World Soccer '96 | `neogeo/tws96.zip` | No system file in that folder. The Arcade entry works and stays in the menu |
 | PGM | `arcade/pgm.zip` | A system file, not a game |
 
-System files added beside the games are hidden as well.
+PGM keeps its file name because PGM games need it; EmulationStation leaves it out of the menu by itself, as it does most system files. It does not know `cvs`, so a copy of its list with that name added is in `/opt/retropie/configs/all/emulationstation/resources/mamebioses.xml`.
 
 ## Moved to another emulator
 
@@ -56,7 +58,7 @@ MAME reads system (BIOS) files only from the game's own folder, and the cabinet 
 Tecmo World Soccer '96 and Baku Baku Animal also needed an emulator that knows them. Seven ST-V games stalled in MAME 2010 once they found the file, so they now use MAME 2003, where they start and can be closed normally. See [emulator choices](EMULATOR_CHOICES.md).
 
 - Two more were added later the same day: `cpzn2`, from a chip already inside `strider2.zip`, and `skns`, from the loose files in the BIOS folder. Their list and checksums are in `receipt-2.json` in the same place.
-- The archives are hidden from the Arcade menu. They are not games.
+- The archives do not appear in the Arcade menu. They are not games.
 - FBNeo finds `neogeo.zip` in this folder first, so it contains everything from the BIOS folder's copy plus the names MAME expects. Ten Neo Geo games were tested with it before installation and behave as before.
 - The file list and checksums are in `/home/pi/.local/share/zanycade/bios-copies/receipt.json` on the cabinet. Deleting those ten files undoes the change.
 
