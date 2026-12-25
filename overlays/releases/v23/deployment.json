@@ -1,0 +1,39 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v23",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v23-_a3hjexm",
+  "assets": {
+    "harddriv.cfg": "524fd155870346b85c268d1b8bf9ad3286c8d6538514a0d48f36e641b844019b",
+    "harddriv-play.png": "ead04e9698b54eaf625764f5620947e5f51b5bec4e08c93480546b841ed8526c",
+    "harddriv-help.png": "26fa427fd0cb9591b3214e4028cc45b82edaa75759c0f74d36d82007bdecf11d",
+    "fourtrax.cfg": "96b703dbfaf0e7ee496df666d599bb87252fa387ca78ce98c321caf803ebd617",
+    "fourtrax-play.png": "7280b542a28221dac347a028e5dc960f2b57ed72e0f1f124788fe18f30c76966",
+    "fourtrax-help.png": "150220fefe1076b9374258eae435fd6e6fab928c907a3f858786b1ee4d3a3b10",
+    "hdrivair.cfg": "a7264a6641c2c34cd1442f59c744de100103c9f115daef15941e793db0890bd9",
+    "hdrivair-play.png": "455bdaa672cfe8614e0fe7b611561f0181a3e19e642673be474d7320c1245322",
+    "hdrivair-help.png": "86e067bfc0f08a3d9133af1844fb3615267522cf8e2da5dbb864776bc4c4fd07"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/harddriv.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8f1322626a5ee0b46da359e0171434fbbaed4b74facdb0daddce9ee72a941829",
+      "after_sha256": "ed40a76bcc79d535148effb0917b1cff7cb55217c6fab3f00dd38350a1729532"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/fourtrax.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9df5cd303c0c835bf6598abc50ad089ca986223248cc4bb1e8e8b0bddc5085e1",
+      "after_sha256": "7aea971dba48e7f716e8b9f3dcb0ef47828ab61f19e75ea142f8865564f9d77f"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/hdrivair.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "fd873e59d927e21aca77eed11f6e5f65808da9a29138012dfce7fa75989bf98d",
+      "after_sha256": "0234eb771d66e0143de4eeae51d31a7def8d698f37625aab42e138b728d29370"
+    }
+  ],
+  "runtime_test": "pending"
+}

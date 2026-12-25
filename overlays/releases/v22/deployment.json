@@ -1,0 +1,259 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v22",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v22-h1hfgcaw",
+  "assets": {
+    "bmaster.cfg": "2182cb9ed7fe37adacc0dc8dbed91b6628e0e248bcc95a5251570cfffb5797a1",
+    "bmaster-play.png": "976d42bb357973ea5a225f63d333e4300e54c2111089879f08f3f91db7522c64",
+    "bmaster-help.png": "59a5fc1cb539bda3eaee73b5fc9b79756f2ef1c3505c8611e912fc77065e889c",
+    "cltchitr.cfg": "89887f125ffb0f0437fa99892c079bc09a35341da056bd05e82fad003406eb68",
+    "cltchitr-play.png": "62fb77a92cc3feb8c3f29e3a0f81330c110e5be60f2d95f68e754f1606a21080",
+    "cltchitr-help.png": "db65c3d11788a3731dd789d709adc207bc2626b2b3b61902bcbb2eecc551ab8a",
+    "darius2.cfg": "feea934088c1069356c28b1bef9d8c87b2b491ef55eb0506668f6cf759875fde",
+    "darius2-play.png": "c79489ed9502bad7532f331b55cc30c27c52e4ba4e1ba81c50422188e3213826",
+    "darius2-help.png": "9fd5c8c7c2ce8d86ec8173230be043056a20062b299da262dd10f3baa836c34a",
+    "dbz2.cfg": "c5746c13d88768288be43e2cb2f9d9ed25760e4bdfe300643b708b0a417debb0",
+    "dbz2-play.png": "cd2d56f7365f7f81dafd28c7a3ae23084ec8114aba8cbf828f2d00bfac3c03ce",
+    "dbz2-help.png": "f097088e4f4665ef59d6a9ba25f93fc72e4fa722464da70133ab1de10171505f",
+    "deadconx.cfg": "255de9ea71a2608de9e30c327a3f38be601151ce2019a1d86baad525d5922d52",
+    "deadconx-play.png": "226d4512c9befbcf69901fffef4d20b06829cbcf783eaf0edca88a5d79187b58",
+    "deadconx-help.png": "df0177bc4ffde3a45e86e66acaea0e199d256cd968905c25e607f65b7072f0cd",
+    "desertbr.cfg": "fa12ef1a53099a3c4ae3dcda130168c96b1414b2f5012034de912e2899bc511e",
+    "desertbr-play.png": "d855c45bd184c8da87d3341f69fd9850cd525eed4735102d8aa935a7521863c4",
+    "desertbr-help.png": "aed384f5b564757bd5438136acf8b036db39f8b52743298ec770619565078b25",
+    "galastrm.cfg": "11a71d2d594d9bf8030f4298bf213afd60337a610bfcd09f0fd3d44f3a3c6e0a",
+    "galastrm-play.png": "b5775e4cea98c56a9600eb3f58c7060bbbfc84f93b9edc3af5052b63e4d5c012",
+    "galastrm-help.png": "6b5892d55c0f2006c2127c3062a45d24bd6898d91ece8efb811c4140959c7b37",
+    "gnbarich.cfg": "a91bd0cb60d6052cad0d8bd40acfbcf127609b662e8116fe3a17db29105530f7",
+    "gnbarich-play.png": "b82279ab447f6de49bcc2a4866c0520af5d163473a6da3a81829aa8befe83a06",
+    "gnbarich-help.png": "e9a5ca5ff5b1b247119fcd89f7296d10cad2e2957f761c244175db112f723571",
+    "gt2k.cfg": "f8b77b7df524d8d158d76b67923983fa451f3d0e0b79d42886279c9adcc53524",
+    "gt2k-play.png": "8271c536b08ff818d5d442dd3640463d7e8b217e83f5ab23d280153276755e71",
+    "gt2k-help.png": "0510090a022fc7aeb1fb790cca86d8c8ceaa7c033ca99534beeaa209fcaa1f50",
+    "gt98.cfg": "0086f54e6a811035b85099d8383fdfefdb5085211413454a9af4a2f86bb0a2be",
+    "gt98-play.png": "6644deb2d15df2f91c17997de594a889f039da920ccf24c0ea275bdae9df2536",
+    "gt98-help.png": "25cd8453030665dc2fbcf3826ce34985cecab50a14f1d1e625d95d50cca24183",
+    "gt99.cfg": "40675e7258f7603f70be300e571680c1af97b55a95507287a3b4c0ecf593f546",
+    "gt99-play.png": "6644deb2d15df2f91c17997de594a889f039da920ccf24c0ea275bdae9df2536",
+    "gt99-help.png": "bd2368edae9f3d05e86687d852f832dd8287ccbac9d7d3389eed0284d98ee595",
+    "gtclassc.cfg": "719ac420aa352f0b30450f4216c85c04106ef1e49ac9a71106dd8d9ed02503e5",
+    "gtclassc-play.png": "9493fe607aee0d545056218d3b1fb7721163c1ab6b646f84673d411e4b88060a",
+    "gtclassc-help.png": "7b6d5191339ca7aca58426c1e3aca0cc32a61df68e7978d826a59f64e1326a61",
+    "gunbird2.cfg": "312220b9073a1253387f618a7c35624ccf34e5dccf1cd48501207baeba5b32ff",
+    "gunbird2-play.png": "5ecd1fd7a5242946db6404c6fb1862ec4bcb5b8e907245bd55f171bcb1123a37",
+    "gunbird2-help.png": "b3a8ee7a449c54a2ac68675f907ba9bf5d8fb48e9904e6cac3ba1064e4bf179e",
+    "gunforce.cfg": "a4535b30b855854c4fba25c1c46fb7ae7b9402c4091df935fdbbdfa4cc0bd006",
+    "gunforce-play.png": "3707e652863a1e5df87d169292ddb929fc33a9d4c2a8d956b9889bc818f7c639",
+    "gunforce-help.png": "bdb806a18b5881de703d0e776ddb189b6ea53f2939ca1d152dccb367cfbe1381",
+    "gunmast.cfg": "deac2de620b5579633cfc2f02db4aad3f4945cd4446f85fc8639f1a6e307ea3e",
+    "gunmast-play.png": "c95625157b740d0cb52f79dcda2053c97ca8549ff7897c4e44a11f5a882aa37b",
+    "gunmast-help.png": "b716acc8e4fe99c23a70a872c719b87bef4fe63ebd2c359c5d3f418ef2844d04",
+    "hook.cfg": "91f1c6fabc410747658e9645e7d8138556fdd6eeeed19c9ab09c28b6174647cf",
+    "hook-play.png": "d614d10496dafa541be54e219615643a733fcce0234151a9c362960cafc1bd60",
+    "hook-help.png": "94b7bd8de394e4e8a40d4d5d89b37fbde1b8850a991c29dfe84db0d02f3880db",
+    "hyprduel.cfg": "b6f8a162e3fce27025057f9879f99193c3689d1c1adfcf2d4dd6106b93af6897",
+    "hyprduel-play.png": "804e724c717da412b047d8151efd39caaeae6134c60590ad41feaf89297f6329",
+    "hyprduel-help.png": "6a669e72c3cf5adb2eef1195a5c0bde72dfa312fe7ddce88c4d60d53134831ee",
+    "inthunt.cfg": "7063d55501314720f225cca2594ab1754852b9b8d1c64c2cebb6b846d783401a",
+    "inthunt-play.png": "6dc8fe2f0e18fb1e7dd969f58870c388ab3494c83d78d149c91789a04bc536f7",
+    "inthunt-help.png": "9a60d7a0348c275c9f439e4582a4f71f21c902156c91b181c61a858f6d87520c",
+    "kabukiz.cfg": "870f12b16d640fb81662efb8a65bc5e0d6cedc6124824b4026262c161043ae49",
+    "kabukiz-play.png": "82d91bb01277f25efda8ee31cb04c65551247338124c1e1bb977eda290a5398f",
+    "kabukiz-help.png": "b7f62807ec7acc2c34be009582e092707a1711d1f070bc0edeb664c870dc9eb3",
+    "metalb.cfg": "d463989233ca4d42dc1b3e9ba8748baea139d31a1fede96ece1936361fb0b9ed",
+    "metalb-play.png": "c218c83b4e5b37271e52a38a91c45f2142da2c31c50dcaf4ac779452be5456fb",
+    "metalb-help.png": "0bf6e8bbfd2ce21c5ec9fdfc5334c0250de89d8b4987eb85c79133d7f6a1e39e",
+    "ninjaw.cfg": "10e2d106007ead078f4237d61999e64ba2222a2bb2c146688930762f7947b188",
+    "ninjaw-play.png": "200ed9c72a3b132d21a15375fa7860de4584a3d09778679539819cd3056c96d0",
+    "ninjaw-help.png": "a1a73696b80305a22fdf2aaa23a2bcd149ab24fa261442a30fd8270b40053371",
+    "nslasher.cfg": "7d5fd784fde26e7ce47909da38648b80460012f97f3c83671c799de123e51b79",
+    "nslasher-play.png": "a3f34c3b436a93de03e8bedd4dafe4da0099f3d6bd7dbf49cb2e8aede2d72031",
+    "nslasher-help.png": "0c7514d3dc0dee7785c5c9c6e96d78127c18c8de21a03cdb14a2d412176e0a61",
+    "s1945ii.cfg": "78d6bf7a36c8f188f8b2bbc908b668f3f498e2a7e939117847bb076955deb6f1",
+    "s1945ii-play.png": "aa169fa2e4ee0c9d50cd4d10088e5c3eedf130b9f9c2ce4e9b570203faedd431",
+    "s1945ii-help.png": "9e11e050c3e9f50b13f4a6022ed7c0006765bcbc4f9599491a6ce24044d27252",
+    "s1945iii.cfg": "81baa27bd7dea1c4d19a77639bdb314c910bd2bc7df592d94eb2dd498bc9ee67",
+    "s1945iii-play.png": "ac8464ba0649039b67827677c7d7d27003572a2806bd75a8c4254db44b3ba1c8",
+    "s1945iii-help.png": "4ba66c50dd475bfc51b51188fe341c689e91c875d9a989a4c55fcade562fbe90",
+    "wolfpack.cfg": "8e194bf868918d3fbad8d4f612fc888caccbeb681b159b934bac49d46729f071",
+    "wolfpack-play.png": "abeafc13e6b5f9e12a6068ca156cbe9d5e0b16c17098be4dca46d8102fac42e3",
+    "wolfpack-help.png": "ad51e29b2da272a137e8cadd48850d08e9dd2b0de4db43dec127d175c4695f93"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/bmaster.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "16e209b5ab72ec421887de1c0281cedad65e46286452ad9e069def7b8b61c981",
+      "after_sha256": "0402f62bbc1e2b8c164777877049c9881dd5c52cf7d39fe3cb7494b0c55a2316"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/cltchitr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "c1de0c6ed593ddce8c2bbc4945a602474f6f6dc29b582d1f7cf99103b21ac518",
+      "after_sha256": "adf930ccc52375603605aac06404e3263d159186106b49ef1a44ec0aeab495df"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/darius2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "16d99d9aaa138bd08b749ed8486c736b020e85a9ec3c85f3b62a5fb2cecedcde",
+      "after_sha256": "399fd9d981c6c13a93959795bc3d25827591bcf956b1297423cd3bd2040b6306"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/dbz2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "f38d2f2e80d29b874de3bbcd2b2a2c48caf2c0de3ff5844b76e28f163b368f17",
+      "after_sha256": "44aae4e3eb6208569dc56c1e571279dc4cf962e98d4e3f920d1afc943c252c70"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/deadconx.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e3df7f4fe0ee219354d91acefcd4381d9d3b33d10b8a9965e6f315ef5ea8890c",
+      "after_sha256": "fb72fbeb58e1f1f5b683840badefe68a39261b6e54c32e95cd9eac69cf3f3de5"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/desertbr.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e52ab9289b70f46d9382f9ab19c6274bca3dbf6e4392539e6335fbf2143b3643",
+      "after_sha256": "5ba0e2c89670c849ad7e0a4b363bbdb2919caf60d1b7cf5fc6e19fcb8b133cc1"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/FinalBurn Neo/galastrm.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "9a4ad5453d73a3931bd4b67d43747cd250298231f56ba78b8f94d09b2fb3b8d3",
+      "after_sha256": "935a892beed924aca09dd8e96e9d52ac3cb5ece046cd23626183cefbdbb6a829"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/gnbarich.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e50952553de28597dac1e2b1d1becd4c2b3c162b7e326c25877105950863cbf4",
+      "after_sha256": "bceb2c0f939973adb6174bd64723df8076234b43b5441a6122308829e5fbb8bb"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/gt2k.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a23eb0c6eaf48314af877fa51abf08c2e369b4b49cdd64695f530df448637ee8",
+      "after_sha256": "cc9c22a398ff06387eda56c2d2af622b621ece03b2fa9c773fbee5ffb93bdd56"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/gt98.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a3f6d3ecad4948f51ad6c91ecd77ca7c9bec65f189df63db8eb8f5ee7146cf61",
+      "after_sha256": "0008b2fb62215abc222839ddf4e4a2182cf93298ae9e8288341a8058fa7c5bff"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/gt99.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a9626e60f60a9270fb8c2cdb46df1f1ac573bcd05db15701edb1b31875bdb661",
+      "after_sha256": "fcddd83c8ed700152a8d7d1456fb3ef1e5145d05e659ac2133b0a102f9a4c636"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/gtclassc.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "605a96cfe279fe3210e24b5ddf3259b30cd53ad0d652fc2007e3cf7cb07f9b20",
+      "after_sha256": "d3fd446d314c677e1e135383a813528d81ca27c2217ec5209d5fd8142cc87f9c"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/gunbird2.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "63e9c6718ddb647c6f13b29af2c9a955df3d79e7701154d026af14df495a4d97",
+      "after_sha256": "34251c65db16b58c139ac88148bdc1271da7357eb10fda8a0bfb577e4428c1ba"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/gunforce.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "4a39338f7f3c71572de7cf252fdb7c95a0e7f27f9083680ca60fecf39b148587",
+      "after_sha256": "0ffeeb0aa46b112fc7f79204ec045c9ee9e62d51a372610d7f38e13df250ecd3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/gunmast.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ac2cc057143f229202f1613c85cfc0654a5befc0ed3226160c874df7248da0d7",
+      "after_sha256": "d6a8742ef911622c6938fef2b3a910491297b113b1963f75f8dcd6ca4ff60437"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/hook.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "ba8b672905c6f9930e137ee282156d7d884508578d2e66faa1714155ef810e33",
+      "after_sha256": "47bdc41d0a12663c66aefb82e70c81376c6acb92dc17355136bab2b89109a3ba"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/hyprduel.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "8b28bbafe67170bcba9280e129400897565618df2d637f374814b8ad5e73e6b2",
+      "after_sha256": "53b81f015781f4dbd1336f359ec6e26f1c26df1f128a8231f159a017675759a9"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/inthunt.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "b837c7238b9b82f9de1cbd93465081de837298c309b7e6a2ce6d127db90383f2",
+      "after_sha256": "85098d847ebaf0525fff1af6b25e5aa8b220ea09167952ea9cdaa1a3dc37a7ef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/kabukiz.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "439198f0829d49c280cc4c2378b4c9d5ca5780032f42407e0eade3a471d58f83",
+      "after_sha256": "6776f868b600f189ae0647145066969b9c14f97f57bf7fb75c7d28145ab600c3"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/metalb.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "a0a2083bbbf923d54728ce7c1bd1a83f5c281dcf7abc69a70f4945c74487d3d6",
+      "after_sha256": "b03e50f4d35895a82984292e606dab6d3cdb8b9c3dcc2c237c4c3177c68bab79"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/ninjaw.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "775bae18989247a8e09b800d6768074ecf69b5f0b81b8c3e7b93c43f473a5a0d",
+      "after_sha256": "980b94a39344137448ad3da4648c88fe60084d7a0601b888e798ad233d884eef"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/nslasher.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "e08caf2df038cbf0c277cf18e25e1073a9ee0f737cd9de34c0a7259650aca80c",
+      "after_sha256": "3c37d36f84088070afa7f0adb2507f3d344f5248b4b0546f738919886c29a547"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/s1945ii.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "1e895b30e9fbc41673a275bf7f0e3efacf288e72e4cad8cba8278ae1ff97b247",
+      "after_sha256": "c9a36484bf9e7a2cd5ecb27d19112617ee8b4ec5e71508367f55c1b2140ef4bd"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/s1945iii.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "37ee538edbb55db68c42dacc5715b79eedc598242ab065cfa1bd401775163e64",
+      "after_sha256": "b5070701c5518059727c25a3a638aa9cbf743e6b31e768c33e123f79cdc3e9c6"
+    },
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/wolfpack.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "d7758e9c7dc8815bdc2672c0c69b97cf259d7347cf87e3c1115cf9b66dbfd71a",
+      "after_sha256": "4fe04a5adc149f28e6a3ed95c2ccc9f86b56f50f153b32c9e3c6adac744ed935"
+    }
+  ],
+  "runtime_test": "pending"
+}

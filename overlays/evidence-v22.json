@@ -1,0 +1,609 @@
+{
+ "review_date": "2026-12-25",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-mame2003": {
+   "name": "MAME 2003 (0.78)",
+   "version": "0.78 6728888",
+   "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+   "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704"
+  },
+  "lr-mame2010": {
+   "name": "MAME 2010",
+   "version": "0.139 932e6f2",
+   "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+   "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd"
+  },
+  "lr-fbneo": {
+   "name": "FinalBurn Neo",
+   "version": "v1.0.0.01  8f90b8a",
+   "library": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+   "sha256": "2e07bf562361dcec149b8300e34c9cd502b76638e0387c2b9e0f27ab75c64255"
+  },
+  "lr-mame2003-plus": {
+   "name": "MAME 2003-Plus",
+   "version": " 8136403",
+   "library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+   "sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "bmaster": {
+   "id": "arcade/bmaster.zip",
+   "title": "Blade Master",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/m92.c",
+    "controls.dat:bmaster@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1371
+  },
+  "cltchitr": {
+   "id": "arcade/cltchitr.zip",
+   "title": "Clutch Hitter",
+   "core": "lr-mame2010",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "A": "Bunt/ Change",
+     "X": "Swing/ Throw",
+     "B": "Steal/ Chase"
+    },
+    "P2": {
+     "A": "Bunt/ Change",
+     "X": "Swing/ Throw",
+     "B": "Steal/ Chase"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas18.c",
+    "bezel instruction card cltchitr.png",
+    "controls.dat:cltchitr@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1668
+  },
+  "darius2": {
+   "id": "arcade/darius2.zip",
+   "title": "Darius II",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ninjaw.c",
+    "MiSTer Distribution MRA button names: Darius II.mra (mra)"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 791
+  },
+  "dbz2": {
+   "id": "arcade/dbz2.zip",
+   "title": "Dragonball Z 2 - Super Battle",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Weak Punch",
+     "X": "Weak Kick",
+     "Y": "Strong Punch",
+     "A": "Strong Kick"
+    },
+    "P2": {
+     "B": "Weak Punch",
+     "X": "Weak Kick",
+     "Y": "Strong Punch",
+     "A": "Strong Kick"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/dbz2.c",
+    "https://adb.arcadeitalia.net/?mame=dbz2",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 633
+  },
+  "deadconx": {
+   "id": "arcade/deadconx.zip",
+   "title": "Dead Connection",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Dive Roll"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Dive Roll"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f2.c",
+    "https://adb.arcadeitalia.net/?mame=deadconx",
+    "https://github.com/MiSTer-devel/Distribution_MiSTer (_Arcade MRA button names)"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1424
+  },
+  "desertbr": {
+   "id": "arcade/desertbr.zip",
+   "title": "Desert Breaker",
+   "core": "lr-mame2010",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "A": "Shoot",
+     "X": "Bomb",
+     "B": "Run"
+    },
+    "P2": {
+     "A": "Shoot",
+     "X": "Bomb",
+     "B": "Run"
+    },
+    "P3": {
+     "A": "Shoot",
+     "X": "Bomb",
+     "B": "Run"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/segas18.c",
+    "https://github.com/jotego/jtcores/blob/master/cores/s18/cfg/mame2mra.toml"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 2046
+  },
+  "galastrm": {
+   "id": "arcade/galastrm.zip",
+   "title": "Galactic Storm",
+   "core": "lr-fbneo",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Shoot",
+     "Y": "Special Weapon",
+     "X": "Special Weapon"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/FBNeo/blob/8f90b8a38592a5e912058ecee9367077c426e1af/src/burn/drv/taito/d_galastrm.cpp",
+    "https://images.launchbox-app.com/268f12e3-3947-4641-a38b-71af46bdebc6.png",
+    "https://images.launchbox-app.com/98cc937b-cfa7-4442-8a54-ba2a971e0367.jpg"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1839
+  },
+  "gnbarich": {
+   "id": "arcade/gnbarich.zip",
+   "title": "Gunbarich",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Swing Flipper"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/psikyosh.c",
+    "https://github.com/mamedev/mame/blob/master/src/mame/psikyo/psikyosh.cpp (same as s1945iii except only one button)"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 2176
+  },
+  "gt2k": {
+   "id": "arcade/gt2k.zip",
+   "title": "Golden Tee 2k",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Face Left",
+     "A": "Face Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/itech32.c",
+    "controls.dat:gt98"
+   ],
+   "notes": "Trackball works. Trackball: pull back, then push forward to swing. Players share the trackball in turn. Physical tests pending."
+  },
+  "gt98": {
+   "id": "arcade/gt98.zip",
+   "title": "Golden Tee '98",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Face Left",
+     "A": "Face Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/itech32.c",
+    "controls.dat:gt98"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending.",
+   "popularity_rank": 567
+  },
+  "gt99": {
+   "id": "arcade/gt99.zip",
+   "title": "Golden Tee '99",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Face Left",
+     "A": "Face Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/itech32.c",
+    "controls.dat:gt99"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending.",
+   "popularity_rank": 568
+  },
+  "gtclassc": {
+   "id": "arcade/gtclassc.zip",
+   "title": "Golden Tee Classic",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Aim Left",
+     "A": "Aim Right"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/itech32.c",
+    "https://github.com/mamedev/mame/blob/master/src/mame/itech/itech32.cpp : \"P1 Face Left\" / \"P1 Face Right\""
+   ],
+   "notes": "Trackball works. Trackball swings the club. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending.",
+   "popularity_rank": 2156
+  },
+  "gunbird2": {
+   "id": "arcade/gunbird2.zip",
+   "title": "Gunbird 2",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "X": "Melee",
+     "Y": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot",
+     "X": "Melee",
+     "Y": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c",
+    "bezel instruction card gunbird2.png",
+    "https://shmups.wiki/library/Gunbird_2"
+   ],
+   "notes": "Hold shoot and release for the charge attack. Physical tests pending.",
+   "popularity_rank": 893
+  },
+  "gunforce": {
+   "id": "arcade/gunforce.zip",
+   "title": "Gunforce - Battle Fire Engulfed Terror Island",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Jump"
+    },
+    "P2": {
+     "B": "Fire",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/m92.c",
+    "https://www.hardcoregaming101.net/gunforce/",
+    "bezel instruction card: Instructions printed on the installed bezel gunforce.png"
+   ],
+   "notes": "Jump also gets you on and off vehicles. Physical tests pending.",
+   "popularity_rank": 950
+  },
+  "gunmast": {
+   "id": "arcade/gunmast.zip",
+   "title": "Gun Master",
+   "core": "lr-mame2003-plus",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "A": "Jump"
+    },
+    "P2": {
+     "B": "Shoot",
+     "A": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/metro.c",
+    "history.dat"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 2175
+  },
+  "hook": {
+   "id": "arcade/hook.zip",
+   "title": "Hook",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Jump"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Jump"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/m92.c",
+    "Instructions printed on the installed bezel hook.png"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 411
+  },
+  "hyprduel": {
+   "id": "arcade/hyprduel.zip",
+   "title": "Hyper Duel",
+   "core": "lr-mame2003-plus",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fighter Shot",
+     "A": "Armor Shot"
+    },
+    "P2": {
+     "B": "Fighter Shot",
+     "A": "Armor Shot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/hyprduel.c",
+    "https://images.launchbox-app.com/8837e5a8-c9ac-4a44-ab0f-20463cd51e2f.jpg"
+   ],
+   "notes": "B changes to fighter, A to robot. Press both: special weapon. Physical tests pending.",
+   "popularity_rank": 1218
+  },
+  "inthunt": {
+   "id": "arcade/inthunt.zip",
+   "title": "In the Hunt",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Missile"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Missile"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/m92.c",
+    "https://images.launchbox-app.com/62f63db4-3486-453c-a8ce-9f0041712981.png"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 561
+  },
+  "kabukiz": {
+   "id": "arcade/kabukiz.zip",
+   "title": "Kabuki-Z",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "A": "Defend"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/tnzs.c",
+    "https://images.launchbox-app.com/b041bdc1-e1b8-4d47-a6f9-9bbb28fd690a.jpg",
+    "https://images.launchbox-app.com/4a086b01-3962-4ef1-ae91-ab7a28d90cbd.jpg"
+   ],
+   "notes": "Hold Defend + direction: change stance. Both buttons: jump. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending.",
+   "popularity_rank": 2231
+  },
+  "metalb": {
+   "id": "arcade/metalb.zip",
+   "title": "Metal Black",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "Y": "Beam"
+    },
+    "P2": {
+     "B": "Fire",
+     "Y": "Beam"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/taito_f2.c",
+    "https://images.launchbox-app.com/165e60c1-bb25-4af7-8fa1-a24e0fcd1973.png",
+    "https://adb.arcadeitalia.net/?mame=metalb"
+   ],
+   "notes": "Hold Beam for a focused beam. Physical tests pending.",
+   "popularity_rank": 935
+  },
+  "ninjaw": {
+   "id": "arcade/ninjaw.zip",
+   "title": "The Ninja Warriors",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Dagger",
+     "Y": "Ninja Star"
+    },
+    "P2": {
+     "B": "Dagger",
+     "Y": "Ninja Star"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/ninjaw.c",
+    "controls.dat:ninjaw@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 794
+  },
+  "nslasher": {
+   "id": "arcade/nslasher.zip",
+   "title": "Night Slashers",
+   "core": "lr-mame2003",
+   "active_stations": 3,
+   "panel_actions": {
+    "P1": {
+     "B": "Attack",
+     "Y": "Jump",
+     "X": "Special"
+    },
+    "P2": {
+     "B": "Attack",
+     "Y": "Jump",
+     "X": "Special"
+    },
+    "P3": {
+     "B": "Attack",
+     "Y": "Jump",
+     "X": "Special"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/deco32.c",
+    "https://www.arcade-museum.com/manuals-videogames/N/Night-Slashers.pdf p1 control panel",
+    "https://www.gamesdatabase.org/mame-rom/nslasher"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 749
+  },
+  "s1945ii": {
+   "id": "arcade/s1945ii.zip",
+   "title": "Strikers 1945 II",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot",
+     "Y": "Bomb"
+    },
+    "P2": {
+     "B": "Shoot",
+     "Y": "Bomb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c",
+    "https://images.launchbox-app.com/02143026-1870-46d2-b5d3-89b64ca4306d.png (LaunchBox controls image)",
+    "https://adb.arcadeitalia.net/?mame=s1945ii"
+   ],
+   "notes": "Hold shoot and release for the super shot. Physical tests pending.",
+   "popularity_rank": 943
+  },
+  "s1945iii": {
+   "id": "arcade/s1945iii.zip",
+   "title": "Strikers 1945 III / Strikers 1999",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire",
+     "X": "Special",
+     "Y": "Loop"
+    },
+    "P2": {
+     "B": "Fire",
+     "X": "Special",
+     "Y": "Loop"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/psikyosh.c",
+    "controls.dat:s1945iii@mame2010"
+   ],
+   "notes": "Physical tests pending.",
+   "popularity_rank": 1188
+  },
+  "wolfpack": {
+   "id": "arcade/wolfpack.zip",
+   "title": "Wolf Pack",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/wolfpack.c",
+    "controls.dat:wolfpack"
+   ],
+   "notes": "Trackball works. This version has no sound. Physical tests pending.",
+   "popularity_rank": 2640
+  }
+ }
+}

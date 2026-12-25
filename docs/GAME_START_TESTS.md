@@ -4,11 +4,12 @@ Games are started in the cabinet's own emulators, given a virtual coin and Start
 
 ## Whole library
 
-Every entry was started on December 24, 2026: 2,152 arcade and Neo Geo games and 406 console games in their own emulators without using the screen, the rest on the cabinet screen. Games that looked blank, frozen or crashed were run again for longer, then tried in every other installed emulator, then launched on the screen. Steam Link was left out because opening it can download files.
+Every entry was started on December 24, 2026: 2,152 arcade and Neo Geo games and 406 console games in their own emulators without using the screen, the rest on the cabinet screen. Games that looked blank, frozen or crashed were run again for longer, then tried in every other installed emulator, then launched on the screen. Steam Link was left out because opening it can download files, so it is untested.
 
-- **All but nine entries start.** The nine are [not in the menu](#disabled-entries).
+- **All but nine of the tested entries start.** The nine are [not in the menu](#disabled-entries).
 - Nineteen games start because they were [moved to another emulator](EMULATOR_CHOICES.md).
-- A start means the game reaches a picture and responds to a coin or Start. It does not prove that it can be played to the end.
+- A start means the game reached a picture within a few seconds of starting. It does not prove that it can be played to the end. Games whose picture was still a start-up screen are being run again for longer.
+- Hard Drivin' stopped at a one-time setup of its wheel, shifter, seat and brake. That was completed on December 25, 2026 and saved, so it now goes straight to the game. If it ever asks again, press Start after each step: hold the stick left, then right; hold the P2 stick up and left, then down and right; press Start twice for the seat; then pull the P1 stick down and let go for the brake. Hard Drivin's Airborne had a similar setup and has also passed it.
 - ZanyBattle v0.1 and v0.2 show an empty gray field; they were not tried with players.
 
 ## Disabled entries
@@ -33,15 +34,7 @@ PGM keeps its file name because PGM games need it; EmulationStation leaves it ou
 
 ## Moved to another emulator
 
-All 22 games in [emulator choices](EMULATOR_CHOICES.md) start. Speed was measured one game at a time during the first seconds, so play may differ.
-
-| Game | Speed on the Raspberry Pi 3 |
-|---|---|
-| Arch Rivals | About 10 frames a second; too slow to play. The other emulators are slower or do not start it |
-| SegaSonic The Hedgehog | About 18 frames a second; too slow to play. MAME 2003 is faster but reports that the game does not work |
-| Title Fight | About half speed; the other emulators are slower |
-| Star Wars, Omega Race, Spy Hunter II, Undercover Cops | Full speed or close |
-| The other fifteen | Not measured alone |
+All 22 games that were first given a [new emulator](EMULATOR_CHOICES.md) start. [Game speed](GAME_SPEED.md) lists the ones that run slower than the original.
 
 Star Wars was also launched normally on the cabinet screen: the game, side guide, full guide and button lights all worked.
 
@@ -62,20 +55,22 @@ Tecmo World Soccer '96 and Baku Baku Animal also needed an emulator that knows t
 - FBNeo finds `neogeo.zip` in this folder first, so it contains everything from the BIOS folder's copy plus the names MAME expects. Ten Neo Geo games were tested with it before installation and behave as before.
 - The file list and checksums are in `/home/pi/.local/share/zanycade/bios-copies/receipt.json` on the cabinet. Deleting those ten files undoes the change.
 
+Speeds are from the later [speed tests](GAME_SPEED.md).
+
 | System | Start with the file | Speed | Still do not work |
 |---|---|---|---|
 | Data East cassette | 14: Disco No.1 (DECO Cassette) (DECO Cassette, US); Fighting Ice Hockey (DECO Cassette, US); Flying Ball (DECO Cassette, US); Cluster Buster (DECO Cassette, US); Rootin' Tootin' / La-pa-pa (DECO Cassette, US); Night Star (DECO Cassette, US, set 1); Peter Pepper's Ice Cream Factory (DECO Cassette, US, set 1); Pro Bowling (DECO Cassette, US); Tournament Pro Golf (DECO Cassette, US); Pro Soccer (Cassette); Pro Tennis (DECO Cassette, US); Scrum Try (DECO Cassette, US, set 1); Super Astro Fighter (DECO Cassette, US); Terranean (DECO Cassette, US) | full speed; each loads its tape first |  |
 | Century CVS | 11: Video Eight Ball; Cosmos; Dazzler; Gold Bug; Heart Attack; Hunchback (set 1); Hunchback at the Olympics; Logger (Rev.3); Radar Zone; Space Fortress (CVS); Superbike | full speed or close |  |
-| Tecmo PlayStation board | 8: 1 On 1 Government (Japan); Flame Gunner; Gallop Racer 3 (Export); Logic Pro Adventure (Japan); Monster Farm Jump (Japan); The Block Kuzushi (Japan); Tecmo World Cup Millennium (Japan); Tondemo Crisis (Japan) | about half speed |  |
-| Sega ST-V | 14: Astra SuperStars; Baku Baku Animal; Columns '97; Groove on Fight; Guardian Force; Hanagumi Taisen Columns; Mausuke no Ojama the World; Pebble Beach; Princess Clara Daisakusen; Puyo Puyo Sun; Shienryu; Soukyugurentai / Terra Diver; Steep Slope Sliders; Winter Heat | under 10 frames a second, too slow to play | Critter Crusher (MAME 2010 stalls while loading it; no other installed emulator knows it) |
-| Konami GX | 4: Crazy Cross (ver JAA); Rushing Heroes (ver UAB); Soccer Superstars (ver EAC); Versus Net Soccer (ver EAD) | one full speed, three about half |  |
+| Tecmo PlayStation board | 8: 1 On 1 Government (Japan); Flame Gunner; Gallop Racer 3 (Export); Logic Pro Adventure (Japan); Monster Farm Jump (Japan); The Block Kuzushi (Japan); Tecmo World Cup Millennium (Japan); Tondemo Crisis (Japan) | a quarter to half speed |  |
+| Sega ST-V | 14: Astra SuperStars; Baku Baku Animal; Columns '97; Groove on Fight; Guardian Force; Hanagumi Taisen Columns; Mausuke no Ojama the World; Pebble Beach; Princess Clara Daisakusen; Puyo Puyo Sun; Shienryu; Soukyugurentai / Terra Diver; Steep Slope Sliders; Winter Heat | about a third of full speed | Critter Crusher (MAME 2010 stalls while loading it; no other installed emulator knows it) |
+| Konami GX | 4: Crazy Cross (ver JAA); Rushing Heroes (ver UAB); Soccer Superstars (ver EAC); Versus Net Soccer (ver EAD) | one full speed, three about a third |  |
 | Max-A-Flex | 3: Astro Chase (Max-A-Flex); Bristles (Max-A-Flex); Flip and Flop (Max-A-Flex) | full speed or close |  |
-| Crystal System | 2: The Crystal of Kings; Evolution Soccer | about half speed |  |
-| Taito PlayStation board | 2: G-darius Ver.2 (Ver 2.03J); Super Football Champ (Ver 2.5O) | about a third |  |
-| Capcom PlayStation board | 1: Gallop Racer (English Ver 10.17.K) | about half speed |  |
+| Crystal System | 2: The Crystal of Kings; Evolution Soccer | 65% and 88% |  |
+| Taito PlayStation board | 2: G-darius Ver.2 (Ver 2.03J); Super Football Champ (Ver 2.5O) | 28% and 55% |  |
+| Capcom PlayStation board | 1: Gallop Racer (English Ver 10.17.K) | 57% |  |
 | Neo Geo | 1: Tecmo World Soccer '96 (Arcade menu; the copy in the Neo Geo menu still does not start) | full speed or close |  |
-| Super Kaneko Nova | 1: Cyvern - The Dragon Weapons (US) (FBNeo) | under full speed |  |
-| Capcom PlayStation board 2 | 1: Tetris The Grand Master (MAME 2010) | well under full speed |  |
+| Super Kaneko Nova | 1: Cyvern - The Dragon Weapons (US) (FBNeo) | 67% |  |
+| Capcom PlayStation board 2 | 1: Tetris The Grand Master (MAME 2010) | 41% |  |
 | Konami GV | 0:  |  | Hyper Athlete (GV021 Japan 1.00) (own files missing) |
 
 ## Run it again

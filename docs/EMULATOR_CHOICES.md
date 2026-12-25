@@ -1,6 +1,6 @@
 # Emulator choices changed
 
-These arcade games were set to an emulator that could not start them. On December 24, 2026 each was moved to an installed emulator that knows the game and whose expected ROM files all match the installed set by checksum. All of them start; [test results](GAME_START_TESTS.md) include the few that run slowly.
+These arcade games were set to an emulator that could not start them. On December 24, 2026 each was moved to an installed emulator that knows the game and whose expected ROM files all match the installed set by checksum. All of them start; [game speed](GAME_SPEED.md) lists the ones that run slowly.
 
 | Game | Entry | Before | Now |
 |---|---|---|---|
@@ -75,6 +75,42 @@ The Bomberman 64 games keep the same emulator and controls; only the video plugi
 - **Title Fight** uses MAME 2003-Plus because it connects the neighbouring joystick as the second fist. FBNeo leaves the second stick unconnected.
 - **SegaSonic The Hedgehog** uses FBNeo, which lists it as working; the MAME versions here list it as preliminary. FBNeo reads the joystick, not the trackball.
 - **Aero Fighters 2** was set to MAME 2003, which looks for the Neo Geo BIOS beside the game and does not find it. FBNeo reads it from the BIOS folder.
+
+## Moved to run faster
+
+These 25 games already started, but ran slowly. On December 25, 2026 each was moved to an installed emulator that runs it much faster, after a real launch on the cabinet screen confirmed the picture and speed. [Game speed](GAME_SPEED.md) gives the figures. Some buttons sit in a different place in the new emulator, so the guides and lights were updated.
+
+| Game | Entry | Before | Now |
+|---|---|---|---|
+| Blade Master (World) | `arcade/bmaster.zip` | `lr-fbneo` | `lr-mame2003` |
+| Clutch Hitter (US, FD1094 317-0176) | `arcade/cltchitr.zip` | `lr-fbneo` | `lr-mame2010` |
+| Darius II (triple screen, Japan) | `arcade/darius2.zip` | `lr-fbneo` | `lr-mame2003` |
+| Dead Connection (World) | `arcade/deadconx.zip` | `lr-fbneo` | `lr-mame2003` |
+| Desert Breaker (World, FD1094 317-0196) | `arcade/desertbr.zip` | `lr-fbneo` | `lr-mame2010` |
+| Dragonball Z 2 - Super Battle | `arcade/dbz2.zip` | `lr-fbneo` | `lr-mame2003` |
+| Galactic Storm (Japan) | `arcade/galastrm.zip` | `lr-mame2010` | `lr-fbneo` |
+| Golden Tee '98 (v1.10) | `arcade/gt98.zip` | `lr-mame2010` | `lr-mame2003-plus` |
+| Golden Tee '99 (v1.00) | `arcade/gt99.zip` | `lr-mame2010` | `lr-mame2003-plus` |
+| Golden Tee 2k (v1.00) | `arcade/gt2k.zip` | `lr-mame2010` | `lr-mame2003-plus` |
+| Golden Tee Classic (v1.00) | `arcade/gtclassc.zip` | `lr-mame2010` | `lr-mame2003-plus` |
+| Gun Master | `arcade/gunmast.zip` | `lr-mame2010` | `lr-mame2003-plus` |
+| Gunbarich | `arcade/gnbarich.zip` | `lr-fbneo` | `lr-mame2003-plus` |
+| Gunbird 2 | `arcade/gunbird2.zip` | `lr-fbneo` | `lr-mame2003` |
+| Gunforce - Battle Fire Engulfed Terror Island (World) | `arcade/gunforce.zip` | `lr-fbneo` | `lr-mame2003` |
+| Hook (World) | `arcade/hook.zip` | `lr-fbneo` | `lr-mame2003` |
+| Hyper Duel (Japan set 1) | `arcade/hyprduel.zip` | `lr-mame2010` | `lr-mame2003-plus` |
+| In the Hunt (World) | `arcade/inthunt.zip` | `lr-fbneo` | `lr-mame2003` |
+| Kabuki-Z (World) | `arcade/kabukiz.zip` | `lr-mame2010` | `lr-mame2003-plus` |
+| Metal Black (World) | `arcade/metalb.zip` | `lr-fbneo` | `lr-mame2003` |
+| Night Slashers (Korea Rev 1.3, DE-0397-0 PCB) | `arcade/nslasher.zip` | `lr-mame2010` | `lr-mame2003` |
+| Strikers 1945 II | `arcade/s1945ii.zip` | `lr-fbneo` | `lr-mame2003` |
+| Strikers 1945 III (World) / Strikers 1999 (Japan) | `arcade/s1945iii.zip` | `lr-fbneo` | `lr-mame2003` |
+| The Ninja Warriors (World, later version) | `arcade/ninjaw.zip` | `lr-fbneo` | `lr-mame2003` |
+| Wolf Pack (Prototype) | `arcade/wolfpack.zip` | `lr-mame2010` | `lr-mame2003` |
+
+MAME 2003 has a saved 1024x768 screen mode in `/opt/retropie/configs/all/videomodes.cfg`, which hides the left and right edges of the game behind the side artwork. The 14 games moved into it have their own line there that keeps the 1920x1080 screen (`DMT-82`).
+
+The files from before the change are in `/home/pi/.local/share/zanycade/emulator-backups/tmpvtajm4f4`.
 
 ## Still not starting
 

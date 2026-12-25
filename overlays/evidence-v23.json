@@ -1,0 +1,75 @@
+{
+ "review_date": "2026-12-25",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-mame2003": {
+   "name": "MAME 2003 (0.78)",
+   "version": "0.78 6728888",
+   "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+   "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "harddriv": {
+   "id": "arcade/harddriv.zip",
+   "title": "Hard Drivin'",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/harddriv.c",
+    "input type"
+   ],
+   "notes": "Trackball works. Start turns the key. Stick Down brakes. The P2 stick shifts gears. Physical tests pending.",
+   "popularity_rank": 504
+  },
+  "fourtrax": {
+   "id": "arcade/fourtrax.zip",
+   "title": "Four Trax",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Gas"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/namcos2.c",
+    "input type"
+   ],
+   "notes": "Trackball works. B also works as an extra action button. Stick Down brakes. Physical tests pending.",
+   "popularity_rank": 1557
+  },
+  "hdrivair": {
+   "id": "arcade/hdrivair.zip",
+   "title": "Hard Drivin's Airborne",
+   "core": "lr-mame2003",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "L": "Button 5",
+     "A": "Reverse",
+     "R": "Button 6",
+     "Y": "Wings",
+     "X": "Wings",
+     "B": "Gas"
+    }
+   },
+   "verification": "input_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/harddriv.c",
+    "https://github.com/mamedev/mame/blob/master/src/mame/atari/harddriv.cpp",
+    "input type"
+   ],
+   "notes": "Trackball works. Stick Up and Down: climb and dive. Stick Down also brakes. Physical tests pending.",
+   "popularity_rank": 2183
+  }
+ }
+}

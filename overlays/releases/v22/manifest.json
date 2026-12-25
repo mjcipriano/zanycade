@@ -1,0 +1,1406 @@
+{
+  "schema_version": 1,
+  "release": "v22",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/bmaster.zip",
+      "slug": "bmaster",
+      "title": "Blade Master",
+      "original": "bmaster.png",
+      "sidebar": [
+        1702,
+        150,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "a87dd2c33cae2487d35d9418c096a49c385e72649191e35bf332f5cfb68e170a",
+      "preset": "bmaster.cfg",
+      "states": [
+        "bmaster-play.png",
+        "bmaster-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "Y": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/cltchitr.zip",
+      "slug": "cltchitr",
+      "title": "Clutch Hitter",
+      "original": "cltchitr.png",
+      "sidebar": [
+        1702,
+        80,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "3440913467b52f74201d4d3a2ff8d7bf5b08fa970928651be6174333cba081dc",
+      "preset": "cltchitr.cfg",
+      "states": [
+        "cltchitr-play.png",
+        "cltchitr-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Bunt/ Change",
+          "X": "Swing/ Throw",
+          "B": "Steal/ Chase"
+        },
+        "P2": {
+          "A": "Bunt/ Change",
+          "X": "Swing/ Throw",
+          "B": "Steal/ Chase"
+        }
+      }
+    },
+    {
+      "id": "arcade/darius2.zip",
+      "slug": "darius2",
+      "title": "Darius II",
+      "original": "darius2.png",
+      "sidebar": [
+        8,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "dfadf41fede34b3f74aa0c475d65726cb4232e5c2f59fee5b7146791794a4b7e",
+      "preset": "darius2.cfg",
+      "states": [
+        "darius2-play.png",
+        "darius2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "Y": "Bomb"
+        },
+        "P2": {
+          "B": "Shoot",
+          "Y": "Bomb"
+        }
+      }
+    },
+    {
+      "id": "arcade/dbz2.zip",
+      "slug": "dbz2",
+      "title": "Dragonball Z 2 - Super Battle",
+      "original": "dbz2.png",
+      "sidebar": [
+        8,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "4e824d83dc57124de60f3405d116e35d869e97c6f7bdf48822fe04bf21b881b2",
+      "preset": "dbz2.cfg",
+      "states": [
+        "dbz2-play.png",
+        "dbz2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Weak Punch",
+          "X": "Weak Kick",
+          "Y": "Strong Punch",
+          "A": "Strong Kick"
+        },
+        "P2": {
+          "B": "Weak Punch",
+          "X": "Weak Kick",
+          "Y": "Strong Punch",
+          "A": "Strong Kick"
+        }
+      }
+    },
+    {
+      "id": "arcade/deadconx.zip",
+      "slug": "deadconx",
+      "title": "Dead Connection",
+      "original": "deadconx.png",
+      "sidebar": [
+        8,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "fa94ddb713a3c0e93a3bae406fa70bf7f3626c5a7cb9635f6861635884e4af8d",
+      "preset": "deadconx.cfg",
+      "states": [
+        "deadconx-play.png",
+        "deadconx-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "Y": "Dive Roll"
+        },
+        "P2": {
+          "B": "Shoot",
+          "Y": "Dive Roll"
+        }
+      }
+    },
+    {
+      "id": "arcade/desertbr.zip",
+      "slug": "desertbr",
+      "title": "Desert Breaker",
+      "original": "desertbr.png",
+      "sidebar": [
+        8,
+        770,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "starts": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "trackball": false,
+      "original_sha256": "d96bd58efe489a17a61c5dddcb97000b59add5fd0169f6dc9bae30271d4b3058",
+      "preset": "desertbr.cfg",
+      "states": [
+        "desertbr-play.png",
+        "desertbr-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Shoot",
+          "X": "Bomb",
+          "B": "Run"
+        },
+        "P2": {
+          "A": "Shoot",
+          "X": "Bomb",
+          "B": "Run"
+        },
+        "P3": {
+          "A": "Shoot",
+          "X": "Bomb",
+          "B": "Run"
+        }
+      }
+    },
+    {
+      "id": "arcade/galastrm.zip",
+      "slug": "galastrm",
+      "title": "Galactic Storm",
+      "original": "galastrm.png",
+      "sidebar": [
+        1702,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": false,
+      "original_sha256": "b01c8bdc5f144b76201c28d17fe3673cec346b4c7b92cb1e01706b9d84b534c6",
+      "preset": "galastrm.cfg",
+      "states": [
+        "galastrm-play.png",
+        "galastrm-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "A": "Shoot",
+          "Y": "Special Weapon",
+          "X": "Special Weapon"
+        }
+      }
+    },
+    {
+      "id": "arcade/gnbarich.zip",
+      "slug": "gnbarich",
+      "title": "Gunbarich",
+      "original": "gnbarich.png",
+      "sidebar": [
+        8,
+        780,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": false,
+      "original_sha256": "f120451f0d92b8279ee87f9bcd1bcfa13bcf73a6fe2a707e30c1304940f8e7e4",
+      "preset": "gnbarich.cfg",
+      "states": [
+        "gnbarich-play.png",
+        "gnbarich-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Swing Flipper"
+        }
+      }
+    },
+    {
+      "id": "arcade/gt2k.zip",
+      "slug": "gt2k",
+      "title": "Golden Tee 2k",
+      "original": "gt2k.png",
+      "sidebar": [
+        1702,
+        330,
+        112,
+        198
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Ball: Swing",
+      "guide_note": "Trackball: pull back, then push forward to swing. Players share the trackball in turn.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "sidebar_style": "compact",
+      "original_sha256": "f73ac9a52f7b47efe6258318f2af0acd418a3c8f72c9201452bbc75ae426fa19",
+      "preset": "gt2k.cfg",
+      "states": [
+        "gt2k-play.png",
+        "gt2k-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Face Left",
+          "A": "Face Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/gt98.zip",
+      "slug": "gt98",
+      "title": "Golden Tee '98",
+      "original": "gt98.png",
+      "sidebar": [
+        8,
+        70,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702",
+      "preset": "gt98.cfg",
+      "states": [
+        "gt98-play.png",
+        "gt98-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Face Left",
+          "A": "Face Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/gt99.zip",
+      "slug": "gt99",
+      "title": "Golden Tee '99",
+      "original": "gt99.png",
+      "sidebar": [
+        8,
+        70,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702",
+      "preset": "gt99.cfg",
+      "states": [
+        "gt99-play.png",
+        "gt99-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Face Left",
+          "A": "Face Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/gtclassc.zip",
+      "slug": "gtclassc",
+      "title": "Golden Tee Classic",
+      "original": "gtclassc.png",
+      "sidebar": [
+        8,
+        70,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "Trackball swings the club. Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "3e0d1443423be99f60fd65aebd9b0dc828c78fb65e1b7ec6e403833ca0421702",
+      "preset": "gtclassc.cfg",
+      "states": [
+        "gtclassc-play.png",
+        "gtclassc-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Aim Left",
+          "A": "Aim Right"
+        }
+      }
+    },
+    {
+      "id": "arcade/gunbird2.zip",
+      "slug": "gunbird2",
+      "title": "Gunbird 2",
+      "original": "gunbird2.png",
+      "sidebar": [
+        8,
+        400,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold shoot and release for the charge attack.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "df47e29823ffea39d6e978333f095d8046c803ea0548144b2e9cd8f3b521ad9a",
+      "preset": "gunbird2.cfg",
+      "states": [
+        "gunbird2-play.png",
+        "gunbird2-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "X": "Melee",
+          "Y": "Bomb"
+        },
+        "P2": {
+          "B": "Shoot",
+          "X": "Melee",
+          "Y": "Bomb"
+        }
+      }
+    },
+    {
+      "id": "arcade/gunforce.zip",
+      "slug": "gunforce",
+      "title": "Gunforce - Battle Fire Engulfed Terror Island",
+      "original": "gunforce.png",
+      "sidebar": [
+        1702,
+        80,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Jump also gets you on and off vehicles.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "7610629e77823c0a55ac3fecf608daf151d3085c62b6ef84ce14311dd77d0738",
+      "preset": "gunforce.cfg",
+      "states": [
+        "gunforce-play.png",
+        "gunforce-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Jump"
+        },
+        "P2": {
+          "B": "Fire",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/gunmast.zip",
+      "slug": "gunmast",
+      "title": "Gun Master",
+      "original": "gunmast.png",
+      "sidebar": [
+        1702,
+        10,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "ee4cd0c85f6cc9e89825bfa8869f0efe1616a9facdff48171e28f59a3c726178",
+      "preset": "gunmast.cfg",
+      "states": [
+        "gunmast-play.png",
+        "gunmast-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "A": "Jump"
+        },
+        "P2": {
+          "B": "Shoot",
+          "A": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/hook.zip",
+      "slug": "hook",
+      "title": "Hook",
+      "original": "hook.png",
+      "sidebar": [
+        1702,
+        690,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "e6b4326be8aae697a6fee74c2cd53fc93831931b7961d4fda1fa92d87f2990ef",
+      "preset": "hook.cfg",
+      "states": [
+        "hook-play.png",
+        "hook-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "Y": "Jump"
+        },
+        "P2": {
+          "B": "Attack",
+          "Y": "Jump"
+        }
+      }
+    },
+    {
+      "id": "arcade/hyprduel.zip",
+      "slug": "hyprduel",
+      "title": "Hyper Duel",
+      "original": "hyprduel.png",
+      "sidebar": [
+        8,
+        200,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "B changes to fighter, A to robot. Press both: special weapon.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "b3c950c2f4cf17e65beb9920881bba2fc9251c91ecffa1e2f9d12bda61fb199b",
+      "preset": "hyprduel.cfg",
+      "states": [
+        "hyprduel-play.png",
+        "hyprduel-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fighter Shot",
+          "A": "Armor Shot"
+        },
+        "P2": {
+          "B": "Fighter Shot",
+          "A": "Armor Shot"
+        }
+      }
+    },
+    {
+      "id": "arcade/inthunt.zip",
+      "slug": "inthunt",
+      "title": "In the Hunt",
+      "original": "inthunt.png",
+      "sidebar": [
+        1702,
+        120,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "183c396bc5ef001874a369def29d08b64b05ca1ce7eeee36eb582e3a0c3f0f87",
+      "preset": "inthunt.cfg",
+      "states": [
+        "inthunt-play.png",
+        "inthunt-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "Y": "Missile"
+        },
+        "P2": {
+          "B": "Shoot",
+          "Y": "Missile"
+        }
+      }
+    },
+    {
+      "id": "arcade/kabukiz.zip",
+      "slug": "kabukiz",
+      "title": "Kabuki-Z",
+      "original": "kabukiz.png",
+      "sidebar": [
+        8,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold Defend + direction: change stance. Both buttons: jump. Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "8d8ca013125c8184b10f0413a7420495343d2efd9d7fcbb8e1fa128c6d8f3ff1",
+      "preset": "kabukiz.cfg",
+      "states": [
+        "kabukiz-play.png",
+        "kabukiz-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "A": "Defend"
+        }
+      }
+    },
+    {
+      "id": "arcade/metalb.zip",
+      "slug": "metalb",
+      "title": "Metal Black",
+      "original": "metalb.png",
+      "sidebar": [
+        1702,
+        60,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold Beam for a focused beam.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "a79a1eb26b72bc6e44e52a0506962f94e54801b2673bded4f4169b3e6c5346eb",
+      "preset": "metalb.cfg",
+      "states": [
+        "metalb-play.png",
+        "metalb-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "Y": "Beam"
+        },
+        "P2": {
+          "B": "Fire",
+          "Y": "Beam"
+        }
+      }
+    },
+    {
+      "id": "arcade/ninjaw.zip",
+      "slug": "ninjaw",
+      "title": "The Ninja Warriors",
+      "original": "ninjaw.png",
+      "sidebar": [
+        8,
+        320,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "b9203857f68d63c5f91144013ec6373233a70506a5e526c538cde93f5bc41388",
+      "preset": "ninjaw.cfg",
+      "states": [
+        "ninjaw-play.png",
+        "ninjaw-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Dagger",
+          "Y": "Ninja Star"
+        },
+        "P2": {
+          "B": "Dagger",
+          "Y": "Ninja Star"
+        }
+      }
+    },
+    {
+      "id": "arcade/nslasher.zip",
+      "slug": "nslasher",
+      "title": "Night Slashers",
+      "original": "nslasher.png",
+      "sidebar": [
+        1702,
+        360,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "starts": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "trackball": false,
+      "original_sha256": "50d2b8bac9816fffc29685cbccfe1f7abe73c6fd649fe45603847bcace8d8d33",
+      "preset": "nslasher.cfg",
+      "states": [
+        "nslasher-play.png",
+        "nslasher-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Special"
+        },
+        "P2": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Special"
+        },
+        "P3": {
+          "B": "Attack",
+          "Y": "Jump",
+          "X": "Special"
+        }
+      }
+    },
+    {
+      "id": "arcade/s1945ii.zip",
+      "slug": "s1945ii",
+      "title": "Strikers 1945 II",
+      "original": "s1945ii.png",
+      "sidebar": [
+        1702,
+        250,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "Hold shoot and release for the super shot.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "293ee1a4a7065499b19f1b2b743a3c6b0f6a5f74188d786fd534597ef9d474ec",
+      "preset": "s1945ii.cfg",
+      "states": [
+        "s1945ii-play.png",
+        "s1945ii-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot",
+          "Y": "Bomb"
+        },
+        "P2": {
+          "B": "Shoot",
+          "Y": "Bomb"
+        }
+      }
+    },
+    {
+      "id": "arcade/s1945iii.zip",
+      "slug": "s1945iii",
+      "title": "Strikers 1945 III / Strikers 1999",
+      "original": "s1945iii.png",
+      "sidebar": [
+        8,
+        230,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Joystick: Move",
+      "guide_note": "",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": false,
+      "original_sha256": "83be32884869835d27c3e0a4e1157294edb4d7d9a4d6f68db6d6765563bf630e",
+      "preset": "s1945iii.cfg",
+      "states": [
+        "s1945iii-play.png",
+        "s1945iii-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire",
+          "X": "Special",
+          "Y": "Loop"
+        },
+        "P2": {
+          "B": "Fire",
+          "X": "Special",
+          "Y": "Loop"
+        }
+      }
+    },
+    {
+      "id": "arcade/wolfpack.zip",
+      "slug": "wolfpack",
+      "title": "Wolf Pack",
+      "original": "wolfpack.png",
+      "sidebar": [
+        8,
+        220,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "This version has no sound.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "original_sha256": "c54dfec3f600f05b4edb22a1649b3229da274a8e807f8cba6b8e6e0aaae9d82e",
+      "preset": "wolfpack.cfg",
+      "states": [
+        "wolfpack-play.png",
+        "wolfpack-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Fire"
+        }
+      }
+    }
+  ]
+}

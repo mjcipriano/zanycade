@@ -1,0 +1,117 @@
+{
+ "schema_version": 1,
+ "background_alpha": 0.62,
+ "games": [
+  {
+   "id": "arcade/harddriv.zip",
+   "slug": "harddriv",
+   "title": "Hard Drivin'",
+   "original": "harddriv.png",
+   "sidebar": [
+    1702,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Steer",
+   "guide_note": "Start turns the key. Stick Down brakes. The P2 stick shifts gears.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "arcade/fourtrax.zip",
+   "slug": "fourtrax",
+   "title": "Four Trax",
+   "original": "fourtrax.png",
+   "sidebar": [
+    1702,
+    300,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Steer",
+   "guide_note": "B also works as an extra action button. Stick Down brakes.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": true
+  },
+  {
+   "id": "arcade/hdrivair.zip",
+   "slug": "hdrivair",
+   "title": "Hard Drivin's Airborne",
+   "original": "hdrivair.png",
+   "sidebar": [
+    1702,
+    330,
+    210,
+    290
+   ],
+   "safe_region": [
+    960,
+    0,
+    960,
+    1080
+   ],
+   "protected_regions": [
+    [
+     0,
+     0,
+     220,
+     1080
+    ]
+   ],
+   "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+   "sidebar_note": "Stick or ball: Steer",
+   "guide_note": "Stick Up and Down: climb and dive. Stick Down also brakes.",
+   "player_notes": {},
+   "stations": [
+    "P1"
+   ],
+   "starts": [
+    "P1"
+   ],
+   "trackball": true
+  }
+ ]
+}

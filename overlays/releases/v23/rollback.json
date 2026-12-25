@@ -1,0 +1,5 @@
+{
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/harddriv.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v10/harddriv.cfg\"\ninput_overlay_enable = \"true\"\ninput_overlay_opacity = \"1.000000\"\ninput_overlay_auto_rotate = \"false\"\ninput_overlay_next_btn = \"5\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/fourtrax.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v13/fourtrax.cfg\"\ninput_overlay_enable = \"true\"\ninput_overlay_opacity = \"1.000000\"\ninput_overlay_auto_rotate = \"false\"\ninput_overlay_next_btn = \"5\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/hdrivair.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v17/hdrivair.cfg\"\ninput_overlay_enable = \"true\"\ninput_overlay_opacity = \"1.000000\"\ninput_overlay_auto_rotate = \"false\"\ninput_overlay_next_btn = \"5\"\n"
+}

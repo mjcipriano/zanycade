@@ -1,6 +1,6 @@
 # Zanycade
 
-[Control guides for the whole library](overlays/COVERAGE.md) — what each button does, shown on the game's own bezel. [How they were made](overlays/METHOD.md). [Emulator choices changed so games can start](docs/EMULATOR_CHOICES.md). [Game start test results](docs/GAME_START_TESTS.md).
+[Control guides for the whole library](overlays/COVERAGE.md) — what each button does, shown on the game's own bezel. [How they were made](overlays/METHOD.md). [Emulator choices changed so games can start](docs/EMULATOR_CHOICES.md). [Game start test results](docs/GAME_START_TESTS.md). [How fast games run](docs/GAME_SPEED.md).
 
 [Per-game button lights](lighting/controller/LAMPS.md) — only the buttons a game uses stay lit.
 

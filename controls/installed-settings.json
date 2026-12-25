@@ -998,7 +998,7 @@
       "command_available": true
     },
     "arcade/bmaster.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -1743,7 +1743,7 @@
       "command_available": true
     },
     "arcade/cltchitr.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -2153,7 +2153,7 @@
       "command_available": true
     },
     "arcade/darius2.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -2193,7 +2193,7 @@
       "command_available": true
     },
     "arcade/deadconx.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -2228,7 +2228,7 @@
       "command_available": true
     },
     "arcade/desertbr.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -2553,7 +2553,7 @@
       "command_available": true
     },
     "arcade/dbz2.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3333,7 +3333,7 @@
       "command_available": true
     },
     "arcade/galastrm.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-fbneo",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3628,17 +3628,17 @@
       "command_available": true
     },
     "arcade/gt98.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/gt99.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/gt2k.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3648,7 +3648,7 @@
       "command_available": true
     },
     "arcade/gtclassc.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3858,7 +3858,7 @@
       "command_available": true
     },
     "arcade/gunmast.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3868,7 +3868,7 @@
       "command_available": true
     },
     "arcade/gnbarich.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3878,7 +3878,7 @@
       "command_available": true
     },
     "arcade/gunbird2.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -3893,7 +3893,7 @@
       "command_available": true
     },
     "arcade/gunforce.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -4148,7 +4148,7 @@
       "command_available": true
     },
     "arcade/hook.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -4228,7 +4228,7 @@
       "command_available": true
     },
     "arcade/hyprduel.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -4288,7 +4288,7 @@
       "command_available": true
     },
     "arcade/inthunt.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -4553,7 +4553,7 @@
       "command_available": true
     },
     "arcade/kabukiz.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -5483,7 +5483,7 @@
       "command_available": true
     },
     "arcade/metalb.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -6043,7 +6043,7 @@
       "command_available": true
     },
     "arcade/nslasher.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -8893,12 +8893,12 @@
       "command_available": true
     },
     "arcade/s1945ii.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
     "arcade/s1945iii.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -9878,7 +9878,7 @@
       "command_available": true
     },
     "arcade/ninjaw.zip": {
-      "configured_emulator": "lr-fbneo",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -11078,7 +11078,7 @@
       "command_available": true
     },
     "arcade/wolfpack.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003",
       "selection_source": "rom_override",
       "command_available": true
     },

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "release": "v23",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/harddriv.zip",
+      "slug": "harddriv",
+      "title": "Hard Drivin'",
+      "original": "harddriv.png",
+      "sidebar": [
+        1702,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Steer",
+      "guide_note": "Start turns the key. Stick Down brakes. The P2 stick shifts gears.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "original_sha256": "b196a84fb1c3408c44c35fef59c82404c146bf317238c243f1f843118865be5b",
+      "preset": "harddriv.cfg",
+      "states": [
+        "harddriv-play.png",
+        "harddriv-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Gas"
+        }
+      }
+    },
+    {
+      "id": "arcade/fourtrax.zip",
+      "slug": "fourtrax",
+      "title": "Four Trax",
+      "original": "fourtrax.png",
+      "sidebar": [
+        1702,
+        300,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Steer",
+      "guide_note": "B also works as an extra action button. Stick Down brakes.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "original_sha256": "934c34360347adf04e4887285944a1049d59d8aba07126d36164778445e04aac",
+      "preset": "fourtrax.cfg",
+      "states": [
+        "fourtrax-play.png",
+        "fourtrax-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Gas"
+        }
+      }
+    },
+    {
+      "id": "arcade/hdrivair.zip",
+      "slug": "hdrivair",
+      "title": "Hard Drivin's Airborne",
+      "original": "hdrivair.png",
+      "sidebar": [
+        1702,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Steer",
+      "guide_note": "Stick Up and Down: climb and dive. Stick Down also brakes.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "original_sha256": "476c4bdd2fa62435a14ed13f2addbb62bae16a01743a57fa3a641485dd9dce80",
+      "preset": "hdrivair.cfg",
+      "states": [
+        "hdrivair-play.png",
+        "hdrivair-help.png"
+      ],
+      "action_bindings": "input_reviewed",
+      "game_actions": {
+        "P1": {
+          "L": "Button 5",
+          "A": "Reverse",
+          "R": "Button 6",
+          "Y": "Wings",
+          "X": "Wings",
+          "B": "Gas"
+        }
+      }
+    }
+  ]
+}

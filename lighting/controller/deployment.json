@@ -7,8 +7,8 @@
     "/opt/retropie/configs/all/runcommand-onend.sh": "26a155c4be2a60caf7706348ea22910a230d65ccf22cba546827d533031d7c0c",
     "/opt/retropie/configs/all/autostart.sh": "6446bfa31a2ec7a290be09988cd48b45e1d2627d70e1ef2f9a34366212dfbbfd",
     "/home/pi/custom/lamp-channels.json": "f7790a2147e615d30106a3ef9d629cecdc40da07dc93293036947ee81bea7ae4",
-    "/home/pi/custom/game-lamps.json": "2ce01136883f781b34db2dd453374917f8ad67661bbda2c98d23eaee52e980c5"
+    "/home/pi/custom/game-lamps.json": "2dc1567aa458e1c4e5a97ad038068118bb5d0d8430f0fd9c45853369c2db7223"
   },
   "verification": "Installed files hash-checked; Pac-Man, The Simpsons and Street Fighter II selections and the menu confirmed by PWM register readback. Channel map confirmed by the 2026-12-23 lamp test video.",
-  "backup": "/home/pi/.local/share/zanycade/light-backups/tmpz30tt12y"
+  "backup": "/home/pi/.local/share/zanycade/light-backups/tmpjeo3duur"
 }
