@@ -2,7 +2,7 @@
 
 For the complete library across arcade and console systems, see the [public game inventory](../inventory/README.md). This page details custom-game packages and source/version relationships.
 
-Verified live 2026-12-13; the three rebuilt LÖVE games 2026-12-25. All 15 top-level custom packages were hashed on the Pi; full SHA-256 values follow. The older-version directory was listed but not fully copied or hashed. File dates are evidence of timestamps, not reliable build dates or source commits.
+Verified live 2026-12-13; the four current LÖVE games 2026-12-26. All 15 earlier top-level custom packages were hashed on the Pi; full SHA-256 values follow. The older-version directory was listed but not fully copied or hashed. File dates are evidence of timestamps, not reliable build dates or source commits.
 
 | Package | Bytes | SHA-256 | Classification |
 |---|---:|---|---|
@@ -16,15 +16,16 @@ Verified live 2026-12-13; the three rebuilt LÖVE games 2026-12-25. All 15 top-l
 | ZanyBird-v0.0.11.zip | 8159040 | `546193443966518b2d04693ab46e376369b9de873bb20d52ec7ca9c7ddd6afc3` | Installed version; exact source commit unresolved |
 | ZanySing-v0.8.zip | 87351 | `1a449f0c061c7e66e713defafe09e312f27d194e638539d7984336650ad3e9ce` | Dev-era features; exact source commit unresolved |
 | wardens-of-the-core.zip | 35377 | `faab476363f136126c4483bb62a7718710e8309c7285c9842e123c84389eb770` | Exact repository release match; source has later changes |
-| cobalt-sweep.love | 13763731 | `5394498369cfab740bbe8f7250ac17463302ea1dcc72052a74e4e98c4c1fe3c8` | Release cobalt-sweep/v2.0.0-rebuilt in arcade-game-pack, installed 2026-12-25 |
+| battle-at-zany-gate.love | 12524092 | `cb35666ba17e13f404a2aba1a8efa9e5864ad459c9f3fe83dc604bf1cd060efe` | Release battle-at-zany-gate/v1.0.0 in arcade-game-pack, installed 2026-12-26 |
+| cobalt-sweep.love | 14005730 | `107b81ad6bf15516b26e11fdcd8d61d01f45f01fa9731600e43fd3877631597a` | Release cobalt-sweep/v2.2.0 in arcade-game-pack, installed 2026-12-26 |
 | love-audio-test.love | 787159 | `5eb7587eb1fec9e28ea04b55e2b8edebdd16b87387ff1392ef8fe37f168d2883` | Exact repository release and packaged Lua source match |
 | love2d-test.love | 3340 | `d5789820d542458c1ba1b6990b6fc657f2d97acd17e59b85e7eec3195d1c932f` | No matching artifact in six repositories; embedded main.lua recovered |
-| pocket-heist.love | 11146081 | `c261738643bec7da99c98983c795d813dfe78b8f36d4c5f49358cba2dc4e0d9e` | Release pocket-heist/v1.0.0-rebuilt in arcade-game-pack, installed 2026-12-25 |
-| wardens-of-the-core-love.love | 15455108 | `b2211e9aed66fb5234a9e36cd186659d11e133aa55cb2469d0b34a38b7b1dc25` | Release wardens-of-the-core-love/v1.0.0-rebuilt in arcade-game-pack, installed 2026-12-25 |
+| pocket-heist.love | 12897510 | `c743c9951963f129d8e64ba07f39e854fcbebeafe7df43fd6b46c34032b4c29b` | Release pocket-heist/v1.2.0 in arcade-game-pack, installed 2026-12-26 |
+| wardens-of-the-core-love.love | 15459237 | `2918bf9eed31e8ac911ba5d4927f24185ed57a99d182ccca4469ec9d77b87510` | Release wardens-of-the-core-love/v1.3.0 in arcade-game-pack, installed 2026-12-26 |
 
 ## Confirmed drift and defects
 
-The three rebuilt LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core), Godot Wardens and LOVE Audio Test match repository release files exactly. The versions installed before 2026-12-25 are kept on the cabinet in `~/.local/share/zanycade/love-backups/`; copying one back over the file in `~/RetroPie/roms/love/` restores it.
+The four current LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core, The Battle at Zany Gate), Godot Wardens and LOVE Audio Test match repository release files exactly. The versions installed before 2026-12-25 are kept on the cabinet in `~/.local/share/zanycade/love-backups/`; copying one back over the file in `~/RetroPie/roms/love/` restores it.
 
 **Godot Wardens is stale relative to source.** The ZIP has not changed since import commit 7dd0db4. Current source differs in Main.gd, GameRules.gd and balance_contract.gd: 411 additions and 49 deletions. These include rendering/performance and special-effects changes. A matching release hash does not mean matching current source. Rebuild and hardware-test in a later phase; do not overwrite the installed build now.
 

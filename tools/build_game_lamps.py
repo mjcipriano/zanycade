@@ -10,6 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ROMS = '/home/pi/RetroPie/roms/'
 OUTER = {'A', 'B', 'X', 'Y'}
+# Installed after the inventory of December 13, 2026: players and buttons, read from the game's source.
+ADDED = {'love/battle-at-zany-gate.love': (4, ('A', 'B', 'X', 'Y', 'Start', 'Select'))}
 UTILITY = ['Utility-Exit', 'Utility-Reset', 'Utility-Hotkey', 'Utility-Pause']
 
 
@@ -54,6 +56,9 @@ def main():
         alternating = bool(re.search(r'P2 Start (selects|chooses)', g['notes']))
         out[ROMS+g['id']] = lamps(g, ball.get(g['id']) or g['notes'].startswith('Trackball works.'), alternating)
         assert set(out[ROMS+g['id']]) <= known, g['id']
+    for i, (players, buttons) in ADDED.items():
+        out[ROMS+i] = ['P%d-%s' % (p+1, b) for p in range(players) for b in buttons] + UTILITY
+        assert set(out[ROMS+i]) <= known, i
     body = ',\n'.join('  %s: %s' % (json.dumps(k), json.dumps(v, separators=(',', ':'))) for k, v in sorted(out.items()))
     (ROOT/'lighting/controller/game-lamps.json').write_text('{"schema_version": 1, "games": {\n'+body+'\n}}\n')
     print(len(out), 'games,', sum('Trackball' in v for v in out.values()), 'use the trackball,', sum(any(x.startswith('P3') for x in v) for v in out.values()), 'use P3')
