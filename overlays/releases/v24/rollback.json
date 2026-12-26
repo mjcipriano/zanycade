@@ -1,0 +1,7 @@
+{
+"/opt/retropie/configs/all/retroarch/config/MAME 2003 (0.78)/orbit.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v17/orbit.cfg\"\ninput_overlay_enable = \"true\"\ninput_overlay_opacity = \"1.000000\"\ninput_overlay_auto_rotate = \"false\"\ninput_overlay_next_btn = \"5\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/topgunnr.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v16/topgunnr.cfg\"\ninput_overlay_enable = \"true\"\ninput_overlay_opacity = \"1.000000\"\ninput_overlay_auto_rotate = \"false\"\ninput_overlay_next_btn = \"5\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/tomcat.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v17/tomcat.cfg\"\ninput_overlay_enable = \"true\"\ninput_overlay_opacity = \"1.000000\"\ninput_overlay_auto_rotate = \"false\"\ninput_overlay_next_btn = \"5\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2003-Plus/teetert.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/teetert.cfg\"\n",
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/buggyboy.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ArcadeBezels/buggyboy.cfg\"\n"
+}

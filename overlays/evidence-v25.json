@@ -1,0 +1,38 @@
+{
+ "review_date": "2026-12-26",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-mame2010": {
+   "name": "MAME 2010",
+   "version": "0.139 932e6f2",
+   "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+   "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "tomcat": {
+   "id": "arcade/tomcat.zip",
+   "title": "TomCat",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Right Fire",
+     "A": "Left Fire",
+     "Y": "Right Thumb",
+     "X": "Left Thumb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tomcat.c",
+    "MAME driver comment: mamedev/mame src/mame/atari/tomcat.cpp",
+    "Played in this emulator build with each button pressed, December 25, 2026",
+    "Started this way on the cabinet, December 26, 2026"
+   ],
+   "notes": "Trackball works. No coin. Roll the trackball until the cursor is on START, then press A. Physical tests pending.",
+   "popularity_rank": 2582
+  }
+ }
+}

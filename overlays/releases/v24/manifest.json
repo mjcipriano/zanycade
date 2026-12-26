@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "release": "v24",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/orbit.zip",
+      "slug": "orbit",
+      "title": "Orbit",
+      "original": "orbit.png",
+      "sidebar": [
+        8,
+        560,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Left / Right",
+      "guide_note": "Two players. Insert a coin, then choose a game: Start, L, R or A.",
+      "player_notes": {},
+      "stations": [
+        "P1",
+        "P2"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": false,
+      "original_sha256": "0b7b5d48750e8c1d2e81a1d78d55876f56bcbdf932d6a42d9793f17533f926eb",
+      "preset": "orbit.cfg",
+      "states": [
+        "orbit-play.png",
+        "orbit-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "Y": "Thrust",
+          "X": "Hyper Space",
+          "B": "Fire",
+          "A": "Space Stations",
+          "L": "Zero Gravity",
+          "R": "Black Hole"
+        },
+        "P2": {
+          "Y": "Thrust",
+          "X": "Hyper Space",
+          "B": "Fire"
+        }
+      }
+    },
+    {
+      "id": "arcade/topgunnr.zip",
+      "slug": "topgunnr",
+      "title": "Top Gunner",
+      "original": "topgunnr.png",
+      "sidebar": [
+        8,
+        330,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "Press Start at the file check message. Insert several coins, then Start.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": true,
+      "original_sha256": "4b78702b3b654cea717f5232ec95d398ebfe07fe395793bf1d05e16db373fc9a",
+      "preset": "topgunnr.cfg",
+      "states": [
+        "topgunnr-play.png",
+        "topgunnr-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Fire",
+          "B": "Shield",
+          "L": "Throttle",
+          "R": "Throttle"
+        }
+      }
+    },
+    {
+      "id": "arcade/tomcat.zip",
+      "slug": "tomcat",
+      "title": "TomCat",
+      "original": "tomcat.png",
+      "sidebar": [
+        1702,
+        740,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "No coin. Hold the stick up until the cursor is on START, then press A.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [],
+      "trackball": true,
+      "original_sha256": "ea336e69ab3b9b2a9acbc3b500cdc5c1b52607d80efdc340f0b9e0f4824d2a94",
+      "preset": "tomcat.cfg",
+      "states": [
+        "tomcat-play.png",
+        "tomcat-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Right Fire",
+          "A": "Left Fire",
+          "Y": "Right Thumb",
+          "X": "Left Thumb"
+        }
+      }
+    },
+    {
+      "id": "arcade/teetert.zip",
+      "slug": "teetert",
+      "title": "Teeter Torture",
+      "original": "teetert.png",
+      "sidebar": [
+        8,
+        140,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "Players take turns on the P1 controls. P2 Start selects two players.",
+      "player_notes": {
+        "P2": "2P START / SHARED P1"
+      },
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1",
+        "P2"
+      ],
+      "trackball": true,
+      "original_sha256": "a687cf17cc0e51175291432138b8c46270299df6bef0a73e067144e3759a6cbf",
+      "preset": "teetert.cfg",
+      "states": [
+        "teetert-play.png",
+        "teetert-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Shoot"
+        }
+      }
+    },
+    {
+      "id": "arcade/buggyboy.zip",
+      "slug": "buggyboy",
+      "title": "Buggy Boy/Speed Buggy",
+      "original": "buggyboy.png",
+      "sidebar": [
+        8,
+        400,
+        210,
+        290
+      ],
+      "safe_region": [
+        0,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          1700,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick: Steer",
+      "guide_note": "Insert a coin and press Start, then steer to a course and press Gas.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [
+        "P1"
+      ],
+      "trackball": false,
+      "original_sha256": "cb98afbc7a98443bc90021baee93211f82c62d480bd5e3467f9fd41e21a93be7",
+      "preset": "buggyboy.cfg",
+      "states": [
+        "buggyboy-play.png",
+        "buggyboy-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "A": "Gas",
+          "B": "Brake"
+        }
+      }
+    }
+  ]
+}

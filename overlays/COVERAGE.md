@@ -1,10 +1,10 @@
 # Guide coverage
 
-2,885 of 2,913 library entries have a control guide: 2,596 name every button, 204 show original numbers for at least one button, and 85 show a card while the game loads. No guide has been tested in play yet.
+2,885 of 2,913 library entries have a control guide: 2,597 name every button, 203 show original numbers for at least one button, and 85 show a card while the game loads. No guide has been tested in play yet.
 
 | System | Entries | Every button named | Some numbers | Launch card | No guide |
 |---|---|---|---|---|---|
-| Arcade | 2283 | 2063 | 198 | 19 | 3 |
+| Arcade | 2283 | 2064 | 197 | 19 | 3 |
 | Neo Geo | 136 | 134 | 1 | 0 | 1 |
 | PlayStation | 69 | 69 | 0 | 0 | 0 |
 | Godot games | 41 | 0 | 0 | 41 | 0 |
@@ -28,7 +28,7 @@
 | LÖVE games | 5 | 0 | 0 | 5 | 0 |
 | PSP | 4 | 0 | 0 | 3 | 1 |
 | Nintendo 64 | 3 | 0 | 0 | 3 | 0 |
-| **All** | 2913 | 2596 | 204 | 85 | 28 |
+| **All** | 2913 | 2597 | 203 | 85 | 28 |
 
 - **Every button named:** a source names each action. In play, **Hotkey + P1 RT** opens the full guide.
 - **Some numbers:** the button positions are exact, but no source names every action, so the guide shows the original button number.
@@ -238,7 +238,6 @@ A press on the cabinet, a manual or an instruction card that ties an action to i
 | Toffy | `arcade/toffy.zip` |
 | Toki no Senshi: Chrono-Soldier | `arcade/tokisens.zip` |
 | Tondemo Crisis (Japan) | `arcade/tondemo.zip` |
-| Top Gunner (Exidy) | `arcade/topgunnr.zip` |
 | Toppy & Rappy | `arcade/toppyrap.zip` |
 | Treasure of the Caribbean | `arcade/totc.zip` |
 | Twin Adventure (World) | `arcade/twinadv.zip` |

@@ -1,0 +1,142 @@
+{
+ "review_date": "2026-12-25",
+ "status": "source_reviewed or input_reviewed; physical tests pending",
+ "cores": {
+  "lr-mame2003": {
+   "name": "MAME 2003 (0.78)",
+   "version": "0.78 6728888",
+   "library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+   "sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704"
+  },
+  "lr-mame2010": {
+   "name": "MAME 2010",
+   "version": "0.139 932e6f2",
+   "library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+   "sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd"
+  },
+  "lr-mame2003-plus": {
+   "name": "MAME 2003-Plus",
+   "version": " 8136403",
+   "library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+   "sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8"
+  }
+ },
+ "method": "Button positions come from running each installed core's own input code at its pinned commit. Action names come from the listed sources. See overlays/METHOD.md.",
+ "games": {
+  "orbit": {
+   "id": "arcade/orbit.zip",
+   "title": "Orbit",
+   "core": "lr-mame2003",
+   "active_stations": 2,
+   "panel_actions": {
+    "P1": {
+     "Y": "Thrust",
+     "X": "Hyper Space",
+     "B": "Fire",
+     "A": "Space Stations",
+     "L": "Zero Gravity",
+     "R": "Black Hole"
+    },
+    "P2": {
+     "Y": "Thrust",
+     "X": "Hyper Space",
+     "B": "Fire"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-libretro/blob/67288881c05f67d808646d6838043ca815f5535e/src/drivers/orbit.c",
+    "https://images.launchbox-app.com/4a3e1b15-755a-41f7-b375-aa3434024108.png",
+    "Played in this emulator build with each button pressed, December 25, 2026",
+    "driver"
+   ],
+   "notes": "Two players. Insert a coin, then choose a game: Start, L, R or A. Physical tests pending.",
+   "popularity_rank": 2354
+  },
+  "topgunnr": {
+   "id": "arcade/topgunnr.zip",
+   "title": "Top Gunner",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Fire",
+     "B": "Shield",
+     "L": "Throttle",
+     "R": "Throttle"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/vertigo.c",
+    "https://adb.arcadeitalia.net/?mame=topgunnr",
+    "https://arcarc.xmission.com/Pictures/Prototype/Top%20Gunner/",
+    "Played in this emulator build with each button pressed, December 25, 2026",
+    "driver"
+   ],
+   "notes": "Trackball works. Press Start at the file check message. Insert several coins, then Start. Physical tests pending.",
+   "popularity_rank": 650
+  },
+  "tomcat": {
+   "id": "arcade/tomcat.zip",
+   "title": "TomCat",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Right Fire",
+     "A": "Left Fire",
+     "Y": "Right Thumb",
+     "X": "Left Thumb"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tomcat.c",
+    "MAME driver comment: mamedev/mame src/mame/atari/tomcat.cpp",
+    "Played in this emulator build with each button pressed, December 25, 2026"
+   ],
+   "notes": "Trackball works. No coin. Hold the stick up until the cursor is on START, then press A. Physical tests pending.",
+   "popularity_rank": 2582
+  },
+  "teetert": {
+   "id": "arcade/teetert.zip",
+   "title": "Teeter Torture",
+   "core": "lr-mame2003-plus",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "B": "Shoot"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2003-plus-libretro/blob/8136403877c16b8c5f3365ff75f9b33eac490491/src/drivers/exidy.c",
+    "https://www.gamesdatabase.org/mame-rom/teetert",
+    "Played in this emulator build with each button pressed, December 25, 2026"
+   ],
+   "notes": "Trackball works. Players take turns on the P1 controls. P2 Start selects two players. Physical tests pending.",
+   "popularity_rank": 2570
+  },
+  "buggyboy": {
+   "id": "arcade/buggyboy.zip",
+   "title": "Buggy Boy/Speed Buggy",
+   "core": "lr-mame2010",
+   "active_stations": 1,
+   "panel_actions": {
+    "P1": {
+     "A": "Gas",
+     "B": "Brake"
+    }
+   },
+   "verification": "source_reviewed",
+   "sources": [
+    "https://github.com/libretro/mame2010-libretro/blob/932e6f2c4f13b67b29ab33428a4037dee9a236a8/src/mame/drivers/tx1.c",
+    "Played in this emulator build with each button pressed, December 25, 2026",
+    "driver"
+   ],
+   "notes": "Insert a coin and press Start, then steer to a course and press Gas. Physical tests pending.",
+   "popularity_rank": 1980
+  }
+ }
+}

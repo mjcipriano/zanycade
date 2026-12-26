@@ -1318,7 +1318,7 @@
       "command_available": true
     },
     "arcade/buggyboy.zip": {
-      "configured_emulator": "lr-mame2015",
+      "configured_emulator": "lr-mame2010",
       "selection_source": "rom_override",
       "command_available": true
     },
@@ -9538,7 +9538,7 @@
       "command_available": true
     },
     "arcade/teetert.zip": {
-      "configured_emulator": "lr-mame2010",
+      "configured_emulator": "lr-mame2003-plus",
       "selection_source": "rom_override",
       "command_available": true
     },

@@ -1,0 +1,3 @@
+{
+"/opt/retropie/configs/all/retroarch/config/MAME 2010/tomcat.cfg": "input_overlay = \"/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v24/tomcat.cfg\"\ninput_overlay_enable = \"true\"\ninput_overlay_opacity = \"1.000000\"\ninput_overlay_auto_rotate = \"false\"\ninput_overlay_next_btn = \"5\"\n"
+}

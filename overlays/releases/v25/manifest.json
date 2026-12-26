@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "release": "v25",
+  "status": "built; not activated",
+  "retroarch": "1.8.8 / 9552f87",
+  "viewport_change": false,
+  "toggle": {
+    "input_overlay_next_btn": "5",
+    "existing_input_enable_hotkey_btn": "4"
+  },
+  "games": [
+    {
+      "id": "arcade/tomcat.zip",
+      "slug": "tomcat",
+      "title": "TomCat",
+      "original": "tomcat.png",
+      "sidebar": [
+        1702,
+        740,
+        210,
+        290
+      ],
+      "safe_region": [
+        960,
+        0,
+        960,
+        1080
+      ],
+      "protected_regions": [
+        [
+          0,
+          0,
+          220,
+          1080
+        ]
+      ],
+      "placement_note": "Position chosen on a contact sheet of the original art; instructions, logos and faces avoided where possible.",
+      "sidebar_note": "Stick or ball: Move",
+      "guide_note": "No coin. Roll the trackball until the cursor is on START, then press A.",
+      "player_notes": {},
+      "stations": [
+        "P1"
+      ],
+      "starts": [],
+      "trackball": true,
+      "original_sha256": "ea336e69ab3b9b2a9acbc3b500cdc5c1b52607d80efdc340f0b9e0f4824d2a94",
+      "preset": "tomcat.cfg",
+      "states": [
+        "tomcat-play.png",
+        "tomcat-help.png"
+      ],
+      "action_bindings": "source_reviewed",
+      "game_actions": {
+        "P1": {
+          "B": "Right Fire",
+          "A": "Left Fire",
+          "Y": "Right Thumb",
+          "X": "Left Thumb"
+        }
+      }
+    }
+  ]
+}

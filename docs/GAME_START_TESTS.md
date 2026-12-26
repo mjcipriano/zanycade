@@ -6,13 +6,28 @@ Games are started in the cabinet's own emulators, given a virtual coin and Start
 
 Every entry was started on December 24, 2026: 2,152 arcade and Neo Geo games and 406 console games in their own emulators without using the screen, the rest on the cabinet screen. Games that looked blank, frozen or crashed were run again for longer, then tried in every other installed emulator, then launched on the screen. Steam Link was left out because opening it can download files, so it is untested.
 
-- **All but nine of the tested entries start.** The nine are [not in the menu](#disabled-entries).
+- **All but nine of the tested entries start.** Those nine, one factory test board and the games that are too slow to play are [not in the menu](#disabled-entries).
 - Nineteen games start because they were [moved to another emulator](EMULATOR_CHOICES.md).
-- A start means the game reached a picture within a few seconds of starting. It does not prove that it can be played to the end. Games whose picture was still a start-up screen are being run again for longer.
-- Hard Drivin' stopped at a one-time setup of its wheel, shifter, seat and brake. That was completed on December 25, 2026 and saved, so it now goes straight to the game. If it ever asks again, press Start after each step: hold the stick left, then right; hold the P2 stick up and left, then down and right; press Start twice for the seat; then pull the P1 stick down and let go for the brake. Hard Drivin's Airborne had a similar setup and has also passed it.
+- A start means the game reached a picture within a few seconds of starting. It does not prove that it can be played to the end. 881 games whose first picture was a start-up or text screen were run again on December 25 for up to 45 seconds or 4,500 pictures. Nearly all went on to their title screen or into play; the ones that needed help are under [Games that need a step to start](#games-that-need-a-step-to-start).
+- Hard Drivin' stopped at a one-time setup of its wheel, shifter, seat and brake. That was completed on December 25, 2026 and saved, so it now goes straight to the game. If it ever asks again, press Start after each step: hold the stick left, then right; hold the P2 stick up and left, then down and right; press Start twice for the seat; then pull the P1 stick down and let go for the brake. Hard Drivin's Airborne had a similar setup and has also passed it. Both are now [hidden because they are too slow](GAME_SPEED.md#hidden-from-the-menu).
 - ZanyBattle v0.1 and v0.2 show an empty gray field; they were not tried with players.
 
+## Games that need a step to start
+
+| Game | Entry | What to do, or what was done |
+|---|---|---|
+| Complex X, The Electric Yo-Yo, Kram, Space Dungeon | `arcade/complexx.zip`, `arcade/elecyoyo.zip`, `arcade/kram.zip`, `arcade/sdungeon.zip` | Their one-time language menu needs a test key the panel does not have. It was completed once and the saved result installed; they now go straight to the game |
+| Speed Ball | `arcade/spdball.zip` | Stopped at "Factory settings restored". Same solution |
+| Top Gunner | `arcade/topgunnr.zip` | Its one-time setup is done. At every start press **Start** at the file check message, insert several coins, then press Start. L and R move the throttle |
+| TomCat | `arcade/tomcat.zip` | No coin. Roll the trackball until the cursor is on START, then press **A**. The stick also moves the cursor, but it does not stay where it is put |
+| Orbit | `arcade/orbit.zip` | For two players. Insert a coin, then choose a game: **Start** negative gravity, **L** zero gravity, **R** black hole, **A** space stations |
+| Teeter Torture | `arcade/teetert.zip` | Stopped at "Please stand by" in MAME 2010; moved to MAME 2003-Plus, where it plays |
+
+The saved setups and control files are kept in `/home/pi/.local/share/zanycade/setup-saves/` on the cabinet, with the versions from before in `before/`.
+
 ## Disabled entries
+
+The 44 games that are too slow to play are listed on the [Game speed](GAME_SPEED.md#hidden-from-the-menu) page. The others:
 
 Nothing was deleted. EmulationStation lists a file only if its name ends in a known extension, so `.disabled` was added to the end of each file name below. To bring one back, remove `.disabled` and restart EmulationStation. The list with checksums is in `/home/pi/.local/share/zanycade/disabled-games/receipt.json` on the cabinet.
 
@@ -28,6 +43,7 @@ The `<hidden>` mark in `gamelist.xml` is not enough: EmulationStation applies it
 | Kirby: Tilt 'n' Tumble | `gbc/Kirby - Tilt 'n' Tumble (USA).zip` | Played by tilting the console; stops at the balance screen |
 | R-Type Delta | `psx/R-Type Delta (USA).PBP` | Damaged file. The `.chd` copy works and stays in the menu |
 | Tecmo World Soccer '96 | `neogeo/tws96.zip` | No system file in that folder. The Arcade entry works and stays in the menu |
+| Target Panic | `arcade/tgtpanic.zip` | A Konami board for testing cabinets, not a game. Its "OK" screen is all it does |
 | PGM | `arcade/pgm.zip` | A system file, not a game |
 
 PGM keeps its file name because PGM games need it; EmulationStation leaves it out of the menu by itself, as it does most system files. It does not know `cvs`, so a copy of its list with that name added is in `/opt/retropie/configs/all/emulationstation/resources/mamebioses.xml`.

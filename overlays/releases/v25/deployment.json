@@ -1,0 +1,19 @@
+{
+  "destination": "/opt/retropie/configs/all/retroarch/overlay/ZanycadeControls/v25",
+  "backup": "/home/pi/.local/share/zanycade/overlay-backups/v25-av6xk_an",
+  "assets": {
+    "tomcat.cfg": "92f40c486edb800764422eef588509219b273b769b687e8cf01a0b9422910a68",
+    "tomcat-play.png": "859c38761557ceed13bb707d62485200f4df304e1544511e68850fbd96b3b269",
+    "tomcat-help.png": "64a019d7caf7e7c463094157e38f447d6d9048b3a58530d6a908d05ce6be1168"
+  },
+  "targets": [
+    {
+      "path": "/opt/retropie/configs/all/retroarch/config/MAME 2010/tomcat.cfg",
+      "existed": true,
+      "mode": 511,
+      "before_sha256": "57df57f6e55cca4fe2ed9c32bbca215a35d35791011a6bfd9b0004552bbd924e",
+      "after_sha256": "998d1333affd18e9386e780e754c49f6e30d7c6b283a2ad8bc348824d0464c00"
+    }
+  ],
+  "runtime_test": "pending"
+}

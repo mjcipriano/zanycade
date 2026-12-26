@@ -262,7 +262,7 @@ arcade/bubbles.zip,Bubbles,arcade,lr-mame2003,rom_override,1,,joy8way,,source_re
 arcade/buccanrs.zip,Buccaneers (set 1),arcade,lr-fbneo,rom_override,2,2,joy8way,,source_reviewed,unknown
 arcade/buckrog.zip,Buck Rogers: Planet of Zoom,arcade,lr-mame2003,rom_override,1,3,joy8way,BUTTON1: Fire; BUTTON2: Slow; BUTTON3: Fast,source_reviewed,unknown
 arcade/bucky.zip,Bucky O'Hare (ver EAB),arcade,lr-fbneo,rom_override,4,3,joy8way,,source_reviewed,unknown
-arcade/buggyboy.zip,Buggy Boy/speed Buggy (cockpit),arcade,lr-mame2015,rom_override,1,3,dial,,source_reviewed,unknown
+arcade/buggyboy.zip,Buggy Boy/speed Buggy (cockpit),arcade,lr-mame2010,rom_override,1,3,dial,,source_reviewed,unknown
 arcade/buggychl.zip,Buggy Challenge,arcade,lr-mame2003,rom_override,1,2,dial,BUTTON1: Accelerate; BUTTON2: H / L,source_reviewed,unknown
 arcade/bullfgtr.zip,Bull Fighter,arcade,lr-mame2003,rom_override,2,3,joy8way,,source_reviewed,unknown
 arcade/bullet.zip,Bullet (FD1094 317-0041),arcade,lr-fbneo,rom_override,,,,,source_reviewed,unknown
@@ -1906,7 +1906,7 @@ arcade/tmnt2po.zip,"Teenage Mutant Ninja Turtles (Oceania 2 Players, version ?)"
 arcade/tmnt.zip,"Teenage Mutant Ninja Turtles (World 4 Players, version X)",arcade,lr-mame2003,system_default,4,2,joy8way,BUTTON1: Jump; BUTTON2: Attack,source_reviewed,unknown
 arcade/tmnt22pu.zip,Teenage Mutant Ninja Turtles: Turtles in Time (2 Players ver UDA),arcade,lr-mame2010,rom_override,,,,,source_reviewed,unknown
 arcade/tmnt2.zip,Teenage Mutant Ninja Turtles: Turtles in Time (4 Players ver UAA),arcade,lr-mame2010,rom_override,4,2,joy8way,BUTTON1: Jump; BUTTON2: Attack,source_reviewed,unknown
-arcade/teetert.zip,Teeter Torture (Prototype),arcade,lr-mame2010,rom_override,1,1,dial,,source_reviewed,unknown
+arcade/teetert.zip,Teeter Torture (Prototype),arcade,lr-mame2003-plus,rom_override,1,1,dial,,source_reviewed,unknown
 arcade/tehkanwc.zip,Tehkan World Cup (set 1),arcade,lr-mame2003,rom_override,2,1,joy8way,BUTTON1: Kick,source_reviewed,unknown
 arcade/tempest.zip,"Tempest (rev 3, Revised Hardware)",arcade,lr-mame2003,rom_override,2,2,dial,BUTTON1: Fire; BUTTON2: Super Zapper,source_reviewed,unknown
 arcade/dynwar.zip,"Tenchi wo Kurau (USA, B-Board 89624B-?)",arcade,lr-fbneo,rom_override,,,,,source_reviewed,unknown
@@ -2027,7 +2027,7 @@ arcade/tomahawk.zip,Tomahawk 777 (rev 5),arcade,lr-mame2003,rom_override,1,1,joy
 arcade/tomcat.zip,Tomcat (Prototype),arcade,lr-mame2010,rom_override,,,,,source_reviewed,unknown
 arcade/tondemo.zip,Tondemo Crisis (Japan),arcade,lr-mame2010,rom_override,1,3,joy8way,,input_reviewed,unknown
 arcade/toobin.zip,Toobin' (rev 3),arcade,lr-mame2000,rom_override,2,5,,BUTTON1: Throw Can / Start; BUTTON2: Paddle Forward (Right); BUTTON3: Paddle Forward (Left); BUTTON4: Back Paddle (Left); BUTTON5: Back Paddle (Right),source_reviewed,unknown
-arcade/topgunnr.zip,Top Gunner (Exidy),arcade,lr-mame2010,rom_override,,,,,input_reviewed,unknown
+arcade/topgunnr.zip,Top Gunner (Exidy),arcade,lr-mame2010,rom_override,,,,,source_reviewed,unknown
 arcade/tophuntr.zip,Top Hunter: Roddy & Cathy,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/tpgolf.zip,Top Player's Golf,arcade,lr-fbneo,rom_override,2,4,joy8way,,source_reviewed,unknown
 arcade/trstar.zip,"Top Ranking Stars (Ver 2.1O 1993/05/21, New Version)",arcade,lr-mame2003,rom_override,4,4,joy8way,,source_reviewed,unknown

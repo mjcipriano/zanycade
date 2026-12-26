@@ -1,0 +1,12 @@
+{
+  "release": "v25",
+  "games": [
+    {
+      "slug": "tomcat",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "ea336e69ab3b9b2a9acbc3b500cdc5c1b52607d80efdc340f0b9e0f4824d2a94"
+    }
+  ]
+}

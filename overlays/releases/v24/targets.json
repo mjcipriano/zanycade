@@ -1,0 +1,40 @@
+{
+  "release": "v24",
+  "games": [
+    {
+      "slug": "orbit",
+      "core_name": "MAME 2003 (0.78)",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_sha256": "adc542e3ffd8be90cf259bc800b0af1099e99ad2b02cad35220eae588dcb8704",
+      "original_sha256": "0b7b5d48750e8c1d2e81a1d78d55876f56bcbdf932d6a42d9793f17533f926eb"
+    },
+    {
+      "slug": "topgunnr",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "4b78702b3b654cea717f5232ec95d398ebfe07fe395793bf1d05e16db373fc9a"
+    },
+    {
+      "slug": "tomcat",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "ea336e69ab3b9b2a9acbc3b500cdc5c1b52607d80efdc340f0b9e0f4824d2a94"
+    },
+    {
+      "slug": "teetert",
+      "core_name": "MAME 2003-Plus",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2003-plus/mame2003_plus_libretro.so",
+      "core_sha256": "e692e3f05180ddf74bd6da630b0134461c28bbd0c47e1aab1843d9082dfca8e8",
+      "original_sha256": "a687cf17cc0e51175291432138b8c46270299df6bef0a73e067144e3759a6cbf"
+    },
+    {
+      "slug": "buggyboy",
+      "core_name": "MAME 2010",
+      "core_library": "/opt/retropie/libretrocores/lr-mame2010/mame2010_libretro.so",
+      "core_sha256": "81e885d1cbc1783168a30e27e8096379e199b1182a8c40bf5d78da65d412fffd",
+      "original_sha256": "cb98afbc7a98443bc90021baee93211f82c62d480bd5e3467f9fd41e21a93be7"
+    }
+  ]
+}

@@ -108,7 +108,9 @@ These 25 games already started, but ran slowly. On December 25, 2026 each was mo
 | The Ninja Warriors (World, later version) | `arcade/ninjaw.zip` | `lr-fbneo` | `lr-mame2003` |
 | Wolf Pack (Prototype) | `arcade/wolfpack.zip` | `lr-mame2010` | `lr-mame2003` |
 
-MAME 2003 has a saved 1024x768 screen mode in `/opt/retropie/configs/all/videomodes.cfg`, which hides the left and right edges of the game behind the side artwork. The 14 games moved into it have their own line there that keeps the 1920x1080 screen (`DMT-82`).
+On December 26 two more were moved: Buggy Boy (`arcade/buggyboy.zip`, `lr-mame2015` to `lr-mame2010`) for speed, and Teeter Torture (`arcade/teetert.zip`, `lr-mame2010` to `lr-mame2003-plus`) because it never got past its first screen. The files from before are in `/home/pi/.local/share/zanycade/emulator-backups/tmperlt2sql`.
+
+All MAME 2003 games use the 1920x1080 screen since December 25, 2026 (`lr-mame2003 = "DMT-82"` in `/opt/retropie/configs/all/videomodes.cfg`). The earlier 1024x768 setting hid the left and right edges of the game behind the side artwork. It is kept in `/home/pi/.local/share/zanycade/emulator-backups/tmpb4qv5iko`; games near their speed limit ran up to about 10 points faster with it.
 
 The files from before the change are in `/home/pi/.local/share/zanycade/emulator-backups/tmpvtajm4f4`.
 
