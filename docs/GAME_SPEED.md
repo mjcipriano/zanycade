@@ -174,14 +174,16 @@ The installed files are listed in `/home/pi/.local/share/zanycade/speed-options/
 
 ## Hidden from the menu
 
-These 44 games run under half speed even with the best settings found, so they are not in the menu. Nothing was deleted: `.disabled` was added to each file name. To bring one back, remove `.disabled` and restart EmulationStation. The list with checksums is in `/home/pi/.local/share/zanycade/disabled-games/receipt.json` on the cabinet.
+These 48 games run under half speed even with the best settings found, so they are not in the menu. Nothing was deleted: `.disabled` was added to each file name. To bring one back, remove `.disabled` and restart EmulationStation. The list with checksums is in `/home/pi/.local/share/zanycade/disabled-games/receipt.json` on the cabinet.
 
 | Game | Entry | Emulator | Speed |
 |---|---|---|---|
 | 1 On 1 Government (Japan) | `arcade/1on1gov.zip` | MAME 2010 | 34% |
+| Aqua Rush (Japan, AQ1/VER.A1) | `arcade/aquarush.zip` | MAME 2003 | 31% |
 | Astra SuperStars (J 980514 V1.002) | `arcade/astrass.zip` | MAME 2003 | black screen |
 | Columns '97 (JET 961209 V1.000) | `arcade/colmns97.zip` | MAME 2003 | 6% |
 | Cyber Sled (World) | `arcade/cybsled.zip` | MAME 2010 | 28% |
+| Driver's Edge | `arcade/drivedge.zip` | MAME 2010 | 29% |
 | Five A Side Soccer (ver UAA) | `arcade/fiveside.zip` | MAME 2010 | 22% |
 | Flame Gunner | `arcade/flamegun.zip` | MAME 2010 | 42% |
 | G-Stream G2020 | `arcade/gstream.zip` | MAME 2010 | 48% |
@@ -195,6 +197,7 @@ These 44 games run under half speed even with the best settings found, so they a
 | Logic Pro Adventure (Japan) | `arcade/lpadv.zip` | MAME 2010 | 38% |
 | Mausuke no Ojama the World (J 960314 V1.000) | `arcade/mausuke.zip` | MAME 2003 | 40% |
 | Monster Farm Jump (Japan) | `arcade/mfjump.zip` | MAME 2010 | 27% |
+| Mr. Driller (US, DRI3/VER.A2) | `arcade/mrdrillr.zip` | MAME 2003-Plus | 24% |
 | Oh! Bakyuuun (World, OB2/VER.A) | `arcade/ghlpanic.zip` | MAME 2010 | 27% |
 | Pasha Pasha 2 | `arcade/pasha2.zip` | MAME 2010 | 25% |
 | Pebble Beach - The Great Shot (JUE 950913 V0.990) | `arcade/pblbeach.zip` | MAME 2003 | 31% |
@@ -222,19 +225,11 @@ These 44 games run under half speed even with the best settings found, so they a
 | Versus Net Soccer (ver EAD) | `arcade/vsnetscr.zip` | MAME 2010 | 38% |
 | Viper Phase 1 (New Version, World) | `arcade/viprp1.zip` | MAME 2010 | 43% |
 | Winter Heat (JUET 971012 V1.000) | `arcade/winterht.zip` | MAME 2003 | 14% |
+| Xevious 3d/g (World, XV32/VER.A) | `arcade/xevi3dg.zip` | MAME 2003 | 34% |
 
 ## Still slower than the original
 
 Every installed emulator that knows these games was tried, along with its speed settings. All of these are in the menu.
-
-### Under half speed (4)
-
-| Game | Entry | Emulator | Speed |
-|---|---|---|---|
-| Mr. Driller (US, DRI3/VER.A2) | `arcade/mrdrillr.zip` | MAME 2003-Plus | 24% |
-| Driver's Edge | `arcade/drivedge.zip` | MAME 2010 | 29% |
-| Aqua Rush (Japan, AQ1/VER.A1) | `arcade/aquarush.zip` | MAME 2003 | 31% |
-| Xevious 3d/g (World, XV32/VER.A) | `arcade/xevi3dg.zip` | MAME 2003 | 34% |
 
 ### Half to three-quarters speed (39)
 

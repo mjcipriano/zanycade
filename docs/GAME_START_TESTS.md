@@ -27,7 +27,7 @@ The saved setups and control files are kept in `/home/pi/.local/share/zanycade/s
 
 ## Disabled entries
 
-The 44 games that are too slow to play are listed on the [Game speed](GAME_SPEED.md#hidden-from-the-menu) page. The others:
+The 48 games that are too slow to play are listed on the [Game speed](GAME_SPEED.md#hidden-from-the-menu) page. The others:
 
 Nothing was deleted. EmulationStation lists a file only if its name ends in a known extension, so `.disabled` was added to the end of each file name below. To bring one back, remove `.disabled` and restart EmulationStation. The list with checksums is in `/home/pi/.local/share/zanycade/disabled-games/receipt.json` on the cabinet.
 
