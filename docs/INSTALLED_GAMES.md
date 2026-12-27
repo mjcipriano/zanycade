@@ -16,7 +16,7 @@ Verified live 2026-12-13; the four current LÖVE games 2026-12-26. All 15 earlie
 | ZanyBird-v0.0.11.zip | 8159040 | `546193443966518b2d04693ab46e376369b9de873bb20d52ec7ca9c7ddd6afc3` | Installed version; exact source commit unresolved |
 | ZanySing-v0.8.zip | 87351 | `1a449f0c061c7e66e713defafe09e312f27d194e638539d7984336650ad3e9ce` | Dev-era features; exact source commit unresolved |
 | wardens-of-the-core.zip | 35377 | `faab476363f136126c4483bb62a7718710e8309c7285c9842e123c84389eb770` | Exact repository release match; source has later changes |
-| battle-at-zany-gate.love | 14808225 | `fd0c96d8dfaf93fe57bb8c3ed4b6ff8f0744989a6c70c064021bdf874d08c800` | Release battle-at-zany-gate/v1.3.0 in arcade-game-pack, installed 2026-12-26 |
+| battle-at-zany-gate.love | 15881180 | `ded069e873bc9817289da29d7f8ccb284044879a13138221b8aa13d2f7310eb6` | Release battle-at-zany-gate/v1.4.0 in arcade-game-pack, installed 2026-12-27 |
 | cobalt-sweep.love | 14005730 | `107b81ad6bf15516b26e11fdcd8d61d01f45f01fa9731600e43fd3877631597a` | Release cobalt-sweep/v2.2.0 in arcade-game-pack, installed 2026-12-26 |
 | love-audio-test.love | 787159 | `5eb7587eb1fec9e28ea04b55e2b8edebdd16b87387ff1392ef8fe37f168d2883` | Exact repository release and packaged Lua source match |
 | love2d-test.love | 3340 | `d5789820d542458c1ba1b6990b6fc657f2d97acd17e59b85e7eec3195d1c932f` | No matching artifact in six repositories; embedded main.lua recovered |
