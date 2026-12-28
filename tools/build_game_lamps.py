@@ -11,7 +11,11 @@ ROOT = Path(__file__).resolve().parents[1]
 ROMS = '/home/pi/RetroPie/roms/'
 OUTER = {'A', 'B', 'X', 'Y'}
 # Installed after the inventory of December 13, 2026: players and buttons, read from the game's source.
-ADDED = {'love/battle-at-zany-gate.love': (4, ('A', 'B', 'X', 'Y', 'Start', 'Select'))}
+ADDED = {
+    'love/battle-at-zany-gate.love': (4, ('A', 'B', 'X', 'Y', 'Start', 'Select')),
+    'love/zany-party.love': (4, ('A', 'B', 'X', 'Y', 'Start', 'Select')),
+    'godot-engine/DotsAdventure-v0.4.zip': (4, ('A', 'B', 'Start', 'Select')),
+}
 UTILITY = ['Utility-Exit', 'Utility-Reset', 'Utility-Hotkey', 'Utility-Pause']
 
 

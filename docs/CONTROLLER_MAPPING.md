@@ -59,4 +59,4 @@ The [wiring trace](WIRING_TRACE.md) matches player stations, photographed button
 
 ## More than four players
 
-The Battle at Zany Gate takes six. Players 5 and 6 use a USB or Bluetooth game pad, or a phone: the game serves a controller page to browsers on the home network while it runs, and shows a code to scan. No program has to be installed on the phone or the cabinet.
+The Battle at Zany Gate and Zany Party take six. Players 5 and 6 use a USB or Bluetooth game pad, or a phone: the game serves a controller page to browsers on the home network while it runs, and shows a code to scan. No program has to be installed on the phone or the cabinet.

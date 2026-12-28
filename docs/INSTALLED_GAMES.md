@@ -2,13 +2,14 @@
 
 For the complete library across arcade and console systems, see the [public game inventory](../inventory/README.md). This page details custom-game packages and source/version relationships.
 
-Verified live 2026-12-13; the four current LÖVE games 2026-12-26. All 15 earlier top-level custom packages were hashed on the Pi; full SHA-256 values follow. The older-version directory was listed but not fully copied or hashed. File dates are evidence of timestamps, not reliable build dates or source commits.
+Verified live 2026-12-13; the current LÖVE games and Dots Adventure v0.4 2026-12-28. All 15 earlier top-level custom packages were hashed on the Pi; full SHA-256 values follow. The older-version directory was listed but not fully copied or hashed. File dates are evidence of timestamps, not reliable build dates or source commits.
 
 | Package | Bytes | SHA-256 | Classification |
 |---|---:|---|---|
 | DotsAdventure-v0.1.zip | 73212960 | `6fafa3bb452e862543218bb3ecf958367facfb9ee65969619fecae35bf007738` | Installed version; exact source commit unresolved |
 | DotsAdventure-v0.2.zip | 73213084 | `fa94afec419c9885bcde835d0bb0fbfbabbe6017a3a06f87a6541bf35e1eca86` | Installed version; exact source commit unresolved |
 | DotsAdventure-v0.3.zip | 73215214 | `403a5d8c7d820400c89c5debb4559f269c7cc6a80ada5037d3b5c124b9d7230a` | Installed version; exact source commit unresolved |
+| DotsAdventure-v0.4.zip | 73214534 | `82b2f01091ce174fd6acf96a11f4553317d0f7a5cbb7ad020346beef7b7dcc20` | Package of v0.3 with the three changed scripts of tag v0.4 in Platformer, installed 2026-12-28 |
 | ZanyBattle-v0.17.zip | 32099166 | `71f4e53ff1bcd852108e0670cd11278cc55bfa9fb1a99da7275d4c26f906f8c1` | Installed version; exact source commit unresolved |
 | ZanyBattle-v0.18.zip | 32180596 | `4d49ed366ee815665042d98dd46be48a68ed5002a11bcf8e89a587721d068500` | Installed version; exact source commit unresolved |
 | ZanyBattle-v0.19.zip | 32180739 | `5ceeff75742a79e0fbc6a5c71420b41b04279b175c9b5257f4130d65b876cc1b` | Installed version; exact source commit unresolved |
@@ -17,21 +18,24 @@ Verified live 2026-12-13; the four current LÖVE games 2026-12-26. All 15 earlie
 | ZanySing-v0.8.zip | 87351 | `1a449f0c061c7e66e713defafe09e312f27d194e638539d7984336650ad3e9ce` | Dev-era features; exact source commit unresolved |
 | wardens-of-the-core.zip | 35377 | `faab476363f136126c4483bb62a7718710e8309c7285c9842e123c84389eb770` | Exact repository release match; source has later changes |
 | battle-at-zany-gate.love | 17959108 | `7f6aa6fe42c430e37274e511e275403e270e09d34e91ad98add35114253bae79` | Release battle-at-zany-gate/v1.5.0 in arcade-game-pack, installed 2026-12-27 |
-| cobalt-sweep.love | 14005730 | `107b81ad6bf15516b26e11fdcd8d61d01f45f01fa9731600e43fd3877631597a` | Release cobalt-sweep/v2.2.0 in arcade-game-pack, installed 2026-12-26 |
+| cobalt-sweep.love | 17715873 | `188dd24d2ed3b600a75737ce3ded3e0e489fb590bcdeaa0714dfa4784f680d46` | Release cobalt-sweep/v2.3.0 in arcade-game-pack, installed 2026-12-28 |
 | love-audio-test.love | 787159 | `5eb7587eb1fec9e28ea04b55e2b8edebdd16b87387ff1392ef8fe37f168d2883` | Exact repository release and packaged Lua source match |
 | love2d-test.love | 3340 | `d5789820d542458c1ba1b6990b6fc657f2d97acd17e59b85e7eec3195d1c932f` | No matching artifact in six repositories; embedded main.lua recovered |
-| pocket-heist.love | 15630537 | `0737ccd47e64d75c0d3a44ca51e52450de1f10f78fb22d5cff1e79b1397516b3` | Release pocket-heist/v1.3.0 in arcade-game-pack, installed 2026-12-27 |
-| wardens-of-the-core-love.love | 15732625 | `207129443cfaa8d3446d75b75b2dd2b1b2b92f6281e432d42aa5cc8fe3becd59` | Release wardens-of-the-core-love/v1.4.0 in arcade-game-pack, installed 2026-12-27 |
+| pocket-heist.love | 13461406 | `7104949dae97835f41418caf32398bc2abe8070a868c0846a6e14b20ca8a9fb2` | Release pocket-heist/v1.4.0 in arcade-game-pack, installed 2026-12-28 |
+| wardens-of-the-core-love.love | 19162279 | `1537a3f78304cf50e023c1c1e1bf3cc255f9f85ee5629b81a7b88d7f9975d24f` | Release wardens-of-the-core-love/v1.5.0 in arcade-game-pack, installed 2026-12-28 |
+| zany-party.love | 25462488 | `c8c9ed811967909afa9f03faa026dc563a76cbd89e6decc94ab3b5aa01c31b02` | Release zany-party/v1.0.0 in arcade-game-pack, installed 2026-12-28 |
 
 ## Confirmed drift and defects
 
-The four current LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core, The Battle at Zany Gate), Godot Wardens and LOVE Audio Test match repository release files exactly. The versions installed before 2026-12-25 are kept on the cabinet in `~/.local/share/zanycade/love-backups/`; copying one back over the file in `~/RetroPie/roms/love/` restores it.
+The five current LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core, The Battle at Zany Gate, Zany Party), Godot Wardens and LOVE Audio Test match repository release files exactly. The versions installed before 2026-12-25 are kept on the cabinet in `~/.local/share/zanycade/love-backups/`; copying one back over the file in `~/RetroPie/roms/love/` restores it.
 
 **Godot Wardens is stale relative to source.** The ZIP has not changed since import commit 7dd0db4. Current source differs in Main.gd, GameRules.gd and balance_contract.gd: 411 additions and 49 deletions. These include rendering/performance and special-effects changes. A matching release hash does not mean matching current source. Rebuild and hardware-test in a later phase; do not overwrite the installed build now.
 
 **Packaging a LÖVE game.** Zip the contents of the game's `source/` folder into a fresh archive with `main.lua` at its root. Updating an old archive can hide a missing folder.
 
-**Dots Adventure source progression defect confirmed.** end_goal.gd has two consecutive Level2 checks: the first loads Level1, making the later Level3 transition unreachable. Players.gd repeats the condition in two paths. The deployed export contains compiled .gdc scripts; the source defect's presence in the installed binary is unverified.
+**Dots Adventure: use v0.4.** Up to v0.3 the goal of Level 2 leads back to Level 1, so Levels 3 and 4 cannot be reached. In v0.4 the levels follow one another as 1, 2, 3, 4, 1. Level 4 is a sketch: a short floor with coins and snails.
+
+**Family sign-in.** The LÖVE games share a sign-in of three letters and a PIN of four buttons, with levels, trophies and a goal of the week. Every game keeps its own complete copy (`family-a.sav`, `family-b.sav` in its folder under `~/.local/share/love/`) and reads the others when it starts, so no game needs another one. A forgotten PIN: put a file `reset-pin.txt` with the three letters into the folder of any of these games and start it.
 
 The rebuilt LÖVE games have test hooks that do nothing unless a `ZC_...` environment variable is set: computer players, fixed scenes, seeds and a frame rate log. Each game's GAME.md lists them.
 
