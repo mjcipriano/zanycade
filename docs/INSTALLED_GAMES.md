@@ -17,7 +17,7 @@ Verified live 2026-12-13; the current LÖVE games and Dots Adventure v0.4 2026-1
 | ZanyBird-v0.0.11.zip | 8159040 | `546193443966518b2d04693ab46e376369b9de873bb20d52ec7ca9c7ddd6afc3` | Installed version; exact source commit unresolved |
 | ZanySing-v0.8.zip | 87351 | `1a449f0c061c7e66e713defafe09e312f27d194e638539d7984336650ad3e9ce` | Dev-era features; exact source commit unresolved |
 | wardens-of-the-core.zip | 35377 | `faab476363f136126c4483bb62a7718710e8309c7285c9842e123c84389eb770` | Exact repository release match; source has later changes |
-| battle-at-zany-gate.love | 17959108 | `7f6aa6fe42c430e37274e511e275403e270e09d34e91ad98add35114253bae79` | Release battle-at-zany-gate/v1.5.0 in arcade-game-pack, installed 2026-12-27 |
+| battle-at-zany-gate.love | 19037767 | `32bde7d757b82a5b72f5cf55fe5681096c063cdda0b184eddc501a534809862c` | Release battle-at-zany-gate/v1.6.0 in arcade-game-pack, installed 2026-12-28 |
 | cobalt-sweep.love | 17715873 | `188dd24d2ed3b600a75737ce3ded3e0e489fb590bcdeaa0714dfa4784f680d46` | Release cobalt-sweep/v2.3.0 in arcade-game-pack, installed 2026-12-28 |
 | love-audio-test.love | 787159 | `5eb7587eb1fec9e28ea04b55e2b8edebdd16b87387ff1392ef8fe37f168d2883` | Exact repository release and packaged Lua source match |
 | love2d-test.love | 3340 | `d5789820d542458c1ba1b6990b6fc657f2d97acd17e59b85e7eec3195d1c932f` | No matching artifact in six repositories; embedded main.lua recovered |
@@ -39,6 +39,6 @@ The five current LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core, T
 
 The rebuilt LÖVE games have test hooks that do nothing unless a `ZC_...` environment variable is set: computer players, fixed scenes, seeds and a frame rate log. Each game's GAME.md lists them.
 
-Highest filename versions present: Dots v0.3, Battle v0.19, Bird v0.0.11, Sing v0.8. Lower versions remain installed and may be selectable; retain them. Do not label the highest filename as the latest release without source/build evidence. love2d-test.love lacks repository provenance, but its Lua source is recoverable and privately backed up.
+Highest filename versions present: Dots v0.4, Battle v0.19, Bird v0.0.11, Sing v0.8. Lower versions remain installed and may be selectable; retain them. Do not label the highest filename as the latest release without source/build evidence. love2d-test.love lacks repository provenance, but its Lua source is recoverable and privately backed up.
 
 The Pi also contains a standalone DotsAdventure.pck in its home directory and many archived game versions. Complete local backup copies exist for the modern small packages, ZanySing v0.8 and custom scripts/configuration. The bulk asset archive is incomplete and is not a valid restore source.
