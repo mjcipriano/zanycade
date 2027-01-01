@@ -150,7 +150,9 @@ def fonts(faces):
         c=chr(o);w=max(1,round(f.getlength(c)))
         if f.getmask(c).getbbox() is None or f.getmask(c).size==f.getmask('\uffff').size and bytes(f.getmask(c))==bytes(f.getmask('\uffff')):continue
         w=adv(c,17);im=Image.new('1',(w,H));d=ImageDraw.Draw(im);d.fontmode='1';bang(d,0,7.5,1,17) if c=='!' else d.text((0,7.5),c,font=f,fill=1,anchor='lm');B[c]=[w]+[sum((1 if im.getpixel((x,y)) else 0)<<(w-1-x) for x in range(w)) for y in range(H)]
-    out=dict(small=S,big=B,faces={})
+    import panel_icons as Q
+    I=Q.icons();letters=''.join(Q.PAL);out=dict(small=S,big=B,faces={},sizes=sizes(S),palette={k:'%02x%02x%02x'%v for k,v in Q.PAL.items()},icons=I,systems=Q.SYSTEMS,games=Q.GAMES,kinds=Q.KINDS,short=Q.SHORT,tint=Q.TINT)
+    for k in list(Q.SYSTEMS.values())+[k for _,k in Q.GAMES+Q.KINDS]:assert k in I,k
     if faces:
         sh=Image.open(faces).convert('RGBA');n=sh.width//10
         for i,k in enumerate(NAMES):
@@ -158,6 +160,36 @@ def fonts(faces):
     return out
 sys.path.insert(0,ROOT)
 from gifs96 import gif
+def sizes(S):
+    """letters for names, from large to small: {name: {letter: [width, rows...]}}, every row list starts at the top of the capitals; 'tall' tells their height"""
+    out={};chars=[chr(o) for o in list(range(33,127))+list(range(161,256))]
+    def crop(im):return [[1 if im.getpixel((x,y)) else 0 for x in range(im.width)] for y in range(im.height)]
+    def keep(name,G,tall,gap):out[name]=dict(tall=tall,gap=gap,g={c:[len(r[0])]+[sum(v<<(len(l)-1-x) for x,v in enumerate(l)) for l in r] for c,r in G.items()})
+    for px in(23,21,19,17,15,13):                               # Lilita One
+        f=ImageFont.truetype(FONT,px);a=f.getbbox('H',anchor='ls');tall=-a[1];G={}
+        for c in chars:
+            if c!='?' and bytes(f.getmask(c,mode='1'))==bytes(f.getmask('\uffff',mode='1')):continue
+            w=max(1,round(f.getlength(c)));im=Image.new('1',(w,min(16,tall+3)));d=ImageDraw.Draw(im);d.fontmode='1'
+            if c=='!':t=max(2,px//8);w=t+2;im=im.resize((w,im.height));im.paste(0,(0,0,w,im.height));d=ImageDraw.Draw(im);d.rectangle((1,0,t,tall-t-2),fill=1);d.rectangle((1,tall-t,t,tall-1),fill=1)
+            else:d.text((0,tall),c,font=f,fill=1,anchor='ls')
+            G[c]=crop(im)
+        keep('lilita%d'%px,G,tall,0)
+    def rows(file,below):                                       # X11: from the top of the H, as many rows below the line as wanted, nothing empty at the sides
+        X=x11(file+'.pcf.gz');P={}
+        for c in chars:
+            g=X.get(ord(c))
+            if g:(dx,dy),(x0,y0,x1,y1),_,im=g;k=Image.new('1',(dx,40));k.paste(im.convert('1'),(x0,20+y0));P[c]=crop(k)
+        ink=[y for y in range(40) if any(P['H'][y])];a,b=min(ink),max(ink)+1;G={}
+        for c,r in P.items():
+            xs=[x for x in range(len(r[0])) if any(l[x] for l in r)]
+            if xs:
+                if any(any(l) for l in r[:a]) and c.upper() in P and ord(c)>191:continue                     # an accent above a capital has no room
+                G[c]=[l[min(xs):max(xs)+1] for l in r[a:b+below]]
+        return G,b-a
+    for name,file in(('bold10','7x14B'),('bold9','6x13B')):G,n=rows(file,2);keep(name,G,n,1)
+    G,n=rows('6x10',1);keep('thin7',G,n,1);fat={}
+    for c,r in G.items():w=len(r[0]);fat[c]=[[1 if(x<w and l[x]) or(0<x and l[x-1]) else 0 for x in range(w+1)] for l in r]          # every stroke twice as wide
+    keep('fat7',fat,n,1);G,n=rows('5x7',1);keep('thin6',G,n,1);G,n=rows('4x6',1);keep('tiny5',G,n,1);return out
 def main():
     faces=sys.argv[1] if len(sys.argv)>1 else None;show=sys.argv[2] if len(sys.argv)>2 else None
     json.dump(fonts(faces),open(ROOT+'fonts.json','w'),separators=(',',':'),ensure_ascii=True);index={};keep=set();rows=[]

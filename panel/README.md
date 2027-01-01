@@ -36,7 +36,13 @@ From another computer with an ssh login: `tools/panel.py say ...`, and `tools/pa
 
 ## While somebody browses in the menu
 
-EmulationStation 2.9.6, the version on the cabinet, tells nobody what is selected. Later versions can start a script for every move, which is slow on a Raspberry Pi. So the cabinet has the same 2.9.6 with a small addition, `menu/emulationstation-2.9.6.patch`: when the selection changes it drops one note, without a script and without waiting. The panel shows the name, year, maker and number of players; 45 seconds after the last move the idle show comes back.
+EmulationStation 2.9.6, the version on the cabinet, tells nobody what is selected. Later versions can start a script for every move, which is slow on a Raspberry Pi. So the cabinet has the same 2.9.6 with a small addition, `menu/emulationstation-2.9.6.patch`: when the selection changes it drops one note, without a script and without waiting. The panel shows one picture that stands still; 45 seconds after the last move the idle show comes back.
+
+![Names and symbols](names.png)
+
+- The name is as large as it fits. A little longer: year and maker in small type below it. Still longer: two halves, broken at a dash or colon if there is one.
+- Beside it stands a symbol: one for every system, a character for about 50 well-known games and series, else one for the kind of game (from the game lists) if the name keeps its size.
+- All 86 symbols are drawn in `tools/panel_icons.py`, one letter per lamp, together with the lists that say which name gets which. After a change run `tools/build_panel_art.py`.
 
 Build it on the cabinet from commit `723935d` of [RetroPie/EmulationStation](https://github.com/RetroPie/EmulationStation) with the patch: `cmake . -DFREETYPE_INCLUDE_DIRS=/usr/include/freetype2/ -DRPI=On -DUSE_GLES1=On && nice make -j2` (about half an hour), then `menu/swap.sh emulationstation`. `menu/swap.sh --back` restores the original, which is kept beside it. An update of EmulationStation through RetroPie-Setup replaces it; then only the browsing is missing.
 

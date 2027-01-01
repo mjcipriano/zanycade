@@ -25,7 +25,7 @@ def colour(c,d='white'):
     return COL[d]
 class Art:
     def __init__(s):
-        f=json.load(open(HERE+'/fonts.json',encoding='utf-8'));s.small,s.big=f['small'],f['big'];s.faces={k:bytes.fromhex(v) for k,v in f['faces'].items()};s.gifs=json.load(open(HERE+'/gifs/index.json'))
+        f=json.load(open(HERE+'/fonts.json',encoding='utf-8'));s.small,s.big=f['small'],f['big'];s.sizes=f['sizes'];s.pal={k:bytes.fromhex(v) for k,v in f['palette'].items()};s.icons=f['icons'];s.systems=f['systems'];s.short=f['short'];s.tints=f['tint'];s.games=[(re.compile(a),b) for a,b in f['games']];s.kinds=[(re.compile(a),b) for a,b in f['kinds']];s.faces={k:bytes.fromhex(v) for k,v in f['faces'].items()};s.gifs=json.load(open(HERE+'/gifs/index.json'))
     def width(s,t,big):return sum((s.big[c][0] if big else s.small[c][0]+1) if c in(s.big if big else s.small) else (5 if big else 3) for c in t)-(0 if big else 1 if t else 0)
     def put(s,fb,x,y,t,col,big=False):
         F=s.big if big else s.small
@@ -37,6 +37,24 @@ class Art:
                         for xx in range(g[0]):
                             if r>>(g[0]-1-xx)&1 and 0<=x+xx<W:k=((y+yy)*W+x+xx)*3;fb[k:k+3]=q
             x+=(g[0]+(0 if big else 1)) if g else (5 if big else 3)
+    def wide(s,t,n):
+        F=s.sizes[n];return sum((F['g'][c][0]+F['gap']) if c in F['g'] else max(2,F['tall']//3) for c in t)-F['gap'] if t else 0
+    def icon(s,fb,x,k,turned=False):
+        I=s.icons[k];y=(H-len(I))//2
+        for j,r in enumerate(I):
+            for i,c in enumerate(r[::-1] if turned else r):
+                if c!='.' and 0<=x+i<W:q=((y+j)*W+x+i)*3;fb[q:q+3]=s.pal[c]
+    def line(s,fb,y,t,n,col,a=0,b=W):                                   # in the middle; y: where the capitals begin
+        F=s.sizes[n];x=a+(b-a-s.wide(t,n)+1)//2;q=bytes(col)
+        for c in t:
+            g=F['g'].get(c)
+            if g:
+                for i,r in enumerate(g[1:]):
+                    if r and 0<=y+i<H:
+                        for b in range(g[0]):
+                            if r>>(g[0]-1-b)&1 and 0<=x+b<W:k=((y+i)*W+x+b)*3;fb[k:k+3]=q
+                x+=g[0]+F['gap']
+            else:x+=max(2,F['tall']//3)
     def box(s,fb,x1,y1,x2,y2,col):
         x1,x2=max(0,x1),min(W-1,x2)
         for y in range(max(0,y1),min(H-1,y2)+1):
@@ -52,9 +70,49 @@ class Art:
 def clean(t):
     t=re.sub('[\u0100-\u024f]',lambda m:unicodedata.normalize('NFD',m.group())[0],str(t))         # letters the small type does not have
     return re.sub(r'\s+',' ',str(t).replace('\u2019',"'").replace('\u2013','-')).strip()[:90]
+GREAT,UPPER,HALF=('lilita23','lilita21','lilita19','lilita17'),('lilita13','bold10','bold9'),('fat7','thin7','thin6','tiny5')
+def words(art,t,info,room):
+    """how a name is set best in so many lamps: ('one', size, name), ('info', size, name, line below) or ('two', size, upper, lower)"""
+    tall=lambda n:art.sizes[n]['tall'];fits=lambda s,L:next((n for n in L if s and art.wide(s,n)<=room),None)
+    n=fits(t,GREAT) or fits(t,('lilita15',) if info else ('lilita15',)+UPPER)
+    if n:return ('one',n,t)
+    n=fits(t,UPPER)
+    if n:
+        while info and art.wide(info,'tiny5')>room:info=info.rpartition(' ')[0] or info[:-1]
+        return ('info',n,t,info)
+    w=t.split(' ');ends=lambda a,b:(re.sub(r'\s*[-:,~/]+$','',a),re.sub(r'^[-:,~/]+\s*','',b))     # a dash or colon at the break says nothing
+    cuts=[(ends(' '.join(w[:i]),' '.join(w[i:])),bool(re.search(r'[:~-]$',w[i-1]) or re.match(r'[~-]$',w[i]))) for i in range(1,len(w))] or [((t,''),False)]
+    for n in HALF:
+        size=lambda q:max(art.wide(q[0][0],n),art.wide(q[0][1],n));good=[q for q in cuts if size(q)<=room]
+        if good:return ('two',n)+min(good,key=lambda q:(not q[1],size(q)))[0]      # between title and subtitle, else where both are about equally long
+    a=b=''
+    while w and art.wide((a+' '+w[0]).strip(),n)<=room:a=(a+' '+w.pop(0)).strip()
+    while w and art.wide((b+' '+w[0]).strip(),n)<=room:b=(b+' '+w.pop(0)).strip()
+    a,b=ends(a or t[:room//4],b);return ('cut',n,a,ends(b,'')[0])
+def rank(w):return {'one':0,'info':5,'two':10,'cut':20}[w[0]]+(GREAT+('lilita15',)+UPPER+HALF).index(w[1])%8
+def name(art,t,info,c,ci,icon='',own=False):
+    """one picture that stands still: the name as large as it fits, a symbol beside it where there is room. For one of its own (a system, a well-known game) the name may become a little smaller, for the symbol of a kind it may not"""
+    fb=bytearray(W*H*3);t=re.sub(r'\s+([:,!?])',r'\1',t);plain=words(art,t,info,W);best,many=plain,0
+    if icon in art.icons:
+        iw=len(art.icons[icon][0])
+        for m in(1,2):
+            w=words(art,t,info,W-m*(iw+2))
+            if w[1:]==best[1:] if m==2 or not own else w[0]==plain[0] and w[1]!='tiny5' or plain[0]=='one' and w[0]=='info' or w[0]=='two' and w[1]=='fat7' and(plain[0]=='info' or own=='system' or art.sizes[plain[1]]['tall']<12):best,many=w,m
+            else:break
+    n=best[1];tall=art.sizes[n]['tall'];width=max(art.wide(x,n) for x in best[2:4] if best[0]!='info' or x is best[2])
+    if best[0]=='info':width=max(width,art.wide(best[3],'tiny5'))
+    a,b=0,W
+    if many:
+        gap=min(6,max(2,(W-many*iw-width)//(many+1)));x=(W-many*iw-many*gap-width)//2;x=max(0,x);art.icon(fb,x,icon);a=x+iw+gap;b=a+width
+        if many==2:art.icon(fb,min(W-iw,b+gap),icon,own!='system')
+    if best[0]=='one':art.line(fb,(H-tall)//2,t,n,c,a,b)
+    elif best[0]=='info':art.line(fb,(10-tall)//2 if best[3] else (H-tall)//2,t,n,c,a,b);best[3] and art.line(fb,11,best[3],'tiny5',ci,a,b)
+    else:art.line(fb,(7-tall)//2+(tall<7),best[2],n,c,a,b);art.line(fb,9+(7-tall)//2,best[3],n,c,a,b)
+    return bytes(fb)
 def paint(art,v):
     """a picture from a note: bytes, or None when it has to run through (too long)"""
     fb=bytearray(W*H*3);t=v.get('t')
+    if t=='name':return name(art,clean(v.get('s','')),clean(v.get('i','')),colour(v.get('c')),colour(v.get('ci')),v.get('k',''),v.get('own',False))
     if t=='text':
         s=clean(v.get('s',''));x=art.face(fb,v.get('face'),0);w=art.width(s,True);col=[colour(c) for c in RAIN] if v.get('c')=='rainbow' else colour(v.get('c'))
         if w<=W-x:art.put(fb,x+(W-x-w)//2,0,s,col,True);return bytes(fb)
@@ -115,7 +173,7 @@ def rects(a,b,most):
 class Desk:
     """What should be on the panel. Knows nothing about Bluetooth."""
     def __init__(s,art):
-        s.art,s.cv=art,threading.Condition();s.say=s.flash=s.scene=s.game=s.pick=None;s.app,s.seen,s.saver,s.n,s.free=None,0,False,0,0;s.best={};s.t0=time.time();s.next_look=0
+        s.art,s.cv=art,threading.Condition();s.say=s.flash=s.scene=s.game=s.pick=None;s.kind={};s.app,s.seen,s.saver,s.n,s.free=None,0,False,0,0;s.best={};s.t0=time.time();s.next_look=0
         try:s.best=json.load(open(KEEP)).get('best',{})
         except(OSError,ValueError):pass
         try:
@@ -168,7 +226,9 @@ class Desk:
         elif k=='saver':
             if bool(m.get('on'))==s.saver:return False
             s.saver=bool(m.get('on'));s.t0=t;s.pick=None
-        elif k=='pick':s.pick=s.layer(s.browse([clean(x) for x in m['w']]),BROWSE);s.saver=False;s.t0=t+BROWSE
+        elif k=='pick':
+            s.n+=1;s.pick=dict(v=s.browse([clean(x) for x in m['w']]),n=s.n,t=t,end=t+BROWSE)      # not painted here: of twenty names that race by only some are ever shown
+            s.saver=False;s.t0=t+BROWSE
         elif k=='best':                                         # {"k":"best","app":"zany-party","rows":[["AAA","1200"],...]} for the idle show
             a,r=str(m['app']),[[clean(x[0])[:12],clean(x[1])[:12]] for x in m['rows'][:3]]
             if a not in OURS:raise ValueError('who?')
@@ -196,38 +256,40 @@ class Desk:
             g=x[x.rfind('<game',0,i):x.find('</game>',i)]
             def f(n):q=re.search('<%s>(.*?)</%s>'%(n,n),g,re.S);return unescape(q.group(1),{'&quot;':'"','&apos;':"'"}).strip() if q else ''
             name,year,by=f('name') or name,f('releasedate')[:4],f('developer') or f('publisher');break
-        name=s.bare(name) or stem;c=s.tint(name)
-        V=[{'t':'text','s':name.upper(),'c':c,'run':1,'secs':20}]
-        if by or year.strip('0'):V.append({'t':'lines','a':s.art.fit(by.upper() or system.upper(),W),'b':year if year.strip('0') and by else system.upper(),'ca':'white','cb':c,'secs':6})
-        return V
+        return s.card(name,year,by,system)
     @staticmethod
     def bare(name):return re.sub(r'\s*[\(\[].*?[\)\]]','',name.split(' / ')[0]).strip() or name
     @staticmethod
     def tint(name):return RAIN[int(hashlib.md5(name.encode()).hexdigest(),16)%8]
-    def pages(s,t,c,secs):
-        """a name as pictures that stand still, so that it is there at once and nothing is written to the panel's memory"""
-        if s.art.width(t,True)<=W:return [{'t':'text','s':t,'c':c,'secs':secs}]
-        L=[''];most=W
-        for w in t.split(' '):
-            n=(L[-1]+' '+w).strip()
-            if s.art.width(n,False)<=most or not L[-1]:L[-1]=n
-            else:L.append(w)
-        if len(L)==2 and paint(s.art,{'t':'text','s':t}):return [{'t':'text','s':t,'c':c,'secs':secs}]      # cut where both halves are about equally long
-        return [{'t':'lines','a':L[i],'b':(L+[''])[i+1],'ca':c,'cb':c,'secs':secs if i==0 else 2.5} for i in range(0,min(len(L),6),2)]
+    def card(s,name,year='',by='',system='',kind='game'):
+        n=s.bare(name).upper();return [{'t':'name','s':n or '?','i':((year if year.strip('0') else '')+' '+by.upper()).strip(),'c':s.tint(n),'ci':'white',**s.symbol(system,n,kind)}]
+    def symbol(s,system,n,kind):
+        if kind=='system':k=s.art.systems.get(system);return dict(k=k,own='system',c=s.art.tints.get(k) or s.tint(n)) if k else {}
+        if kind!='game':return {}
+        k=next((k for r,k in s.art.games if r.search(n)),None)
+        if k:return dict(k=k,own=True,c=s.art.tints.get(k) or s.tint(n))
+        k=s.kind.get(n);return dict(k=k) if k else {}
+    def learn(s):
+        """what kind of game each one is, from the game lists; the menu does not tell. Runs beside everything else"""
+        import glob
+        from xml.sax.saxutils import unescape
+        K={}
+        for d in LISTS:
+            for f in glob.glob(d+'*/gamelist.xml'):
+                try:x=open(f,encoding='utf-8',errors='replace').read()
+                except OSError:continue
+                for g in x.split('</game>'):
+                    a,b=g.find('<name>'),g.find('<genre>')
+                    if a<0 or b<0:continue
+                    v=unescape(g[b+7:g.find('</genre>',b)],{'&apos;':"'"});k=next((k for r,k in s.art.kinds if r.search(v)),None)
+                    if k:K[clean(s.bare(unescape(g[a+6:g.find('</name>',a)],{'&quot;':'"','&apos;':"'"}))).upper()]=k
+                time.sleep(.05)
+        s.kind=K;log('the kinds of',len(K),'games')
     def browse(s,w):
         kind,w=w[0],w[1:]+['']*6
-        if kind=='system':
-            name=w[1] or w[0];n=int(w[2]) if w[2].isdigit() else 0;V=s.pages(name.upper(),s.tint(w[0]),2.5)
-            return V+([{'t':'text','s':'{:,} GAME{}'.format(n,'' if n==1 else 'S'),'c':'white','secs':2}] if n else [])
+        if kind=='system':return s.card(s.art.short.get(w[0]) or w[1] or w[0],system=w[0],kind='system')
         if kind not in('game','folder'):raise ValueError('pick what?')
-        name=s.bare(w[1]).upper();c=s.tint(s.bare(w[1]));V=s.pages(name or '?',c,3.5)
-        if kind=='game':
-            year,by,players=w[2] if w[2].strip('0') else '',w[3].upper(),w[4]
-            if len(V)==1 and V[0]['t']=='lines' and not V[0]['b'] and(year or by):V[0].update(b=s.art.fit((year+' '+by).strip(),W),cb='white')      # one line is free
-            elif year or by:V.append({'t':'lines','a':s.art.fit(by or 'YEAR',W),'b':year,'ca':'white','cb':c,'secs':2.5})
-            m=re.search(r'(\d+)\s*$',players)
-            if m and int(m.group(1))>1:V.append({'t':'text','s':'1 TO %s PLAYERS'%m.group(1) if int(m.group(1))>2 else '2 PLAYERS','c':'cyan','secs':2})
-        return V
+        return s.card(w[1],w[2],w[3],w[0],kind)
     def idle(s):
         L=[{'t':'anim','n':'logo','secs':21.8},{'t':'anim','n':'start','secs':4.5},{'t':'clock','secs':6}]
         if s.saver:
@@ -360,7 +422,7 @@ class Link(threading.Thread):
         if s.p.text_show(slot,C):return True
         T[:]=[x for x in T if x[0]!=k];s.save();return False
 def main():
-    u=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);u.bind(('127.0.0.1',PORT));art=Art();desk=Desk(art);link=Link(desk);link.start();log('listening on',PORT)
+    u=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);u.bind(('127.0.0.1',PORT));art=Art();desk=Desk(art);link=Link(desk);link.start();threading.Thread(target=desk.learn,daemon=True).start();log('listening on',PORT)
     def quit_(*a):
         link.stop=True;raise SystemExit
     signal.signal(signal.SIGTERM,quit_)
