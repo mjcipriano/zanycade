@@ -58,7 +58,9 @@ Game implementation lives in the linked repositories; this repository records it
 |---|---|---|
 | Cobalt Sweep | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
 | Pocket Heist | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
-| Zany Party (32 mini-games, 1 to 6 players) | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
+| Zany Party (42 mini-games, 1 to 6 players) | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
+| Zany Sing (karaoke videos and karaoke CDs, phones join in) | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
+| Zany Jukebox (music library, phones join in) | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
 | The Battle at Zany Gate (1 to 6 players) | LÖVE | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
 | Wardens of the Core | Separate Godot and LÖVE versions | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |
 | LOVE Audio Test | LÖVE diagnostic | [arcade-game-pack](https://github.com/mjcipriano/arcade-game-pack) |

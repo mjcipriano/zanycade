@@ -23,11 +23,13 @@ Verified live 2026-12-13; the current LÖVE games and Dots Adventure v0.4 2026-1
 | love2d-test.love | 3340 | `d5789820d542458c1ba1b6990b6fc657f2d97acd17e59b85e7eec3195d1c932f` | No matching artifact in six repositories; embedded main.lua recovered |
 | pocket-heist.love | 13461406 | `7104949dae97835f41418caf32398bc2abe8070a868c0846a6e14b20ca8a9fb2` | Release pocket-heist/v1.4.0 in arcade-game-pack, installed 2026-12-28 |
 | wardens-of-the-core-love.love | 19162279 | `1537a3f78304cf50e023c1c1e1bf3cc255f9f85ee5629b81a7b88d7f9975d24f` | Release wardens-of-the-core-love/v1.5.0 in arcade-game-pack, installed 2026-12-28 |
-| zany-party.love | 25462488 | `c8c9ed811967909afa9f03faa026dc563a76cbd89e6decc94ab3b5aa01c31b02` | Release zany-party/v1.0.0 in arcade-game-pack, installed 2026-12-28 |
+| zany-jukebox.love | 25559990 | `181112d33f1a62cfc843b9f8c329bcae1041c779e51c3806f33cf94522abfd14` | Release zany-jukebox/v1.0.0 in arcade-game-pack, installed 2027-01-01 |
+| zany-party.love | 29874632 | `745041981c6b1ab809db31fe1971535f2cd21a4147cea06773c4f67e315741a4` | Release zany-party/v1.1.0 in arcade-game-pack, installed 2026-12-31 |
+| zany-sing.love | 12822550 | `3656c3e97c59e75102a814a5c27a23961b3181fcec368f46fdc4b954b71093f3` | Release zany-sing/v1.0.0 in arcade-game-pack, installed 2027-01-01 |
 
 ## Confirmed drift and defects
 
-The five current LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core, The Battle at Zany Gate, Zany Party), Godot Wardens and LOVE Audio Test match repository release files exactly. The versions installed before 2026-12-25 are kept on the cabinet in `~/.local/share/zanycade/love-backups/`; copying one back over the file in `~/RetroPie/roms/love/` restores it.
+The seven current LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core, The Battle at Zany Gate, Zany Party, Zany Sing, Zany Jukebox), Godot Wardens and LOVE Audio Test match repository release files exactly. The versions installed before 2026-12-25 are kept on the cabinet in `~/.local/share/zanycade/love-backups/`; copying one back over the file in `~/RetroPie/roms/love/` restores it.
 
 **Godot Wardens is stale relative to source.** The ZIP has not changed since import commit 7dd0db4. Current source differs in Main.gd, GameRules.gd and balance_contract.gd: 411 additions and 49 deletions. These include rendering/performance and special-effects changes. A matching release hash does not mean matching current source. Rebuild and hardware-test in a later phase; do not overwrite the installed build now.
 

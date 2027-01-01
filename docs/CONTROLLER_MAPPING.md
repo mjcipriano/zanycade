@@ -60,3 +60,5 @@ The [wiring trace](WIRING_TRACE.md) matches player stations, photographed button
 ## More than four players
 
 The Battle at Zany Gate and Zany Party take six. Players 5 and 6 use a USB or Bluetooth game pad, or a phone: the game serves a controller page to browsers on the home network while it runs, and shows a code to scan. No program has to be installed on the phone or the cabinet.
+
+Zany Sing and Zany Jukebox serve a page in the same way. There a phone searches songs, adds them to the list and works as a remote control; up to 40 phones can take part.
