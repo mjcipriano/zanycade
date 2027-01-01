@@ -70,6 +70,7 @@ d=drawn(C('game','x','Teenage Mutant Hero Turtles and the Extraordinarily Long A
 desk.note(b'pick\tgame\tnes\t'+'Pok\u00e9mon \u65e5\u672c'.encode()+b'\t\t\t');ok('letters it does not know do no harm',desk.pick and link.is_alive());desk.note(b'pick');desk.note(b'pick\tgame');desk.note(b'pick\tnonsense\tx')
 desk.note(b'start\tarcade\tx\t/x/sf2.zip');ok('a game that starts goes before',desk.want()[0].startswith('game'));desk.note(b'end');desk.note(b'pick\tfolder\tnes\tHomebrew');desk.pick['end']=0;ok('after a while the idle show',desk.want()[0].startswith('idle'));desk.note(b'pick\tgame\tnes\tX');desk.note(b'saver\t1');ok('and the screensaver has its own',desk.want()[0].startswith('idleTrue'.replace('True','1')))
 Fake.on=False;ok('a panel that stays away: it looks whether the chip still answers',until(lambda:len(asked)>0,3));Fake.on=True;until(lambda:link.key,3)
+say(k='bye');desk.game=desk.pick=None;desk.saver=False;Z.Desk.video=staticmethod(lambda:True);desk.next_video=0;ok('a video of the screensaver is noticed from outside',desk.want()[0].startswith('idle1'));Z.Desk.video=staticmethod(lambda:False);desk.next_video=0;ok('and its end',desk.want()[0].startswith('idle0'))
 import random;r=random.Random(3)
 for i in range(300):
     a=bytearray(Z.paint(art,{'t':'score','p':[['P%d'%j,r.randint(0,999),r.choice(Z.RAIN)] for j in range(r.randint(1,6))]}));b=Z.paint(art,{'t':'bar','s':'X','v':r.random()}) if i%2 else Z.paint(art,{'t':'text','s':str(r.randint(0,9999))})

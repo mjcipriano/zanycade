@@ -1,6 +1,6 @@
 #!/bin/bash
 # On the cabinet, as pi, from the folder with these files: puts them to /home/pi/zanycade-panel, starts the service and adds one line each to
-# RetroPie's start and end hooks, and small scripts for EmulationStation's events. Run again after a change. Undo: install.sh --remove
+# RetroPie's start and end hooks. Run again after a change. Undo: install.sh --remove
 set -e
 D=/home/pi/zanycade-panel; C=/opt/retropie/configs/all; B=/home/pi/.local/share/zanycade/panel/before; ES=/home/pi/.emulationstation/scripts
 LINE_S="bash $D/tell start \"\$1\" \"\$2\" \"\$3\"   # LED panel"; LINE_E="bash $D/tell end   # LED panel"
@@ -15,9 +15,7 @@ for f in onstart onend; do
   h=$C/runcommand-$f.sh; [ -e $B/runcommand-$f.sh ] || cp -p $h $B/
   grep -q '# LED panel$' $h || { [ $f = onstart ] && l=$LINE_S || l=$LINE_E; printf '%s\n' "$l" | cat - $h > $B/new; cat $B/new > $h; rm $B/new; }
 done
-for e in screensaver-start:saver:1 screensaver-stop:saver:0 sleep:saver:1 wake:saver:0; do
-  IFS=: read -r ev w v <<< "$e"; mkdir -p $ES/$ev; printf '#!/bin/bash\nbash %s/tell %s %s\n' $D $w $v > $ES/$ev/zanypanel.sh; chmod +x $ES/$ev/zanypanel.sh
-done
+rm -f $ES/*/zanypanel.sh      # an earlier version had scripts at the screensaver's events: they freeze the menu, see README.md
 sudo cp $D/zanypanel.service /etc/systemd/system/; sudo systemctl daemon-reload; sudo systemctl enable zanypanel 2>/dev/null; sudo systemctl restart zanypanel
 echo installed
 [ -s /home/pi/.local/share/zanycade/panel/address ] || echo "now tell it which panel: $D/panel find"

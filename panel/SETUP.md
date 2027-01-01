@@ -10,7 +10,7 @@ For a Raspberry Pi 3B with RetroPie on Raspbian Buster (Python 3.7), user `pi` w
    ssh pi@CABINET 'cd panel-new && bash install.sh'
    ```
 
-   This puts everything into `/home/pi/zanycade-panel`, starts the service `zanypanel` now and at every start, adds one line to `runcommand-onstart.sh` and `runcommand-onend.sh`, and a small script for four events of EmulationStation.
+   This puts everything into `/home/pi/zanycade-panel`, starts the service `zanypanel` now and at every start and adds one line each to `runcommand-onstart.sh` and `runcommand-onend.sh`.
 3. **Which panel:** `/home/pi/zanycade-panel/panel find`. It writes the Bluetooth address to `~/.local/share/zanycade/panel/address`. The first time the service sends its 20 animations to the panel; that takes about a minute.
 4. **Browsing in the menu** needs the changed EmulationStation 2.9.6. The finished program for this cabinet is here; the source is the patch beside it:
 
@@ -39,7 +39,7 @@ Our own games tell the panel by themselves what goes on; they bring what they ne
 | Port for notes | 8421, or `PANEL_PORT` |
 | Patience of the Bluetooth line | `radio.sh`, 3 seconds |
 
-`installed/` holds the hooks, scripts and the service file as they are on the cabinet.
+`installed/` holds the hooks and the service file as they are on the cabinet.
 
 ## When something is wrong
 
@@ -48,4 +48,5 @@ Our own games tell the panel by themselves what goes on; they bring what they ne
 | The panel keeps an old picture | `./panel how`. If `panel` is false for more than a minute: `journalctl -u zanypanel`, `dmesg | grep -i bluetooth`. A hung chip is reset by the service itself; by hand: `sudo sh revive.sh` |
 | `panel` is false, the radio is fine | Is the phone app connected? Is the panel on? |
 | Animations are missing or old | They are sent again when the service starts |
+| The menu does not react while a video plays | `pkill -x omxplayer.bin`. There must be no scripts in `~/.emulationstation/scripts/screensaver-*`, see [README](README.md) |
 | Take it all out | `bash install.sh --remove`, `bash menu/swap.sh --back` |

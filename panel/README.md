@@ -35,7 +35,9 @@ From another computer with an ssh login: `tools/panel.py say ...`, and `tools/pa
 | `revive.sh` | Switches a hung Bluetooth chip (Raspberry Pi 3B) off and on. The service calls it by itself |
 | `test_zanypanel.py` | Checks the service with a pretend panel that is switched off at the worst moments |
 
-`install.sh` adds one line each to RetroPie's `runcommand-onstart.sh` and `runcommand-onend.sh` (marked `# LED panel`), and a small script for each of EmulationStation's events `screensaver-start`, `screensaver-stop`, `sleep` and `wake`. The former files are kept in `~/.local/share/zanycade/panel/before/`. Event scripts need no restart of the menu.
+`install.sh` adds one line each to RetroPie's `runcommand-onstart.sh` and `runcommand-onend.sh` (marked `# LED panel`). The former files are kept in `~/.local/share/zanycade/panel/before/`.
+
+**Never put a script at EmulationStation's events `screensaver-start`, `screensaver-stop`, `sleep` or `wake`.** When any child of EmulationStation 2.9.6 ends, its signal handler (`catch_child` in `VideoPlayerComponent.cpp`) waits until one of its children ends. If the screensaver's video is playing in an endless loop at that moment, the menu hangs: the video or a black picture stays, and no button works. Ending `omxplayer.bin` frees it. The service therefore looks for the running player itself.
 
 ## While somebody browses in the menu
 
@@ -44,7 +46,7 @@ EmulationStation 2.9.6, the version on the cabinet, tells nobody what is selecte
 ![Names and symbols](names.png)
 
 - The name is as large as it fits. A little longer: year and maker in small type below it. Still longer: two halves, broken at a dash or colon if there is one.
-- Beside it stands a picture. 2,559 drawings in `tools/panel_library.txt` cover 2,877 names, one letter per lamp; after a change run `tools/build_panel_library.py`. Systems, about 50 well-known series and the symbols for kinds of games are in `tools/panel_icons.py` (then `tools/build_panel_art.py`). A game that is in neither gets the symbol of its kind from the game lists, if the name keeps its size.
+- Beside it stands a picture. Our own games, MakeCode, ports and the RetroPie menu have theirs in `tools/panel_icons.py`. 2,559 drawings in `tools/panel_library.txt` cover 2,877 names, one letter per lamp; after a change run `tools/build_panel_library.py`. Systems, about 50 well-known series and the symbols for kinds of games are in `tools/panel_icons.py` (then `tools/build_panel_art.py`). A game that is in neither gets the symbol of its kind from the game lists, if the name keeps its size.
 - Everything was drawn by hand as text, with a picture of the running game as the model. For some games after films or comics an object stands for the game instead of the character.
 
 Build it on the cabinet from commit `723935d` of [RetroPie/EmulationStation](https://github.com/RetroPie/EmulationStation) with the patch: `cmake . -DFREETYPE_INCLUDE_DIRS=/usr/include/freetype2/ -DRPI=On -DUSE_GLES1=On && nice make -j2` (about half an hour), then `menu/swap.sh emulationstation`. `menu/swap.sh --back` restores the original, which is kept beside it. An update of EmulationStation through RetroPie-Setup replaces it; then only the browsing is missing.

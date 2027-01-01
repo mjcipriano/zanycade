@@ -109,7 +109,7 @@ Direct `.sh` launchers and MakeCode's direct launcher have their own paths; do n
 | Runcommand start | BGM `-s`, `pkill -STOP mpg123`, game log entry, `setLedByGame.py` with system/emulator/ROM arguments, joystick-selection `js-onstart.sh` |
 | Runcommand end | BGM `-p`, `pkill -STOP mpg123`, log entry, `setLedByGame.py emulationstation emulationstation emulationstation` |
 
-The first line of each hook tells the [LED panel](../panel/README.md) which game starts or that it has ended. EmulationStation does the same for its screensaver, through `~/.emulationstation/scripts/<event>/zanypanel.sh`; such scripts work without a restart of the menu. The panel's service is `zanypanel.service`, its files are in `/home/pi/zanycade-panel`.
+The first line of each hook tells the [LED panel](../panel/README.md) which game starts or that it has ended. Scripts at EmulationStation's screensaver events freeze the menu and must not be used, see the panel's page. The panel's service is `zanypanel.service`, its files are in `/home/pi/zanycade-panel`.
 
 Both hooks contain `pkill -STOP mpg123`; this is the installed behavior, not a verified music-resume prescription. Preserve the BGM directory and hooks together. Audio behavior needs a listening/game-launch test after restoration.
 

@@ -192,7 +192,7 @@ def rects(a,b,most):
 class Desk:
     """What should be on the panel. Knows nothing about Bluetooth."""
     def __init__(s,art):
-        s.art,s.cv=art,threading.Condition();s.say=s.flash=s.scene=s.game=s.pick=None;s.kind={};s.app,s.seen,s.saver,s.n,s.free=None,0,False,0,0;s.best={};s.t0=time.time();s.next_look=0
+        s.art,s.cv=art,threading.Condition();s.say=s.flash=s.scene=s.game=s.pick=None;s.kind={};s.next_video=0;s.watched=False;s.app,s.seen,s.saver,s.n,s.free=None,0,False,0,0;s.best={};s.t0=time.time();s.next_look=0
         try:s.best=json.load(open(KEEP)).get('best',{})
         except(OSError,ValueError):pass
         try:
@@ -204,6 +204,14 @@ class Desk:
             if p.isdigit():
                 try:
                     if b'runcommand.sh' in open('/proc/%s/cmdline'%p,'rb').read():return True
+                except OSError:pass
+        return False
+    @staticmethod
+    def video():                                                # does the menu's screensaver play a video? Asked from outside: a script at this event freezes the menu (README.md)
+        for p in os.listdir('/proc'):
+            if p.isdigit():
+                try:
+                    if open('/proc/%s/comm'%p).read().startswith('omxplayer'):return True
                 except OSError:pass
         return False
     def note(s,raw):
@@ -275,6 +283,7 @@ class Desk:
             g=x[x.rfind('<game',0,i):x.find('</game>',i)]
             def f(n):q=re.search('<%s>(.*?)</%s>'%(n,n),g,re.S);return unescape(q.group(1),{'&quot;':'"','&apos;':"'"}).strip() if q else ''
             name,year,by=f('name') or name,f('releasedate')[:4],f('developer') or f('publisher');break
+        if system in('godot-engine','godot','MakeCode','love','love2d'):return s.ours(name,system)
         return s.card(name,year,by,system)
     @staticmethod
     def bare(name):                                             # without what stands in brackets, also brackets in brackets and broken ones
@@ -311,7 +320,11 @@ class Desk:
         kind,w=w[0],w[1:]+['']*6
         if kind=='system':return s.card(s.art.short.get(w[0]) or w[1] or w[0],system=w[0],kind='system')
         if kind not in('game','folder'):raise ValueError('pick what?')
+        if w[0] in('godot-engine','godot','MakeCode','love','love2d'):return s.ours(w[1],w[0],kind)
         return s.card(w[1],w[2],w[3],w[0],kind)
+    def ours(s,name,system,kind='game'):                        # our own games are called after their files: ZanyBattle-v0.19
+        m=re.match(r'^(.*?)[-_ ]?v(\d[\d.]*)$',name);n,v=(m.group(1),' '+m.group(2)) if m else (name,'')
+        n=re.sub(r'(?<=[a-z])(?=[A-Z])|[-_]+',' ',re.sub('^arcade-','',n)).strip();return s.card((n or name)+v,system=system,kind=kind)
     def idle(s):
         L=[{'t':'anim','n':'logo','secs':21.8},{'t':'anim','n':'start','secs':4.5},{'t':'clock','secs':6}]
         if s.saver:
@@ -331,6 +344,10 @@ class Desk:
         if s.game and t>s.next_look:
             s.next_look=t+10
             if t-s.game['t']>12 and not s.launcher():s.game=None;s.memo(None)
+        if not(s.scene or s.game) and t>s.next_video:
+            s.next_video=t+4;v=s.video()
+            if v!=s.saver and(v or s.watched):s.take(dict(k='saver',on=v))
+            s.watched=v
         for n in('say','flash','scene','game','pick'):
             l=getattr(s,n)
             if l:return s.turn(n+str(l['n']),l['v'],l['t'],min(2,l['end']-t if l['end'] else 9))
