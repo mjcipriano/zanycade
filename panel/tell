@@ -1,0 +1,4 @@
+#!/bin/bash
+# tell WORD [WORD ...]   drops a note for the LED panel and is gone: no waiting, no error, whether anybody listens or not.
+IFS=$'\t'; printf '%s' "$*" 2>/dev/null > /dev/udp/127.0.0.1/${PANEL_PORT:-8421}
+exit 0

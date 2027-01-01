@@ -80,6 +80,12 @@ The [lighting archive](lighting/README.md) contains the installed scripts, all 1
 
 Known issues include versioned game filenames missing older exact-path mappings and fades that stop above zero duty. Physical channel-to-button assignments and actual lamp color capabilities remain unverified. The archived programs operate hardware when run or imported; consult the [lighting analysis](docs/LED_CONTROLLER.md) before using them.
 
+## The LED panel
+
+![What the panel shows](panel/preview.png)
+
+A Bluetooth panel of 96×16 pixels for the place above the screen. It shows the logo and a clock while the menu waits, the name of a game while it runs, and bosses, points and winners of our own games. Games never wait for it, and it may be switched off and on at any time. See [the LED panel](panel/README.md).
+
 ## Development and testing
 
 The [read-only diagnostic CLI](tools/cabinet_readonly.py) supports cabinet status,
@@ -107,6 +113,7 @@ AGENTS.md       Guidance for agents continuing cabinet work
 docs/           Verified inventories, mappings and development plans
   history/      Original setup instructions retained for reference
 lighting/       Installed lighting snapshot, assignments and hashes
+panel/          LED panel above the screen: service, driver, animations
 design/         Editable panel drawings, revision previews and artwork
 references/     Source index, electronics references and historical PDFs
 media/          Photos, diagrams and reviewed screenshots

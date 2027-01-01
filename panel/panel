@@ -1,0 +1,28 @@
+#!/bin/bash
+# The LED panel from the command line, on the cabinet. Never waits for the panel.
+#   panel say Dinner is ready        runs through for 15 seconds        panel show boss [SECONDS]    an animation (see: panel list)
+#   panel gif FILE.gif [SECONDS [MS]]  a GIF of 96x16                   panel hush                   enough of that
+#   panel find                       looks for the panel and writes down its address (only needed for a new one; 'panel free' first)
+#   panel free [MINUTES]             lets go, so that the phone app can have the panel            panel how      what is going on
+D=$(dirname "$(readlink -f "$0")"); c=$1; shift
+exec python3 - "$D" "$c" "$@" <<'P'
+import json,os,socket,sys
+d,c,a=sys.argv[1],sys.argv[2],sys.argv[3:];u=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);to=('127.0.0.1',int(os.environ.get('PANEL_PORT','8421')))
+def send(**m):u.sendto(json.dumps(m).encode(),to)
+if c=='say' and a:t=' '.join(a);send(k='say',v=dict(t='text',s=t,c='rainbow'),secs=max(15,len(t)*.6))
+elif c=='show' and a:send(k='say',v=dict(t='anim',n=a[0]),secs=float((a[1:] or [10])[0]))
+elif c=='gif' and a:send(k='say',v=dict(t='gif',path=os.path.abspath(a[0]),ms=int((a[2:] or [70])[0])),secs=float((a[1:] or [15])[0]))
+elif c=='find':
+    import re,subprocess,time
+    print('looking for 10 seconds ...');subprocess.call(['sudo','timeout','-s','INT','10','hcitool','lescan'],stdout=open('/dev/shm/lescan','w'),stderr=subprocess.DEVNULL)
+    L=sorted(set(re.findall(r'^(\S{17}) (P0AD\S*)',open('/dev/shm/lescan').read(),re.M)));print(L or 'none: is it on, and is the phone app closed?')
+    if len(L)==1:f=os.path.expanduser('~/.local/share/zanycade/panel/address');os.makedirs(os.path.dirname(f),exist_ok=True);open(f,'w').write(L[0][0]+'\n');print('written down; the service takes it from here')
+elif c=='hush':send(k='hush')
+elif c=='free':send(k='free',min=float((a or [10])[0]))
+elif c=='list':print(' '.join(sorted(json.load(open(d+'/gifs/index.json')))))
+elif c=='how':
+    u.settimeout(2);u.sendto(b'how',to)
+    try:print(u.recv(4000).decode())
+    except (socket.timeout,OSError):print('the service does not answer');sys.exit(1)
+else:print(open(d+'/panel').read().split('D=')[0]);sys.exit(2)
+P
