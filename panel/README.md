@@ -34,9 +34,15 @@ From another computer with an ssh login: `tools/panel.py say ...`, and `tools/pa
 
 `install.sh` adds one line each to RetroPie's `runcommand-onstart.sh` and `runcommand-onend.sh` (marked `# LED panel`), and a small script for each of EmulationStation's events `screensaver-start`, `screensaver-stop`, `sleep` and `wake`. The former files are kept in `~/.local/share/zanycade/panel/before/`. Event scripts need no restart of the menu.
 
+## While somebody browses in the menu
+
+EmulationStation 2.9.6, the version on the cabinet, tells nobody what is selected. Later versions can start a script for every move, which is slow on a Raspberry Pi. So the cabinet has the same 2.9.6 with a small addition, `menu/emulationstation-2.9.6.patch`: when the selection changes it drops one note, without a script and without waiting. The panel shows the name, year, maker and number of players; 45 seconds after the last move the idle show comes back.
+
+Build it on the cabinet from commit `723935d` of [RetroPie/EmulationStation](https://github.com/RetroPie/EmulationStation) with the patch: `cmake . -DFREETYPE_INCLUDE_DIRS=/usr/include/freetype2/ -DRPI=On -DUSE_GLES1=On && nice make -j2` (about half an hour), then `menu/swap.sh emulationstation`. `menu/swap.sh --back` restores the original, which is kept beside it. An update of EmulationStation through RetroPie-Setup replaces it; then only the browsing is missing.
+
 ## Notes
 
-UDP to `127.0.0.1:8421`. Words with tabs between them (`start`, system, emulator, ROM; `end`; `saver`, 1 or 0; `say`, text) or JSON:
+UDP to `127.0.0.1:8421`. Words with tabs between them (`start`, system, emulator, ROM; `end`; `saver`, 1 or 0; `say`, text; `pick`, `system`, name, full name, number of games; `pick`, `game` or `folder`, system, name, year, maker, players) or JSON:
 
 | `k` | |
 |---|---|

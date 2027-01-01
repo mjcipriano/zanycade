@@ -1,0 +1,93 @@
+diff --git a/es-app/src/views/ViewController.cpp b/es-app/src/views/ViewController.cpp
+index 73c5c05..fc514da 100644
+--- a/es-app/src/views/ViewController.cpp
++++ b/es-app/src/views/ViewController.cpp
+@@ -16,6 +16,9 @@
+ #include "Settings.h"
+ #include "SystemData.h"
+ #include "Window.h"
++#include <arpa/inet.h>
++#include <sys/socket.h>
++#include <unistd.h>
+ 
+ ViewController* ViewController::sInstance = NULL;
+ 
+@@ -384,6 +387,58 @@ bool ViewController::input(InputConfig* config, Input input)
+ 	return false;
+ }
+ 
++// Zanycade: tells the service of the LED panel which system or game is selected (words with tabs between them, one UDP
++// packet to this computer). It is sent or dropped at once: no script, no waiting, no difference whether anybody listens.
++static void tellPanel(const std::vector<std::string>& words)
++{
++	static const int fd = socket(AF_INET, SOCK_DGRAM | SOCK_NONBLOCK | SOCK_CLOEXEC, 0);
++	if(fd < 0)
++		return;
++
++	std::string note = "pick";
++	for(const std::string& word : words)
++	{
++		note += '\t';
++		for(size_t i = 0; i < word.size() && i < 200; i++)
++			note += (unsigned char)word[i] < 32 ? ' ' : word[i];
++	}
++
++	sockaddr_in to = {};
++	to.sin_family = AF_INET;
++	to.sin_port = htons(8421);
++	to.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
++	sendto(fd, note.data(), note.size(), MSG_DONTWAIT | MSG_NOSIGNAL, (const sockaddr*)&to, sizeof(to));
++}
++
++void ViewController::tellSelection()
++{
++	static bool first = true;              // what is selected when the menu comes up is no news: the panel shows the logo then
++	static const void* last = nullptr;
++
++	if(mState.viewing == GAME_LIST)
++	{
++		FileData* game = getGameListView(mState.getSystem())->getCursor();
++		if(game == nullptr || game == last)
++			return;
++		last = game;
++		if(!first)
++			tellPanel({ game->getType() == GAME ? "game" : "folder", game->getSourceFileData()->getSystem()->getName(), game->getName(),
++				game->metadata.get("releasedate").substr(0, 4), game->metadata.get("developer"), game->metadata.get("players") });
++	}
++	else if(mState.viewing == SYSTEM_SELECT)
++	{
++		SystemData* system = getSystemListView()->getSelected();
++		if(system == nullptr || system == last)
++			return;
++		last = system;
++		if(!first)
++			tellPanel({ "system", system->getName(), system->getFullName(), std::to_string(system->getDisplayedGameCount()) });
++	}
++	else
++		return;
++	first = false;
++}
++
+ void ViewController::update(int deltaTime)
+ {
+ 	if(mCurrentView)
+@@ -392,6 +447,7 @@ void ViewController::update(int deltaTime)
+ 	}
+ 
+ 	updateSelf(deltaTime);
++	tellSelection();
+ }
+ 
+ void ViewController::render(const Transform4x4f& parentTrans)
+diff --git a/es-app/src/views/ViewController.h b/es-app/src/views/ViewController.h
+index c5a4d3a..1238567 100644
+--- a/es-app/src/views/ViewController.h
++++ b/es-app/src/views/ViewController.h
+@@ -90,6 +90,7 @@ private:
+ 	static ViewController* sInstance;
+ 
+ 	void playViewTransition();
++	void tellSelection();
+ 	int getSystemId(SystemData* system);
+ 
+ 	std::shared_ptr<GuiComponent> mCurrentView;

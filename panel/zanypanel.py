@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """The LED panel's keeper. It alone talks to the panel (pixeljoy.py); everybody else drops it a note and never waits:
   one UDP packet to 127.0.0.1:8421, either JSON or words with tabs between them. See README.md for the notes.
-What is shown is decided in layers: say (a person) > flash (boss! winner!) > scene (our games) > game (title) > idle show.
+What is shown is decided in layers: say (a person) > flash (boss! winner!) > scene (our games) > game (title) > pick (browsing in the menu) > idle show.
 The panel may be switched off and on at any time. Whoever sends a note does not notice, and the panel gets the right picture when it is back."""
-import hashlib,json,os,re,signal,socket,struct,sys,threading,time
+import hashlib,json,os,re,signal,socket,struct,sys,threading,time,unicodedata
 from pixeljoy import Panel,PanelError,frame
 HERE=os.path.dirname(os.path.abspath(__file__));W,H=96,16;PORT=int(os.environ.get('PANEL_PORT','8421'));ADDRESS=os.environ.get('PANEL_ADDRESS',os.path.expanduser('~/.local/share/zanycade/panel/address'))   # one line, the Bluetooth address of the panel: panel find
 KEEP=os.environ.get('PANEL_KEEP',os.path.expanduser('~/.local/share/zanycade/panel/state.json'));NOW='/dev/shm/zanypanel-%d.json'%PORT
@@ -12,6 +12,7 @@ COL=dict(red=(255,48,64),orange=(255,128,24),gold=(255,208,32),green=(64,224,80)
 RAIN=['red','orange','gold','green','cyan','blue','violet','pink']
 FALL=dict(start='PRESS START',gate='ZANY GATE',wardens='WARDENS',heist='POCKET HEIST',cobalt='COBALT SWEEP',party='ZANY PARTY',sing='ZANY SING',jukebox='JUKEBOX',boss='BOSS!',winner='WINNER',gameover='GAME OVER',record='NEW RECORD!',levelup='LEVEL UP!',applause='BRAVO!',birthday='HAPPY BIRTHDAY!',alarm='ALARM!',studio='ZANYBOTS')
 OURS={'battle-at-zany-gate':'gate','wardens-of-the-core-love':'wardens','wardens-of-the-core':'wardens','pocket-heist':'heist','cobalt-sweep':'cobalt','zany-party':'party','zany-sing':'sing','zany-jukebox':'jukebox'}
+BROWSE=45                                                       # so long after the last move the idle show comes back
 LISTS=['/home/pi/RetroPie/roms/','/home/pi/.emulationstation/gamelists/','/opt/retropie/configs/all/emulationstation/gamelists/']
 def log(*a):print(*a,flush=True)
 def address():
@@ -48,7 +49,9 @@ class Art:
         if f:
             for y in range(16):fb[(y*W+x)*3:(y*W+x+16)*3]=f[y*48:y*48+48]
         return 18 if f else 0
-def clean(t):return re.sub(r'\s+',' ',str(t).replace('\u2019',"'").replace('\u2013','-')).strip()[:90]
+def clean(t):
+    t=re.sub('[\u0100-\u024f]',lambda m:unicodedata.normalize('NFD',m.group())[0],str(t))         # letters the small type does not have
+    return re.sub(r'\s+',' ',str(t).replace('\u2019',"'").replace('\u2013','-')).strip()[:90]
 def paint(art,v):
     """a picture from a note: bytes, or None when it has to run through (too long)"""
     fb=bytearray(W*H*3);t=v.get('t')
@@ -112,7 +115,7 @@ def rects(a,b,most):
 class Desk:
     """What should be on the panel. Knows nothing about Bluetooth."""
     def __init__(s,art):
-        s.art,s.cv=art,threading.Condition();s.say=s.flash=s.scene=s.game=None;s.app,s.seen,s.saver,s.n,s.free=None,0,False,0,0;s.best={};s.t0=time.time();s.next_look=0
+        s.art,s.cv=art,threading.Condition();s.say=s.flash=s.scene=s.game=s.pick=None;s.app,s.seen,s.saver,s.n,s.free=None,0,False,0,0;s.best={};s.t0=time.time();s.next_look=0
         try:s.best=json.load(open(KEEP)).get('best',{})
         except(OSError,ValueError):pass
         try:
@@ -134,6 +137,7 @@ class Desk:
                 w=t.split('\t');m={'k':w[0]}
                 if w[0]=='start':m.update(system=(w[1:2] or [''])[0],rom=(w[3:4] or [''])[0])
                 elif w[0]=='say':m.update(v={'t':'text','s':' '.join(w[1:]),'c':'rainbow','run':1})
+                elif w[0]=='pick':m.update(w=w[1:])
                 elif w[0]=='saver':m.update(on=w[1:2]!=['0'])
             with s.cv:
                 if s.take(m):s.cv.notify_all()
@@ -159,11 +163,12 @@ class Desk:
         elif k=='say':s.say=s.layer(m['v'],max(1,min(3600,float(m.get('secs') or 15))))
         elif k=='hush':s.say=None
         elif k=='start':
-            s.scene=s.flash=None;s.saver=False;s.game=s.layer(s.title(clean(m.get('system','')),str(m.get('rom','')))) ;s.memo(s.game)
+            s.scene=s.flash=s.pick=None;s.saver=False;s.game=s.layer(s.title(clean(m.get('system','')),str(m.get('rom','')))) ;s.memo(s.game)
         elif k=='end':s.game=s.scene=s.flash=None;s.memo(None);s.t0=t
         elif k=='saver':
             if bool(m.get('on'))==s.saver:return False
-            s.saver=bool(m.get('on'));s.t0=t
+            s.saver=bool(m.get('on'));s.t0=t;s.pick=None
+        elif k=='pick':s.pick=s.layer(s.browse([clean(x) for x in m['w']]),BROWSE);s.saver=False;s.t0=t+BROWSE
         elif k=='best':                                         # {"k":"best","app":"zany-party","rows":[["AAA","1200"],...]} for the idle show
             a,r=str(m['app']),[[clean(x[0])[:12],clean(x[1])[:12]] for x in m['rows'][:3]]
             if a not in OURS:raise ValueError('who?')
@@ -191,9 +196,37 @@ class Desk:
             g=x[x.rfind('<game',0,i):x.find('</game>',i)]
             def f(n):q=re.search('<%s>(.*?)</%s>'%(n,n),g,re.S);return unescape(q.group(1),{'&quot;':'"','&apos;':"'"}).strip() if q else ''
             name,year,by=f('name') or name,f('releasedate')[:4],f('developer') or f('publisher');break
-        name=re.sub(r'\s*[\(\[].*?[\)\]]','',name.split(' / ')[0]).strip() or stem;c=RAIN[int(hashlib.md5(name.encode()).hexdigest(),16)%8]
+        name=s.bare(name) or stem;c=s.tint(name)
         V=[{'t':'text','s':name.upper(),'c':c,'run':1,'secs':20}]
         if by or year.strip('0'):V.append({'t':'lines','a':s.art.fit(by.upper() or system.upper(),W),'b':year if year.strip('0') and by else system.upper(),'ca':'white','cb':c,'secs':6})
+        return V
+    @staticmethod
+    def bare(name):return re.sub(r'\s*[\(\[].*?[\)\]]','',name.split(' / ')[0]).strip() or name
+    @staticmethod
+    def tint(name):return RAIN[int(hashlib.md5(name.encode()).hexdigest(),16)%8]
+    def pages(s,t,c,secs):
+        """a name as pictures that stand still, so that it is there at once and nothing is written to the panel's memory"""
+        if s.art.width(t,True)<=W:return [{'t':'text','s':t,'c':c,'secs':secs}]
+        L=[''];most=W
+        for w in t.split(' '):
+            n=(L[-1]+' '+w).strip()
+            if s.art.width(n,False)<=most or not L[-1]:L[-1]=n
+            else:L.append(w)
+        if len(L)==2 and paint(s.art,{'t':'text','s':t}):return [{'t':'text','s':t,'c':c,'secs':secs}]      # cut where both halves are about equally long
+        return [{'t':'lines','a':L[i],'b':(L+[''])[i+1],'ca':c,'cb':c,'secs':secs if i==0 else 2.5} for i in range(0,min(len(L),6),2)]
+    def browse(s,w):
+        kind,w=w[0],w[1:]+['']*6
+        if kind=='system':
+            name=w[1] or w[0];n=int(w[2]) if w[2].isdigit() else 0;V=s.pages(name.upper(),s.tint(w[0]),2.5)
+            return V+([{'t':'text','s':'{:,} GAME{}'.format(n,'' if n==1 else 'S'),'c':'white','secs':2}] if n else [])
+        if kind not in('game','folder'):raise ValueError('pick what?')
+        name=s.bare(w[1]).upper();c=s.tint(s.bare(w[1]));V=s.pages(name or '?',c,3.5)
+        if kind=='game':
+            year,by,players=w[2] if w[2].strip('0') else '',w[3].upper(),w[4]
+            if len(V)==1 and V[0]['t']=='lines' and not V[0]['b'] and(year or by):V[0].update(b=s.art.fit((year+' '+by).strip(),W),cb='white')      # one line is free
+            elif year or by:V.append({'t':'lines','a':s.art.fit(by or 'YEAR',W),'b':year,'ca':'white','cb':c,'secs':2.5})
+            m=re.search(r'(\d+)\s*$',players)
+            if m and int(m.group(1))>1:V.append({'t':'text','s':'1 TO %s PLAYERS'%m.group(1) if int(m.group(1))>2 else '2 PLAYERS','c':'cyan','secs':2})
         return V
     def idle(s):
         L=[{'t':'anim','n':'logo','secs':21.8},{'t':'anim','n':'start','secs':4.5},{'t':'clock','secs':6}]
@@ -207,21 +240,21 @@ class Desk:
     def want(s):
         """(key, view, seconds until something else may be due)"""
         t=time.time()
-        for n in('say','flash'):
+        for n in('say','flash','pick'):
             l=getattr(s,n)
             if l and l['end']<=t:setattr(s,n,None)
         if s.scene and t-s.seen>20:s.scene=s.app=None;log('a game fell silent')
         if s.game and t>s.next_look:
             s.next_look=t+10
             if t-s.game['t']>12 and not s.launcher():s.game=None;s.memo(None)
-        for n in('say','flash','scene','game'):
+        for n in('say','flash','scene','game','pick'):
             l=getattr(s,n)
             if l:return s.turn(n+str(l['n']),l['v'],l['t'],min(2,l['end']-t if l['end'] else 9))
         return s.turn('idle%d'%s.saver,s.idle(),s.t0,2)
     def turn(s,key,L,t0,due):
         if len(L)==1:i,r=0,9
         else:
-            D=[max(1.,float(v.get('secs') or 5)) for v in L];x=(time.time()-t0)%sum(D);i=0
+            D=[max(1.,float(v.get('secs') or 5)) for v in L];x=max(0,time.time()-t0)%sum(D);i=0
             while x>=D[i]:x-=D[i];i+=1
             r=D[i]-x
         v=L[i]
@@ -230,7 +263,7 @@ class Desk:
 class Link(threading.Thread):
     """The only one that talks to the panel, and the only one that ever waits for it."""
     def __init__(s,desk,make=Panel):
-        super().__init__(daemon=True);s.desk,s.art,s.make=desk,desk.art,make;s.p=None;s.fb=None;s.key=None;s.have=set();s.todo=[];s.slots={};s.stop=False;s.stat=dict(draws=0,boxes=0,links=0);s.busy=0
+        super().__init__(daemon=True);s.desk,s.art,s.make=desk,desk.art,make;s.p=None;s.fb=None;s.key=None;s.have=set();s.todo=[];s.slots={};s.stop=False;s.stat=dict(draws=0,boxes=0,links=0);s.words='';s.took=0;s.busy=0
         try:s.slots=json.load(open(KEEP+'.slots'))
         except(OSError,ValueError):pass
     def rest(s,secs):
@@ -273,12 +306,13 @@ class Link(threading.Thread):
             if not on:continue
             if not known:known=True;s.learn()
             if key!=s.key:
+                t=time.time()
                 if not s.put(v):
                     s.key=s.fb=None;lost+=1;alive=0             # look at once whether it is switched off
                     if lost>2:raise PanelError('pictures get lost')
                     continue
                 lost=0
-                s.key=key
+                s.key=key;s.took=round(time.time()-t,2);s.words=v.get('s') or v.get('n') or(v.get('a','')+' / '+v.get('b','') if v['t']=='lines' else v['t'])
             elif spare and due>.5:
                 n=s.todo.pop(0);g=s.art.gifs[n];ok=s.p.keep(g['name'],open(HERE+'/gifs/%s.gif'%n,'rb').read());log('sent',n,ok);ok and s.have.add(n);s.key=s.fb=None;s.p.box=[]
     def put(s,v):
@@ -332,6 +366,6 @@ def main():
     signal.signal(signal.SIGTERM,quit_)
     while True:
         b,who=u.recvfrom(65000)
-        if b.strip()==b'how':u.sendto(json.dumps(dict(panel=bool(link.p and link.p.fd and link.key),showing=link.key,animations=len(link.have),waiting=len(link.todo),app=desk.app,**link.stat)).encode(),who);continue
+        if b.strip()==b'how':u.sendto(json.dumps(dict(panel=bool(link.p and link.p.fd and link.key),showing=link.key,words=link.words,took=link.took,animations=len(link.have),waiting=len(link.todo),app=desk.app,**link.stat)).encode(),who);continue
         desk.note(b)
 if __name__=='__main__':main()
