@@ -2,7 +2,7 @@
 
 For the complete library across arcade and console systems, see the [public game inventory](../inventory/README.md). This page details custom-game packages and source/version relationships.
 
-Verified live 2026-12-13; the current LÖVE games and Dots Adventure v0.4 2026-12-28. All 15 earlier top-level custom packages were hashed on the Pi; full SHA-256 values follow. The older-version directory was listed but not fully copied or hashed. File dates are evidence of timestamps, not reliable build dates or source commits.
+Verified live 2026-12-13; the current LÖVE games 2027-01-01, Dots Adventure v0.4 2026-12-28. All 15 earlier top-level custom packages were hashed on the Pi; full SHA-256 values follow. The older-version directory was listed but not fully copied or hashed. File dates are evidence of timestamps, not reliable build dates or source commits.
 
 | Package | Bytes | SHA-256 | Classification |
 |---|---:|---|---|
@@ -17,15 +17,15 @@ Verified live 2026-12-13; the current LÖVE games and Dots Adventure v0.4 2026-1
 | ZanyBird-v0.0.11.zip | 8159040 | `546193443966518b2d04693ab46e376369b9de873bb20d52ec7ca9c7ddd6afc3` | Installed version; exact source commit unresolved |
 | ZanySing-v0.8.zip | 87351 | `1a449f0c061c7e66e713defafe09e312f27d194e638539d7984336650ad3e9ce` | Dev-era features; exact source commit unresolved |
 | wardens-of-the-core.zip | 35377 | `faab476363f136126c4483bb62a7718710e8309c7285c9842e123c84389eb770` | Exact repository release match; source has later changes |
-| battle-at-zany-gate.love | 19037767 | `32bde7d757b82a5b72f5cf55fe5681096c063cdda0b184eddc501a534809862c` | Release battle-at-zany-gate/v1.6.0 in arcade-game-pack, installed 2026-12-28 |
-| cobalt-sweep.love | 17715873 | `188dd24d2ed3b600a75737ce3ded3e0e489fb590bcdeaa0714dfa4784f680d46` | Release cobalt-sweep/v2.3.0 in arcade-game-pack, installed 2026-12-28 |
+| battle-at-zany-gate.love | 19007728 | `e1b63dba52b7541939d4338332776fe4b362c9d698b514e867d0301b55f9793d` | Release battle-at-zany-gate/v1.7.0 in arcade-game-pack, installed 2027-01-01 |
+| cobalt-sweep.love | 17711415 | `4d3f960a8c8accd67b52ee9cb9a9c8a0d24ba73f83e933bd1c7ba7d2aa9de2b2` | Release cobalt-sweep/v2.4.0 in arcade-game-pack, installed 2027-01-01 |
 | love-audio-test.love | 787159 | `5eb7587eb1fec9e28ea04b55e2b8edebdd16b87387ff1392ef8fe37f168d2883` | Exact repository release and packaged Lua source match |
 | love2d-test.love | 3340 | `d5789820d542458c1ba1b6990b6fc657f2d97acd17e59b85e7eec3195d1c932f` | No matching artifact in six repositories; embedded main.lua recovered |
-| pocket-heist.love | 13461406 | `7104949dae97835f41418caf32398bc2abe8070a868c0846a6e14b20ca8a9fb2` | Release pocket-heist/v1.4.0 in arcade-game-pack, installed 2026-12-28 |
-| wardens-of-the-core-love.love | 19162279 | `1537a3f78304cf50e023c1c1e1bf3cc255f9f85ee5629b81a7b88d7f9975d24f` | Release wardens-of-the-core-love/v1.5.0 in arcade-game-pack, installed 2026-12-28 |
-| zany-jukebox.love | 25758436 | `c793a8dc88f8684ac2ece15932806478217192e5fbb142eecf85b7fc5a077f00` | Release zany-jukebox/v1.1.1 in arcade-game-pack, installed 2027-01-01 |
-| zany-party.love | 29874632 | `745041981c6b1ab809db31fe1971535f2cd21a4147cea06773c4f67e315741a4` | Release zany-party/v1.1.0 in arcade-game-pack, installed 2026-12-31 |
-| zany-sing.love | 12883005 | `a8f9bd33a0c5e6936bab7371381baa2afb2e92bedf229432521503afe2bef722` | Release zany-sing/v1.1.0 in arcade-game-pack, installed 2027-01-01 |
+| pocket-heist.love | 13455124 | `91239aedfd3df068e5e0b785677ef6644de48aace78c9e01370b4d0c1331e2e3` | Release pocket-heist/v1.5.0 in arcade-game-pack, installed 2027-01-01 |
+| wardens-of-the-core-love.love | 19148266 | `2de608b8e49354480311f2e3476e63d647fb7741fd9a9d38262848bf6472dff0` | Release wardens-of-the-core-love/v1.6.0 in arcade-game-pack, installed 2027-01-01 |
+| zany-jukebox.love | 25763726 | `30ebab7d398a930f7ca88c4361225c0af90ef4cb97976253c849e83e3245e431` | Release zany-jukebox/v1.2.0 in arcade-game-pack, installed 2027-01-01 |
+| zany-party.love | 29879140 | `fa94a07de46236fa90993098295222cfe1bf72c2111e63c480312bcbaee1f6da` | Release zany-party/v1.2.0 in arcade-game-pack, installed 2027-01-01 |
+| zany-sing.love | 12887817 | `660e3b935e29629976678c7294361d1d702380ee41dfe721398f2751762b327b` | Release zany-sing/v1.2.0 in arcade-game-pack, installed 2027-01-01 |
 
 ## Confirmed drift and defects
 
@@ -36,6 +36,8 @@ The seven current LÖVE games (Cobalt Sweep, Pocket Heist, Wardens of the Core, 
 **Packaging a LÖVE game.** Zip the contents of the game's `source/` folder into a fresh archive with `main.lua` at its root. Updating an old archive can hide a missing folder.
 
 **Dots Adventure: use v0.4.** Up to v0.3 the goal of Level 2 leads back to Level 1, so Levels 3 and 4 cannot be reached. In v0.4 the levels follow one another as 1, 2, 3, 4, 1. Level 4 is a sketch: a short floor with coins and snails.
+
+**LED panel.** The seven LÖVE games tell the [LED panel](../panel/README.md) above the screen what goes on. They never wait for it.
 
 **Family sign-in.** The LÖVE games share a sign-in of three letters and a PIN of four buttons, with levels, trophies and a goal of the week. Every game keeps its own complete copy (`family-a.sav`, `family-b.sav` in its folder under `~/.local/share/love/`) and reads the others when it starts, so no game needs another one. A forgotten PIN: put a file `reset-pin.txt` with the three letters into the folder of any of these games and start it.
 
