@@ -30,6 +30,7 @@ From another computer with an ssh login: `tools/panel.py say ...`, and `tools/pa
 | `tell` | Drops a note from a shell script, in 20 thousandths of a second |
 | `install.sh` | Installs it on the cabinet; `install.sh --remove` takes it out |
 | `gifs/`, `fonts.json` | Painted by `tools/build_panel_art.py` |
+| `revive.sh` | Switches a hung Bluetooth chip (Raspberry Pi 3B) off and on. The service calls it by itself |
 | `test_zanypanel.py` | Checks the service with a pretend panel that is switched off at the worst moments |
 
 `install.sh` adds one line each to RetroPie's `runcommand-onstart.sh` and `runcommand-onend.sh` (marked `# LED panel`), and a small script for each of EmulationStation's events `screensaver-start`, `screensaver-stop`, `sleep` and `wake`. The former files are kept in `~/.local/share/zanycade/panel/before/`. Event scripts need no restart of the menu.
@@ -68,6 +69,7 @@ UDP to `127.0.0.1:8421`. Words with tabs between them (`start`, system, emulator
 - **Names of stored files have at most 8 signs.** With 10 it does not find the file again, with 12 it crashes and forgets what was stored just before.
 - **GIFs need every picture, whole, with one table of colours** (`gifs96.py`). The panel shows each picture equally long and ignores the times in the file. Ordinary programs leave out pictures that look the same, and then the animation jumps.
 - Never send a clock style above 9 (it writes into the panel's memory), nor anything to the firmware services `AE00` and `AE3A`.
+- The Bluetooth chip of the Raspberry Pi 3B can hang (`link tx timeout` in `dmesg`, first seen during a long copy over Wi-Fi with low voltage). The panel then keeps its last picture. The service notices it within seconds, `revive.sh` cuts the chip's power line and loads its firmware again; the panel is back after about 35 seconds. The Wi-Fi goes on.
 - Linux gives up a silent Bluetooth connection after 0.42 seconds. The panel is silent for longer while it stores a file; `radio.sh` sets 3 seconds.
 
 The protocol was worked out by [pixeljoy-ble](https://github.com/rgr4y/pixeljoy-ble), [openJoy](https://github.com/sdylewski/openJoy) and [now-playing](https://github.com/rarous/now-playing), all under the MIT licence. The driver here is written anew from their descriptions. The large letters are Lilita One (SIL Open Font License), the small ones the public-domain X11 font 5x7.

@@ -3,7 +3,7 @@
   one UDP packet to 127.0.0.1:8421, either JSON or words with tabs between them. See README.md for the notes.
 What is shown is decided in layers: say (a person) > flash (boss! winner!) > scene (our games) > game (title) > pick (browsing in the menu) > idle show.
 The panel may be switched off and on at any time. Whoever sends a note does not notice, and the panel gets the right picture when it is back."""
-import hashlib,json,os,re,signal,socket,struct,sys,threading,time,unicodedata
+import hashlib,json,os,re,signal,socket,struct,subprocess,sys,threading,time,unicodedata
 from pixeljoy import Panel,PanelError,frame
 HERE=os.path.dirname(os.path.abspath(__file__));W,H=96,16;PORT=int(os.environ.get('PANEL_PORT','8421'));ADDRESS=os.environ.get('PANEL_ADDRESS',os.path.expanduser('~/.local/share/zanycade/panel/address'))   # one line, the Bluetooth address of the panel: panel find
 KEEP=os.environ.get('PANEL_KEEP',os.path.expanduser('~/.local/share/zanycade/panel/state.json'));NOW='/dev/shm/zanypanel-%d.json'%PORT
@@ -325,22 +325,36 @@ class Desk:
 class Link(threading.Thread):
     """The only one that talks to the panel, and the only one that ever waits for it."""
     def __init__(s,desk,make=Panel):
-        super().__init__(daemon=True);s.desk,s.art,s.make=desk,desk.art,make;s.p=None;s.fb=None;s.key=None;s.have=set();s.todo=[];s.slots={};s.stop=False;s.stat=dict(draws=0,boxes=0,links=0);s.words='';s.took=0;s.busy=0
+        super().__init__(daemon=True);s.desk,s.art,s.make=desk,desk.art,make;s.p=None;s.fb=None;s.key=None;s.have=set();s.todo=[];s.slots={};s.stop=False;s.stat=dict(draws=0,boxes=0,links=0);s.words='';s.took=0;s.nurse=s.revived=0;s.busy=0
         try:s.slots=json.load(open(KEEP+'.slots'))
         except(OSError,ValueError):pass
     def rest(s,secs):
         with s.desk.cv:s.desk.cv.wait(secs)
+    def chip(s,why):
+        """does the Bluetooth of this computer still answer? If not, revive.sh switches the chip off and on"""
+        t=time.time()
+        if t<s.nurse:return
+        s.nurse=t+45
+        def do(*a,secs):
+            try:return subprocess.run(['sudo','-n']+list(a),stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=secs)
+            except(OSError,subprocess.SubprocessError) as e:log(e);return None
+        r=do('timeout','4','hciconfig','hci0','version',secs=8)
+        if r is not None and r.returncode==0 and b'HCI Version' in r.stdout and 'refused' not in why:return
+        log('the Bluetooth chip hangs:',why);r=do('sh',HERE+'/revive.sh',secs=150);log(r.stdout.decode().strip() if r else 'no luck');s.nurse=time.time()+180;s.revived+=1
     def run(s):
         miss=0
         while not s.stop:
             if s.desk.free>time.time():time.sleep(1);continue
+            why=''
             try:
                 s.p=s.make(address());s.p.open(TRY);s.stat['links']+=1;log('panel there, firmware',s.p.version());miss=0;s.fb=s.key=None;s.show()
             except PanelError as e:
+                why=str(e)
                 if miss==0 or s.fb is not None:log('no panel:',e)
-            except Exception as e:log('trouble:',repr(e))
+            except Exception as e:why='';log('trouble:',repr(e))
             try:s.p and s.p.close()
             except Exception:pass
+            if why and('silent' in why or 'refused' in why or 'No such' in why or 'stuck' in why or miss>=3):s.chip(why)
             s.fb=s.key=None;time.sleep(PAUSE[min(miss,len(PAUSE)-1)]);miss+=1
     def learn(s):
         s.have={n for n,g in s.art.gifs.items() if s.p.has(g['name'])};s.todo=[n for n in sorted(s.art.gifs,key=lambda n:(n!='logo',n!='start',n)) if n not in s.have]
@@ -428,6 +442,6 @@ def main():
     signal.signal(signal.SIGTERM,quit_)
     while True:
         b,who=u.recvfrom(65000)
-        if b.strip()==b'how':u.sendto(json.dumps(dict(panel=bool(link.p and link.p.fd and link.key),showing=link.key,words=link.words,took=link.took,animations=len(link.have),waiting=len(link.todo),app=desk.app,**link.stat)).encode(),who);continue
+        if b.strip()==b'how':u.sendto(json.dumps(dict(panel=bool(link.p and link.p.fd and link.key),showing=link.key,words=link.words,took=link.took,revived=link.revived,animations=len(link.have),waiting=len(link.todo),app=desk.app,**link.stat)).encode(),who);continue
         desk.note(b)
 if __name__=='__main__':main()

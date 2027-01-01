@@ -4,7 +4,7 @@ import json,os,socket,subprocess,sys,tempfile,threading,time
 D=tempfile.mkdtemp();open(D+'/address','w').write('AA:BB:CC:DD:EE:FF');os.environ.update(PANEL_ADDRESS=D+'/address',PANEL_KEEP=D+'/state.json',PANEL_PORT='8499');sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import zanypanel as Z
 from pixeljoy import PanelError
-Z.TRY,Z.PAUSE=.05,(.1,)
+Z.TRY,Z.PAUSE=.05,(.1,);asked=[];Z.Link.chip=lambda s,why:asked.append(why)
 class Fake:
     on=True;files={};fb=None;mode=None;log=[];power=True
     def __init__(s,mac):s.fd=None;s.box=[];s.info={'on':Fake.power}
@@ -69,6 +69,7 @@ d=drawn(C('game','x','Street Fighter II : The World Warrior (World 910522)','199
 d=drawn(C('game','x','Teenage Mutant Hero Turtles and the Extraordinarily Long Adventure in Time'));ok('much too long: whole words, as many as fit',len(d)==2 and 'TEENAGE MUTANT HERO TURTLES AND THE EXTRAORDINARILY LONG ADVENTURE IN TIME'.startswith(d[0][1]+' '+d[1][1]));ok('and nothing is written to the panel',len(Fake.log)==n)
 desk.note(b'pick\tgame\tnes\t'+'Pok\u00e9mon \u65e5\u672c'.encode()+b'\t\t\t');ok('letters it does not know do no harm',desk.pick and link.is_alive());desk.note(b'pick');desk.note(b'pick\tgame');desk.note(b'pick\tnonsense\tx')
 desk.note(b'start\tarcade\tx\t/x/sf2.zip');ok('a game that starts goes before',desk.want()[0].startswith('game'));desk.note(b'end');desk.note(b'pick\tfolder\tnes\tHomebrew');desk.pick['end']=0;ok('after a while the idle show',desk.want()[0].startswith('idle'));desk.note(b'pick\tgame\tnes\tX');desk.note(b'saver\t1');ok('and the screensaver has its own',desk.want()[0].startswith('idleTrue'.replace('True','1')))
+Fake.on=False;ok('a panel that stays away: it looks whether the chip still answers',until(lambda:len(asked)>0,3));Fake.on=True;until(lambda:link.key,3)
 import random;r=random.Random(3)
 for i in range(300):
     a=bytearray(Z.paint(art,{'t':'score','p':[['P%d'%j,r.randint(0,999),r.choice(Z.RAIN)] for j in range(r.randint(1,6))]}));b=Z.paint(art,{'t':'bar','s':'X','v':r.random()}) if i%2 else Z.paint(art,{'t':'text','s':str(r.randint(0,9999))})
