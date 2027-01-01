@@ -12,6 +12,7 @@ COL=dict(red=(255,48,64),orange=(255,128,24),gold=(255,208,32),green=(64,224,80)
 RAIN=['red','orange','gold','green','cyan','blue','violet','pink']
 FALL=dict(start='PRESS START',gate='ZANY GATE',wardens='WARDENS',heist='POCKET HEIST',cobalt='COBALT SWEEP',party='ZANY PARTY',sing='ZANY SING',jukebox='JUKEBOX',boss='BOSS!',winner='WINNER',gameover='GAME OVER',record='NEW RECORD!',levelup='LEVEL UP!',applause='BRAVO!',birthday='HAPPY BIRTHDAY!',alarm='ALARM!',studio='ZANYBOTS')
 OURS={'battle-at-zany-gate':'gate','wardens-of-the-core-love':'wardens','wardens-of-the-core':'wardens','pocket-heist':'heist','cobalt-sweep':'cobalt','zany-party':'party','zany-sing':'sing','zany-jukebox':'jukebox'}
+LISTS=['/home/pi/RetroPie/roms/','/home/pi/.emulationstation/gamelists/','/opt/retropie/configs/all/emulationstation/gamelists/']
 def log(*a):print(*a,flush=True)
 def address():
     try:return open(ADDRESS).read().strip()
@@ -181,11 +182,11 @@ class Desk:
         stem=os.path.splitext(os.path.basename(rom))[0]
         if system=='love2d' and stem in OURS:return [{'t':'anim','n':OURS[stem]}]
         name,year,by=stem,'',''
-        for d in('/home/pi/RetroPie/roms/','/home/pi/.emulationstation/gamelists/','/opt/retropie/configs/all/emulationstation/gamelists/'):
+        for d in LISTS:
             try:x=open(d+re.sub(r'[^\w.+-]','',system)+'/gamelist.xml',encoding='utf-8',errors='replace').read()
             except OSError:continue
             from xml.sax.saxutils import escape,unescape
-            i=x.find(escape(os.path.basename(rom))+'</path>')
+            k=escape(os.path.basename(rom))+'</path>';i=max(x.find('/'+k),x.find('<path>'+k))      # not hsf2.zip for sf2.zip
             if i<0:continue
             g=x[x.rfind('<game',0,i):x.find('</game>',i)]
             def f(n):q=re.search('<%s>(.*?)</%s>'%(n,n),g,re.S);return unescape(q.group(1),{'&quot;':'"','&apos;':"'"}).strip() if q else ''
