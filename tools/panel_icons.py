@@ -967,6 +967,50 @@ rrrrrrrr
 ..wwwwww
 ..wwwwww
 ..rrrrrr
+#|penguin
+....kkkk
+...dddd.
+..dddddd
+..dwwddd
+..dwkwwd
+..dwwwoo
+..ddwwoo
+.dddwwww
+.ddwwwww
+dddwwwww
+dd.wwwww
+d..wwwww
+...wwwww
+..ooowww
+.ooooo..
+#bird
+.....yyyyyy.....
+...yyyyyywwww...
+..yyyyyywwwwww..
+..yyyyyywwwkkw..
+.yyyyyyywwwkkw..
+.yyyyyyyywwwww..
+wwwwwyyyyyyoooo.
+wwwwwwyyyooooooo
+.wwwwwyyyrrrrrr.
+..wwwyyyyyoooo..
+...yyyyyyyyy....
+....yyyyyyy.....
+#|rabbit
+...ww...
+..wppw..
+..wppw..
+..wppw..
+..wppw..
+...www..
+..wwwwww
+.wwwwwww
+.wwkkwww
+.wwkkwww
+.wwwwwwp
+.wwwwwww
+..wwwwkk
+...wwwww
 '''.strip('\n')
 T2='''
 #car
@@ -1337,7 +1381,7 @@ TINT=dict(pacman='gold',mspacman='pink',ghost='red',invader='green',bee='gold',a
   ball='red',turtle='green',homer='gold',claw='gold',mask='white',alien='green',burger='orange',lander='gold',bricks='cyan',glove='red',skull='white',missile='red',submarine='gold',robot='cyan',car='red',nes='red',famicom='red',snes='violet',genesis='white',sega='cyan',gb='green',gbc='violet',gba='violet',gamegear='cyan',psx='white',psp='cyan',n64='gold',
   joystick='orange',atari='red',neogeo='gold',pce='orange',dreamcast='orange',disc='cyan',computer='green',raspberry='red',heart='red',arcade='gold',people='gold',star='gold',pad='white',moon='gold')
 # the first that fits the name of a game (capitals, without what stands in brackets)
-GAMES=[(r"MARIO KART",'car'),(r"MS\.? ?PAC",'mspacman'),(r"PAC[- ]?MAN|^PAC[- ]|PUCK ?MAN",'pacman'),(r"SPACE INVADER|INVADERS",'invader'),(r"GALAGA|GALAXIAN|GAPLUS",'bee'),(r"DONKEY KONG|KING KONG|KONG\b|RAMPAGE",'ape'),(r"MARIO(?! LEM| AND)|LUIGI",'plumber'),(r"^SONIC(?! BL| SP)",'hedgehog'),
+GAMES=[(r"SUPERTUX",'penguin'),(r"FLAPPY",'bird'),(r"JUMP 'N BUMP",'rabbit'),(r"BOMBERMAAAN|MR\. BOOM",'bomb'),(r"OPENBLOK",'blocks'),(r"MYSTICMINE",'lander'),(r"VVVVVV",'skull'),(r"OPENBOR",'fist'),(r"STEAM LINK",'pad'),(r"MARIO KART",'car'),(r"MS\.? ?PAC",'mspacman'),(r"PAC[- ]?MAN|^PAC[- ]|PUCK ?MAN",'pacman'),(r"SPACE INVADER|INVADERS",'invader'),(r"GALAGA|GALAXIAN|GAPLUS",'bee'),(r"DONKEY KONG|KING KONG|KONG\b|RAMPAGE",'ape'),(r"MARIO(?! LEM| AND)|LUIGI",'plumber'),(r"^SONIC(?! BL| SP)",'hedgehog'),
   (r"ZELDA",'elf'),(r"FROG",'frog'),(r"Q\*?BERT",'qbert'),(r"DIG DUG",'digger'),(r"CENTIPEDE|MILLIPEDE",'bug'),(r"ASTEROID",'rock'),(r"BOMBER ?MAN|DYNA ?BLASTER|ATOMIC PUNK|BOMB JACK",'bomb'),(r"TETRIS|COLUMNS",'blocks'),(r"STREET FIGHTER",'fire'),(r"MORTAL KOMBAT",'dragon'),(r"METAL SLUG|BATTLEZONE|BATTLE ?CITY|\bTANK",'tank'),
   (r"BUBBLE BOBBLE|RAINBOW ISLAND|PUZZLE BOBBLE|BUST-A-MOVE|BUBBLE (SYMPH|MEMOR)|YOSHI",'babydragon'),(r"^19(4\d|XX)|STRIKERS|RAIDEN|FLYING SHARK|TIME PILOT|AFTER ?BURNER|WING COMM",'plane'),(r"GOBLINS|GHOULS|KNIGHTS|MAGIC SWORD",'knight'),(r"CASTLEVANIA|AKUMAJOU|DRACULA",'bat'),(r"MEGA ?MAN|ROCKMAN",'bluebot'),(r"KIRBY",'puff'),
   (r"POK.MON|POCKET MONSTER",'ball'),(r"TURTLES",'turtle'),(r"SIMPSONS",'homer'),(r"X-MEN|WOLVERINE|MARVEL",'claw'),(r"BATMAN",'mask'),(r"ALIEN|PREDATOR|AREA 51|METROID",'alien'),(r"BURGER",'burger'),(r"LUNAR LANDER|MOON PATROL",'lander'),(r"ARKANOID|BREAKOUT|BLOCK BLOCK",'bricks'),(r"PUNCH.?OUT|BOXING",'glove'),

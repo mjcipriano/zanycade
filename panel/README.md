@@ -29,7 +29,7 @@ From another computer with an ssh login: `tools/panel.py say ...`, and `tools/pa
 | `pixeljoy.py` | The Bluetooth driver, Python 3.7 without packages |
 | `tell` | Drops a note from a shell script, in 20 thousandths of a second |
 | `install.sh` | Installs it on the cabinet; `install.sh --remove` takes it out |
-| `gifs/`, `fonts.json` | Painted by `tools/build_panel_art.py` |
+| `gifs/`, `fonts.json`, `library.json` | Painted by `tools/build_panel_art.py` and `tools/build_panel_library.py` |
 | `revive.sh` | Switches a hung Bluetooth chip (Raspberry Pi 3B) off and on. The service calls it by itself |
 | `test_zanypanel.py` | Checks the service with a pretend panel that is switched off at the worst moments |
 
@@ -42,8 +42,8 @@ EmulationStation 2.9.6, the version on the cabinet, tells nobody what is selecte
 ![Names and symbols](names.png)
 
 - The name is as large as it fits. A little longer: year and maker in small type below it. Still longer: two halves, broken at a dash or colon if there is one.
-- Beside it stands a symbol: one for every system, a character for about 50 well-known games and series, else one for the kind of game (from the game lists) if the name keeps its size.
-- All 86 symbols are drawn in `tools/panel_icons.py`, one letter per lamp, together with the lists that say which name gets which. After a change run `tools/build_panel_art.py`.
+- Beside it stands a picture. 2,559 drawings in `tools/panel_library.txt` cover 2,877 names, one letter per lamp; after a change run `tools/build_panel_library.py`. Systems, about 50 well-known series and the symbols for kinds of games are in `tools/panel_icons.py` (then `tools/build_panel_art.py`). A game that is in neither gets the symbol of its kind from the game lists, if the name keeps its size.
+- Everything was drawn by hand as text, with a picture of the running game as the model. For some games after films or comics an object stands for the game instead of the character.
 
 Build it on the cabinet from commit `723935d` of [RetroPie/EmulationStation](https://github.com/RetroPie/EmulationStation) with the patch: `cmake . -DFREETYPE_INCLUDE_DIRS=/usr/include/freetype2/ -DRPI=On -DUSE_GLES1=On && nice make -j2` (about half an hour), then `menu/swap.sh emulationstation`. `menu/swap.sh --back` restores the original, which is kept beside it. An update of EmulationStation through RetroPie-Setup replaces it; then only the browsing is missing.
 

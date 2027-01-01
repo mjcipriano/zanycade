@@ -25,7 +25,13 @@ def colour(c,d='white'):
     return COL[d]
 class Art:
     def __init__(s):
-        f=json.load(open(HERE+'/fonts.json',encoding='utf-8'));s.small,s.big=f['small'],f['big'];s.sizes=f['sizes'];s.pal={k:bytes.fromhex(v) for k,v in f['palette'].items()};s.icons=f['icons'];s.systems=f['systems'];s.short=f['short'];s.tints=f['tint'];s.games=[(re.compile(a),b) for a,b in f['games']];s.kinds=[(re.compile(a),b) for a,b in f['kinds']];s.faces={k:bytes.fromhex(v) for k,v in f['faces'].items()};s.gifs=json.load(open(HERE+'/gifs/index.json'))
+        f=json.load(open(HERE+'/fonts.json',encoding='utf-8'));s.small,s.big=f['small'],f['big'];s.sizes=f['sizes'];s.pal={k:bytes.fromhex(v) for k,v in f['palette'].items()};s.icons=f['icons'];s.systems=f['systems'];s.short=f['short'];s.tints=f['tint'];s.library();s.games=[(re.compile(a),b) for a,b in f['games']];s.kinds=[(re.compile(a),b) for a,b in f['kinds']];s.faces={k:bytes.fromhex(v) for k,v in f['faces'].items()};s.gifs=json.load(open(HERE+'/gifs/index.json'))
+    def library(s):
+        try:l=json.load(open(HERE+'/library.json'))
+        except(OSError,ValueError):l=dict(art=[],names={})
+        s.drawn,s.named=l['art'],l['names']
+    def rows(s,k):                                              # a symbol by its name, or '@12': number 12 of the library
+        return s.drawn[int(k[1:])][0].split('/') if k[:1]=='@' else s.icons.get(k)
     def width(s,t,big):return sum((s.big[c][0] if big else s.small[c][0]+1) if c in(s.big if big else s.small) else (5 if big else 3) for c in t)-(0 if big else 1 if t else 0)
     def put(s,fb,x,y,t,col,big=False):
         F=s.big if big else s.small
@@ -40,7 +46,7 @@ class Art:
     def wide(s,t,n):
         F=s.sizes[n];return sum((F['g'][c][0]+F['gap']) if c in F['g'] else max(2,F['tall']//3) for c in t)-F['gap'] if t else 0
     def icon(s,fb,x,k,turned=False):
-        I=s.icons[k];y=(H-len(I))//2
+        I=s.rows(k);y=(H-len(I))//2
         for j,r in enumerate(I):
             for i,c in enumerate(r[::-1] if turned else r):
                 if c!='.' and 0<=x+i<W:q=((y+j)*W+x+i)*3;fb[q:q+3]=s.pal[c]
@@ -82,9 +88,15 @@ def words(art,t,info,room):
         return ('info',n,t,info)
     w=t.split(' ');ends=lambda a,b:(re.sub(r'\s*[-:,~/]+$','',a),re.sub(r'^[-:,~/]+\s*','',b))     # a dash or colon at the break says nothing
     cuts=[(ends(' '.join(w[:i]),' '.join(w[i:])),bool(re.search(r'[:~-]$',w[i-1]) or re.match(r'[~-]$',w[i]))) for i in range(1,len(w))] or [((t,''),False)]
-    for n in HALF:
-        size=lambda q:max(art.wide(q[0][0],n),art.wide(q[0][1],n));good=[q for q in cuts if size(q)<=room]
-        if good:return ('two',n)+min(good,key=lambda q:(not q[1],size(q)))[0]      # between title and subtitle, else where both are about equally long
+    if len(w)==1:                                               # one long word: small letters, and the line below it is free
+        n=next((n for n in HALF if art.wide(t,n)<=room),None)
+        if n:
+            while info and art.wide(info,'tiny5')>room:info=info.rpartition(' ')[0] or info[:-1]
+            return ('info',n,t,info)
+    for sizes,only in((HALF[:2],True),(HALF,False)):            # between title and subtitle if the letters stay large, else where both halves are about equally long
+        for n in sizes:
+            size=lambda q:max(art.wide(q[0][0],n),art.wide(q[0][1],n));good=[q for q in cuts if size(q)<=room and(q[1] or not only)]
+            if good:return ('two',n)+min(good,key=lambda q:(not q[1],size(q)))[0]
     a=b=''
     while w and art.wide((a+' '+w[0]).strip(),n)<=room:a=(a+' '+w.pop(0)).strip()
     while w and art.wide((b+' '+w[0]).strip(),n)<=room:b=(b+' '+w.pop(0)).strip()
@@ -93,11 +105,18 @@ def rank(w):return {'one':0,'info':5,'two':10,'cut':20}[w[0]]+(GREAT+('lilita15'
 def name(art,t,info,c,ci,icon='',own=False):
     """one picture that stands still: the name as large as it fits, a symbol beside it where there is room. For one of its own (a system, a well-known game) the name may become a little smaller, for the symbol of a kind it may not"""
     fb=bytearray(W*H*3);t=re.sub(r'\s+([:,!?])',r'\1',t);plain=words(art,t,info,W);best,many=plain,0
-    if icon in art.icons:
-        iw=len(art.icons[icon][0])
+    pic=art.rows(icon) if icon else None
+    if pic:
+        iw=len(pic[0])
         for m in(1,2):
             w=words(art,t,info,W-m*(iw+2))
-            if w[1:]==best[1:] if m==2 or not own else w[0]==plain[0] and w[1]!='tiny5' or plain[0]=='one' and w[0]=='info' or w[0]=='two' and w[1]=='fat7' and(plain[0]=='info' or own=='system' or art.sizes[plain[1]]['tall']<12):best,many=w,m
+            if m==2 or not own:good=w[1:]==best[1:]              # the second one, or the symbol of a kind: only if the name does not get smaller
+            else:
+                if w[0]=='cut':      # far too long: the title without its subtitle
+                    u=re.split(r':| - |~',t)[0].strip();v=words(art,u,info,W-iw-2) if u!=t and len(u)>3 else w
+                    if v[0]!='cut':w=v
+                good=True
+            if good:best,many=w,m
             else:break
     n=best[1];tall=art.sizes[n]['tall'];width=max(art.wide(x,n) for x in best[2:4] if best[0]!='info' or x is best[2])
     if best[0]=='info':width=max(width,art.wide(best[3],'tiny5'))
@@ -105,8 +124,8 @@ def name(art,t,info,c,ci,icon='',own=False):
     if many:
         gap=min(6,max(2,(W-many*iw-width)//(many+1)));x=(W-many*iw-many*gap-width)//2;x=max(0,x);art.icon(fb,x,icon);a=x+iw+gap;b=a+width
         if many==2:art.icon(fb,min(W-iw,b+gap),icon,own!='system')
-    if best[0]=='one':art.line(fb,(H-tall)//2,t,n,c,a,b)
-    elif best[0]=='info':art.line(fb,(10-tall)//2 if best[3] else (H-tall)//2,t,n,c,a,b);best[3] and art.line(fb,11,best[3],'tiny5',ci,a,b)
+    if best[0]=='one':art.line(fb,(H-tall)//2,best[2],n,c,a,b)
+    elif best[0]=='info':art.line(fb,(10-tall)//2 if best[3] else (H-tall)//2,best[2],n,c,a,b);best[3] and art.line(fb,11,best[3],'tiny5',ci,a,b)
     else:art.line(fb,(7-tall)//2+(tall<7),best[2],n,c,a,b);art.line(fb,9+(7-tall)//2,best[3],n,c,a,b)
     return bytes(fb)
 def paint(art,v):
@@ -258,7 +277,8 @@ class Desk:
             name,year,by=f('name') or name,f('releasedate')[:4],f('developer') or f('publisher');break
         return s.card(name,year,by,system)
     @staticmethod
-    def bare(name):return re.sub(r'\s*[\(\[].*?[\)\]]','',name.split(' / ')[0]).strip() or name
+    def bare(name):                                             # without what stands in brackets, also brackets in brackets and broken ones
+        n=re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)|\s*\[[^\]]*\]','',name.split(' / ')[0]);return re.sub(r'\s*[(\[].*$|[)\]]+\s*$','',n).strip() or name
     @staticmethod
     def tint(name):return RAIN[int(hashlib.md5(name.encode()).hexdigest(),16)%8]
     def card(s,name,year='',by='',system='',kind='game'):
@@ -266,6 +286,8 @@ class Desk:
     def symbol(s,system,n,kind):
         if kind=='system':k=s.art.systems.get(system);return dict(k=k,own='system',c=s.art.tints.get(k) or s.tint(n)) if k else {}
         if kind!='game':return {}
+        i=s.art.named.get(n)
+        if i is not None:return dict(k='@%d'%i,own=True,c=s.art.drawn[i][1])
         k=next((k for r,k in s.art.games if r.search(n)),None)
         if k:return dict(k=k,own=True,c=s.art.tints.get(k) or s.tint(n))
         k=s.kind.get(n);return dict(k=k) if k else {}
