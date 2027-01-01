@@ -9,7 +9,7 @@ if [ "$1" = --remove ]; then
   sed -i '/# LED panel$/d' $C/runcommand-onstart.sh $C/runcommand-onend.sh; rm -f $ES/*/zanypanel.sh; echo "removed; the files stay in $D"; exit
 fi
 here=$(cd "$(dirname "$0")" && pwd)
-if [ "$here" != $D ]; then mkdir -p $D; rm -rf $D/gifs; cp -r "$here"/{pixeljoy.py,zanypanel.py,gifs96.py,fonts.json,library.json,gifs,panel,tell,radio.sh,revive.sh,zanypanel.service,install.sh} $D/; fi
+if [ "$here" != $D ]; then mkdir -p $D; rm -rf $D/gifs $D/menu; cp -r "$here"/{pixeljoy.py,zanypanel.py,gifs96.py,fonts.json,library.json,gifs,menu,panel,tell,radio.sh,revive.sh,zanypanel.service,install.sh} $D/; fi
 mkdir -p $B
 for f in onstart onend; do
   h=$C/runcommand-$f.sh; [ -e $B/runcommand-$f.sh ] || cp -p $h $B/
@@ -20,3 +20,4 @@ for e in screensaver-start:saver:1 screensaver-stop:saver:0 sleep:saver:1 wake:s
 done
 sudo cp $D/zanypanel.service /etc/systemd/system/; sudo systemctl daemon-reload; sudo systemctl enable zanypanel 2>/dev/null; sudo systemctl restart zanypanel
 echo installed
+[ -s /home/pi/.local/share/zanycade/panel/address ] || echo "now tell it which panel: $D/panel find"

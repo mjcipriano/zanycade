@@ -6,6 +6,8 @@ A PixelJoy panel of 96×16 pixels (model P0AD, Bluetooth LE) for the place above
 
 **Nothing waits for the panel.** One background service owns the connection. Everybody else drops it a note, one UDP packet to the same computer, and goes on. The panel may be switched off and on at any time, in the middle of a game too: the service looks for it every few seconds and puts up the right picture when it is back.
 
+**Setting it up, settings, troubleshooting: [SETUP.md](SETUP.md).** New pictures: [tools/panel_workshop](../tools/panel_workshop/README.md).
+
 ## Messages and pictures
 
 On the cabinet, in `/home/pi/zanycade-panel`:

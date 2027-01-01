@@ -1,0 +1,14 @@
+[Unit]
+Description=LED panel of the arcade cabinet
+After=bluetooth.service
+Wants=bluetooth.service
+[Service]
+User=pi
+ExecStartPre=-+/bin/sh /home/pi/zanycade-panel/radio.sh
+ExecStart=/usr/bin/python3 /home/pi/zanycade-panel/zanypanel.py
+Restart=always
+RestartSec=5
+Nice=10
+MemoryMax=80M
+[Install]
+WantedBy=multi-user.target
